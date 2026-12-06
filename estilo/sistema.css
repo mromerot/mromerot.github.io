@@ -138,6 +138,24 @@ article h2, article h2.relative {
 .myst-primary-sidebar a[href$="/ciencia-datos"]::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg class=%22lucide lucide-chart-spline%22 xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22M3 3v16a2 2 0 0 0 2 2h16%22 /%3E %3Cpath d=%22M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7%22 /%3E %3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg class=%22lucide lucide-chart-spline%22 xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22M3 3v16a2 2 0 0 0 2 2h16%22 /%3E %3Cpath d=%22M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7%22 /%3E %3C/svg%3E"); }
 .myst-primary-sidebar a[href$="/vida-laboral"]::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg class=%22lucide lucide-coffee%22 xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22M10 2v2%22 /%3E %3Cpath d=%22M14 2v2%22 /%3E %3Cpath d=%22M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1%22 /%3E %3Cpath d=%22M6 2v2%22 /%3E %3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg class=%22lucide lucide-coffee%22 xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22M10 2v2%22 /%3E %3Cpath d=%22M14 2v2%22 /%3E %3Cpath d=%22M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1%22 /%3E %3Cpath d=%22M6 2v2%22 /%3E %3C/svg%3E"); }
 .myst-primary-sidebar a[href$="/desastres"]::before, .myst-primary-sidebar a[href$="/cambio-climatico"]::before, .myst-primary-sidebar a[href$="/gestion-proyectos"]::before, .myst-primary-sidebar a[href$="/ciencia-tecnologia"]::before, .myst-primary-sidebar a[href$="/educacion"]::before, .myst-primary-sidebar a[href$="/biologia-ecologia"]::before, .myst-primary-sidebar a[href$="/oceano"]::before, .myst-primary-sidebar a[href$="/ciencia-datos"]::before, .myst-primary-sidebar a[href$="/vida-laboral"]::before { content: ""; display: inline-block; flex: none; width: 1.05em; height: 1.05em; margin-right: .55em; vertical-align: -0.15em; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }
+html[data-grupo="amenazas-ambientales"] .grupo:not(.g-amenazas-ambientales) { display: none !important; }
+html[data-grupo="amenazas-biologicas"] .grupo:not(.g-amenazas-biologicas) { display: none !important; }
+html[data-grupo="amenazas-extraterrestres"] .grupo:not(.g-amenazas-extraterrestres) { display: none !important; }
+html[data-grupo="amenazas-geologicas"] .grupo:not(.g-amenazas-geologicas) { display: none !important; }
+html[data-grupo="amenazas-hidrologicas-y-meteorologicas"] .grupo:not(.g-amenazas-hidrologicas-y-meteorologicas) { display: none !important; }
+html[data-grupo="amenazas-sociales"] .grupo:not(.g-amenazas-sociales) { display: none !important; }
+html[data-grupo="amenazas-tecnologicas"] .grupo:not(.g-amenazas-tecnologicas) { display: none !important; }
+html[data-grupo="ciencia-y-tecnologia"] .grupo:not(.g-ciencia-y-tecnologia) { display: none !important; }
+html[data-grupo="cursos-redes-y-recursos"] .grupo:not(.g-cursos-redes-y-recursos) { display: none !important; }
+html[data-grupo="ecologia-marina"] .grupo:not(.g-ecologia-marina) { display: none !important; }
+html[data-grupo="escritura-y-publicacion-academica"] .grupo:not(.g-escritura-y-publicacion-academica) { display: none !important; }
+html[data-grupo="financiacion"] .grupo:not(.g-financiacion) { display: none !important; }
+html[data-grupo="gestion-del-riesgo-de-desastres"] .grupo:not(.g-gestion-del-riesgo-de-desastres) { display: none !important; }
+html[data-grupo="matematicas-y-estadistica"] .grupo:not(.g-matematicas-y-estadistica) { display: none !important; }
+html[data-grupo="paginas"] .grupo:not(.g-paginas) { display: none !important; }
+html[data-grupo="politica-publica"] .grupo:not(.g-politica-publica) { display: none !important; }
+html[data-grupo="productos"] .grupo:not(.g-productos) { display: none !important; }
+html[data-grupo="reduccion-del-riesgo"] .grupo:not(.g-reduccion-del-riesgo) { display: none !important; }
 html[data-filtro="analisis-de-ciudad"] .tarjeta:not(:has(.tag-analisis-de-ciudad)), html[data-filtro="analisis-de-ciudad"] .tarjetas:not(:has(.tag-analisis-de-ciudad)), html[data-filtro="analisis-de-ciudad"] .grupo:not(:has(.tag-analisis-de-ciudad)) { display: none !important; }
 html[data-filtro="analisis-de-ciudad"] .leyenda-tags .tag-analisis-de-ciudad { outline: 2px solid var(--sc-acento); outline-offset: 1px; }
 html[data-filtro="cuaderno"] .tarjeta:not(:has(.tag-cuaderno)), html[data-filtro="cuaderno"] .tarjetas:not(:has(.tag-cuaderno)), html[data-filtro="cuaderno"] .grupo:not(:has(.tag-cuaderno)) { display: none !important; }
@@ -326,47 +344,43 @@ aside .cambios, .margin .cambios { font-size: .95em; }
 .seccion-intro .ico { margin-right: .2rem; }
 
 /* ---------------------------------------------------------------- barra de grupos
-   Pestañas de MyST ({tab-set}) con el aspecto de los botones de eje del tablero PND:
-   número en círculo (★ para «Todas»), píldora activa sobre una barra suave. */
-.myst-tab-set { margin-top: .3rem !important; }
-.myst-tab-set-row {
-  counter-reset: grupo;
-  display: flex; flex-wrap: nowrap; gap: 6px;
+   Enlaces a cada grupo con el aspecto de los botones de eje del tablero PND: número en círculo
+   (★ para «Todas»), píldora activa sobre una barra suave. js/filtro-tags.js marca el activo (.activo)
+   y muestra solo ese grupo; sin JS, cada botón lleva a su grupo. */
+.barra-grupos {
+  display: flex; flex-wrap: nowrap; gap: 6px; margin: .3rem 0 0;
   padding: 6px; width: max-content; max-width: 100%;
-  border: 1px solid var(--sc-linea) !important; border-radius: 16px;
+  border: 1px solid var(--sc-linea); border-radius: 16px;
   background: var(--sc-superficie);
-  overflow-x: auto !important; overflow-y: hidden !important; scroll-behavior: smooth;
+  overflow-x: auto; overflow-y: hidden; scroll-behavior: smooth;
   scrollbar-width: none; overscroll-behavior-x: contain;
   --fi: 0px; --ff: 0px;   /* ancho del difuminado a la izquierda / derecha (lo pone filtro-tags.js) */
   -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--fi), #000 calc(100% - var(--ff)), transparent);
           mask-image: linear-gradient(to right, transparent, #000 var(--fi), #000 calc(100% - var(--ff)), transparent);
 }
-.myst-tab-set-row::-webkit-scrollbar { display: none; }
-.myst-tab-set-row.desborda-der { --ff: 48px; }
-.myst-tab-set-row.desborda-izq { --fi: 48px; }
-.barra-flecha { display: none; }
-.myst-tab-item-header {
-  counter-increment: grupo; flex: none;
-  display: inline-flex; align-items: center; gap: .45rem;
-  padding: .4rem .85rem .4rem .4rem !important;
-  border: 0 !important; border-radius: 999px;
-  font-size: .86rem; font-weight: 500 !important; white-space: nowrap;
-  color: var(--sc-tenue) !important;
+.barra-grupos::-webkit-scrollbar { display: none; }
+.barra-grupos.desborda-der { --ff: 48px; }
+.barra-grupos.desborda-izq { --fi: 48px; }
+.grupo-btn {
+  flex: none; display: inline-flex; align-items: center; gap: .45rem;
+  padding: .4rem .85rem .4rem .4rem; border-radius: 999px;
+  font-size: .86rem; font-weight: 500; white-space: nowrap;
+  color: var(--sc-tenue) !important; text-decoration: none !important;
   transition: background .2s, color .2s;
 }
-.myst-tab-item-header::before {
-  content: counter(grupo);
+.grupo-btn .link-icon { display: none !important; }
+.grupo-num {
   display: inline-grid; place-items: center; flex: none;
   width: 1.45rem; height: 1.45rem; border-radius: 50%;
   background: var(--sc-linea); color: var(--sc-texto);
   font-size: .72rem; font-weight: 600;
 }
-.myst-tab-item-header:first-child { counter-increment: none; }
-.myst-tab-item-header:first-child::before { content: "★"; }
-.myst-tab-item-header:hover { background: var(--sc-fondo); color: var(--sc-texto) !important; }
-.myst-tab-item-header-active { background: var(--sc-fondo); color: var(--sc-titulo) !important; box-shadow: 0 2px 10px rgba(0,0,0,.07); }
-.myst-tab-item-header-active::before { background: var(--sc-acento); color: var(--sc-sobre-acento); }
-.dark .myst-tab-item-header-active { background: var(--sc-linea); box-shadow: none; }
+.grupo-btn:hover { background: var(--sc-fondo); color: var(--sc-texto) !important; }
+.grupo-btn:focus-visible { outline: 2px solid var(--sc-acento); outline-offset: -2px; }
+.grupo-btn.activo { background: var(--sc-fondo); color: var(--sc-titulo) !important; box-shadow: 0 2px 10px rgba(0,0,0,.07); }
+.grupo-btn.activo .grupo-num { background: var(--sc-acento); color: var(--sc-sobre-acento); }
+.dark .grupo-btn.activo { background: var(--sc-linea); box-shadow: none; }
+.grupos { margin-top: .4rem; }
 .grupo-titulo { margin: 1.8rem 0 0; padding-bottom: .45rem; border-bottom: 1px solid var(--sc-linea); font-size: 1.05rem; font-weight: 500; color: var(--sc-titulo); }
 .grupo:first-child .grupo-titulo { margin-top: .6rem; }
 
@@ -492,8 +506,6 @@ html[data-filtro] .leyenda-tags .tag[aria-pressed="false"] { opacity: .55; }
 .inicio-nombre:hover { text-decoration: underline !important; }
 .inicio-rol { font-size: .85rem; color: var(--sc-tenue); }
 
-/* La barra de grupos en una línea no debe ensanchar la página (celular) */
-.myst-tab-set { min-width: 0; max-width: 100%; }
 .cabecera { margin-top: 1.3rem; }
 
 /* Pie del sidebar vacío: sin enlaces a perfiles (están en el panal) ni el sello «Made with MyST» */
@@ -504,3 +516,4 @@ html[data-filtro] .leyenda-tags .tag[aria-pressed="false"] { opacity: .55; }
   font-size: .86rem; color: var(--sc-texto); max-width: 42rem; }
 .en-construccion-k { font-weight: 500; color: var(--sc-titulo); margin-right: .35rem; }
 .hx:not(.hx-perfil) .hx-s { margin-top: -.15em; }
+html[data-grupo] .grupo .grupo-titulo { margin-top: .6rem; }

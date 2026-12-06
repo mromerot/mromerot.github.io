@@ -323,13 +323,16 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         for nombre, cards in grupos:
             lineas += ["", bloque(cards)]
     else:
-        # Barra de opciones (como los botones de eje del tablero PND): una pestaña por grupo, más «Todas»
-        lineas += ["", "::::{tab-set}", ":class: barra-grupos", "",
-                   ":::{tab-item} Todas", ":sync: todas", "",
-                   "".join(f'<div class="grupo"><div class="grupo-titulo">{e(n)}</div>' + bloque(cs) + "</div>" for n, cs in grupos), ":::", ""]
-        for nombre, cards in grupos:
-            lineas += [f":::{{tab-item}} {nombre}", f":sync: {slug_tag(nombre)}", "", bloque(cards), ":::", ""]
-        lineas += ["::::"]
+        # Barra de grupos (como los botones de eje del tablero PND): enlaces a cada grupo. Cada tarjeta está
+        # una sola vez en la página. Sin JS, cada botón lleva a su grupo; con JS (js/filtro-tags.js) muestra
+        # solo ese grupo. «Todas» lleva al inicio de los grupos.
+        botones = ['<a class="grupo-btn g-todas" href="#g-todas"><span class="grupo-num">★</span>Todas</a>']
+        botones += [f'<a class="grupo-btn g-{slug_tag(n)}" href="#g-{slug_tag(n)}"><span class="grupo-num">{k}</span>{e(n)}</a>'
+                    for k, (n, _) in enumerate(grupos, 1)]
+        lineas += ["", '<div class="barra-grupos">' + "".join(botones) + "</div>", "",
+                   '<div class="grupos" id="g-todas">'
+                   + "".join(f'<div class="grupo g-{slug_tag(n)}" id="g-{slug_tag(n)}"><div class="grupo-titulo">{e(n)}</div>'
+                             + bloque(cs) + "</div>" for n, cs in grupos) + "</div>"]
     return "\n".join(lineas) + "\n", len(todas), fechas[0] if fechas else ""
 
 
@@ -485,6 +488,11 @@ def css() -> str:
     reglas.append(f"{sel} {{ content: \"\"; display: inline-block; flex: none; width: 1.05em; height: 1.05em; margin-right: .55em; "
                   "vertical-align: -0.15em; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; "
                   "-webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }")
+    # Barra de grupos (js/filtro-tags.js pone <html data-grupo="slug">): solo ese grupo y su botón activo
+    gslugs = sorted({m for f in (RAIZ / "secciones").glob("*.md")
+                     for m in re.findall(r'class="grupo g-([a-z0-9-]+)"', f.read_text(encoding="utf-8"))})
+    for g in gslugs:
+        reglas.append(f'html[data-grupo="{g}"] .grupo:not(.g-{g}) {{ display: none !important; }}')
     # Filtro por tipo (js/filtro-tags.js pone <html data-filtro="slug">): oculta tarjetas sin el tag y grupos vacíos
     slugs = sorted({m for f in (RAIZ / "secciones").glob("*.md")
                     for m in re.findall(r'class="tag tag-([a-z0-9-]+)"', f.read_text(encoding="utf-8")) if m != "estado"})

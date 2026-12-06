@@ -14,25 +14,6 @@ site:
 
 <div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags"><span class="tag tag-cuaderno">Cuaderno</span></span></div>
 
-::::{tab-set}
-:class: barra-grupos
+<div class="barra-grupos"><a class="grupo-btn g-todas" href="#g-todas"><span class="grupo-num">★</span>Todas</a><a class="grupo-btn g-productos" href="#g-productos"><span class="grupo-num">1</span>Productos</a><a class="grupo-btn g-ecologia-marina" href="#g-ecologia-marina"><span class="grupo-num">2</span>Ecología marina</a></div>
 
-:::{tab-item} Todas
-:sync: todas
-
-<div class="grupo"><div class="grupo-titulo">Productos</div><div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/cuaderno-resiliencia-arrecifes-etp/"><span class="tarjeta-tags"><span class="tag tag-cuaderno">Cuaderno</span></span><span class="tarjeta-titulo">Estrés térmico en arrecifes del Pacífico</span><span class="tarjeta-sub">Calor acumulado (DHW) en arrecifes del Pacífico Tropical Oriental de 1982 a 2026, con temperatura del mar leída desde la nube.</span><span class="tarjeta-pie"><span>Producto</span></span></a></div></div><div class="grupo"><div class="grupo-titulo">Ecología marina</div><div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/web/ecolyconserv/ecologiayconservacion.html"><span class="tarjeta-titulo">Ecología y conservación marina</span><span class="tarjeta-sub">El papel del consumidor en la conservación de los mares CharlasWOK, miércoles 3 de julio de 2019 Jorge Jimenez.</span><span class="tarjeta-pie"><span class="tarjeta-fecha">12 jul 2026</span></span></a></div></div>
-:::
-
-:::{tab-item} Productos
-:sync: productos
-
-<div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/cuaderno-resiliencia-arrecifes-etp/"><span class="tarjeta-tags"><span class="tag tag-cuaderno">Cuaderno</span></span><span class="tarjeta-titulo">Estrés térmico en arrecifes del Pacífico</span><span class="tarjeta-sub">Calor acumulado (DHW) en arrecifes del Pacífico Tropical Oriental de 1982 a 2026, con temperatura del mar leída desde la nube.</span><span class="tarjeta-pie"><span>Producto</span></span></a></div>
-:::
-
-:::{tab-item} Ecología marina
-:sync: ecologia-marina
-
-<div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/web/ecolyconserv/ecologiayconservacion.html"><span class="tarjeta-titulo">Ecología y conservación marina</span><span class="tarjeta-sub">El papel del consumidor en la conservación de los mares CharlasWOK, miércoles 3 de julio de 2019 Jorge Jimenez.</span><span class="tarjeta-pie"><span class="tarjeta-fecha">12 jul 2026</span></span></a></div>
-:::
-
-::::
+<div class="grupos" id="g-todas"><div class="grupo g-productos" id="g-productos"><div class="grupo-titulo">Productos</div><div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/cuaderno-resiliencia-arrecifes-etp/"><span class="tarjeta-tags"><span class="tag tag-cuaderno">Cuaderno</span></span><span class="tarjeta-titulo">Estrés térmico en arrecifes del Pacífico</span><span class="tarjeta-sub">Calor acumulado (DHW) en arrecifes del Pacífico Tropical Oriental de 1982 a 2026, con temperatura del mar leída desde la nube.</span><span class="tarjeta-pie"><span>Producto</span></span></a></div></div><div class="grupo g-ecologia-marina" id="g-ecologia-marina"><div class="grupo-titulo">Ecología marina</div><div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/web/ecolyconserv/ecologiayconservacion.html"><span class="tarjeta-titulo">Ecología y conservación marina</span><span class="tarjeta-sub">El papel del consumidor en la conservación de los mares CharlasWOK, miércoles 3 de julio de 2019 Jorge Jimenez.</span><span class="tarjeta-pie"><span class="tarjeta-fecha">12 jul 2026</span></span></a></div></div></div>

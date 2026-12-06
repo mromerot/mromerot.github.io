@@ -25,7 +25,7 @@ python3 -m http.server 8766 -d _build/html
 
 - **Tarjetas:** sidebar de `../MR-Web/_quarto.yml` y front matter de cada página (`title`, `subtitle`, `date-modified`, `kn.tipo`, `kn.estado`). El tag de tipo es `KN-REV/MTH/CS` cuando existe `kn.tipo`; si no, se asigna por reglas (ficha de amenaza, glosario, índice, curso, traducción, cuaderno, diapositivas) o por `tipos_forzados`.
 - **Cambios:** `git log` local de MR-Web y de los repos de productos.
-- **Barra de grupos:** pestañas `{tab-set}` de MyST con el aspecto de los botones de eje del tablero PND.
+- **Barra de grupos:** enlaces a cada grupo (`#g-<grupo>`) con el aspecto de los botones de eje del tablero PND. Cada tarjeta está una sola vez en la página; `js/filtro-tags.js` muestra solo el grupo elegido (sin JS, el botón lleva al grupo). Se puede enlazar un grupo directamente: `secciones/desastres#g-politica-publica`.
 - **Filtro por tipo:** `js/filtro-tags.js` (clic en un tag de la leyenda; enlace directo `?tipo=kn-rev`); las reglas que ocultan tarjetas las genera `construir.py`.
 - **Interfaz en español:** `js/espanol.js` traduce los textos del tema (buscador, índice «Contenido», etiquetas de accesibilidad) y pone `lang="es"`. Solo frases exactas del tema; las palabras sueltas como «Tags» no se tocan porque pueden estar en el contenido.
 - **Sidebar animado:** `js/sidebar-animado.plantilla.js`, adaptado de cuadernos-reproducibles-landing (SVG reales animados por partes en el sidebar, el panal y la introducción de cada sección; resaltado deslizante, modo riel con Ctrl/Cmd+B).
