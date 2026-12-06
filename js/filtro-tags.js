@@ -22,6 +22,14 @@ function pintar(){var f=root.getAttribute('data-filtro');
   todas.forEach(function(c){var k=c.getAttribute('href');total.add(k);if(c.querySelector('.tag-'+f))vistas.add(k);});
   var nombre=(document.querySelector('.leyenda-tags .tag-'+f)||{}).textContent||f;
   a.hidden=false;a.innerHTML='Mostrando <b>'+vistas.size+'</b> de '+total.size+' tarjetas · '+nombre+' <button type="button" class="filtro-quitar">Quitar filtro</button>';}
+/* Barra de grupos en una línea: difuminado en el borde que tiene más botones, rueda vertical → horizontal,
+   y el botón elegido se desplaza a la vista */
+function bordes(r){var m=r.scrollWidth-r.clientWidth;r.classList.toggle('desborda-izq',r.scrollLeft>2);r.classList.toggle('desborda-der',m>2&&r.scrollLeft<m-2);}
+function barras(){document.querySelectorAll('.myst-tab-set-row').forEach(function(r){bordes(r);if(r.__sc)return;r.__sc=1;
+  r.addEventListener('scroll',function(){bordes(r);},{passive:true});
+  r.addEventListener('wheel',function(e){if(r.scrollWidth<=r.clientWidth||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;e.preventDefault();r.scrollLeft+=e.deltaY;},{passive:false});
+  r.addEventListener('click',function(e){var h=e.target.closest('.myst-tab-item-header');if(h)h.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});});});}
+window.addEventListener('resize',function(){document.querySelectorAll('.myst-tab-set-row').forEach(bordes);});
 function poner(s){if(!s||root.getAttribute('data-filtro')===s)root.removeAttribute('data-filtro');else root.setAttribute('data-filtro',s);pintar();}
 document.addEventListener('click',function(e){
   if(e.target.closest&&e.target.closest('.filtro-quitar')){root.removeAttribute('data-filtro');pintar();return;}
@@ -33,8 +41,8 @@ var n=0;function start(){var a=document.querySelector('.myst-primary-sidebar a')
   var ok=!a||Object.keys(a).some(function(k){return k.indexOf('__react')===0;});
   if(!ok&&n++<100)return setTimeout(start,100);
   var q=0;new MutationObserver(function(){if(q)return;q=requestAnimationFrame(function(){q=0;
-    if(location.pathname!==ruta){ruta=location.pathname;root.removeAttribute('data-filtro');}pintar();});}).observe(document.body,{childList:true,subtree:true});
+    if(location.pathname!==ruta){ruta=location.pathname;root.removeAttribute('data-filtro');}pintar();barras();});}).observe(document.body,{childList:true,subtree:true});
   var ini=new URLSearchParams(location.search).get('tipo');if(ini)root.setAttribute('data-filtro',ini);
-  pintar();}
+  pintar();barras();}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();

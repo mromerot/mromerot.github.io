@@ -9,13 +9,9 @@ site:
 
 <div class="seccion-intro"><span class="ico i-triangle-alert a-sacudir"></span><span>Gestión del riesgo de desastres por amenaza y por proceso, política pública, ciencia y tecnología, y los análisis de ciudades.</span></div>
 
-<div class="botones"><a class="boton" href="https://mromerot.github.io/web/grd/index.html">Abrir en MR-Web</a></div>
+<div class="cabecera"><div class="franja"><span class="franja-item"><span class="franja-v">56</span><span class="franja-k">tarjetas</span></span><span class="franja-item"><span class="franja-v">14</span><span class="franja-k">grupos</span></span><span class="franja-item"><span class="franja-v">8</span><span class="franja-k">artículos KN</span></span><span class="franja-item"><span class="franja-v">5 dic 2026</span><span class="franja-k">último cambio</span></span></div><a class="boton" href="https://mromerot.github.io/web/grd/index.html">Abrir en MR-Web</a></div>
 
-<div class="franja"><span class="franja-item"><span class="franja-k">Tarjetas</span><span class="franja-v">56</span></span><span class="franja-item"><span class="franja-k">Grupos</span><span class="franja-v">14</span></span><span class="franja-item"><span class="franja-k">Actualizado</span><span class="franja-v">5 dic 2026</span></span><span class="franja-item"><span class="franja-k">Fuente</span><span class="franja-v">MR-Web</span></span></div>
-
-<div class="leyenda-tags"><span class="tag tag-kn-mth">KN-MTH</span><span class="tag tag-kn-rev">KN-REV</span><span class="tag tag-analisis-de-ciudad">Análisis de ciudad</span><span class="tag tag-cuaderno">Cuaderno</span><span class="tag tag-ficha-de-amenaza">Ficha de amenaza</span><span class="tag tag-glosario">Glosario</span><span class="tag tag-libro">Libro</span><span class="tag tag-lista-de-enlaces">Lista de enlaces</span><span class="tag tag-pagina">Página</span><span class="tag tag-sistema">Sistema</span><span class="tag tag-indice">Índice</span></div>
-
-<div class="nota-barra">Haz clic en un tipo para filtrar, o en un grupo para ver solo sus tarjetas</div>
+<div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags"><span class="tag tag-kn-mth">KN-MTH</span><span class="tag tag-kn-rev">KN-REV</span><span class="tag tag-analisis-de-ciudad">Análisis de ciudad</span><span class="tag tag-cuaderno">Cuaderno</span><span class="tag tag-ficha-de-amenaza">Ficha de amenaza</span><span class="tag tag-glosario">Glosario</span><span class="tag tag-libro">Libro</span><span class="tag tag-lista-de-enlaces">Lista de enlaces</span><span class="tag tag-pagina">Página</span><span class="tag tag-sistema">Sistema</span><span class="tag tag-indice">Índice</span></span></div>
 
 ::::{tab-set}
 :class: barra-grupos

@@ -9,13 +9,9 @@ site:
 
 <div class="seccion-intro"><span class="ico i-waves a-oleaje"></span><span>Ecología y conservación marina, y el calor acumulado en los arrecifes del Pacífico.</span></div>
 
-<div class="botones"><a class="boton" href="https://mromerot.github.io/web/ecolyconserv/ecologiayconservacion.html">Abrir en MR-Web</a></div>
+<div class="cabecera"><div class="franja"><span class="franja-item"><span class="franja-v">2</span><span class="franja-k">tarjetas</span></span><span class="franja-item"><span class="franja-v">2</span><span class="franja-k">grupos</span></span><span class="franja-item"><span class="franja-v">12 jul 2026</span><span class="franja-k">último cambio</span></span></div><a class="boton" href="https://mromerot.github.io/web/ecolyconserv/ecologiayconservacion.html">Abrir en MR-Web</a></div>
 
-<div class="franja"><span class="franja-item"><span class="franja-k">Tarjetas</span><span class="franja-v">2</span></span><span class="franja-item"><span class="franja-k">Grupos</span><span class="franja-v">2</span></span><span class="franja-item"><span class="franja-k">Actualizado</span><span class="franja-v">12 jul 2026</span></span><span class="franja-item"><span class="franja-k">Fuente</span><span class="franja-v">MR-Web</span></span></div>
-
-<div class="leyenda-tags"><span class="tag tag-cuaderno">Cuaderno</span><span class="tag tag-pagina">Página</span></div>
-
-<div class="nota-barra">Haz clic en un tipo para filtrar, o en un grupo para ver solo sus tarjetas</div>
+<div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags"><span class="tag tag-cuaderno">Cuaderno</span><span class="tag tag-pagina">Página</span></span></div>
 
 ::::{tab-set}
 :class: barra-grupos

@@ -9,13 +9,9 @@ site:
 
 <div class="seccion-intro"><span class="ico i-flask-conical a-balancear"></span><span>Política, medición, prospectiva, transferencia y escritura científica.</span></div>
 
-<div class="botones"><a class="boton" href="https://mromerot.github.io/web/cyt/index.html">Abrir en MR-Web</a></div>
+<div class="cabecera"><div class="franja"><span class="franja-item"><span class="franja-v">17</span><span class="franja-k">tarjetas</span></span><span class="franja-item"><span class="franja-v">3</span><span class="franja-k">grupos</span></span><span class="franja-item"><span class="franja-v">4</span><span class="franja-k">artículos KN</span></span><span class="franja-item"><span class="franja-v">5 dic 2026</span><span class="franja-k">último cambio</span></span></div><a class="boton" href="https://mromerot.github.io/web/cyt/index.html">Abrir en MR-Web</a></div>
 
-<div class="franja"><span class="franja-item"><span class="franja-k">Tarjetas</span><span class="franja-v">17</span></span><span class="franja-item"><span class="franja-k">Grupos</span><span class="franja-v">3</span></span><span class="franja-item"><span class="franja-k">Actualizado</span><span class="franja-v">5 dic 2026</span></span><span class="franja-item"><span class="franja-k">Fuente</span><span class="franja-v">MR-Web</span></span></div>
-
-<div class="leyenda-tags"><span class="tag tag-kn-cs">KN-CS</span><span class="tag tag-kn-mth">KN-MTH</span><span class="tag tag-kn-rev">KN-REV</span><span class="tag tag-pagina">Página</span><span class="tag tag-tablero">Tablero</span><span class="tag tag-traduccion">Traducción</span><span class="tag tag-indice">Índice</span></div>
-
-<div class="nota-barra">Haz clic en un tipo para filtrar, o en un grupo para ver solo sus tarjetas</div>
+<div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags"><span class="tag tag-kn-cs">KN-CS</span><span class="tag tag-kn-mth">KN-MTH</span><span class="tag tag-kn-rev">KN-REV</span><span class="tag tag-pagina">Página</span><span class="tag tag-tablero">Tablero</span><span class="tag tag-traduccion">Traducción</span><span class="tag tag-indice">Índice</span></span></div>
 
 ::::{tab-set}
 :class: barra-grupos

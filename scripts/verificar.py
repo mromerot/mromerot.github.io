@@ -1,0 +1,172 @@
+"""Verifica el «Sistema de conocimiento» antes de publicar. Sale con código 1 si algo falla.
+
+Comprobaciones:
+  1. Regenerar es estable: tras una pasada de construir.py, una segunda no cambia nada.
+  2. Cada sección del toc tiene al menos una tarjeta, y no hay tarjetas repetidas dentro de una sección
+     (sin contar la pestaña «Todas», que las repite a propósito).
+  3. Las páginas de MR-Web enlazadas existen en la copia local (MR-Web/docs/…).
+  4. Los enlaces externos (tarjetas, productos, perfiles, cambios) responden 2xx/3xx.  --sin-red la omite.
+  5. Si existe _build/html: cada página del toc se compiló y lleva los dos scripts inyectados.
+
+Uso:  python3 scripts/verificar.py [--sin-red]
+"""
+from __future__ import annotations
+
+import re
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import yaml
+
+RAIZ = Path(__file__).resolve().parent.parent
+CONF = yaml.safe_load((RAIZ / "datos/secciones.yml").read_text(encoding="utf-8"))
+MRWEB = (RAIZ / CONF["mrweb"]["ruta_local"]).resolve()
+URL_BASE = CONF["mrweb"]["url_base"]
+SCRIPTS = ["sidebar-animado.js", "filtro-tags.js"]
+
+fallos: list[str] = []
+
+
+def ok(msg: str) -> None:
+    print(f"  ✓ {msg}")
+
+
+def mal(msg: str) -> None:
+    print(f"  ✗ {msg}")
+    fallos.append(msg)
+
+
+def construir() -> str:
+    r = subprocess.run([sys.executable, str(RAIZ / "scripts/construir.py")], capture_output=True, text=True)
+    if r.returncode:
+        mal(f"construir.py falló:\n{r.stderr.strip()}")
+        return ""
+    return r.stdout
+
+
+def estable() -> None:
+    print("1. Regenerar es estable")
+    construir()
+    salida = construir()
+    linea = next((l for l in salida.splitlines() if l.startswith("cambiados:")), "")
+    if linea.strip() == "cambiados: ninguno":
+        ok("la segunda pasada no cambia ningún archivo")
+    elif salida:
+        mal(f"la segunda pasada cambió archivos ({linea})")
+
+
+def secciones() -> list[str]:
+    print("2. Tarjetas por sección")
+    urls = []
+    for sec in CONF["secciones"]:
+        texto = (RAIZ / "secciones" / f"{sec['id']}.md").read_text(encoding="utf-8")
+        # La pestaña «Todas» repite las tarjetas: se cuentan solo las de fuera de ella o, si no hay pestañas, todas.
+        partes = re.split(r":::\{tab-item\} ", texto)
+        cuerpo = "".join(partes[2:]) if len(partes) > 2 else texto
+        hrefs = re.findall(r'<a class="tarjeta" href="([^"]+)"', cuerpo)
+        if not hrefs:
+            mal(f"{sec['titulo']}: sin tarjetas")
+            continue
+        repetidas = sorted({h for h in hrefs if hrefs.count(h) > 1})
+        if repetidas:
+            mal(f"{sec['titulo']}: tarjetas repetidas {repetidas}")
+        else:
+            ok(f"{sec['titulo']}: {len(hrefs)} tarjeta{'' if len(hrefs) == 1 else 's'}")
+        urls += hrefs
+    return urls
+
+
+def locales(urls: list[str]) -> None:
+    print("3. Páginas de MR-Web en la copia local")
+    faltan = [u for u in set(urls) if u.startswith(URL_BASE)
+              and not (MRWEB / "docs" / u[len(URL_BASE):].split("#")[0]).exists()]
+    for u in sorted(faltan):
+        mal(f"no existe en MR-Web/docs: {u}")
+    if not faltan:
+        ok(f"{sum(u.startswith(URL_BASE) for u in set(urls))} páginas encontradas")
+
+
+def responde(url: str) -> tuple[str, int | str]:
+    for metodo in ("HEAD", "GET"):
+        try:
+            req = urllib.request.Request(url, method=metodo, headers={"User-Agent": "verificar-sistema-conocimiento"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return url, r.status
+        except urllib.error.HTTPError as e:
+            if metodo == "GET" or e.code not in (403, 405, 429):
+                return url, e.code
+        except Exception as e:  # noqa: BLE001  (red caída, DNS, tiempo agotado)
+            if metodo == "GET":
+                return url, type(e).__name__
+    return url, "?"
+
+
+def red(urls: list[str]) -> None:
+    print("4. Enlaces externos")
+    otros = []
+    for f in ("index.md", "cambios.md", "acerca.md", "estilo/pie_sidebar.md"):
+        otros += re.findall(r'href="(https?://[^"]+)"', (RAIZ / f).read_text(encoding="utf-8"))
+        otros += re.findall(r"\]\((https?://[^)\s]+)\)", (RAIZ / f).read_text(encoding="utf-8"))
+    todas = sorted({u.replace("&amp;", "&") for u in urls + otros if u.startswith("http")})
+    # LinkedIn y X rechazan a los clientes automáticos (999/403/400): se informan pero no cuentan como fallo.
+    bloquean = ("linkedin.com", "x.com", "twitter.com")
+    with ThreadPoolExecutor(12) as ex:
+        resultados = list(ex.map(responde, todas))
+    malos = 0
+    for url, codigo in resultados:
+        if isinstance(codigo, int) and codigo < 400:
+            continue
+        if any(b in url for b in bloquean):
+            print(f"  · {url} → {codigo} (el sitio bloquea clientes automáticos; revisar a mano)")
+            continue
+        mal(f"{url} → {codigo}")
+        malos += 1
+    if not malos:
+        ok(f"{len(todas)} enlaces responden")
+
+
+def compilado() -> None:
+    html = RAIZ / "_build/html"
+    print("5. Sitio compilado")
+    if not html.exists():
+        print("  · no hay _build/html (compila con scripts/compilar.sh)")
+        return
+    toc = [t["file"] for t in yaml.safe_load((RAIZ / "myst.yml").read_text(encoding="utf-8"))["project"]["toc"]]
+    for f in toc:
+        ruta = html / ("index.html" if f == "index.md" else f"{f.removesuffix('.md')}/index.html")
+        if not ruta.exists():
+            mal(f"sin compilar: {f}")
+            continue
+        t = ruta.read_text(encoding="utf-8")
+        falta = [s for s in SCRIPTS if s not in t]
+        if falta:
+            mal(f"{f}: faltan {falta} (corre scripts/inyectar_js.py)")
+        nuevo = (RAIZ / f).stat().st_mtime > ruta.stat().st_mtime
+        if nuevo:
+            print(f"  · {f} cambió después de compilar (vuelve a compilar)")
+    if not any(m.startswith("sin compilar") or "faltan" in m for m in fallos):
+        ok(f"{len(toc)} páginas compiladas con sus scripts")
+
+
+def main() -> None:
+    estable()
+    urls = secciones()
+    locales(urls)
+    if "--sin-red" in sys.argv:
+        print("4. Enlaces externos\n  · omitido (--sin-red)")
+    else:
+        red(urls)
+    compilado()
+    print()
+    if fallos:
+        print(f"FALLÓ: {len(fallos)} problema(s)")
+        sys.exit(1)
+    print("Todo bien.")
+
+
+if __name__ == "__main__":
+    main()

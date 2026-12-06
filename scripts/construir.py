@@ -229,13 +229,15 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
     fechas = sorted((c["fecha"] for c in todas if c["fecha"]), reverse=True)
     tipos = sorted({c["tipo"] for c in todas}, key=lambda t: (not t.startswith("KN"), t))
     abrir = url_mrweb(raices[0] if raices else sec["fuentes"][0]["href"])
+    n_kn = sum(c["tipo"].startswith("KN") for c in todas)
+    cifra = lambda v, k: f'<span class="franja-item"><span class="franja-v">{v}</span><span class="franja-k">{k}</span></span>'
     franja = (
-        '<div class="franja">'
-        f'<span class="franja-item"><span class="franja-k">Tarjetas</span><span class="franja-v">{len(todas)}</span></span>'
-        f'<span class="franja-item"><span class="franja-k">Grupos</span><span class="franja-v">{len(grupos)}</span></span>'
-        f'<span class="franja-item"><span class="franja-k">Actualizado</span><span class="franja-v">{fecha_es(fechas[0]) if fechas else "—"}</span></span>'
-        f'<span class="franja-item"><span class="franja-k">Fuente</span><span class="franja-v">MR-Web</span></span>'
-        "</div>"
+        '<div class="cabecera"><div class="franja">'
+        + cifra(len(todas), "tarjetas" if len(todas) != 1 else "tarjeta")
+        + cifra(len(grupos), "grupos" if len(grupos) != 1 else "grupo")
+        + (cifra(n_kn, "artículos KN" if n_kn != 1 else "artículo KN") if n_kn else "")
+        + cifra(fecha_es(fechas[0]) if fechas else "—", "último cambio")
+        + f'</div><a class="boton" href="{e(abrir)}">Abrir en MR-Web</a></div>'
     )
     lineas = [
         "---",
@@ -249,11 +251,10 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         "",
         f'<div class="seccion-intro"><span class="ico i-{sec["icono"]} a-{sec["animacion"]}"></span><span>{e(sec["intro"])}</span></div>',
         "",
-        f'<div class="botones"><a class="boton" href="{e(abrir)}">Abrir en MR-Web</a></div>',
-        "",
         franja,
         "",
-        '<div class="leyenda-tags">' + "".join(f'<span class="tag tag-{slug_tag(t)}">{e(t)}</span>' for t in tipos) + "</div>",
+        '<div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags">'
+        + "".join(f'<span class="tag tag-{slug_tag(t)}">{e(t)}</span>' for t in tipos) + "</span></div>",
     ]
     bloque = lambda cs: '<div class="tarjetas">' + "".join(html_tarjeta(c) for c in cs) + "</div>"
     if len(grupos) < 2:
@@ -261,7 +262,7 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
             lineas += ["", bloque(cards)]
     else:
         # Barra de opciones (como los botones de eje del tablero PND): una pestaña por grupo, más «Todas»
-        lineas += ["", '<div class="nota-barra">Haz clic en un tipo para filtrar, o en un grupo para ver solo sus tarjetas</div>', "", "::::{tab-set}", ":class: barra-grupos", "",
+        lineas += ["", "::::{tab-set}", ":class: barra-grupos", "",
                    ":::{tab-item} Todas", ":sync: todas", "",
                    "".join(f'<div class="grupo"><div class="grupo-titulo">{e(n)}</div>' + bloque(cs) + "</div>" for n, cs in grupos), ":::", ""]
         for nombre, cards in grupos:

@@ -6,6 +6,7 @@ project:
   title: Sistema de conocimiento
   description: Sistema personal de aprendizaje, pruebas, investigación, revisión y documentación técnica de Mauricio Romero Torres.
   github: https://github.com/mromerot
+  edit_url: null   # sin el lápiz «editar en GitHub»
   toc:
     - file: index.md
     - file: secciones/desastres.md
