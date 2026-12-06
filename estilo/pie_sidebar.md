@@ -1,1 +1,0 @@
-[LinkedIn](https://www.linkedin.com/in/mauricio-romero-torres-1b33b95/) · [GitHub](https://github.com/mromerot) · [X](https://x.com/mauricioromerot) · [Scholar](https://scholar.google.com/citations?user=n484vskAAAAJ)

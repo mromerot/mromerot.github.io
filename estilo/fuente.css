@@ -438,3 +438,6 @@ html[data-filtro] .leyenda-tags .tag[aria-pressed="false"] { opacity: .55; }
 /* La barra de grupos en una línea no debe ensanchar la página (celular) */
 .myst-tab-set { min-width: 0; max-width: 100%; }
 .cabecera { margin-top: 1.3rem; }
+
+/* Pie del sidebar vacío: sin enlaces a perfiles (están en el panal) ni el sello «Made with MyST» */
+.myst-primary-sidebar-footer { display: none !important; }

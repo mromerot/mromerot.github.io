@@ -30,5 +30,3 @@ site:
     favicon: estilo/favicon.svg
     style: estilo/sistema.css
     folders: true
-  parts:
-    primary_sidebar_footer: estilo/pie_sidebar.md

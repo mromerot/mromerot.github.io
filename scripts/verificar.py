@@ -108,7 +108,7 @@ def responde(url: str) -> tuple[str, int | str]:
 def red(urls: list[str]) -> None:
     print("4. Enlaces externos")
     otros = []
-    for f in ("index.md", "cambios.md", "acerca.md", "estilo/pie_sidebar.md"):
+    for f in ("index.md", "cambios.md", "acerca.md"):
         otros += re.findall(r'href="(https?://[^"]+)"', (RAIZ / f).read_text(encoding="utf-8"))
         otros += re.findall(r"\]\((https?://[^)\s]+)\)", (RAIZ / f).read_text(encoding="utf-8"))
     todas = sorted({u.replace("&amp;", "&") for u in urls + otros if u.startswith("http")})
