@@ -35,7 +35,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar MyST (misma versión que en local)
-        run: npm install -g mystmd@1.13.0
+        run: npm install -g mystmd@1.15.0
       - name: Comprobar que lo generado está al día con los datos del repo
         run: |
           for f in js/sidebar-animado.js estilo/sistema.css; do test -s "$f" || { echo "Falta $f: corre scripts/construir.py en local"; exit 1; }; done

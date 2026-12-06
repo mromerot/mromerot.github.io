@@ -26,5 +26,5 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
   - Los cambios a las secciones se hacen en `datos/secciones.yml`.
   - Los estilos, en `estilo/fuente.css`.
   - El script del sidebar, en `js/sidebar-animado.plantilla.js`.
-- mystmd está fijado en 1.13.0, igual en local que en el workflow. El workflow usa Node 24 y acciones con Node 24 (checkout, setup-node y setup-python v7; upload-pages-artifact y deploy-pages v5). El script inyectado depende de clases internas del tema: al subir de versión, revisar el sidebar y el filtro.
+- mystmd está fijado en 1.15.0, igual en local que en el workflow. El workflow usa Node 24 y acciones con Node 24 (checkout, setup-node y setup-python v7; upload-pages-artifact y deploy-pages v5). El script inyectado depende de clases internas del tema: al subir de versión, revisar el sidebar y el filtro.
 - Pages está configurado con fuente «GitHub Actions» (`build_type: workflow`).

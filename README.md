@@ -34,7 +34,7 @@ Sin repositorio remoto ni publicación por ahora.
 
 ## Publicar (GitHub Actions, opción A)
 
-Las tarjetas, el panal y los cambios se generan **en local** (`construir.py` lee `../MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions) y se guardan en el repo. El workflow `.github/workflows/publicar.yml` solo compila MyST (mystmd 1.13.0), inyecta los dos scripts y publica en Pages.
+Las tarjetas, el panal y los cambios se generan **en local** (`construir.py` lee `../MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions) y se guardan en el repo. El workflow `.github/workflows/publicar.yml` solo compila MyST (mystmd 1.15.0), inyecta los dos scripts y publica en Pages.
 
 1. `scripts/compilar.sh` y `python3 scripts/verificar.py`.
 2. Commit de todo lo generado y push a `main`.
