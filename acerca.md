@@ -22,7 +22,7 @@ Este sitio es la puerta de entrada a un sistema personal de aprendizaje, pruebas
 
 ## Cómo está organizado
 
-- **Nueve secciones**: Desastres, Cambio climático, Gestión de proyectos, Ciencia y tecnología, Educación, Biología y ecología, Océano, Ciencia de datos y Vida laboral.
+- **Diez secciones**: Desastres, Cambio climático, Gestión de proyectos, Ciencia y tecnología, Educación, Biología y ecología, Océano, Ciencia de datos, Tableros y Vida laboral.
 - **Tarjetas**: cada una lleva a una página de [MR-Web](https://mromerot.github.io/web/) o a un producto con su propio sitio (libro, tablero, cuaderno o análisis de ciudad).
 - **Tags**: dicen qué tipo de contenido es. Los artículos de conocimiento son **KN-REV** (revisión: qué se sabe), **KN-MTH** (metodología: cómo se hace) y **KN-CS** (estudio de caso: qué pasó al hacerlo). Las demás páginas son fichas de amenaza, glosarios, listas de enlaces, cursos, traducciones, diapositivas, cuadernos e índices. Cuando un artículo declara su estado, aparece como *borrador*, *en revisión* o *consolidado*.
 - **Cambios**: el registro sale del historial de git de cada repositorio, agrupado por día: en MR-Web muestra las páginas publicadas que se crearon o actualizaron; en los productos, cuántas actualizaciones hubo.

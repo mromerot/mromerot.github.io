@@ -217,7 +217,7 @@ def grupos_de_seccion(sec: dict, sidebar) -> tuple[list[tuple[str, list[dict]]],
     raices = []
     if sec.get("productos"):
         grupos.append(("Productos", [tarjeta_producto(p) for p in sec["productos"]]))
-    for fuente in sec["fuentes"]:
+    for fuente in sec.get("fuentes", []):
         n = buscar(sidebar, fuente["href"])
         if n is None:
             raise SystemExit(f"No está en el sidebar de MR-Web: {fuente['href']}")
@@ -287,7 +287,8 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
     todas = [c for _, cs in grupos for c in cs]
     fechas = sorted((c["fecha"] for c in todas if c["fecha"]), reverse=True)
     tipos = sorted({c["tipo"] for c in todas} - SIN_TAG, key=lambda t: (not t.startswith("KN"), t))
-    abrir = url_mrweb(raices[0] if raices else sec["fuentes"][0]["href"])
+    # «Abrir en MR-Web» solo si la sección sale de MR-Web (Tableros, p. ej., solo tiene productos)
+    abrir = url_mrweb(raices[0] if raices else sec["fuentes"][0]["href"]) if sec.get("fuentes") else None
     n_kn = sum(c["tipo"].startswith("KN") for c in todas)
     cifra = lambda v, k: f'<span class="franja-item"><span class="franja-v">{v}</span><span class="franja-k">{k}</span></span>'
     franja = (
@@ -296,7 +297,7 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         + cifra(len(grupos), "grupos" if len(grupos) != 1 else "grupo")
         + (cifra(n_kn, "artículos KN" if n_kn != 1 else "artículo KN") if n_kn else "")
         + cifra(fecha_es(fechas[0]) if fechas else "—", "último cambio")
-        + f'</div><a class="boton" href="{e(abrir)}">Abrir en MR-Web</a></div>'
+        + "</div>" + (f'<a class="boton" href="{e(abrir)}">Abrir en MR-Web</a>' if abrir else "") + "</div>"
     )
     lineas = [
         "---",
@@ -311,7 +312,7 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         f'<div class="seccion-intro"><span class="ico i-{sec["icono"]} a-{sec["animacion"]}"></span><span>{e(sec["intro"])}</span></div>',
         *([f'<div class="en-construccion"><span class="en-construccion-k">En construcción</span> Por ahora '
            f'{"reúne una tarjeta" if len(todas) == 1 else f"reúne {len(todas)} tarjetas"}; crecerá a medida que se '
-           f'publiquen artículos en MR‑Web.</div>'] if len(todas) < POCAS else []),
+           f'publiquen {e(sec.get("crece", "artículos en MR‑Web"))}.</div>'] if len(todas) < POCAS else []),
         "",
         franja,
         "",
@@ -354,11 +355,11 @@ def html_panal(conteo: dict[str, int]) -> str:
 
     mitad = (len(secs) + 1) // 2
     filas = [secs[:mitad], secs[mitad:]]
-    out = '<div class="panal">'
+    out = '<div class="panal"><div class="panal-in">'
     out += f'<div class="fila">{"".join(hx_sec(s) for s in filas[0])}</div>'
     out += f'<div class="fila fila-par">{"".join(hx_sec(s) for s in filas[1])}</div>'
     out += f'<div class="fila">{"".join(hx_perfil(p) for p in perfiles)}</div>'
-    return out + "</div>"
+    return out + "</div></div>"
 
 
 # ---------------------------------------------------------------- cambios

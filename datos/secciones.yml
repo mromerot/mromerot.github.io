@@ -4,6 +4,7 @@
 #     · sin `grupo`: la sección de MR-Web se reparte en grupos según sus subsecciones.
 #     · con `grupo`: todo lo que cuelga de esa entrada va en un solo grupo con ese nombre.
 # - productos: ids de la lista `productos` (libros, tableros, cuadernos en sus propios repos).
+# - Una sección puede no tener `fuentes` (solo productos): entonces no lleva «Abrir en MR-Web».
 # Lo genera todo scripts/construir.py; no edites a mano las páginas de secciones/.
 
 mrweb:
@@ -41,7 +42,7 @@ secciones:
     icono: flask-conical
     animacion: balancear
     intro: Política, medición, prospectiva, transferencia y escritura científica.
-    productos: [pnd]
+    productos: [pnd]              # todos los tableros también van aquí, además de en Tableros (decisión del autor)
     fuentes:
       - href: cyt/index.qmd
 
@@ -82,6 +83,14 @@ secciones:
       - href: datascience/index.qmd
       - href: math-stats/math-stats.qmd
         grupo: Matemáticas y estadística
+
+  - id: tableros
+    titulo: Tableros
+    icono: layout-dashboard
+    animacion: rebotar
+    intro: Tableros interactivos para explorar datos de política pública, ciencia y riesgo.
+    crece: nuevos tableros        # texto de la nota «En construcción» (no sale de MR-Web)
+    productos: [pnd]              # cada tablero va aquí y también en Ciencia y tecnología (decisión del autor)
 
   - id: vida-laboral
     titulo: Vida laboral

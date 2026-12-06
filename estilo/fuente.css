@@ -145,10 +145,12 @@ article h2, article h2.relative {
 .inicio-lema { font-size: 1.12rem; line-height: 1.6; color: var(--sc-texto); max-width: 40rem; }
 
 /* Panal: hexágonos de punta arriba, contorno fino (capa exterior = línea, interior = fondo) */
-.panal {
-  container-type: inline-size;
-  margin: 2.2rem 0 1rem;
-  --w: min(140px, calc((100cqw - 4 * var(--sc-gap)) / 5));
+/* .panal es el contenedor de consultas; las reglas (y cqw) van en .panal-in: un elemento no puede
+   consultar su propio tamaño. */
+.panal { container-type: inline-size; margin: 2.2rem 0 1rem; }
+.panal-in {
+  /* 5 hexágonos por fila y la fila desplazada media celda: caben 5,5 anchos y 5 espacios */
+  --w: min(140px, calc((100cqw - 5 * var(--sc-gap)) / 5.5));
   --h: calc(var(--w) * 1.1547);
 }
 .panal .fila { display: flex; gap: var(--sc-gap); }
@@ -190,7 +192,7 @@ article h2, article h2.relative {
 .hx-perfil:hover .ico { color: var(--sc-acento); }
 @container (max-width: 520px) {
   .panal .fila, .panal .fila-par { display: contents; }
-  .panal { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sc-gap); --w: calc((100cqw - 2 * var(--sc-gap)) / 3); }
+  .panal-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sc-gap); --w: calc((100cqw - 2 * var(--sc-gap)) / 3); }
   .panal .fila + .fila { margin-top: 0; }
 }
 
@@ -365,6 +367,12 @@ html[data-ai-js] .myst-primary-sidebar-nav :is(.myst-toc-item, .myst-primary-sid
 :is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-info svg path:last-child { animation: ai-bounce .5s ease-out; }
 :is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-info svg path:nth-child(2) { animation: ai-pop .5s ease-out .1s; }
 .ai-rail-btn:hover .ai-panel-left svg path { animation: ai-left .4s ease-out; }
+
+/* Tableros: los cuatro paneles se encienden uno tras otro */
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-layout-dashboard svg rect { animation: ai-pop .4s ease-out both; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-layout-dashboard svg rect:nth-child(2) { animation-delay: .08s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-layout-dashboard svg rect:nth-child(3) { animation-delay: .16s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-layout-dashboard svg rect:nth-child(4) { animation-delay: .24s; }
 
 /* Perfiles (panal) */
 :is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-linkedin svg circle { animation: ai-bounce .5s ease-out; }

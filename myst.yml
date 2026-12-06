@@ -17,6 +17,7 @@ project:
     - file: secciones/biologia-ecologia.md
     - file: secciones/oceano.md
     - file: secciones/ciencia-datos.md
+    - file: secciones/tableros.md
     - file: secciones/vida-laboral.md
     - file: cambios.md
     - file: acerca.md
