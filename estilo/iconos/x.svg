@@ -1,0 +1,5 @@
+<!-- Logo de X dibujado a trazo, al estilo de Lucide (24×24, trazo 2) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 4l11.7 16H20L8.3 4z" />
+  <path d="M4 20l6.8-6.8m2.4-2.4L20 4" />
+</svg>

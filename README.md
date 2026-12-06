@@ -1,25 +1,31 @@
-# mromerot.github.io
+# Sistema de conocimiento
 
-Página de inicio personal de Mauricio Romero Torres: un panal de hexágonos violeta en el que las celdas naranjas (naranja Princeton, `#E77500`) son enlaces a mis sitios y perfiles.
+Libro MyST (book-theme) que sirve de puerta de entrada al sistema personal de conocimiento: un panal de inicio con las ocho secciones y los perfiles, y en cada sección tarjetas que llevan a las páginas de [MR-Web](https://mromerot.github.io/web/) y a los productos (libros, tableros, cuadernos). Estilo minimalista papel/tinta inspirado en el sitio de SANROK Studio.
 
-Es un solo archivo, `index.html`, sin dependencias ni paso de compilación.
+## Construir y ver
 
-## Editar los enlaces
-
-Cada celda-enlace es un `<a class="cell link">` dentro de `<nav class="cluster">`. Su posición en el panal la dan las coordenadas axiales `data-q` y `data-r`; la celda central `(0, 0)` queda vacía, como parte del panal.
-
-```html
-<a class="cell link" data-q="1" data-r="-1" href="https://mromerot.github.io/SIDRo/"
-   data-desc="Texto que aparece en la barra inferior al pasar el cursor.">
-  <span class="face"><span class="label">SIDRo</span><span class="sub">Los Rosales, Bogotá</span></span>
-  …
-</a>
+```bash
+scripts/compilar.sh            # construir.py + myst build --html + inyectar_js.py
+python3 -m http.server 8766 -d _build/html
 ```
 
-Las seis celdas vecinas de `(0, 0)` son `(0,-1)`, `(1,-1)`, `(1,0)`, `(0,1)`, `(-1,1)` y `(-1,0)`.
+- `scripts/construir.py` regenera secciones/, los bloques auto: de index.md y cambios.md, `estilo/sistema.css` y `js/sidebar-animado.js`.
+- `scripts/inyectar_js.py` añade el sidebar animado y el filtro por tipo al HTML compilado (book-theme no admite scripts propios). Para publicar bajo una ruta: `BASE_URL=/ruta`.
+- Con `myst start` no hay sidebar animado (queda el ícono estático).
 
-## Publicar
+## Qué se edita a mano
 
-Este repositorio es el sitio de usuario de GitHub Pages: lo que esté en la rama `main` se publica en `https://mromerot.github.io/`. Si no se publica solo, actívalo en **Settings → Pages → Deploy from a branch**, rama `main`, carpeta `/ (root)`.
+- `datos/secciones.yml`: secciones (título, ícono, animación, introducción, fuentes en MR-Web), perfiles, productos, subsecciones que se resumen en una tarjeta y tipos forzados.
+- `estilo/fuente.css`: paleta y estilos. No edites `estilo/sistema.css` (lo escribe el script).
+- `index.md`, `cambios.md`, `acerca.md`: fuera de los marcadores `<!-- auto:… -->`.
 
-Los demás sitios (`/web/`, `/SIDRo/`, `/leticia/`, `/sincelejo/`, `/data.science/`) siguen publicándose desde sus propios repositorios.
+## De dónde sale cada cosa
+
+- **Tarjetas:** sidebar de `../MR-Web/_quarto.yml` y front matter de cada página (`title`, `subtitle`, `date-modified`, `kn.tipo`, `kn.estado`). El tag de tipo es `KN-REV/MTH/CS` cuando existe `kn.tipo`; si no, se asigna por reglas (ficha de amenaza, glosario, índice, curso, traducción, cuaderno, diapositivas) o por `tipos_forzados`.
+- **Cambios:** `git log` local de MR-Web y de los repos de productos.
+- **Barra de grupos:** pestañas `{tab-set}` de MyST con el aspecto de los botones de eje del tablero PND.
+- **Filtro por tipo:** `js/filtro-tags.js` (clic en un tag de la leyenda; enlace directo `?tipo=kn-rev`); las reglas que ocultan tarjetas las genera `construir.py`.
+- **Sidebar animado:** `js/sidebar-animado.plantilla.js`, adaptado de cuadernos-reproducibles-landing (SVG reales animados por partes, resaltado deslizante, modo riel con Ctrl/Cmd+B).
+- **Íconos:** [Lucide](https://lucide.dev) (ISC) en `estilo/iconos/`, incrustados como máscaras CSS y animados con CSS al pasar el cursor (MyST quita el SVG en línea, así que no se usan los componentes React de animate-ui). La X es un trazo propio.
+
+Sin repositorio remoto ni publicación por ahora.

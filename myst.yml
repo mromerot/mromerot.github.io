@@ -1,0 +1,33 @@
+# Sistema de conocimiento: libro MyST (book-theme).
+# Las páginas de secciones/, los bloques auto: de index.md y cambios.md y estilo/sistema.css
+# los genera scripts/construir.py. Construir: python3 scripts/construir.py && myst build --html
+version: 1
+project:
+  title: Sistema de conocimiento
+  description: Sistema personal de aprendizaje, pruebas, investigación, revisión y documentación técnica de Mauricio Romero Torres.
+  github: https://github.com/mromerot
+  toc:
+    - file: index.md
+    - file: secciones/desastres.md
+    - file: secciones/cambio-climatico.md
+    - file: secciones/gestion-proyectos.md
+    - file: secciones/ciencia-tecnologia.md
+    - file: secciones/educacion.md
+    - file: secciones/biologia-ecologia.md
+    - file: secciones/oceano.md
+    - file: secciones/ciencia-datos.md
+    - file: secciones/vida-laboral.md
+    - file: cambios.md
+    - file: acerca.md
+site:
+  template: book-theme
+  title: Sistema de conocimiento
+  options:
+    logo: estilo/logo.svg
+    logo_dark: estilo/logo_oscuro.svg
+    logo_text: Sistema de conocimiento
+    favicon: estilo/favicon.svg
+    style: estilo/sistema.css
+    folders: true
+  parts:
+    primary_sidebar_footer: estilo/pie_sidebar.md

@@ -1,0 +1,481 @@
+"""Construye el «Sistema de conocimiento» a partir de MR-Web y de los repos de productos.
+
+Escribe:
+- secciones/<id>.md  : una página por sección, con tarjetas HTML agrupadas.
+- index.md           : el panal de inicio y los últimos cambios (entre marcadores <!-- auto:… -->).
+- cambios.md         : el registro de cambios (git log local, sin API).
+- estilo/sistema.css : estilo/fuente.css con los íconos Lucide incrustados como máscaras.
+
+Uso: python3 scripts/construir.py   (desde la raíz del proyecto o desde cualquier carpeta)
+"""
+from __future__ import annotations
+
+import html
+import re
+import subprocess
+from datetime import date
+from pathlib import Path
+from urllib.parse import quote
+
+import yaml
+
+RAIZ = Path(__file__).resolve().parent.parent
+CONF = yaml.safe_load((RAIZ / "datos/secciones.yml").read_text(encoding="utf-8"))
+MRWEB = (RAIZ / CONF["mrweb"]["ruta_local"]).resolve()
+URL_BASE = CONF["mrweb"]["url_base"]
+PRODUCTOS = {p["id"]: p for p in CONF["productos"]}
+FORZADOS = CONF.get("tipos_forzados", {})
+RESUMIR = set(CONF.get("resumir", []))
+EXCLUIR = set(CONF.get("excluir", []))
+
+MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+ESTADOS = {"borrador": "Borrador", "en-revision": "En revisión", "en revisión": "En revisión", "consolidado": "Consolidado"}
+AMENAZAS = ("grd/ambientales/", "grd/biologicos/", "grd/extraterrestre/", "grd/geologicas/",
+            "grd/hidrol-meteorologicas/", "grd/sociales/", "grd/tecnologicas/")
+FECHA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+e = lambda s: html.escape(str(s or ""), quote=True)
+
+
+def fecha_es(iso: str) -> str:
+    a, m, d = iso.split("-")
+    return f"{int(d)} {MESES[int(m) - 1]} {a}"
+
+
+# ---------------------------------------------------------------- MR-Web
+def front_matter(ruta: str) -> dict:
+    """Front matter YAML de un .qmd/.md de MR-Web; {} si no hay o no se puede leer."""
+    p = MRWEB / ruta
+    if not p.exists() or p.suffix == ".ipynb":
+        return {}
+    texto = p.read_text(encoding="utf-8", errors="replace")
+    m = re.match(r"^---\s*\n(.*?)\n---\s*\n", texto, re.S)
+    if not m:
+        return {}
+    try:
+        return yaml.safe_load(m.group(1)) or {}
+    except yaml.YAMLError:
+        return {}
+
+
+def fecha_git(repo: Path, ruta: str | None = None) -> str | None:
+    cmd = ["git", "-C", str(repo), "log", "-1", "--format=%cs"]
+    if ruta:
+        cmd += ["--", ruta]
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    return r.stdout.strip() or None
+
+
+def tipo_de(ruta: str, fm: dict) -> str:
+    if ruta in FORZADOS:
+        return FORZADOS[ruta]
+    kn = fm.get("kn") or {}
+    if isinstance(kn, dict) and kn.get("tipo"):
+        return f"KN-{str(kn['tipo']).upper()}"
+    fmt = fm.get("format")
+    if (isinstance(fmt, dict) and "revealjs" in fmt) or fmt == "revealjs" or "-slides" in ruta:
+        return "Diapositivas"
+    if ruta.endswith(".ipynb"):
+        return "Cuaderno"
+    if "glosario" in ruta or "terminologia" in ruta:
+        return "Glosario"
+    if "futures-toolkit/" in ruta:
+        return "Traducción"
+    if ruta.startswith("math-stats/R/") or "/ova/" in ruta:
+        return "Curso"
+    if ruta.endswith(("index.qmd", "index.md")):
+        return "Índice"
+    if ruta.startswith(AMENAZAS):
+        return "Ficha de amenaza"
+    return "Página"
+
+
+def url_mrweb(ruta: str) -> str:
+    return URL_BASE + re.sub(r"\.(qmd|md|ipynb)$", ".html", ruta)
+
+
+def recortar(s: str, n: int = 150) -> str:
+    s = " ".join(str(s or "").split())
+    return s if len(s) <= n else s[: n - 1].rstrip(" ,;:") + "…"
+
+
+def tarjeta_mrweb(ruta: str, texto: str, paginas: int = 0) -> dict:
+    fm = front_matter(ruta)
+    kn = fm.get("kn") if isinstance(fm.get("kn"), dict) else {}
+    f = str(fm.get("date-modified") or fm.get("date") or "")
+    if not FECHA_RE.match(f):
+        f = fecha_git(MRWEB, ruta) or ""
+    sub = fm.get("subtitle") or fm.get("description") or ""
+    if paginas:
+        sub = (recortar(sub, 110) + " · " if sub else "") + f"{paginas} páginas"
+    return {
+        "href": ruta,
+        "titulo": str(fm.get("title") or texto or ruta),
+        "sub": recortar(sub),
+        "tipo": tipo_de(ruta, fm),
+        "estado": ESTADOS.get(str(kn.get("estado", "")).lower()),
+        "fecha": f,
+        "url": url_mrweb(ruta),
+        "origen": "MR-Web",
+    }
+
+
+def tarjeta_producto(pid: str) -> dict:
+    p = PRODUCTOS[pid]
+    f = fecha_git((RAIZ / p["repo"]).resolve()) if p.get("repo") else None
+    return {"href": f"producto:{pid}", "titulo": p["titulo"], "sub": p["sub"], "tipo": p["tipo"],
+            "estado": None, "fecha": f or "", "url": p["url"], "origen": "Producto"}
+
+
+def normalizar(item) -> dict:
+    if isinstance(item, str):
+        return {"href": item, "text": None, "contents": []}
+    return {"href": item.get("href"), "text": item.get("section") or item.get("text"),
+            "contents": item.get("contents") or []}
+
+
+def buscar(items, href):
+    for it in items:
+        n = normalizar(it)
+        if n["href"] == href:
+            return n
+        r = buscar(n["contents"], href)
+        if r:
+            return r
+    return None
+
+
+def contar(n: dict) -> int:
+    return sum(1 + contar(normalizar(c)) for c in n["contents"])
+
+
+def aplanar(n: dict) -> list[dict]:
+    """Tarjetas de todo lo que cuelga de n; las subsecciones profundas se resumen en una tarjeta."""
+    out = []
+    for c in map(normalizar, n["contents"]):
+        if c["contents"] and c["href"]:
+            out.append(tarjeta_mrweb(c["href"], c["text"], paginas=contar(c)))
+        elif c["contents"]:
+            out += aplanar(c)
+        elif c["href"]:
+            out.append(tarjeta_mrweb(c["href"], c["text"]))
+    return out
+
+
+def grupos_de_seccion(sec: dict, sidebar) -> tuple[list[tuple[str, list[dict]]], list[str]]:
+    grupos: list[tuple[str, list[dict]]] = []
+    raices = []
+    if sec.get("productos"):
+        grupos.append(("Productos", [tarjeta_producto(p) for p in sec["productos"]]))
+    for fuente in sec["fuentes"]:
+        n = buscar(sidebar, fuente["href"])
+        if n is None:
+            raise SystemExit(f"No está en el sidebar de MR-Web: {fuente['href']}")
+        if n["contents"]:  # la página índice de la fuente va en el botón «Abrir en MR-Web», no como tarjeta
+            raices.append(fuente["href"])
+        if fuente.get("grupo"):
+            cards = aplanar(n) if n["contents"] else [tarjeta_mrweb(n["href"], n["text"])]
+            grupos.append((fuente["grupo"], cards))
+            continue
+        sueltas = []
+        for c in map(normalizar, n["contents"]):
+            if c["contents"] and c["href"] in RESUMIR:
+                sueltas.append(tarjeta_mrweb(c["href"], c["text"], paginas=contar(c)))
+            elif c["contents"]:
+                cards = ([tarjeta_mrweb(c["href"], c["text"])] if c["href"] else []) + aplanar(c)
+                grupos.append((c["text"] or "Otros", cards))
+            elif c["href"]:
+                sueltas.append(tarjeta_mrweb(c["href"], c["text"]))
+        if sueltas:
+            pos = 1 if sec.get("productos") else 0
+            grupos.insert(pos, ("Páginas", sueltas))
+    # sin duplicados dentro de la sección ni la página raíz de la fuente
+    vistos = set(raices) | EXCLUIR
+    limpios = []
+    for nombre, cards in grupos:
+        uni = []
+        for c in cards:
+            if c["href"] in vistos:
+                continue
+            vistos.add(c["href"])
+            uni.append(c)
+        if uni:
+            limpios.append((nombre, uni))
+    return limpios, raices
+
+
+# ---------------------------------------------------------------- HTML
+def slug_tag(s: str) -> str:
+    s = s.lower()
+    for a, b in zip("áéíóúñ", "aeioun"):
+        s = s.replace(a, b)
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def html_tarjeta(c: dict) -> str:
+    tags = f'<span class="tag tag-{slug_tag(c["tipo"])}">{e(c["tipo"])}</span>'
+    if c["estado"]:
+        tags += f'<span class="tag tag-estado">{e(c["estado"])}</span>'
+    pie = f'<span>{e(c["origen"])}</span>' + (f'<span>{fecha_es(c["fecha"])}</span>' if c["fecha"] else "")
+    return (f'<a class="tarjeta" href="{e(c["url"])}"><span class="tarjeta-tags">{tags}</span>'
+            f'<span class="tarjeta-titulo">{e(c["titulo"])}</span>'
+            + (f'<span class="tarjeta-sub">{e(c["sub"])}</span>' if c["sub"] else "")
+            + f'<span class="tarjeta-pie">{pie}</span></a>')
+
+
+def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
+    grupos, raices = grupos_de_seccion(sec, sidebar)
+    todas = [c for _, cs in grupos for c in cs]
+    fechas = sorted((c["fecha"] for c in todas if c["fecha"]), reverse=True)
+    tipos = sorted({c["tipo"] for c in todas}, key=lambda t: (not t.startswith("KN"), t))
+    abrir = url_mrweb(raices[0] if raices else sec["fuentes"][0]["href"])
+    franja = (
+        '<div class="franja">'
+        f'<span class="franja-item"><span class="franja-k">Tarjetas</span><span class="franja-v">{len(todas)}</span></span>'
+        f'<span class="franja-item"><span class="franja-k">Grupos</span><span class="franja-v">{len(grupos)}</span></span>'
+        f'<span class="franja-item"><span class="franja-k">Actualizado</span><span class="franja-v">{fecha_es(fechas[0]) if fechas else "—"}</span></span>'
+        f'<span class="franja-item"><span class="franja-k">Fuente</span><span class="franja-v">MR-Web</span></span>'
+        "</div>"
+    )
+    lineas = [
+        "---",
+        f"title: {sec['titulo']}",
+        "site:",
+        "  hide_footer_links: true",
+        "  hide_outline: true",
+        "---",
+        "",
+        "<!-- Página generada por scripts/construir.py desde datos/secciones.yml y MR-Web. No editar a mano. -->",
+        "",
+        f'<div class="seccion-intro"><span class="ico i-{sec["icono"]} a-{sec["animacion"]}"></span><span>{e(sec["intro"])}</span></div>',
+        "",
+        f'<div class="botones"><a class="boton" href="{e(abrir)}">Abrir en MR-Web</a></div>',
+        "",
+        franja,
+        "",
+        '<div class="leyenda-tags">' + "".join(f'<span class="tag tag-{slug_tag(t)}">{e(t)}</span>' for t in tipos) + "</div>",
+    ]
+    bloque = lambda cs: '<div class="tarjetas">' + "".join(html_tarjeta(c) for c in cs) + "</div>"
+    if len(grupos) < 2:
+        for nombre, cards in grupos:
+            lineas += ["", bloque(cards)]
+    else:
+        # Barra de opciones (como los botones de eje del tablero PND): una pestaña por grupo, más «Todas»
+        lineas += ["", '<div class="nota-barra">Haz clic en un tipo para filtrar, o en un grupo para ver solo sus tarjetas</div>', "", "::::{tab-set}", ":class: barra-grupos", "",
+                   ":::{tab-item} Todas", ":sync: todas", "",
+                   "".join(f'<div class="grupo"><div class="grupo-titulo">{e(n)}</div>' + bloque(cs) + "</div>" for n, cs in grupos), ":::", ""]
+        for nombre, cards in grupos:
+            lineas += [f":::{{tab-item}} {nombre}", f":sync: {slug_tag(nombre)}", "", bloque(cards), ":::", ""]
+        lineas += ["::::"]
+    return "\n".join(lineas) + "\n", len(todas), fechas[0] if fechas else ""
+
+
+def html_panal() -> str:
+    secs, perfiles = CONF["secciones"], CONF["perfiles"]
+
+    def hx_sec(s):
+        return (f'<a class="hx" href="secciones/{s["id"]}.md"><span class="hx-in">'
+                f'<span class="ico i-{s["icono"]} a-{s["animacion"]}"></span>'
+                f'<span class="hx-t">{e(s["titulo"])}</span></span></a>')
+
+    def hx_perfil(p):
+        return (f'<a class="hx hx-perfil" href="{e(p["url"])}"><span class="hx-in">'
+                f'<span class="ico i-{p["icono"]} a-saltar"></span>'
+                f'<span class="hx-t">{e(p["titulo"])}</span><span class="hx-s">{e(p["sub"])}</span></span></a>')
+
+    mitad = (len(secs) + 1) // 2
+    filas = [secs[:mitad], secs[mitad:]]
+    out = '<div class="panal">'
+    out += f'<div class="fila">{"".join(hx_sec(s) for s in filas[0])}</div>'
+    out += f'<div class="fila fila-par">{"".join(hx_sec(s) for s in filas[1])}</div>'
+    out += f'<div class="fila">{"".join(hx_perfil(p) for p in perfiles)}</div>'
+    return out + "</div>"
+
+
+# ---------------------------------------------------------------- cambios
+def git_log(ruta: Path, n: int, con_archivos: bool = False) -> list[dict]:
+    """Commits de un repo local: fecha, mensaje y, si se pide, archivos fuente (.qmd/.md/.ipynb) añadidos o modificados."""
+    cmd = ["git", "-C", str(ruta), "log", f"-{n}", "--no-renames", "--format=@@%H%x09%cs%x09%s"]
+    if con_archivos:
+        cmd.append("--name-status")
+    out = []
+    for linea in subprocess.run(cmd, capture_output=True, text=True).stdout.splitlines():
+        if linea.startswith("@@"):
+            largo, f, msg = linea[2:].split("\t", 2)
+            out.append({"hash": largo, "fecha": f, "msg": msg, "nuevas": [], "editadas": []})
+        elif linea.strip() and out:
+            estado, archivo = linea.split("\t", 1)
+            nombre = archivo.rsplit("/", 1)[-1]
+            if (archivo.startswith("docs/") or nombre.startswith("_") or nombre in ("README.md", "LICENSE.md")
+                    or not archivo.endswith((".qmd", ".md", ".ipynb")) or not (MRWEB / archivo).exists()
+                    or not (MRWEB / "docs" / Path(archivo).with_suffix(".html")).exists()):  # solo páginas publicadas
+                continue
+            if estado == "A":
+                out[-1]["nuevas"].append(archivo)
+            elif estado == "M":
+                out[-1]["editadas"].append(archivo)
+    return out
+
+
+def titulo_pagina(ruta: str) -> str:
+    t = front_matter(ruta).get("title")
+    return str(t) if t else Path(ruta).stem.replace("-", " ").capitalize()
+
+
+def cambios(n_por_repo: int = 80) -> list[dict]:
+    """Cambios legibles: una entrada por día y sitio.
+
+    MR-Web: las páginas nuevas y actualizadas ese día (por su título, con enlace a la página).
+    Productos (libros, tableros, cuadernos en su repo): cuántas actualizaciones tuvo ese día.
+    Los días de MR-Web sin páginas tocadas (solo scripts, datos o el sitio compilado) no se muestran.
+    """
+    dias: dict[tuple[str, str], dict] = {}
+    for c in git_log(MRWEB, n_por_repo, con_archivos=True):
+        d = dias.setdefault((c["fecha"], "MR-Web"), {"fecha": c["fecha"], "sitio": "MR-Web", "nuevas": [], "editadas": [], "n": 0})
+        d["n"] += 1
+        for r in c["nuevas"]:
+            if r not in d["nuevas"]:
+                d["nuevas"].append(r)
+        for r in c["editadas"]:
+            if r not in d["editadas"] and r not in d["nuevas"]:
+                d["editadas"].append(r)
+    for p in CONF["productos"]:
+        if not p.get("repo"):
+            continue
+        ruta = (RAIZ / p["repo"]).resolve()
+        for c in git_log(ruta, n_por_repo):
+            d = dias.setdefault((c["fecha"], p["id"]), {"fecha": c["fecha"], "sitio": p.get("corto", p["titulo"]),
+                                                       "producto": p, "n": 0})
+            d["n"] += 1
+    for d in dias.values():  # el log va del más reciente al más antiguo: una página creada ese día no cuenta como actualizada
+        if "nuevas" in d:
+            d["editadas"] = [r for r in d["editadas"] if r not in d["nuevas"]]
+    lista = [d for d in dias.values() if "producto" in d or d["nuevas"] or d["editadas"]]
+    return sorted(lista, key=lambda d: (d["fecha"], d["sitio"] == "MR-Web"), reverse=True)
+
+
+def enlaces_paginas(rutas: list[str], maximo: int = 3) -> str:
+    partes = [f'<a href="{e(url_mrweb(r))}">{e(titulo_pagina(r))}</a>' for r in rutas[:maximo]]
+    resto = len(rutas) - maximo
+    return ", ".join(partes) + (f" y {resto} más" if resto > 0 else "")
+
+
+def html_cambios(lista: list[dict], maximo: int = 3) -> str:
+    items = []
+    for d in lista:
+        if "producto" in d:
+            p = d["producto"]
+            n = d["n"]
+            cuerpo = (f'<span class="cambio-msg"><a href="{e(p["url"])}">{e(p["titulo"])}</a>: '
+                      f'{n} actualizaci{"ón" if n == 1 else "ones"}</span>')
+            tipo = p["tipo"]
+        else:
+            lineas = []
+            if d["nuevas"]:
+                lineas.append(f'<span class="cambio-linea"><span class="cambio-accion">Nueva{"s" if len(d["nuevas"]) > 1 else ""}</span> '
+                              f'{enlaces_paginas(d["nuevas"], maximo)}</span>')
+            if d["editadas"]:
+                lineas.append(f'<span class="cambio-linea"><span class="cambio-accion">Actualizada{"s" if len(d["editadas"]) > 1 else ""}</span> '
+                              f'{enlaces_paginas(d["editadas"], maximo)}</span>')
+            cuerpo = '<span class="cambio-msg">' + "".join(lineas) + "</span>"
+            tipo = "Sitio web"
+        items.append(f'<div class="cambio"><span class="cambio-cab"><span class="cambio-repo">{e(d["sitio"])}</span>'
+                     f'<span class="cambio-ver">{e(tipo)}</span><span class="cambio-fecha">{fecha_es(d["fecha"])}</span></span>{cuerpo}</div>')
+    return '<div class="cambios">' + "".join(items) + "</div>"
+
+
+# ---------------------------------------------------------------- escribir
+def reemplazar_bloque(texto: str, nombre: str, contenido: str) -> str:
+    patron = re.compile(rf"(<!-- auto:{nombre} -->\n).*?(<!-- /auto:{nombre} -->)", re.S)
+    if not patron.search(texto):
+        raise SystemExit(f"Falta el marcador auto:{nombre}")
+    return patron.sub(lambda m: m.group(1) + contenido + "\n" + m.group(2), texto)
+
+
+def escribir(ruta: Path, texto: str) -> bool:
+    viejo = ruta.read_text(encoding="utf-8") if ruta.exists() else None
+    if viejo == texto:
+        return False
+    ruta.write_text(texto, encoding="utf-8")
+    return True
+
+
+def uri_svg(ruta: Path) -> str:
+    svg = re.sub(r"<!--.*?-->", "", ruta.read_text(encoding="utf-8"), flags=re.S)
+    svg = " ".join(svg.split()).replace('stroke="currentColor"', 'stroke="black"')
+    return "data:image/svg+xml," + quote(svg, safe=" =:/,';()-.")
+
+
+def css() -> str:
+    reglas = []
+    for svg in sorted((RAIZ / "estilo/iconos").glob("*.svg")):
+        uri = uri_svg(svg)
+        reglas.append(f'.i-{svg.stem} {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
+    # íconos en el sidebar: enlace que termina en /<id de sección>
+    for s in CONF["secciones"]:
+        uri = uri_svg(RAIZ / "estilo/iconos" / f"{s['icono']}.svg")
+        reglas.append(f'.myst-primary-sidebar a[href$="/{s["id"]}"]::before {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
+    sel = ", ".join(f'.myst-primary-sidebar a[href$="/{s["id"]}"]::before' for s in CONF["secciones"])
+    reglas.append(f"{sel} {{ content: \"\"; display: inline-block; flex: none; width: 1.05em; height: 1.05em; margin-right: .55em; "
+                  "vertical-align: -0.15em; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; "
+                  "-webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }")
+    # Filtro por tipo (js/filtro-tags.js pone <html data-filtro="slug">): oculta tarjetas sin el tag y grupos vacíos
+    slugs = sorted({m for f in (RAIZ / "secciones").glob("*.md")
+                    for m in re.findall(r'class="tag tag-([a-z0-9-]+)"', f.read_text(encoding="utf-8")) if m != "estado"})
+    for s in slugs:
+        f = f'html[data-filtro="{s}"]'
+        reglas.append(f"{f} .tarjeta:not(:has(.tag-{s})), {f} .tarjetas:not(:has(.tag-{s})), "
+                      f"{f} .grupo:not(:has(.tag-{s})) {{ display: none !important; }}")
+        reglas.append(f"{f} .leyenda-tags .tag-{s} {{ outline: 2px solid var(--sc-acento); outline-offset: 1px; }}")
+    base = (RAIZ / "estilo/fuente.css").read_text(encoding="utf-8")
+    return base.replace("/* ICONOS */", "\n".join(reglas))
+
+
+def js_sidebar() -> str:
+    """Rellena la plantilla del sidebar animado con los íconos Lucide y el mapa ruta → ícono."""
+    import json
+    mapa = {"": "house", "cambios": "history", "acerca": "info"}
+    mapa.update({f"secciones/{s['id']}": s["icono"] for s in CONF["secciones"]})
+    iconos = {}
+    for n in set(mapa.values()) | {"panel-left"}:
+        svg = (RAIZ / "estilo/iconos" / f"{n}.svg").read_text(encoding="utf-8")
+        interior = re.search(r"<svg[^>]*>(.*)</svg>", svg, re.S).group(1)
+        iconos[n] = " ".join(re.sub(r"<!--.*?-->", "", interior, flags=re.S).split()).replace(" />", "/>")
+    t = (RAIZ / "js/sidebar-animado.plantilla.js").read_text(encoding="utf-8")
+    t = t.replace("__ICONOS__", json.dumps(dict(sorted(iconos.items())), ensure_ascii=False))
+    t = t.replace("__MAPA__", json.dumps(mapa, ensure_ascii=False))
+    return t.replace("   PLANTILLA: scripts/construir.py rellena los marcadores de íconos y mapa y escribe js/sidebar-animado.js. */",
+                     "   Archivo generado por scripts/construir.py desde js/sidebar-animado.plantilla.js: no editar. */")
+
+
+def main() -> None:
+    quarto = yaml.safe_load((MRWEB / "_quarto.yml").read_text(encoding="utf-8"))
+    sidebar = quarto["website"]["sidebar"]["contents"]
+    cambiados, resumen = [], []
+    for sec in CONF["secciones"]:
+        texto, n, f = pagina_seccion(sec, sidebar)
+        if escribir(RAIZ / "secciones" / f"{sec['id']}.md", texto):
+            cambiados.append(f"secciones/{sec['id']}.md")
+        resumen.append((sec["titulo"], n, f))
+    lista = cambios()
+    idx = RAIZ / "index.md"
+    t = idx.read_text(encoding="utf-8")
+    t = reemplazar_bloque(t, "panal", html_panal())
+    t = reemplazar_bloque(t, "cambios", html_cambios(lista[:5], maximo=2))
+    if escribir(idx, t):
+        cambiados.append("index.md")
+    cam = RAIZ / "cambios.md"
+    t = reemplazar_bloque(cam.read_text(encoding="utf-8"), "cambios", html_cambios(lista[:40], maximo=6))
+    if escribir(cam, t):
+        cambiados.append("cambios.md")
+    if escribir(RAIZ / "js/sidebar-animado.js", js_sidebar()):
+        cambiados.append("js/sidebar-animado.js")
+    if escribir(RAIZ / "estilo/sistema.css", css()):
+        cambiados.append("estilo/sistema.css")
+    for titulo, n, f in resumen:
+        print(f"  {titulo:22s} {n:3d} tarjetas  (último cambio {f or '—'})")
+    print("cambiados:", ", ".join(cambiados) if cambiados else "ninguno")
+
+
+if __name__ == "__main__":
+    main()

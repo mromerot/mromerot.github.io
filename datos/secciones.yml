@@ -1,0 +1,165 @@
+# Secciones del «Sistema de conocimiento» y de dónde salen sus tarjetas.
+#
+# - fuentes: entradas del sidebar de MR-Web (_quarto.yml), por su href.
+#     · sin `grupo`: la sección de MR-Web se reparte en grupos según sus subsecciones.
+#     · con `grupo`: todo lo que cuelga de esa entrada va en un solo grupo con ese nombre.
+# - productos: ids de la lista `productos` (libros, tableros, cuadernos en sus propios repos).
+# Lo genera todo scripts/construir.py; no edites a mano las páginas de secciones/.
+
+mrweb:
+  ruta_local: ../MR-Web
+  url_base: https://mromerot.github.io/web/
+
+secciones:
+  - id: desastres
+    titulo: Desastres
+    icono: triangle-alert
+    animacion: sacudir
+    intro: Gestión del riesgo de desastres por amenaza y por proceso, política pública, ciencia y tecnología, y los análisis de ciudades.
+    productos: [sidro, sincelejo, leticia, teoria]
+    fuentes:
+      - href: grd/index.qmd
+
+  - id: cambio-climatico
+    titulo: Cambio climático
+    icono: thermometer-sun
+    animacion: latir
+    intro: Gestión del cambio climático y sus efectos sobre la salud y el territorio.
+    fuentes:
+      - href: gcc/index.qmd
+
+  - id: gestion-proyectos
+    titulo: Gestión de proyectos
+    icono: folder-kanban
+    animacion: rebotar
+    intro: Métodos y herramientas para formular, gestionar y evaluar proyectos.
+    fuentes:
+      - href: gestiondeproyectos/index.qmd
+
+  - id: ciencia-tecnologia
+    titulo: Ciencia y tecnología
+    icono: flask-conical
+    animacion: balancear
+    intro: Política, medición, prospectiva, transferencia y escritura científica.
+    productos: [pnd]
+    fuentes:
+      - href: cyt/index.qmd
+
+  - id: educacion
+    titulo: Educación
+    icono: book-open
+    animacion: hojear
+    intro: Docencia, educación y objetos virtuales de aprendizaje.
+    fuentes:
+      - href: educacion/index.qmd
+
+  - id: biologia-ecologia
+    titulo: Biología y ecología
+    icono: leaf
+    animacion: brisa
+    intro: Ecología y conservación. Por ahora comparte con Océano la página de ecología marina.
+    fuentes:
+      - href: ecolyconserv/ecologiayconservacion.qmd
+        grupo: Ecología
+
+  - id: oceano
+    titulo: Océano
+    icono: waves
+    animacion: oleaje
+    intro: Ecología y conservación marina, y el calor acumulado en los arrecifes del Pacífico.
+    productos: [arrecifes]
+    fuentes:
+      - href: ecolyconserv/ecologiayconservacion.qmd
+        grupo: Ecología marina
+
+  - id: ciencia-datos
+    titulo: Ciencia de datos
+    icono: chart-spline
+    animacion: subir
+    intro: Herramientas, lenguajes, inteligencia artificial y visualización; también matemáticas y estadística.
+    productos: [datascience]
+    fuentes:
+      - href: datascience/index.qmd
+      - href: math-stats/math-stats.qmd
+        grupo: Matemáticas y estadística
+
+  - id: vida-laboral
+    titulo: Vida laboral
+    icono: coffee
+    animacion: vapor
+    intro: Herramientas de trabajo, hábitos y café.
+    fuentes:
+      - href: vidalaboral/index.qmd
+
+perfiles:
+  - {titulo: LinkedIn, sub: Trayectoria, icono: linkedin, url: "https://www.linkedin.com/in/mauricio-romero-torres-1b33b95/"}
+  - {titulo: GitHub, sub: "@mromerot", icono: github, url: "https://github.com/mromerot"}
+  - {titulo: X, sub: "@mauricioromerot", icono: x, url: "https://x.com/mauricioromerot"}
+  - {titulo: Scholar, sub: Publicaciones, icono: graduation-cap, url: "https://scholar.google.com/citations?user=n484vskAAAAJ"}
+
+productos:
+  - id: sidro
+    titulo: SIDRo
+    sub: Sistema de información de riesgos de desastres, climático y ambiental del barrio Los Rosales, Bogotá.
+    tipo: Sistema
+    url: https://mromerot.github.io/SIDRo/
+    repo: ../ciudades/SIDRo
+  - id: sincelejo
+    titulo: EVA Sincelejo
+    sub: Evaluación y análisis de riesgos de desastres y climáticos de Sincelejo, con ocho amenazas y clima reproducible.
+    tipo: Análisis de ciudad
+    url: https://mromerot.github.io/sincelejo/
+    repo: ../ciudades/sincelejo
+  - id: leticia
+    titulo: EVA Leticia
+    sub: Evaluación y análisis de riesgos de desastres de Leticia, en cuadernos de Colab.
+    tipo: Análisis de ciudad
+    url: https://mromerot.github.io/leticia/
+  - id: teoria
+    titulo: Teoría y métodos de análisis de riesgos
+    corto: Teoría
+    sub: Libro de base para repetir el análisis de riesgos en otras ciudades de Colombia.
+    tipo: Libro
+    url: https://mromerot.github.io/teoria-riesgos/
+    repo: ../ciudades/teoria
+  - id: pnd
+    titulo: PND 2026-2030 y ciencia
+    corto: Tablero PND
+    sub: Tablero sobre el lugar de la ciencia, la tecnología y la innovación en el Plan Nacional de Desarrollo.
+    tipo: Tablero
+    url: https://mromerot.github.io/pnd-ciencia-2027/
+    repo: ../pnd-ciencia-2027
+  - id: arrecifes
+    titulo: Estrés térmico en arrecifes del Pacífico
+    sub: Calor acumulado (DHW) en arrecifes del Pacífico Tropical Oriental de 1982 a 2026, con temperatura del mar leída desde la nube.
+    tipo: Cuaderno
+    url: https://mromerot.github.io/cuaderno-resiliencia-arrecifes-etp/
+  - id: datascience
+    titulo: Herramientas de ciencia de datos
+    corto: data.science
+    sub: Libro con Google Colab, MyST, Google Earth Engine y QGIS.
+    tipo: Libro
+    url: https://mromerot.github.io/data.science/
+    repo: ../Data-science-book
+
+# Páginas de MR-Web que no llevan tarjeta (p. ej. fichas de un producto que ya tiene su tarjeta).
+excluir:
+  - grd/sidro.qmd
+  - grd/sincelejo.qmd
+  - grd/teoria.qmd
+
+# Subsecciones largas que van como una sola tarjeta (con su número de páginas) en vez de un grupo.
+resumir:
+  - cyt/futures-toolkit/index.qmd
+  - math-stats/R/index.qmd
+
+# Tipo de contenido forzado para páginas que las reglas no aciertan (ruta en MR-Web → tag).
+tipos_forzados:
+  grd/sidro.qmd: Ficha de proyecto
+  grd/sincelejo.qmd: Ficha de proyecto
+  grd/teoria.qmd: Ficha de proyecto
+  grd/cursos.qmd: Lista de enlaces
+  grd/plataformas-redes.qmd: Lista de enlaces
+  grd/repositorios.qmd: Lista de enlaces
+  datascience/herramientas.qmd: Lista de enlaces
+  vidalaboral/herramientas.qmd: Lista de enlaces
