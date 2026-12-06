@@ -1,0 +1,61 @@
+# Publica el «Sistema de conocimiento» en https://mromerot.github.io/
+#
+# Opción A: las tarjetas, el panal y los cambios se generan EN LOCAL con scripts/construir.py
+# (lee ../MR-Web y el historial git de los repos vecinos) y se guardan en el repo. Aquí solo se
+# compila MyST y se inyectan los scripts del sidebar y del filtro.
+# Antes de hacer push: scripts/compilar.sh && python3 scripts/verificar.py, y commit de lo generado.
+# Requiere en Settings → Pages: Source = «GitHub Actions».
+name: Publicar el sitio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    env:
+      BASE_URL: ""          # sitio de usuario: se sirve en la raíz
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar MyST (misma versión que en local)
+        run: npm install -g mystmd@1.13.0
+      - name: Comprobar que lo generado está al día con los datos del repo
+        run: |
+          for f in js/sidebar-animado.js estilo/sistema.css; do test -s "$f" || { echo "Falta $f: corre scripts/construir.py en local"; exit 1; }; done
+          ls secciones/*.md > /dev/null
+      - name: Compilar
+        run: myst build --html
+      - name: Inyectar los scripts del sidebar animado y del filtro por tipo
+        run: python3 scripts/inyectar_js.py
+      - name: Fijar la URL pública en sitemap y robots
+        run: sed -i -E "s#http://(localhost:3000|pre\.render)#https://mromerot.github.io#g" _build/html/sitemap.xml _build/html/robots.txt
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _build/html
+
+  publicar:
+    needs: construir
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v4

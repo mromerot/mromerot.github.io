@@ -31,3 +31,13 @@ python3 -m http.server 8766 -d _build/html
 - **Íconos:** [Lucide](https://lucide.dev) (ISC) en `estilo/iconos/`, incrustados como máscaras CSS y animados con CSS al pasar el cursor (MyST quita el SVG en línea, así que no se usan los componentes React de animate-ui). La X es un trazo propio.
 
 Sin repositorio remoto ni publicación por ahora.
+
+## Publicar (GitHub Actions, opción A)
+
+Las tarjetas, el panal y los cambios se generan **en local** (`construir.py` lee `../MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions) y se guardan en el repo. El workflow `.github/workflows/publicar.yml` solo compila MyST (mystmd 1.13.0), inyecta los dos scripts y publica en Pages.
+
+1. `scripts/compilar.sh` y `python3 scripts/verificar.py`.
+2. Commit de todo lo generado y push a `main`.
+3. Una sola vez, antes del primer push: Settings → Pages → Source = «GitHub Actions» (hoy publica desde la rama `main`).
+
+Si cambias algo en MR-Web o en un producto, el portal no se entera hasta que vuelvas a hacer el paso 1 y el push.
