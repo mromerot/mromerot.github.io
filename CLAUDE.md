@@ -26,5 +26,7 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
   - Los cambios a las secciones se hacen en `datos/secciones.yml`.
   - Los estilos, en `estilo/fuente.css`.
   - El script del sidebar, en `js/sidebar-animado.plantilla.js`.
+- Toda tarjeta lleva un ícono Lucide arriba a la izquierda (estilo vercel.com/docs). Se elige solo con `iconos_tarjetas` de `datos/secciones.yml` (ícono propio del producto o `icono:` en el front matter de MR-Web → `paginas` → `reglas` por palabras → `por_tipo` → `defecto`). Al añadir tarjetas, revisa el aviso «Tarjetas con ícono genérico» de `construir.py` y dales una regla; si nombras un ícono que no está en `estilo/iconos/`, corre `python3 scripts/traer_iconos.py`.
+- El sidebar lleva solo íconos estáticos (máscaras CSS); los SVG animados del sidebar se quitaron porque en el celular salían duplicados.
 - mystmd está fijado en 1.15.0, igual en local que en el workflow. El workflow usa Node 24 y acciones con Node 24 (checkout, setup-node y setup-python v7; upload-pages-artifact y deploy-pages v5). Los scripts inyectados (`sidebar-animado.js`, `filtro-tags.js`, `espanol.js`) dependen de clases y textos internos del tema: al subir de versión, revisar el sidebar y el filtro.
 - Pages está configurado con fuente «GitHub Actions» (`build_type: workflow`).

@@ -27,6 +27,10 @@ PRODUCTOS = {p["id"]: p for p in CONF["productos"]}
 FORZADOS = CONF.get("tipos_forzados", {})
 RESUMIR = set(CONF.get("resumir", []))
 EXCLUIR = set(CONF.get("excluir", []))
+ICONOS = CONF.get("iconos_tarjetas", {})
+DIR_ICONOS = RAIZ / "estilo/iconos"
+GENERICOS: list[str] = []   # tarjetas que cayeron en el ícono por tipo o por defecto (aviso al final)
+USADOS: set[str] = set()    # íconos de tarjetas que van a estilo/sistema.css
 
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 ESTADOS = {"borrador": "Borrador", "en-revision": "En revisión", "en revisión": "En revisión", "consolidado": "Consolidado"}
@@ -88,6 +92,38 @@ def tipo_de(ruta: str, fm: dict) -> str:
     if ruta.startswith(AMENAZAS):
         return "Ficha de amenaza"
     return "Página"
+
+
+def sin_tildes(s: str) -> str:
+    s = str(s or "").lower()
+    for a, b in zip("áéíóúüñ", "aeiouun"):
+        s = s.replace(a, b)
+    return s
+
+
+def icono_tarjeta(titulo: str, ruta: str, tipo: str, propio: str | None = None) -> str:
+    """Ícono Lucide de una tarjeta; el orden está explicado en datos/secciones.yml (iconos_tarjetas)."""
+    elegido, generico = None, False
+    if propio:
+        elegido = str(propio)
+    elif ruta in (ICONOS.get("paginas") or {}):
+        elegido = ICONOS["paginas"][ruta]
+    else:
+        nombre = re.sub(r"\.(qmd|md|ipynb)$", "", ruta.rsplit("/", 1)[-1]).replace("-", " ").replace("_", " ")
+        texto = sin_tildes(f"{titulo} {nombre}")
+        for r in ICONOS.get("reglas", []):
+            if any(re.search(r"(?<![a-z])" + re.escape(sin_tildes(w)), texto) for w in r["palabras"]):
+                elegido = r["icono"]
+                break
+    if not elegido:
+        elegido, generico = (ICONOS.get("por_tipo") or {}).get(tipo) or ICONOS.get("defecto", "file-text"), True
+    if not (DIR_ICONOS / f"{elegido}.svg").exists():
+        print(f"  ⚠ falta estilo/iconos/{elegido}.svg ({titulo}); corre scripts/traer_iconos.py")
+        elegido, generico = ICONOS.get("defecto", "file-text"), True
+    if generico and ruta not in EXCLUIR and f"{titulo} ({ruta}) → {elegido}" not in GENERICOS:
+        GENERICOS.append(f"{titulo} ({ruta}) → {elegido}")
+    USADOS.add(elegido)
+    return elegido
 
 
 def url_mrweb(ruta: str) -> str:
@@ -158,11 +194,13 @@ def tarjeta_mrweb(ruta: str, texto: str, paginas: int = 0) -> dict:
     sub = fm.get("subtitle") or fm.get("description") or primera_oracion(ruta)
     if paginas:
         sub = (recortar(sub, 110) + " · " if sub else "") + f"{paginas} páginas"
+    titulo, tipo = str(fm.get("title") or texto or ruta), tipo_de(ruta, fm)
     return {
         "href": ruta,
-        "titulo": str(fm.get("title") or texto or ruta),
+        "titulo": titulo,
+        "icono": icono_tarjeta(titulo, ruta, tipo, fm.get("icono")),
         "sub": recortar(sub),
-        "tipo": tipo_de(ruta, fm),
+        "tipo": tipo,
         "estado": ESTADOS.get(str(kn.get("estado", "")).lower()),
         "fecha": f,
         "url": url_mrweb(ruta),
@@ -174,6 +212,7 @@ def tarjeta_producto(pid: str) -> dict:
     p = PRODUCTOS[pid]
     f = fecha_git((RAIZ / p["repo"]).resolve()) if p.get("repo") else None
     return {"href": f"producto:{pid}", "titulo": p["titulo"], "sub": p["sub"], "tipo": p["tipo"],
+            "icono": icono_tarjeta(p["titulo"], pid, p["tipo"], p.get("icono")),
             "estado": None, "fecha": f or "", "url": p["url"], "origen": "Producto"}
 
 
@@ -276,7 +315,9 @@ def html_tarjeta(c: dict) -> str:
     # Pie: el origen solo para los productos (lo demás es MR-Web); la fecha siempre a la derecha.
     pie = (f'<span>{e(c["origen"])}</span>' if c["origen"] != "MR-Web" else "") + (
         f'<span class="tarjeta-fecha">{fecha_es(c["fecha"])}</span>' if c["fecha"] else "")
-    return (f'<a class="tarjeta" href="{e(c["url"])}">' + (f'<span class="tarjeta-tags">{tags}</span>' if tags else "")
+    cab = (f'<span class="tarjeta-cab"><span class="tarjeta-ico i-{c["icono"]}" aria-hidden="true"></span>'
+           + (f'<span class="tarjeta-tags">{tags}</span>' if tags else "") + "</span>")
+    return (f'<a class="tarjeta" href="{e(c["url"])}">' + cab
             + f'<span class="tarjeta-titulo">{e(c["titulo"])}</span>'
             + (f'<span class="tarjeta-sub">{e(c["sub"])}</span>' if c["sub"] else "")
             + f'<span class="tarjeta-pie">{pie}</span></a>')
@@ -478,14 +519,22 @@ def uri_svg(ruta: Path) -> str:
 
 def css() -> str:
     reglas = []
-    for svg in sorted((RAIZ / "estilo/iconos").glob("*.svg")):
+    # solo los íconos que se usan: secciones y perfiles (panal, introducción) y los de las tarjetas
+    usados = USADOS | {s["icono"] for s in CONF["secciones"]} | {p["icono"] for p in CONF["perfiles"]}
+    for svg in sorted(f for f in DIR_ICONOS.glob("*.svg") if f.stem in usados):
         uri = uri_svg(svg)
         reglas.append(f'.i-{svg.stem} {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
     # íconos en el sidebar: enlace que termina en /<id de sección>
     for s in CONF["secciones"]:
         uri = uri_svg(RAIZ / "estilo/iconos" / f"{s['icono']}.svg")
         reglas.append(f'.myst-primary-sidebar a[href$="/{s["id"]}"]::before {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
-    sel = ", ".join(f'.myst-primary-sidebar a[href$="/{s["id"]}"]::before' for s in CONF["secciones"])
+    # inicio, acerca y cambios (antes los ponía js/sidebar-animado.js)
+    fijos = {'a.myst-toc-item[href="/"]': "house", 'a[href$="/acerca"]': "info", 'a[href$="/cambios"]': "history"}
+    for a, icono in fijos.items():
+        uri = uri_svg(RAIZ / "estilo/iconos" / f"{icono}.svg")
+        reglas.append(f'.myst-primary-sidebar {a}::before {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
+    sel = ", ".join([f'.myst-primary-sidebar a[href$="/{s["id"]}"]::before' for s in CONF["secciones"]]
+                    + [f".myst-primary-sidebar {a}::before" for a in fijos])
     reglas.append(f"{sel} {{ content: \"\"; display: inline-block; flex: none; width: 1.05em; height: 1.05em; margin-right: .55em; "
                   "vertical-align: -0.15em; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; "
                   "-webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }")
@@ -507,7 +556,7 @@ def css() -> str:
 
 
 def js_sidebar() -> str:
-    """Rellena la plantilla del sidebar animado con los íconos Lucide y el mapa ruta → ícono."""
+    """Rellena la plantilla del sidebar con los íconos Lucide (botón del riel, panal e introducción)."""
     import json
     mapa = {"": "house", "cambios": "history", "acerca": "info"}
     mapa.update({f"secciones/{s['id']}": s["icono"] for s in CONF["secciones"]})
@@ -518,7 +567,6 @@ def js_sidebar() -> str:
         iconos[n] = " ".join(re.sub(r"<!--.*?-->", "", interior, flags=re.S).split()).replace(" />", "/>")
     t = (RAIZ / "js/sidebar-animado.plantilla.js").read_text(encoding="utf-8")
     t = t.replace("__ICONOS__", json.dumps(dict(sorted(iconos.items())), ensure_ascii=False))
-    t = t.replace("__MAPA__", json.dumps(mapa, ensure_ascii=False))
     return t.replace("   PLANTILLA: scripts/construir.py rellena los marcadores de íconos y mapa y escribe js/sidebar-animado.js. */",
                      "   Archivo generado por scripts/construir.py desde js/sidebar-animado.plantilla.js: no editar. */")
 
@@ -551,6 +599,11 @@ def main() -> None:
     for titulo, n, f in resumen:
         print(f"  {titulo:22s} {n:3d} tarjetas  (último cambio {f or '—'})")
     print("cambiados:", ", ".join(cambiados) if cambiados else "ninguno")
+    if GENERICOS:
+        print(f"Tarjetas con ícono genérico (por tipo o por defecto); dales uno propio en datos/secciones.yml "
+              f"(iconos_tarjetas.reglas o .paginas):")
+        for g in GENERICOS:
+            print("  ·", g)
 
 
 if __name__ == "__main__":

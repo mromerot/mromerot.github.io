@@ -111,24 +111,28 @@ productos:
     titulo: SIDRo
     sub: Sistema de información de riesgos de desastres, climático y ambiental del barrio Los Rosales, Bogotá.
     tipo: Sistema
+    icono: map-pinned
     url: https://mromerot.github.io/SIDRo/
     repo: ../ciudades/SIDRo
   - id: sincelejo
     titulo: EVA Sincelejo
     sub: Evaluación y análisis de riesgos de desastres y climáticos de Sincelejo, con ocho amenazas y clima reproducible.
     tipo: Análisis de ciudad
+    icono: building-2
     url: https://mromerot.github.io/sincelejo/
     repo: ../ciudades/sincelejo
   - id: leticia
     titulo: EVA Leticia
     sub: Evaluación y análisis de riesgos de desastres de Leticia, en cuadernos de Colab.
     tipo: Análisis de ciudad
+    icono: trees
     url: https://mromerot.github.io/leticia/
   - id: teoria
     titulo: Teoría y métodos de análisis de riesgos
     corto: Teoría
     sub: Libro de base para repetir el análisis de riesgos en otras ciudades de Colombia.
     tipo: Libro
+    icono: library
     url: https://mromerot.github.io/teoria-riesgos/
     repo: ../ciudades/teoria
   - id: pnd
@@ -136,18 +140,21 @@ productos:
     corto: Tablero PND
     sub: Tablero sobre el lugar de la ciencia, la tecnología y la innovación en el Plan Nacional de Desarrollo.
     tipo: Tablero
+    icono: layout-dashboard
     url: https://mromerot.github.io/pnd-ciencia-2027/
     repo: ../pnd-ciencia-2027
   - id: arrecifes
     titulo: Estrés térmico en arrecifes del Pacífico
     sub: Calor acumulado (DHW) en arrecifes del Pacífico Tropical Oriental de 1982 a 2026, con temperatura del mar leída desde la nube.
     tipo: Cuaderno
+    icono: fish
     url: https://mromerot.github.io/cuaderno-resiliencia-arrecifes-etp/
   - id: datascience
     titulo: Herramientas de ciencia de datos
     corto: data.science
     sub: Libro con Google Colab, MyST, Google Earth Engine y QGIS.
     tipo: Libro
+    icono: book-marked
     url: https://mromerot.github.io/data.science/
     repo: ../Data-science-book
 
@@ -172,3 +179,146 @@ tipos_forzados:
   grd/repositorios.qmd: Lista de enlaces
   datascience/herramientas.qmd: Lista de enlaces
   vidalaboral/herramientas.qmd: Lista de enlaces
+
+# ---------------------------------------------------------------- íconos de las tarjetas
+# Cada tarjeta lleva un ícono Lucide (lucide.dev, ISC) arriba a la izquierda, al estilo de vercel.com/docs.
+# construir.py lo elige en este orden (el primero que encuentre):
+#   1. `icono:` del producto (lista `productos`) o `icono:` en el front matter de la página de MR-Web.
+#   2. iconos_tarjetas.paginas: ruta de MR-Web → ícono (para corregir un caso puntual).
+#   3. iconos_tarjetas.reglas: la primera regla con una palabra que aparezca en el título o en el nombre
+#      del archivo (sin tildes ni mayúsculas). Pon las reglas específicas antes que las generales.
+#   4. iconos_tarjetas.por_tipo: según el tipo de la tarjeta (KN-REV, Curso, Ficha de amenaza…).
+#   5. iconos_tarjetas.defecto.
+# Así, una tarjeta nueva siempre sale con ícono. construir.py avisa cuáles cayeron en 4 o 5 para que
+# les busques uno más preciso. Si usas un ícono que no está en estilo/iconos/, tráelo con
+# `python3 scripts/traer_iconos.py` (descarga lucide-static y copia los que falten).
+iconos_tarjetas:
+  paginas:
+    grd/plataformas-redes.qmd: network
+    vidalaboral/herramientas.qmd: wrench
+  reglas:
+    # amenazas
+    - {icono: waves, palabras: [tsunami]}
+    - {icono: mountain-snow, palabras: [volcan]}
+    - {icono: activity, palabras: [sism]}
+    - {icono: mountain, palabras: [falla de terreno, falladeterreno, deslizamiento, geologica]}
+    - {icono: cloud-rain-wind, palabras: [repentina, torrencial]}
+    - {icono: droplets, palabras: [inundacion]}
+    - {icono: tornado, palabras: [huracan, ciclon]}
+    - {icono: sun-snow, palabras: [el nino, la nina, elnino]}
+    - {icono: sun, palabras: [olas de calor, olasdecalor]}
+    - {icono: thermometer, palabras: [estres termico]}
+    - {icono: flame, palabras: [incendio]}
+    - {icono: shell, palabras: [erosion costera, erosioncostera]}
+    - {icono: biohazard, palabras: [covid, biologic, epidemi, pandemi]}
+    - {icono: orbit, palabras: [extraterrestre]}
+    - {icono: footprints, palabras: [migracion]}
+    - {icono: factory, palabras: [amenazas tecnol, amenazastecnol, tencnologica]}
+    - {icono: cloud-rain, palabras: [hidrologica, meteorologica]}
+    - {icono: leaf, palabras: [amenazas ambientales]}
+    - {icono: users, palabras: [amenazas sociales, mapa de actores]}
+    # gestión del riesgo
+    - {icono: trees, palabras: [amazonas]}
+    - {icono: building-2, palabras: [ciudad]}
+    - {icono: bell-ring, palabras: [alerta temprana]}
+    - {icono: gauge, palabras: [indicadores]}
+    - {icono: siren, palabras: [manejo de desastres]}
+    - {icono: server, palabras: [sistemas de informacion]}
+    - {icono: map, palabras: [ordenamiento territorial]}
+    - {icono: clipboard-list, palabras: [pmgrd]}
+    - {icono: sprout, palabras: [basadas en la naturaleza]}
+    - {icono: globe, palabras: [sendai]}
+    - {icono: route, palabras: [hoja de ruta]}
+    - {icono: microscope, palabras: [estado de la ciencia]}
+    - {icono: workflow, palabras: [procesos]}
+    - {icono: list-ordered, palabras: [prioridades]}
+    - {icono: landmark, palabras: [politica publica, plan nacional]}
+    - {icono: scroll-text, palabras: [conpes]}
+    - {icono: sparkles, palabras: [innovaciones para]}
+    - {icono: shield-check, palabras: [reduccion del riesgo]}
+    - {icono: lightbulb, palabras: [conocimiento del riesgo]}
+    # ciencia, tecnología y escritura
+    - {icono: compass, palabras: [futures]}
+    - {icono: telescope, palabras: [prospectiva]}
+    - {icono: signal-high, palabras: [madurez tecnologica, trl]}
+    - {icono: ruler, palabras: [modelo nacional de medicion, medicion]}
+    - {icono: arrow-left-right, palabras: [transferencia]}
+    - {icono: messages-square, palabras: [interfaz ciencia]}
+    - {icono: blend, palabras: [transdisciplina]}
+    - {icono: repeat, palabras: [reproducib]}
+    - {icono: git-branch, palabras: [codigo abierto]}
+    - {icono: rocket, palabras: [desarrollo tecnologico]}
+    - {icono: pilcrow, palabras: [parrafo]}
+    - {icono: file-search, palabras: [revisiones]}
+    - {icono: type, palabras: [typst, markdown]}
+    - {icono: pen-line, palabras: [escritura]}
+    # ciencia de datos
+    - {icono: brain, palabras: [bases de datos con ia, gestion del conocimiento]}
+    - {icono: database-zap, palabras: [rag]}
+    - {icono: database, palabras: [bases de datos, repositorios]}
+    - {icono: cloud, palabras: [arco]}
+    - {icono: waypoints, palabras: [grafos]}
+    - {icono: bot, palabras: [claude]}
+    - {icono: chart-column, palabras: [graficas]}
+    - {icono: chart-area, palabras: [d3, observable]}
+    - {icono: github, palabras: [github]}
+    - {icono: notebook, palabras: [colab]}
+    - {icono: notebook-pen, palabras: [jupyter]}
+    - {icono: smile, palabras: [hugging face]}
+    - {icono: palette, palabras: [ilustraciones]}
+    - {icono: brain-circuit, palabras: [inteligencia artificial]}
+    - {icono: file-code, palabras: [myst, quarto]}
+    - {icono: layers, palabras: [plataformas]}
+    - {icono: cog, palabras: [rust]}
+    - {icono: code, palabras: [vs code]}
+    - {icono: sigma, palabras: [minicurso, estadistica]}
+    - {icono: chart-scatter, palabras: [ciencia de datos]}
+    # gestión de proyectos
+    - {icono: award, palabras: [competencias]}
+    - {icono: grid-2x2, palabras: [dofa]}
+    - {icono: calculator, palabras: [foda]}
+    - {icono: list-checks, palabras: [pestel]}
+    - {icono: target, palabras: [estrategia]}
+    - {icono: clipboard-check, palabras: [gestion de proyectos de ciencia]}
+    - {icono: recycle, palabras: [sostenibilidad]}
+    - {icono: cpu, palabras: [tecnologia e innovacion, tecnologias e innovaciones]}
+    - {icono: trending-up, palabras: [impacto]}
+    - {icono: lightbulb, palabras: [innovacion]}
+    - {icono: flag, palabras: [liderazgo]}
+    - {icono: baseline, palabras: [linea base]}
+    - {icono: kanban, palabras: [metodologias]}
+    - {icono: shield-alert, palabras: [riesgos en proyectos]}
+    - {icono: hand-coins, palabras: [fondo verde]}
+    - {icono: banknote, palabras: [financiacion]}
+    # educación, ecología, vida laboral
+    - {icono: monitor-play, palabras: [objetos virtuales]}
+    - {icono: presentation, palabras: [docencia]}
+    - {icono: school, palabras: [educacion]}
+    - {icono: graduation-cap, palabras: [cursos]}
+    - {icono: network, palabras: [redes]}
+    - {icono: turtle, palabras: [ecologia]}
+    - {icono: coffee, palabras: [cafe]}
+    - {icono: briefcase, palabras: [vida laboral]}
+    - {icono: wrench, palabras: [herramientas]}
+    - {icono: book-a, palabras: [glosario, terminologia]}
+    # generales (al final)
+    - {icono: atom, palabras: [ciencia y tecnologia]}
+    - {icono: cloud-sun-rain, palabras: [cambio climatico]}
+    - {icono: shield, palabras: [gestion del riesgo]}
+  por_tipo:
+    KN-REV: book-open-text
+    KN-MTH: wrench
+    KN-CS: file-search
+    Curso: graduation-cap
+    Cuaderno: notebook
+    Glosario: book-a
+    Diapositivas: presentation
+    Traducción: languages
+    Lista de enlaces: link
+    Índice: list
+    Ficha de amenaza: triangle-alert
+    Libro: book
+    Tablero: layout-dashboard
+    Análisis de ciudad: building-2
+    Sistema: server
+  defecto: file-text

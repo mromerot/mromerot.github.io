@@ -14,4 +14,4 @@ site:
 
 
 
-<div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/web/ecolyconserv/ecologiayconservacion.html"><span class="tarjeta-titulo">Ecología y conservación marina</span><span class="tarjeta-sub">El papel del consumidor en la conservación de los mares CharlasWOK, miércoles 3 de julio de 2019 Jorge Jimenez.</span><span class="tarjeta-pie"><span class="tarjeta-fecha">12 jul 2026</span></span></a></div>
+<div class="tarjetas"><a class="tarjeta" href="https://mromerot.github.io/web/ecolyconserv/ecologiayconservacion.html"><span class="tarjeta-cab"><span class="tarjeta-ico i-turtle" aria-hidden="true"></span></span><span class="tarjeta-titulo">Ecología y conservación marina</span><span class="tarjeta-sub">El papel del consumidor en la conservación de los mares CharlasWOK, miércoles 3 de julio de 2019 Jorge Jimenez.</span><span class="tarjeta-pie"><span class="tarjeta-fecha">12 jul 2026</span></span></a></div>

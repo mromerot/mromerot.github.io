@@ -18,6 +18,7 @@ python3 -m http.server 8766 -d _build/html
 ## Qué se edita a mano
 
 - `datos/secciones.yml`: secciones (título, ícono, animación, introducción, fuentes en MR-Web), perfiles, productos, subsecciones que se resumen en una tarjeta y tipos forzados.
+- `datos/secciones.yml` → `iconos_tarjetas`: ícono de cada tarjeta (reglas por palabras, por tipo y por defecto). `scripts/traer_iconos.py` copia de lucide-static los íconos nombrados que falten en `estilo/iconos/`.
 - `estilo/fuente.css`: paleta y estilos. No edites `estilo/sistema.css` (lo escribe el script).
 - `index.md`, `cambios.md`, `acerca.md`: fuera de los marcadores `<!-- auto:… -->`.
 
@@ -31,7 +32,6 @@ python3 -m http.server 8766 -d _build/html
 - **Sidebar animado:** `js/sidebar-animado.plantilla.js`, adaptado de cuadernos-reproducibles-landing (SVG reales animados por partes en el sidebar, el panal y la introducción de cada sección; resaltado deslizante, modo riel con Ctrl/Cmd+B).
 - **Íconos:** [Lucide](https://lucide.dev) (ISC) en `estilo/iconos/`, incrustados como máscaras CSS y animados con CSS al pasar el cursor (MyST quita el SVG en línea, así que no se usan los componentes React de animate-ui). La X es un trazo propio.
 
-Sin repositorio remoto ni publicación por ahora.
 
 ## Publicar (GitHub Actions, opción A)
 

@@ -9,7 +9,7 @@
 
 :root {
   /* Papel */
-  --sc-fondo: #EDEAE3;
+  --sc-fondo: #EFECE6;   /* 10 % más de blanco que #EDEAE3 (2026-12-06) */
   --sc-superficie: #E3E0D9;
   /* Selección (hover, foco, ítem activo): #E3E0D9 oscurecido 20 % (×0,8). El texto atenuado pasa a
      --sc-tenue-sel dentro de lo seleccionado para mantener 4,5:1 sobre el fondo más oscuro. */
@@ -253,6 +253,16 @@ article h2, article h2.relative {
 :is(.tarjeta, .hx, .perfil-enlaces a):is(:hover, :focus-visible), .myst-primary-sidebar-nav :is(.active, .bg-myst-active-bg) { --sc-tenue: var(--sc-tenue-sel); }
 .myst-primary-sidebar-nav :is(.myst-toc-item, .myst-primary-sidebar-item).active { background: var(--sc-seleccion); }
 .tarjeta:hover, .tarjeta:focus-visible { background: var(--sc-seleccion); border-color: var(--sc-linea-fuerte); transform: translateY(-1px); outline: none; }
+/* Cabecera de la tarjeta: ícono Lucide a la izquierda (como vercel.com/docs) y tags a la derecha */
+.tarjeta-cab { display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; margin-bottom: .35rem; }
+.tarjeta-cab .tarjeta-tags { justify-content: flex-end; }
+.tarjeta-ico {
+  display: inline-block; flex: none; width: 1.3rem; height: 1.3rem;
+  background-color: var(--sc-titulo);
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain;
+}
 .tarjeta-titulo { font-size: 1rem; font-weight: 500; line-height: 1.3; color: var(--sc-titulo); }
 .tarjeta-sub { font-size: .86rem; line-height: 1.45; color: var(--sc-tenue); }
 .tarjeta-pie { margin-top: auto; padding-top: .3rem; display: flex; justify-content: space-between; gap: .5rem; font-size: .74rem; color: var(--sc-tenue); }
@@ -298,6 +308,9 @@ aside .cambios, .margin .cambios { font-size: .95em; }
           mask-image: linear-gradient(to right, transparent, #000 var(--fi), #000 calc(100% - var(--ff)), transparent);
 }
 .barra-grupos::-webkit-scrollbar { display: none; }
+/* Sin sidebar fijo (celular y tableta) el 100 % no frena la barra: su ancho ensanchaba toda la página.
+   El tope en vw sí la frena; la barra se desplaza con el dedo dentro de ese ancho. */
+@media (max-width: 1279px) { .barra-grupos { max-width: min(calc(100vw - 2.5rem), 43rem); } }
 .barra-grupos.desborda-der { --ff: 48px; }
 .barra-grupos.desborda-izq { --fi: 48px; }
 .grupo-btn {
@@ -323,15 +336,13 @@ aside .cambios, .margin .cambios { font-size: .95em; }
 .grupo-titulo { margin: 1.8rem 0 0; padding-bottom: .45rem; border-bottom: 1px solid var(--sc-linea); font-size: 1.05rem; font-weight: 500; color: var(--sc-titulo); }
 .grupo:first-child .grupo-titulo { margin-top: .6rem; }
 
-/* ---------------------------------------------------------------- sidebar animado
-   js/sidebar-animado.js (inyectado tras compilar) pone SVG Lucide reales en el sidebar y los
-   anima por partes; sin JS quedan los íconos estáticos (máscaras) de arriba. Adaptado de
-   cuadernos-reproducibles-landing. */
+/* ---------------------------------------------------------------- sidebar
+   Los ítems del sidebar llevan solo el ícono estático (máscara ::before de arriba). js/sidebar-animado.js
+   (inyectado tras compilar) añade el resaltado deslizante, el botón del riel y los SVG animados del panal
+   y de la introducción de sección (.ai-icon). Adaptado de cuadernos-reproducibles-landing. */
 .ai-icon { display: inline-flex; flex: none; width: 1.1rem; height: 1.1rem; margin-right: .6rem; color: var(--sc-acento); }
 .ai-icon svg { width: 100%; height: 100%; overflow: visible; }
 .ai-icon svg * { transform-box: fill-box; transform-origin: center; }
-html[data-ai-js] .myst-primary-sidebar a::before { display: none !important; }
-.myst-primary-sidebar a:has(> .ai-icon) { display: flex; align-items: center; }
 
 html[data-ai-js] .myst-primary-sidebar-nav { position: relative; isolation: isolate; }
 html[data-ai-js] .myst-primary-sidebar-nav :is(a, .myst-toc-item, .myst-primary-sidebar-item, button) { position: relative; z-index: 1; }
@@ -408,8 +419,8 @@ html[data-ai-js] .myst-primary-sidebar-nav :is(.myst-toc-item, .myst-primary-sid
   .myst-primary-sidebar-pointer { transition: width .3s cubic-bezier(.22,1,.36,1); }
   html[data-ai-rail] .myst-primary-sidebar-pointer { width: 4rem !important; min-width: 4rem; }
   html[data-ai-rail] .myst-primary-sidebar-nav { overflow-x: hidden; }
-  html[data-ai-rail] .myst-primary-sidebar a:has(> .ai-icon) { font-size: 0; gap: 0; justify-content: center; padding-left: .5rem; padding-right: .5rem; }
-  html[data-ai-rail] .myst-primary-sidebar .ai-icon { margin: 0; width: 1.25rem; height: 1.25rem; }
+  html[data-ai-rail] .myst-primary-sidebar-nav a.myst-toc-item { font-size: 0; display: flex; justify-content: center; padding-left: .5rem; padding-right: .5rem; }
+  html[data-ai-rail] .myst-primary-sidebar-nav a.myst-toc-item::before { margin: 0; width: 1.25rem; height: 1.25rem; }
   html[data-ai-rail] .myst-primary-sidebar .myst-primary-sidebar-footer { display: none; }
   html[data-ai-rail] .ai-rail-btn { justify-content: center; margin-right: .5rem; }
   html[data-ai-rail] .ai-rail-label { display: none; }
