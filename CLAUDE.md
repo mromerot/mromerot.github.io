@@ -1,0 +1,30 @@
+# Sistema de conocimiento (mromerot.github.io)
+
+Portal personal en MyST (book-theme), publicado en https://mromerot.github.io/ con GitHub Actions.
+
+## Cómo publicar cambios
+
+1. `scripts/compilar.sh`: corre `construir.py`, `myst build --html` e `inyectar_js.py`.
+2. `python3 scripts/verificar.py`: debe terminar en «Todo bien». Con `--sin-red` omite los enlaces externos.
+3. Commit de todo lo generado y push a `main`. El workflow `.github/workflows/publicar.yml` compila y publica.
+4. Comprobar que la ejecución en Actions termine bien y que la página cargue.
+
+**Si cambias un artículo en MR-Web o un producto (libros, tableros, cuadernos), el portal no se entera hasta que repitas los pasos 1 a 3.**
+
+El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions, así que lo generado se guarda en el repo:
+- `secciones/*.md`
+- los bloques `auto:` de `index.md` y `cambios.md`
+- `estilo/sistema.css`
+- `js/sidebar-animado.js`
+
+## Reglas
+
+- No hacer commit, push ni despliegue sin orden explícita del usuario. «Despliega los cambios» = los pasos 1 a 4.
+- La cuenta de `gh` debe estar activa como **mromerot**. Si no, `gh auth switch --user mromerot && gh auth setup-git`. No volver a cambiarla a scr-ungrd.
+- No mezclar repos ni productos de scr-ungrd en este portal.
+- No editar a mano las páginas de `secciones/`, `estilo/sistema.css` ni `js/sidebar-animado.js`: se generan.
+  - Los cambios a las secciones se hacen en `datos/secciones.yml`.
+  - Los estilos, en `estilo/fuente.css`.
+  - El script del sidebar, en `js/sidebar-animado.plantilla.js`.
+- mystmd está fijado en 1.13.0, igual en local que en el workflow. El workflow usa Node 24 y acciones con Node 24 (checkout, setup-node y setup-python v7; upload-pages-artifact y deploy-pages v5). El script inyectado depende de clases internas del tema: al subir de versión, revisar el sidebar y el filtro.
+- Pages está configurado con fuente «GitHub Actions» (`build_type: workflow`).

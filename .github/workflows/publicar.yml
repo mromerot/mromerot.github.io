@@ -27,11 +27,11 @@ jobs:
     env:
       BASE_URL: ""          # sitio de usuario: se sirve en la raíz
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: "22"
-      - uses: actions/setup-python@v5
+          node-version: "24"
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Instalar MyST (misma versión que en local)
@@ -46,7 +46,7 @@ jobs:
         run: python3 scripts/inyectar_js.py
       - name: Fijar la URL pública en sitemap y robots
         run: sed -i -E "s#http://(localhost:3000|pre\.render)#https://mromerot.github.io#g" _build/html/sitemap.xml _build/html/robots.txt
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _build/html
 
@@ -58,4 +58,4 @@ jobs:
       url: ${{ steps.despliegue.outputs.page_url }}
     steps:
       - id: despliegue
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
