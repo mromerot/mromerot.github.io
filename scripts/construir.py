@@ -99,13 +99,63 @@ def recortar(s: str, n: int = 150) -> str:
     return s if len(s) <= n else s[: n - 1].rstrip(" ,;:") + "…"
 
 
+def primera_oracion(ruta: str) -> str:
+    """Primera oración del texto de una página de MR-Web (para tarjetas sin subtitle ni description).
+
+    Salta front matter, bloques de código, divs/callouts (:::), títulos, imágenes, tablas, listas, citas,
+    HTML y shortcodes; limpia el marcado de enlaces y énfasis. En los .ipynb usa las celdas de Markdown.
+    """
+    p = MRWEB / ruta
+    if not p.exists():
+        return ""
+    if p.suffix == ".ipynb":
+        import json
+        try:
+            celdas = json.loads(p.read_text(encoding="utf-8")).get("cells", [])
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            return ""
+        texto = "\n\n".join("".join(c.get("source", [])) for c in celdas if c.get("cell_type") == "markdown")
+    else:
+        texto = p.read_text(encoding="utf-8", errors="replace")
+        texto = re.sub(r"^---\s*\n.*?\n---\s*\n", "", texto, count=1, flags=re.S)
+    texto = re.sub(r"^(```|~~~).*?^\1\s*$", "", texto, flags=re.S | re.M)
+    texto = re.sub(r"<!--.*?-->", "", texto, flags=re.S)
+    for parrafo in re.split(r"\n\s*\n", texto):
+        lineas = [l.strip() for l in parrafo.strip().splitlines() if not re.match(r"^\s*:::", l)]  # cierres de bloques
+        if not lineas or re.match(r"^(#|:::|!\[|\||[-*+] |\d+[.)] |>|<|\{|\{\{<|\$\$|\\|---|===)", lineas[0]):
+            continue
+        t = " ".join(l.rstrip("\\") for l in lineas).replace("\\|", "|")   # saltos de línea con \\ y \\| escapado
+        if re.match(r"^(Fig\.|Figura|Tabla|Fuente:)", t) or re.search(r"\s--\w", t):
+            continue                                                  # pie de figura o comando
+        if re.fullmatch(r"\[[^\]]*\]\([^)]*\)[.\s]*", t) or re.fullmatch(r"<?https?://\S+>?", t):
+            continue                                                  # párrafo que es solo un enlace
+        if re.search(r"doi\.org|\[\*?Link\.?\*?\]", t, re.I):
+            continue                                                  # referencia bibliográfica
+        t = re.sub(r"\[!\[[^\]]*\]\([^)]*\)(\{[^}]*\})?\]\([^)]*\)", "", t)  # imagen dentro de enlace
+        t = re.sub(r"!\[[^\]]*\]\([^)]*\)(\{[^}]*\})?", "", t)    # imágenes
+        t = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t)             # enlaces → texto
+        t = re.sub(r"\[([^\]]+)\]\{[^}]*\}", r"\1", t)             # spans de Pandoc
+        t = re.sub(r"\{\{<.*?>\}\}|<[^>]+>|\[@[^\]]*\]|@[\w:-]+", "", t)  # shortcodes, HTML, citas
+        t = re.sub(r"(\*\*|__|\*|_|`)", "", t)
+        t = re.sub(r"\s+", " ", t).strip()
+        t = re.sub(r"\s+([.,;:])", r"\1", t)                        # espacio que dejó una cita quitada
+        if len(t) < 40 or not re.search(r"[a-záéíóúñ]{3}", t) or re.search(r"\]\(|\{[^}]*=", t):
+            continue                                                  # muy corto o con restos de marcado
+        if t.endswith(":") or len(re.findall(r"\b(de|la|el|que|los|las|del|para|con|una|por|se|es)\b", t.lower())) < 2:
+            continue                                                  # presenta una lista, o no está en español
+        m = re.match(r"(.{40,}?(?<!Fig)(?<!\bp)(?<!pp)(?<!etc)(?<!art)(?<!núm)(?<!Sr)(?<!Dr)[.!?])(\s|$)", t)  # no cortar en abreviaturas
+        t = m.group(1) if m else t
+        return t.replace('"', "", 1) if t.count('"') % 2 else t       # comilla sin pareja
+    return ""
+
+
 def tarjeta_mrweb(ruta: str, texto: str, paginas: int = 0) -> dict:
     fm = front_matter(ruta)
     kn = fm.get("kn") if isinstance(fm.get("kn"), dict) else {}
     f = str(fm.get("date-modified") or fm.get("date") or "")
     if not FECHA_RE.match(f):
         f = fecha_git(MRWEB, ruta) or ""
-    sub = fm.get("subtitle") or fm.get("description") or ""
+    sub = fm.get("subtitle") or fm.get("description") or primera_oracion(ruta)
     if paginas:
         sub = (recortar(sub, 110) + " · " if sub else "") + f"{paginas} páginas"
     return {
@@ -212,13 +262,22 @@ def slug_tag(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+# Secciones con menos tarjetas que esto llevan la nota «En construcción».
+POCAS = 3
+
+# Tipos que no llevan tag: no distinguen nada (la mayoría de las páginas son «Página»).
+SIN_TAG = {"Página"}
+
+
 def html_tarjeta(c: dict) -> str:
-    tags = f'<span class="tag tag-{slug_tag(c["tipo"])}">{e(c["tipo"])}</span>'
+    tags = "" if c["tipo"] in SIN_TAG else f'<span class="tag tag-{slug_tag(c["tipo"])}">{e(c["tipo"])}</span>'
     if c["estado"]:
         tags += f'<span class="tag tag-estado">{e(c["estado"])}</span>'
-    pie = f'<span>{e(c["origen"])}</span>' + (f'<span>{fecha_es(c["fecha"])}</span>' if c["fecha"] else "")
-    return (f'<a class="tarjeta" href="{e(c["url"])}"><span class="tarjeta-tags">{tags}</span>'
-            f'<span class="tarjeta-titulo">{e(c["titulo"])}</span>'
+    # Pie: el origen solo para los productos (lo demás es MR-Web); la fecha siempre a la derecha.
+    pie = (f'<span>{e(c["origen"])}</span>' if c["origen"] != "MR-Web" else "") + (
+        f'<span class="tarjeta-fecha">{fecha_es(c["fecha"])}</span>' if c["fecha"] else "")
+    return (f'<a class="tarjeta" href="{e(c["url"])}">' + (f'<span class="tarjeta-tags">{tags}</span>' if tags else "")
+            + f'<span class="tarjeta-titulo">{e(c["titulo"])}</span>'
             + (f'<span class="tarjeta-sub">{e(c["sub"])}</span>' if c["sub"] else "")
             + f'<span class="tarjeta-pie">{pie}</span></a>')
 
@@ -227,7 +286,7 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
     grupos, raices = grupos_de_seccion(sec, sidebar)
     todas = [c for _, cs in grupos for c in cs]
     fechas = sorted((c["fecha"] for c in todas if c["fecha"]), reverse=True)
-    tipos = sorted({c["tipo"] for c in todas}, key=lambda t: (not t.startswith("KN"), t))
+    tipos = sorted({c["tipo"] for c in todas} - SIN_TAG, key=lambda t: (not t.startswith("KN"), t))
     abrir = url_mrweb(raices[0] if raices else sec["fuentes"][0]["href"])
     n_kn = sum(c["tipo"].startswith("KN") for c in todas)
     cifra = lambda v, k: f'<span class="franja-item"><span class="franja-v">{v}</span><span class="franja-k">{k}</span></span>'
@@ -250,11 +309,14 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         "<!-- Página generada por scripts/construir.py desde datos/secciones.yml y MR-Web. No editar a mano. -->",
         "",
         f'<div class="seccion-intro"><span class="ico i-{sec["icono"]} a-{sec["animacion"]}"></span><span>{e(sec["intro"])}</span></div>',
+        *([f'<div class="en-construccion"><span class="en-construccion-k">En construcción</span> Por ahora '
+           f'{"reúne una tarjeta" if len(todas) == 1 else f"reúne {len(todas)} tarjetas"}; crecerá a medida que se '
+           f'publiquen artículos en MR‑Web.</div>'] if len(todas) < POCAS else []),
         "",
         franja,
         "",
-        '<div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags">'
-        + "".join(f'<span class="tag tag-{slug_tag(t)}">{e(t)}</span>' for t in tipos) + "</span></div>",
+        ('<div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags">'
+         + "".join(f'<span class="tag tag-{slug_tag(t)}">{e(t)}</span>' for t in tipos) + "</span></div>") if tipos else "",
     ]
     bloque = lambda cs: '<div class="tarjetas">' + "".join(html_tarjeta(c) for c in cs) + "</div>"
     if len(grupos) < 2:
@@ -271,13 +333,16 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
     return "\n".join(lineas) + "\n", len(todas), fechas[0] if fechas else ""
 
 
-def html_panal() -> str:
+def html_panal(conteo: dict[str, int]) -> str:
+    """Panal del inicio; cada sección muestra cuántas tarjetas tiene (conteo: id → n)."""
     secs, perfiles = CONF["secciones"], CONF["perfiles"]
 
     def hx_sec(s):
+        n = conteo.get(s["id"], 0)
         return (f'<a class="hx" href="secciones/{s["id"]}.md"><span class="hx-in">'
                 f'<span class="ico i-{s["icono"]} a-{s["animacion"]}"></span>'
-                f'<span class="hx-t">{e(s["titulo"])}</span></span></a>')
+                f'<span class="hx-t">{e(s["titulo"])}</span>'
+                f'<span class="hx-s">{n} tarjeta{"" if n == 1 else "s"}</span></span></a>')
 
     def hx_perfil(p):
         return (f'<a class="hx hx-perfil" href="{e(p["url"])}"><span class="hx-in">'
@@ -452,16 +517,17 @@ def js_sidebar() -> str:
 def main() -> None:
     quarto = yaml.safe_load((MRWEB / "_quarto.yml").read_text(encoding="utf-8"))
     sidebar = quarto["website"]["sidebar"]["contents"]
-    cambiados, resumen = [], []
+    cambiados, resumen, conteo = [], [], {}
     for sec in CONF["secciones"]:
         texto, n, f = pagina_seccion(sec, sidebar)
         if escribir(RAIZ / "secciones" / f"{sec['id']}.md", texto):
             cambiados.append(f"secciones/{sec['id']}.md")
         resumen.append((sec["titulo"], n, f))
+        conteo[sec["id"]] = n
     lista = cambios()
     idx = RAIZ / "index.md"
     t = idx.read_text(encoding="utf-8")
-    t = reemplazar_bloque(t, "panal", html_panal())
+    t = reemplazar_bloque(t, "panal", html_panal(conteo))
     t = reemplazar_bloque(t, "cambios", html_cambios(lista[:5], maximo=2))
     if escribir(idx, t):
         cambiados.append("index.md")

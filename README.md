@@ -12,7 +12,7 @@ python3 -m http.server 8766 -d _build/html
 
 - `scripts/construir.py` regenera secciones/, los bloques auto: de index.md y cambios.md, `estilo/sistema.css` y `js/sidebar-animado.js`.
 - `scripts/verificar.py` comprueba que regenerar no cambie nada, que cada sección tenga tarjetas sin repetir, que las páginas de MR-Web existan, que los enlaces respondan y que el sitio compilado lleve sus scripts; sale con error si algo falla.
-- `scripts/inyectar_js.py` añade el sidebar animado y el filtro por tipo al HTML compilado (book-theme no admite scripts propios). Para publicar bajo una ruta: `BASE_URL=/ruta`.
+- `scripts/inyectar_js.py` añade el sidebar animado, el filtro por tipo y la traducción de la interfaz al HTML compilado (book-theme no admite scripts propios). Para publicar bajo una ruta: `BASE_URL=/ruta`.
 - Con `myst start` no hay sidebar animado (queda el ícono estático).
 
 ## Qué se edita a mano
@@ -27,6 +27,7 @@ python3 -m http.server 8766 -d _build/html
 - **Cambios:** `git log` local de MR-Web y de los repos de productos.
 - **Barra de grupos:** pestañas `{tab-set}` de MyST con el aspecto de los botones de eje del tablero PND.
 - **Filtro por tipo:** `js/filtro-tags.js` (clic en un tag de la leyenda; enlace directo `?tipo=kn-rev`); las reglas que ocultan tarjetas las genera `construir.py`.
+- **Interfaz en español:** `js/espanol.js` traduce los textos del tema (buscador, índice «Contenido», etiquetas de accesibilidad) y pone `lang="es"`. Solo frases exactas del tema; las palabras sueltas como «Tags» no se tocan porque pueden estar en el contenido.
 - **Sidebar animado:** `js/sidebar-animado.plantilla.js`, adaptado de cuadernos-reproducibles-landing (SVG reales animados por partes en el sidebar, el panal y la introducción de cada sección; resaltado deslizante, modo riel con Ctrl/Cmd+B).
 - **Íconos:** [Lucide](https://lucide.dev) (ISC) en `estilo/iconos/`, incrustados como máscaras CSS y animados con CSS al pasar el cursor (MyST quita el SVG en línea, así que no se usan los componentes React de animate-ui). La X es un trazo propio.
 

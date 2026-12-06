@@ -26,7 +26,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 CONF = yaml.safe_load((RAIZ / "datos/secciones.yml").read_text(encoding="utf-8"))
 MRWEB = (RAIZ / CONF["mrweb"]["ruta_local"]).resolve()
 URL_BASE = CONF["mrweb"]["url_base"]
-SCRIPTS = ["sidebar-animado.js", "filtro-tags.js"]
+SCRIPTS = ["sidebar-animado.js", "filtro-tags.js", "espanol.js"]
 
 fallos: list[str] = []
 

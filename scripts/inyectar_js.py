@@ -11,7 +11,7 @@ import shutil
 raiz = pathlib.Path(__file__).resolve().parent.parent
 html = raiz / "_build" / "html"
 base = os.environ.get("BASE_URL", "").rstrip("/")
-nombres = ["sidebar-animado.js", "filtro-tags.js"]
+nombres = ["sidebar-animado.js", "filtro-tags.js", "espanol.js"]
 
 for nombre in nombres:
     shutil.copy(raiz / "js" / nombre, html / nombre)
