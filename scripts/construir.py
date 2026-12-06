@@ -438,7 +438,7 @@ def js_sidebar() -> str:
     mapa = {"": "house", "cambios": "history", "acerca": "info"}
     mapa.update({f"secciones/{s['id']}": s["icono"] for s in CONF["secciones"]})
     iconos = {}
-    for n in set(mapa.values()) | {"panel-left"}:
+    for n in set(mapa.values()) | {"panel-left"} | {p["icono"] for p in CONF["perfiles"]}:
         svg = (RAIZ / "estilo/iconos" / f"{n}.svg").read_text(encoding="utf-8")
         interior = re.search(r"<svg[^>]*>(.*)</svg>", svg, re.S).group(1)
         iconos[n] = " ".join(re.sub(r"<!--.*?-->", "", interior, flags=re.S).split()).replace(" />", "/>")

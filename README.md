@@ -27,7 +27,7 @@ python3 -m http.server 8766 -d _build/html
 - **Cambios:** `git log` local de MR-Web y de los repos de productos.
 - **Barra de grupos:** pestañas `{tab-set}` de MyST con el aspecto de los botones de eje del tablero PND.
 - **Filtro por tipo:** `js/filtro-tags.js` (clic en un tag de la leyenda; enlace directo `?tipo=kn-rev`); las reglas que ocultan tarjetas las genera `construir.py`.
-- **Sidebar animado:** `js/sidebar-animado.plantilla.js`, adaptado de cuadernos-reproducibles-landing (SVG reales animados por partes, resaltado deslizante, modo riel con Ctrl/Cmd+B).
+- **Sidebar animado:** `js/sidebar-animado.plantilla.js`, adaptado de cuadernos-reproducibles-landing (SVG reales animados por partes en el sidebar, el panal y la introducción de cada sección; resaltado deslizante, modo riel con Ctrl/Cmd+B).
 - **Íconos:** [Lucide](https://lucide.dev) (ISC) en `estilo/iconos/`, incrustados como máscaras CSS y animados con CSS al pasar el cursor (MyST quita el SVG en línea, así que no se usan los componentes React de animate-ui). La X es un trazo propio.
 
 Sin repositorio remoto ni publicación por ahora.

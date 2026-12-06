@@ -343,30 +343,45 @@ html[data-ai-js] .myst-primary-sidebar-nav :is(.myst-toc-item, .myst-primary-sid
 @keyframes ai-flip { from { transform: rotateY(0) } to { transform: rotateY(360deg) } }
 
 /* Una animación por ícono, por partes (una vez por cada paso del cursor) */
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-house svg { animation: ai-bounce .5s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-house svg path:first-child { animation: ai-pop .5s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-triangle-alert svg { animation: ai-wiggle .6s ease-in-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-triangle-alert svg :is(path:nth-child(2), path:nth-child(3)) { animation: ai-blink .35s ease-in-out 2; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-thermometer-sun svg :is(path:nth-child(1), path:nth-child(3), path:nth-child(5), path:nth-child(6)) { animation: ai-blink .5s ease-in-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-thermometer-sun svg path:nth-child(4) { animation: ai-up .5s ease-out .1s; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-folder-kanban svg path:not(:first-child) { transform-origin: bottom; animation: ai-grow .5s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-folder-kanban svg path:nth-child(3) { animation-delay: .08s; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-folder-kanban svg path:nth-child(4) { animation-delay: .16s; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-flask-conical svg { transform-origin: bottom; animation: ai-tilt .6s ease-in-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-flask-conical svg path:nth-child(2) { animation: ai-up .5s ease-out .15s; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-book-open svg { animation: ai-pop .45s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-book-open svg path:first-child { animation: ai-grow .45s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-leaf svg { transform-origin: 10% 90%; animation: ai-tilt .6s ease-in-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-leaf svg path:last-child { stroke-dasharray: 30; animation: ai-draw .6s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-waves svg path:nth-child(odd) { animation: ai-right .6s ease-in-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-waves svg path:nth-child(even) { animation: ai-left .6s ease-in-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-chart-spline svg path:last-child { stroke-dasharray: 30; animation: ai-draw .7s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-coffee svg :is(path:nth-child(1), path:nth-child(2), path:nth-child(4)) { animation: ai-up .5s ease-in-out 2; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-coffee svg path:nth-child(2) { animation-delay: .1s; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-history svg { animation: ai-spin-back .7s cubic-bezier(.22,1,.36,1); }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-info svg path:last-child { animation: ai-bounce .5s ease-out; }
-:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short):hover .ai-info svg path:nth-child(2) { animation: ai-pop .5s ease-out .1s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-house svg { animation: ai-bounce .5s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-house svg path:first-child { animation: ai-pop .5s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-triangle-alert svg { animation: ai-wiggle .6s ease-in-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-triangle-alert svg :is(path:nth-child(2), path:nth-child(3)) { animation: ai-blink .35s ease-in-out 2; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-thermometer-sun svg :is(path:nth-child(1), path:nth-child(3), path:nth-child(5), path:nth-child(6)) { animation: ai-blink .5s ease-in-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-thermometer-sun svg path:nth-child(4) { animation: ai-up .5s ease-out .1s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-folder-kanban svg path:not(:first-child) { transform-origin: bottom; animation: ai-grow .5s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-folder-kanban svg path:nth-child(3) { animation-delay: .08s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-folder-kanban svg path:nth-child(4) { animation-delay: .16s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-flask-conical svg { transform-origin: bottom; animation: ai-tilt .6s ease-in-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-flask-conical svg path:nth-child(2) { animation: ai-up .5s ease-out .15s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-book-open svg { animation: ai-pop .45s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-book-open svg path:first-child { animation: ai-grow .45s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-leaf svg { transform-origin: 10% 90%; animation: ai-tilt .6s ease-in-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-leaf svg path:last-child { stroke-dasharray: 30; animation: ai-draw .6s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-waves svg path:nth-child(odd) { animation: ai-right .6s ease-in-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-waves svg path:nth-child(even) { animation: ai-left .6s ease-in-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-chart-spline svg path:last-child { stroke-dasharray: 30; animation: ai-draw .7s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-coffee svg :is(path:nth-child(1), path:nth-child(2), path:nth-child(4)) { animation: ai-up .5s ease-in-out 2; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-coffee svg path:nth-child(2) { animation-delay: .1s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-history svg { animation: ai-spin-back .7s cubic-bezier(.22,1,.36,1); }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-info svg path:last-child { animation: ai-bounce .5s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-info svg path:nth-child(2) { animation: ai-pop .5s ease-out .1s; }
 .ai-rail-btn:hover .ai-panel-left svg path { animation: ai-left .4s ease-out; }
+
+/* Perfiles (panal) */
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-linkedin svg circle { animation: ai-bounce .5s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-linkedin svg :is(rect, path) { transform-origin: bottom; animation: ai-grow .5s ease-out .08s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-github svg path:nth-child(2) { transform-origin: 100% 0; animation: ai-wiggle .6s ease-in-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-github svg path:first-child { animation: ai-pop .45s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-x svg path { stroke-dasharray: 30; animation: ai-draw .55s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-x svg path:nth-child(2) { animation-delay: .12s; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-graduation-cap svg path:first-child { animation: ai-up .5s ease-out; }
+:is(.myst-toc-item, .myst-primary-sidebar-item, a.myst-primary-sidebar-item-short, .hx, .seccion-intro):is(:hover, :focus-visible) .ai-graduation-cap svg path:nth-child(2) { transform-origin: top; animation: ai-wiggle .7s ease-in-out .1s; }
+
+/* Panal e introducción: con el SVG real, sin máscara y sin la animación de bloque */
+.ico[data-svg] { background: none !important; -webkit-mask-image: none !important; mask-image: none !important; animation: none !important; }
+.ico[data-svg] svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.ico[data-svg] svg * { transform-box: fill-box; transform-origin: center; }
 
 /* Botón para contraer/expandir (pantallas anchas, donde el sidebar es fijo) */
 .ai-rail-btn { display: none; }

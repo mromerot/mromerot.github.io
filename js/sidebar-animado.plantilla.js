@@ -35,7 +35,12 @@ document.addEventListener('mouseover',function(e){var row=e.target.closest&&e.ta
   p.style.width=r.width+'px';p.style.height=r.height+'px';p.style.transform='translate('+x+'px,'+y+'px)';p.style.opacity='1';
   if(p.style.transition==='none'){p.offsetWidth;p.style.transition='';}});
 document.addEventListener('mouseout',function(e){var nav=e.target.closest&&e.target.closest('.myst-primary-sidebar-nav');if(!nav||nav.contains(e.relatedTarget))return;var p=nav.querySelector(':scope>.ai-hl');if(p)p.style.opacity='0';});
-var q=0;function run(){q=0;icons();railBtn();}
+/* Íconos del panal (.hx) y de la introducción de sección: la máscara CSS se cambia por el SVG real
+   para animarlo por partes con las mismas reglas que el sidebar */
+function icos(){document.querySelectorAll('.ico:not([data-svg])').forEach(function(el){
+  var m=(el.className||'').match(/\bi-([a-z0-9-]+)/);if(!m||!I[m[1]])return;
+  el.innerHTML=svg(m[1]);el.classList.add('ai-'+m[1]);el.setAttribute('data-svg','1');el.setAttribute('aria-hidden','true');});}
+var q=0;function run(){q=0;icons();icos();railBtn();}
 function sched(){if(!q)q=requestAnimationFrame(run);}
 var n=0;function start(){var a=document.querySelector('.myst-primary-sidebar a');
   var ok=!a||Object.keys(a).some(function(k){return k.indexOf('__react')===0;});
