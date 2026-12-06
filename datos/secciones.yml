@@ -85,12 +85,12 @@ secciones:
         grupo: Matemáticas y estadística
 
   - id: tableros
-    titulo: Tableros
+    titulo: Tableros y cuadernos  # el id (y la URL /secciones/tableros/) se mantiene
     icono: layout-dashboard
     animacion: rebotar
-    intro: Tableros interactivos para explorar datos de política pública, ciencia y riesgo.
-    crece: nuevos tableros        # texto de la nota «En construcción» (no sale de MR-Web)
-    productos: [pnd]              # cada tablero va aquí y también en Ciencia y tecnología (decisión del autor)
+    intro: Tableros interactivos y cuadernos reproducibles para explorar datos de política pública, ciencia, riesgo y clima.
+    crece: nuevos tableros y cuadernos   # texto de la nota «En construcción» (no sale de MR-Web)
+    productos: [pnd, arrecifes]   # cada tablero va aquí y también en Ciencia y tecnología (decisión del autor)
 
   - id: vida-laboral
     titulo: Vida laboral

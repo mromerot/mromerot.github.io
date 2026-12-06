@@ -9,6 +9,7 @@ project:
   edit_url: null   # sin el lápiz «editar en GitHub»
   toc:
     - file: index.md
+    - file: acerca.md
     - file: secciones/desastres.md
     - file: secciones/cambio-climatico.md
     - file: secciones/gestion-proyectos.md
@@ -20,7 +21,6 @@ project:
     - file: secciones/tableros.md
     - file: secciones/vida-laboral.md
     - file: cambios.md
-    - file: acerca.md
 site:
   template: book-theme
   title: Sistema de conocimiento
