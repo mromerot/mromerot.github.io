@@ -113,14 +113,14 @@ productos:
     tipo: Sistema
     icono: map-pinned
     url: https://mromerot.github.io/SIDRo/
-    repo: ../ciudades/SIDRo
+    repo: ../../sistema-EVA-ciudades/SIDRo
   - id: sincelejo
     titulo: EVA Sincelejo
     sub: Evaluación y análisis de riesgos de desastres y climáticos de Sincelejo, con ocho amenazas y clima reproducible.
     tipo: Análisis de ciudad
     icono: building-2
     url: https://mromerot.github.io/sincelejo/
-    repo: ../ciudades/sincelejo
+    repo: ../../sistema-EVA-ciudades/sincelejo
   - id: leticia
     titulo: EVA Leticia
     sub: Evaluación y análisis de riesgos de desastres de Leticia, en cuadernos de Colab.
@@ -134,7 +134,7 @@ productos:
     tipo: Libro
     icono: library
     url: https://mromerot.github.io/teoria-riesgos/
-    repo: ../ciudades/teoria
+    repo: ../../sistema-EVA-ciudades/teoria
   - id: pnd
     titulo: PND 2026-2030 y ciencia
     corto: Tablero PND
@@ -142,7 +142,7 @@ productos:
     tipo: Tablero
     icono: layout-dashboard
     url: https://mromerot.github.io/pnd-ciencia-2027/
-    repo: ../pnd-ciencia-2027
+    repo: ../../tableros/pnd-ciencia-2027
   - id: arrecifes
     titulo: Estrés térmico en arrecifes del Pacífico
     sub: Calor acumulado (DHW) en arrecifes del Pacífico Tropical Oriental de 1982 a 2026, con temperatura del mar leída desde la nube.
@@ -156,7 +156,7 @@ productos:
     tipo: Libro
     icono: book-marked
     url: https://mromerot.github.io/data.science/
-    repo: ../Data-science-book
+    repo: ../../libros-quarto-myst/Data-science-book
 
 # Páginas de MR-Web que no llevan tarjeta (p. ej. fichas de un producto que ya tiene su tarjeta).
 excluir:
