@@ -22,6 +22,7 @@ project:
     - title: IA
       children:
         - file: secciones/ia/pensamiento-sistemico-aumentado.md
+        - file: secciones/ia/articulo-agentico.md
     - file: secciones/vida-laboral.md
     - file: cambios.md
 site:

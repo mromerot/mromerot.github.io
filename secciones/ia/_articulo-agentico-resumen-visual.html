@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen visual · Artículo agéntico</title>
+<style>
+#rv{--tinta:#14213d;--acento:#0a2f5c;--azul:#0279b0;--panel:#f4f6fa;--linea:#dde2ec;--fondo:#fff;--tenue:#5b6577;
+ --c1:#fff1d6;--c2:#fcc88a;--c3:#f39a4c;--c4:#d8572a;--c5:#9e1f1a;
+ --doc:#1f6f43;--rep:#0279b0;--inf:#7a4a00;--pro:#6b3fa0;--par:#9e1f1a;
+ font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);
+ padding:14px;box-sizing:border-box;max-width:1100px;margin:0 auto}
+body{margin:0;background:transparent}
+body.oscuro #rv{--tinta:#e8ecf4;--acento:#9cc3ff;--azul:#5cb8e6;--panel:#1b2233;--linea:#2e3850;--fondo:#121826;--tenue:#a3adc2;
+ --doc:#5fc28c;--inf:#e0a84a;--pro:#b48ae6;--par:#ef6b5f}
+#rv *{box-sizing:border-box}
+#rv a{color:var(--azul)}
+#rv .rv-cab{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+#rv .rv-ins{align-self:flex-start;background:#0a2f5c;color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px}
+body.oscuro #rv .rv-ins{background:#2c5aa0}
+#rv h1{font-size:21px;line-height:1.25;margin:0;font-weight:700}
+#rv .rv-f1{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:12px}
+#rv .rv-pnl{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px}
+#rv .rv-pnl h2{font-size:13px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.05em;color:var(--tenue)}
+#rv .rv-bucles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+#rv .rv-bucles button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:999px;padding:3px 10px;cursor:pointer}
+#rv .rv-bucles button[aria-pressed=true]{background:var(--acento);color:var(--fondo);border-color:var(--acento)}
+#rv .rv-bucle-txt{font-size:12.5px;color:var(--tenue);min-height:36px;margin:2px 0 0}
+#rv svg text{fill:var(--tinta);font-family:inherit}
+#rv .nodo rect{fill:var(--fondo);stroke:var(--linea);stroke-width:1.4;transition:stroke .3s,opacity .3s}
+#rv .nodo{cursor:help;transition:opacity .3s}
+#rv .nodo.on rect{stroke:var(--azul);stroke-width:2.2}
+#rv .arco{fill:none;stroke:var(--tenue);stroke-width:1.6;transition:stroke .3s,opacity .3s,stroke-width .3s}
+#rv .arco.on{stroke:var(--azul);stroke-width:2.4}
+#rv .signo{font-size:13px;font-weight:700;transition:opacity .3s}
+#rv .dim{opacity:.18}
+#rv .etq-bucle{font-size:13px;font-weight:700;fill:var(--c4)!important;transition:opacity .3s}
+#rv .rv-mapa ol{margin:0;padding:0;list-style:none;counter-reset:s}
+#rv .rv-mapa li{counter-increment:s}
+#rv .rv-mapa a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .rv-mapa a::before{content:counter(s);font-size:11px;font-weight:700;color:var(--fondo);background:var(--acento);border-radius:999px;min-width:19px;height:19px;display:inline-flex;align-items:center;justify-content:center}
+#rv .rv-mapa a:hover,#rv .rv-mapa a:focus{background:var(--fondo)}
+#rv .rv-mapa a.caja-on{background:var(--fondo);outline:1.5px solid var(--azul)}
+#rv .rv-cajas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+#rv .caja{position:relative;background:var(--fondo);border:1.5px solid var(--linea);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:border-color .3s,box-shadow .3s}
+#rv .caja.on{border-color:var(--azul);box-shadow:0 0 0 3px color-mix(in srgb,var(--azul) 18%,transparent)}
+#rv .caja.parcial{border-style:dashed;border-color:var(--par)}
+#rv .caja.parcial.on{border-color:var(--azul)}
+#rv .caja h3{margin:0;font-size:13px;color:var(--tenue);font-weight:600}
+#rv .caja .grande{font-size:24px;font-weight:700;line-height:1.15;color:var(--acento)}
+#rv .caja .grande.pal{font-size:19px}
+#rv .caja p{margin:0;font-size:13.5px}
+#rv .mini{height:118px;display:flex;align-items:center;justify-content:center}
+#rv .mini svg{width:100%;height:118px}
+#rv .pie-caja{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--tenue);flex-wrap:wrap}
+#rv .est{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff}
+#rv .est.doc{background:var(--doc)}#rv .est.inf{background:var(--inf)}#rv .est.pro{background:var(--pro)}#rv .est.par{background:var(--par)}
+body.oscuro #rv .est{color:#121826}
+#rv .ir{font-size:12px}
+#rv .rv-accion{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px;margin-bottom:10px}
+#rv .rv-accion h2{font-size:15px;margin:0 0 8px}
+#rv .recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+#rv .recursos a{display:block;background:var(--fondo);border:1px solid var(--linea);border-radius:8px;padding:8px 10px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .recursos a b{display:block;color:var(--azul);font-size:12px;margin-bottom:2px}
+#rv .ruta{display:flex;flex-wrap:wrap;gap:6px}
+#rv .chip{font-size:12px;border-radius:999px;padding:3px 10px;background:var(--c1);color:#14213d;border:1px solid var(--c2)}
+#rv .rv-pie{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--tenue)}
+#rv .rv-pie button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:6px;padding:4px 10px;cursor:pointer}
+#rv .tip{position:fixed;z-index:9;max-width:260px;background:var(--tinta);color:var(--fondo);font-size:12.5px;padding:7px 9px;border-radius:7px;pointer-events:none;opacity:0;transition:opacity .15s}
+#rv .barra{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+#rv .anillo{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)}
+#rv .aparece{opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+#rv .aparece.ya{opacity:1;transform:none}
+#rv .brazo{transform-origin:150px 40px;transition:transform 1.2s cubic-bezier(.3,1.4,.5,1)}
+#rv .tl{position:relative;padding:4px 0 0}
+#rv .tl-ej{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#rv .tl-et{font:inherit;text-align:left;background:var(--fondo);border:1.5px solid var(--linea);border-radius:9px;padding:9px 10px;cursor:pointer;color:var(--tinta);transition:border-color .3s,transform .3s,opacity .4s}
+#rv .tl-et .a{display:block;font-size:11.5px;font-weight:700;color:var(--c4)}
+#rv .tl-et .n{display:block;font-size:13px;font-weight:600;line-height:1.25;margin-top:2px}
+#rv .tl-et[aria-pressed=true]{border-color:var(--azul);transform:translateY(-2px)}
+#rv .tl-barra{height:8px;border-radius:999px;background:var(--panel);margin:10px 0 6px;position:relative;overflow:hidden}
+#rv .tl-barra i{position:absolute;top:0;bottom:0;border-radius:999px;transition:left .6s,width .6s}
+#rv .tl-det{background:var(--fondo);border:1px solid var(--linea);border-radius:9px;padding:10px 12px;font-size:13.5px;min-height:104px}
+#rv .tl-det b{color:var(--acento)}
+#rv .tl-det .ej{display:block;margin-top:6px;font-size:12.5px;color:var(--tenue)}
+@media (max-width:620px){
+ #rv .tl-ej{grid-template-columns:1fr 1fr}
+ #rv .rv-f1,#rv .rv-cajas,#rv .recursos{grid-template-columns:1fr}
+ #rv h1{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){#rv *{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="rv" role="region" aria-label="Resumen visual del artículo Artículo agéntico">
+ <div class="rv-cab">
+  <span class="rv-ins">KN-REV · Resumen visual</span>
+  <h1>El artículo pasa de producto terminado a sistema mantenido, con evidencia desigual</h1>
+ </div>
+ <div class="rv-f1">
+  <div class="rv-pnl">
+   <h2>Genealogía del artículo que cambia</h2>
+   <div class="tl" id="rv-tl"><div class="tl-ej" role="group" aria-label="Etapas"></div><div class="tl-barra" aria-hidden="true"><i></i></div><div class="tl-det" id="rv-det" aria-live="polite"></div></div>
+  </div>
+  <nav class="rv-pnl rv-mapa" aria-label="Mapa del artículo"><h2>Mapa del artículo</h2><ol id="rv-mapa"></ol></nav>
+ </div>
+ <div class="rv-cajas" id="rv-cajas"></div>
+ <div class="rv-accion">
+  <h2>Por dónde empezar</h2>
+  <div class="recursos">
+   <a href="https://doi.org/10.1038/d41586-026-02880-z" target="_blank" rel="noopener"><b>El artículo como agente</b>Nature (2026), resumen de Paper2Agent</a>
+   <a href="https://doi.org/10.1016/j.jclinepi.2017.08.010" target="_blank" rel="noopener"><b>El artículo vivo</b>Elliott et al. (2017)</a>
+   <a href="https://doi.org/10.48550/arxiv.2604.24658" target="_blank" rel="noopener"><b>Artefactos que guardan la exploración</b>Liu et al. (2026), preprint</a>
+  </div>
+  <div class="ruta" aria-label="Ruta de aprendizaje"><span class="chip">1 Empieza aquí · 1 h</span><span class="chip">2 Fundamentos · 4 h</span><span class="chip">3 Estado del arte · 5 h</span><span class="chip">4 Contraste · 3 h</span><span class="chip">5 Aplica · 4 h</span><span class="chip">6 Consulta</span></div>
+ </div>
+ <div class="rv-pie"><span>Borrador · Fuentes verificadas el 2026-12-09 · 33 fuentes (OpenAlex y referencias del autor)</span><button type="button" id="rv-pausa">Pausar recorrido</button></div>
+ <div class="tip" id="rv-tip" role="tooltip"></div>
+</div>
+<script>
+(function(){
+var R=document.getElementById('rv'),$=function(s){return R.querySelector(s)},NS='http://www.w3.org/2000/svg';
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,PAG='/secciones/ia/articulo-agentico';
+if(/[?&]oscuro=1/.test(location.search))document.body.classList.add('oscuro');
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function irA(id){try{parent.postMessage({rvIr:id},'*')}catch(e){}}
+function enlace(a,id){a.href=PAG+'#'+id;a.target='_top';a.addEventListener('click',function(e){if(parent!==window){e.preventDefault();irA(id)}})}
+var SECC=[['introduccion','Introducción'],['fundamentos','Fundamentos conceptuales'],['estado','Estado del conocimiento'],['perspectivas','Perspectivas en contraste'],['comparativo','Análisis comparativo'],['sintesis','Síntesis crítica'],['implicaciones','Implicaciones y uso'],['recursos','Recursos y ruta de aprendizaje'],['conclusiones','Conclusiones'],['referencias','Referencias']];
+var ol=$('#rv-mapa');SECC.forEach(function(s){var li=document.createElement('li'),a=document.createElement('a');a.textContent=s[1];a.dataset.id=s[0];enlace(a,s[0]);li.appendChild(a);ol.appendChild(li)});
+/* ---- Línea de tiempo ---- */
+var ET=[{a:'2011-2020',n:'Artículo ejecutable',i:0,f:9,c:'var(--tenue)',d:'<b>La reproducibilidad abrió la puerta.</b> Texto, código, datos y entorno se publican juntos para volver a hacer el trabajo.',e:'Objetos de investigación, nanopublicaciones, artículos ejecutables. Madurez media.'},
+ {a:'2014-2026',n:'Revisión sistemática viva',i:3,f:12,c:'var(--doc)',d:'<b>El artículo vivo más maduro.</b> Busca estudios nuevos con frecuencia y recalcula el metaanálisis, con estándar de reporte y criterios de retiro.',e:'Elliott et al. (2014); PRISMA-LSR (2024). Madurez alta.'},
+ {a:'2021-2026',n:'Publicación viva',i:10,f:5,c:'var(--c3)',d:'<b>Más propuesta que práctica.</b> El autor o una plataforma con modelos de lenguaje actualiza el texto de forma continua.',e:'Gorbunov-Possadov (2023); Oettl et al. (2026). Madurez baja.'},
+ {a:'2024-2026',n:'Flujo de trabajo y agente',i:13,f:2,c:'var(--azul)',d:'<b>El artículo actúa.</b> Se publica como flujo o skill, o se convierte en un agente que responde, reproduce y colabora.',e:'Paper2Agent (estudio revisado); APP, ARA y Knows (preprints). Madurez media a baja.'}];
+var ej=$('#rv-tl .tl-ej'),barra=$('#rv-tl .tl-barra i'),bts=[];
+ET.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.className='tl-et';b.setAttribute('aria-pressed','false');
+ b.innerHTML='<span class="a">'+x.a+'</span><span class="n">'+x.n+'</span>';b.addEventListener('click',function(){manual=true;etapa(k)});ej.appendChild(b);bts.push(b)});
+function etapa(k){var x=ET[k];bts.forEach(function(b,j){b.setAttribute('aria-pressed',String(j===k))});
+ barra.style.left=(x.i/15*100)+'%';barra.style.width=(x.f/15*100)+'%';barra.style.background=x.c;
+ $('#rv-det').innerHTML=x.d+'<span class="ej">'+x.e+'</span>'}
+/* ---- Cajas ---- */
+var CAJAS=[
+ {t:'1 · Qué es',g:'Vivo · Agéntico',pal:1,f:'Dos movimientos: el artículo que se actualiza y el que actúa.',s:'fundamentos',fu:'Fundamentos conceptuales',e:'doc',el:'Documentado',m:miniDos},
+ {t:'2 · El artículo vivo',g:'70 %',f:'De 44 mapas vivos de evidencia usa automatización.',s:'estado',fu:'Kozakiewicz et al. (2026)',e:'doc',el:'Documentado',m:miniBarras},
+ {t:'3 · El artículo agente',g:'76 %',f:'De 110 artículos se convirtieron en agentes funcionales.',s:'estado',fu:'Miao et al. (2026)',e:'doc',el:'Documentado',m:miniPuntos},
+ {t:'4 · En disputa',g:'38 %',f:'De los científicos de IA publica trazas para verificar.',s:'perspectivas',fu:'Ding et al. (2026), preprint',e:'par',el:'Parcial',m:miniBrecha,par:1},
+ {t:'5 · Comparación',g:'7 formas',f:'Más acción exige más mantenimiento y una versión citable.',s:'comparativo',fu:'Análisis comparativo',e:'inf',el:'Inferido',m:miniFormas},
+ {t:'6 · Cómo usarlo',g:'9 campos',f:'La disponibilidad de agente declara qué reproduce y quién mantiene.',s:'implicaciones',fu:'Plantilla propuesta',e:'pro',el:'Propuesta propia',m:miniCampos}];
+var cont=$('#rv-cajas'),anim=[];
+CAJAS.forEach(function(c){var d=document.createElement('article');d.className='caja'+(c.par?' parcial':'');d.dataset.s=c.s;
+ d.innerHTML='<h3>'+c.t+'</h3><div class="grande'+(c.pal?' pal':'')+'">'+c.g+'</div><p>'+c.f+'</p><div class="mini"></div><div class="pie-caja"><span>'+c.fu+' · <a class="ir">Ir a la sección</a></span><span class="est '+c.e+'">'+c.el+'</span></div>';
+ enlace(d.querySelector('.ir'),c.s);cont.appendChild(d);anim.push(c.m(d.querySelector('.mini')))});
+function svgMini(box,lbl){return el('svg',{viewBox:'0 0 300 118',role:'img','aria-label':lbl},box)}
+function txt(s,x,y,t,o){var e=el('text',Object.assign({x:x,y:y,'font-size':11.5},o||{}),s);e.textContent=t;return e}
+function miniDos(box){var s=svgMini(box,'Artículo vivo: se actualiza. Artículo agéntico: actúa.'),g=[];
+ [['Vivo','se actualiza','var(--doc)',10],['Agéntico','actúa','var(--azul)',158]].forEach(function(b){var gg=el('g',{'class':'aparece'},s);
+  el('rect',{x:b[3],y:18,width:132,height:64,rx:10,fill:'var(--panel)',stroke:b[2],'stroke-width':2},gg);
+  txt(gg,b[3]+66,46,b[0],{'text-anchor':'middle','font-size':15,'font-weight':700});var u=txt(gg,b[3]+66,66,b[1],{'text-anchor':'middle'});u.style.fill=b[2];g.push(gg)});
+ var l=txt(s,150,106,'Combinados: un artefacto que actúa y guarda su historia',{'text-anchor':'middle','font-size':11});l.style.fill='var(--tenue)';
+ return function(){g.forEach(function(x,i){x.classList.remove('ya');setTimeout(function(){x.classList.add('ya')},quieto?0:150+i*300)})}}
+function miniBarras(box){var s=svgMini(box,'Usos de la automatización en 44 mapas vivos: buscar 59 %, tamizar 45 %, codificar 34 %.'),bs=[];
+ [['Buscar',59],['Tamizar',45],['Codificar',34]].forEach(function(b,i){var y=10+i*32;txt(s,6,y+16,b[0]);
+  el('rect',{x:78,y:y,width:180,height:22,rx:5,fill:'var(--panel)'},s);var r=el('rect',{x:78,y:y,width:0,height:22,rx:5,fill:'var(--doc)','class':'barra'},s);
+  txt(s,264,y+16,b[1]+' %',{'font-weight':700});bs.push([r,180*b[1]/100])});
+ return function(){bs.forEach(function(b){b[0].setAttribute('width',0);b[0].getBoundingClientRect();setTimeout(function(){b[0].setAttribute('width',b[1])},quieto?0:60)})}}
+function miniPuntos(box){var s=svgMini(box,'84 de 110 artículos convertidos en agentes; 26 no, por falta de código, datos o entorno.'),p=[];
+ for(var i=0;i<110;i++){var c=el('circle',{cx:10+(i%22)*12.2,cy:12+Math.floor(i/22)*15,r:0,fill:i<84?'var(--azul)':'var(--c2)'},s);p.push(c)}
+ var a=el('rect',{x:6,y:92,width:10,height:10,rx:2,fill:'var(--azul)'},s);txt(s,20,101,'84 agentes',{'font-size':11});
+ el('rect',{x:110,y:92,width:10,height:10,rx:2,fill:'var(--c2)'},s);txt(s,124,101,'26 sin código, datos o entorno',{'font-size':11});
+ return function(){p.forEach(function(c,i){c.setAttribute('r',0);setTimeout(function(){c.setAttribute('r',4.4)},quieto?0:i*9)})}}
+function miniBrecha(box){var s=svgMini(box,'De 24 sistemas: 83 % publica código; 38 % publica trazas; 38 % verifica novedad.'),bs=[];
+ [['Publica código',83,'var(--tenue)'],['Publica trazas',38,'var(--par)'],['Verifica novedad',38,'var(--par)']].forEach(function(b,i){var y=10+i*32;txt(s,6,y+16,b[0]);
+  el('rect',{x:108,y:y,width:150,height:22,rx:5,fill:'var(--panel)'},s);var r=el('rect',{x:108,y:y,width:0,height:22,rx:5,fill:b[2],'class':'barra'},s);
+  txt(s,264,y+16,b[1]+' %',{'font-weight':700});bs.push([r,150*b[1]/100])});
+ return function(){bs.forEach(function(b){b[0].setAttribute('width',0);b[0].getBoundingClientRect();setTimeout(function(){b[0].setAttribute('width',b[1])},quieto?0:60)})}}
+function miniFormas(box){var s=svgMini(box,'Siete formas del artículo: a más acción, menor madurez de la evidencia.'),p=[];
+ var F=[['Estático',0,4],['Ejecutable',1,3],['Rev. viva',2,4],['Pub. viva',2,1],['Skill',3,1],['Agente',4,2],['Nativo',4,1]];
+ el('line',{x1:30,y1:96,x2:292,y2:96,stroke:'var(--linea)'},s);el('line',{x1:30,y1:96,x2:30,y2:8,stroke:'var(--linea)'},s);
+ var ax=txt(s,292,112,'acción →',{'text-anchor':'end','font-size':10.5});ax.style.fill='var(--tenue)';var ay=txt(s,2,112,'↑ madurez',{'font-size':10.5});ay.style.fill='var(--tenue)';
+ F.forEach(function(f,i){var x=48+f[1]*58+(i===3?-14:0)+(i===6?14:0),y=94-f[2]*19;var c=el('circle',{cx:x,cy:y,r:0,fill:f[0]==='Agente'?'var(--azul)':f[0]==='Rev. viva'?'var(--doc)':'var(--c3)'},s);
+  var t=txt(s,x,f[0]==='Nativo'?y+17:y-9,f[0],{'text-anchor':'middle','font-size':10});p.push(c)});
+ return function(){p.forEach(function(c,i){c.setAttribute('r',0);setTimeout(function(){c.setAttribute('r',6)},quieto?0:i*110)})}}
+function miniCampos(box){var s=svgMini(box,'Nueve campos: dónde, versión, qué hace, qué reproduce, qué no hace, entorno, mantenimiento, licencia, cómo citar.'),g=[];
+ ['Dónde','Versión','Qué hace','Reproduce','No hace','Entorno','Mantiene','Licencia','Cita'].forEach(function(n,i){var x=6+(i%3)*98,y=6+Math.floor(i/3)*36,gg=el('g',{'class':'aparece'},s);
+  var on=(n==='Reproduce'||n==='Mantiene');el('rect',{x:x,y:y,width:90,height:28,rx:7,fill:'var(--panel)',stroke:on?'var(--azul)':'var(--c3)','stroke-width':on?2:1.2},gg);
+  txt(gg,x+45,y+18,(i+1)+' '+n,{'text-anchor':'middle','font-size':11.5});g.push(gg)});
+ return function(){g.forEach(function(x,i){x.classList.remove('ya');setTimeout(function(){x.classList.add('ya')},quieto?0:i*120)})}}
+/* ---- Recorrido ---- */
+var cajas=[].slice.call(R.querySelectorAll('.caja')),idx=-1,timer=null,pausado=quieto,manual=false;
+function resaltar(i){cajas.forEach(function(c,j){c.classList.toggle('on',j===i)});
+ R.querySelectorAll('.rv-mapa a').forEach(function(a){a.classList.toggle('caja-on',i>=0&&a.dataset.id===cajas[i].dataset.s)});
+ if(i>=0)anim[i]();if(!manual)etapa(i%ET.length)}
+function paso(){idx=(idx+1)%cajas.length;resaltar(idx)}
+function iniciar(){parar();idx=-1;manual=false;etapa(3);anim.forEach(function(f){f()});if(!pausado){paso();timer=setInterval(paso,3000)}}
+function parar(){if(timer)clearInterval(timer);timer=null}
+$('#rv-pausa').addEventListener('click',function(){pausado=!pausado;this.textContent=pausado?'Reanudar recorrido':'Pausar recorrido';if(pausado)parar();else{paso();timer=setInterval(paso,3000)}});
+if(quieto)$('#rv-pausa').hidden=true;
+cajas.forEach(function(c,i){c.addEventListener('mouseenter',function(){anim[i]()})});
+function alto(){try{parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)},'*')}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(alto).observe(document.body);addEventListener('load',alto);
+addEventListener('message',function(e){var d=e.data||{};if(d.rvTema!==undefined)document.body.classList.toggle('oscuro',!!d.rvTema);if(d.rvReiniciar)iniciar();if(d.rvParar)parar()});
+iniciar();alto();
+})();
+</script>
+</body>
+</html>
