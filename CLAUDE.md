@@ -30,3 +30,11 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - El sidebar lleva solo íconos estáticos (máscaras CSS); los SVG animados del sidebar se quitaron porque en el celular salían duplicados.
 - mystmd está fijado en 1.15.0, igual en local que en el workflow. El workflow usa Node 24 y acciones con Node 24 (checkout, setup-node y setup-python v7; upload-pages-artifact y deploy-pages v5). Los scripts inyectados (`sidebar-animado.js`, `filtro-tags.js`, `espanol.js`) dependen de clases y textos internos del tema: al subir de versión, revisar el sidebar y el filtro.
 - Pages está configurado con fuente «GitHub Actions» (`build_type: workflow`).
+
+## Pódcast de un artículo propio
+
+`scripts/podcast.py` (API de Gemini; clave en `~/.config/gemini/api_key`; requiere ffmpeg):
+1. `python3 scripts/podcast.py guion secciones/<sección>/<slug>.md` → borrador `audio/<slug>-guion.md` junto al artículo. **Revisarlo contra el artículo** (cifras, estatus de la evidencia) antes de grabar.
+2. `python3 scripts/podcast.py audio secciones/<sección>/<slug>.md` → `audio/<slug>.mp3` (64 kbps; los tramos quedan en caché en `~/.cache/podcast-portal/`, solo se regraba lo que cambie).
+3. En el artículo, al inicio: `<div class="pod-lugar pod-src-<slug>"></div>`. `inyectar_js.py` copia el MP3 a `/audio/` y `js/resumen-visual.js` monta el reproductor.
+El nivel gratuito de Gemini no permite los modelos «pro» de voz; `gemini-3.8-flash-tts` exige el hablante por parte (`speechMetadata`) y no acepta instrucción de sistema.

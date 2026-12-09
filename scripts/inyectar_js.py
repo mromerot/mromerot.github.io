@@ -31,3 +31,9 @@ for nombre in nombres:
 for rv in sorted((raiz / "secciones").rglob("_*-resumen-visual.html")):
     shutil.copy(rv, html / "rv" / (rv.name[1:].removesuffix("-resumen-visual.html") + ".html"))
     print(f"resumen visual copiado: rv/{rv.name[1:].removesuffix('-resumen-visual.html')}.html")
+
+# Pódcast de artículos propios (scripts/podcast.py): secciones/**/audio/<slug>.mp3 → _build/html/audio/<slug>.mp3
+(html / "audio").mkdir(exist_ok=True)
+for mp3 in sorted((raiz / "secciones").rglob("audio/*.mp3")):
+    shutil.copy(mp3, html / "audio" / mp3.name)
+    print(f"pódcast copiado: audio/{mp3.name}")

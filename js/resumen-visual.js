@@ -22,7 +22,17 @@ function montar(div){
     else f.contentWindow.postMessage({rvReiniciar:1,rvTema:oscuro()},'*')});
   div.appendChild(d);
 }
-function buscar(){document.querySelectorAll('.rv-lugar').forEach(montar)}
+/* Pódcast: <div class="pod-lugar pod-src-<slug>"> → reproductor de /audio/<slug>.mp3 (scripts/podcast.py). */
+function montarPod(div){ if(div.dataset.podListo)return;div.dataset.podListo='1';
+  var m=(div.className||'').match(/\bpod-src-([a-z0-9-]+)/);if(!m)return;var src='/audio/'+m[1]+'.mp3';
+  var c=document.createElement('div');c.className='pod-caja';
+  c.innerHTML='<div class="pod-cab"><span class="pod-t">Escuchar el pódcast del artículo</span><span class="pod-dur"></span></div>';
+  var a=document.createElement('audio');a.controls=true;a.preload='metadata';a.src=src;c.appendChild(a);
+  a.addEventListener('loadedmetadata',function(){if(isFinite(a.duration))c.querySelector('.pod-dur').textContent=Math.round(a.duration/60)+' min'});
+  var p=document.createElement('p');p.className='pod-nota';
+  p.innerHTML='Conversación con voces sintéticas (Gemini) a partir del texto del artículo; puede simplificar o omitir matices. El artículo es la fuente. <a download href="'+src+'">Descargar MP3</a>';
+  c.appendChild(p);div.appendChild(c);}
+function buscar(){document.querySelectorAll('.rv-lugar').forEach(montar);document.querySelectorAll('.pod-lugar').forEach(montarPod)}
 addEventListener('message',function(e){var x=e.data||{};
   document.querySelectorAll('.rv-dd iframe').forEach(function(f){if(f.contentWindow!==e.source)return;
     if(x.rvAlto)f.style.height=(x.rvAlto+4)+'px';
