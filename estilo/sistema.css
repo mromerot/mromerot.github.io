@@ -664,3 +664,15 @@ html.dark details.rv-dd>summary{color:#9cc3ff}
 
 /* Tablas anchas de los artículos propios: desplazables en el celular */
 article table{display:block;max-width:100%;overflow-x:auto}
+
+/* Pódcast del artículo (js/resumen-visual.js, montarPod) */
+.pod-caja{border:1px solid #d6dbe4;border-radius:12px;padding:12px 14px;margin:0 0 1.2rem;background:#f7f9fc}
+.pod-cab{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
+.pod-t{font-weight:700;color:#14325c}
+.pod-t::before{content:"🎧 "}
+.pod-dur{font-size:.85rem;color:#5b6577}
+.pod-caja audio{width:100%;display:block}
+.pod-nota{font-size:.8rem;color:#5b6577;margin:8px 0 0}
+html.dark .pod-caja{background:#162033;border-color:#2b3950}
+html.dark .pod-t{color:#cfe0ff}
+html.dark .pod-dur,html.dark .pod-nota{color:#9aa7bd}
