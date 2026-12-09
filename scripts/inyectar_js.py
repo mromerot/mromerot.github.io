@@ -11,7 +11,7 @@ import shutil
 raiz = pathlib.Path(__file__).resolve().parent.parent
 html = raiz / "_build" / "html"
 base = os.environ.get("BASE_URL", "").rstrip("/")
-nombres = ["sidebar-animado.js", "filtro-tags.js", "espanol.js"]
+nombres = ["sidebar-animado.js", "filtro-tags.js", "espanol.js", "resumen-visual.js"]
 
 for nombre in nombres:
     shutil.copy(raiz / "js" / nombre, html / nombre)
@@ -24,3 +24,10 @@ for nombre in nombres:
         f.write_text(t.replace("</head>", etiqueta + "</head>", 1), encoding="utf-8")
         n += 1
     print(f"{nombre} inyectado en {n} páginas")
+
+# Después de inyectar, para que el tablero no reciba los scripts del portal.
+# Resúmenes visuales de artículos propios: secciones/**/_<slug>-resumen-visual.html → _build/html/rv/<slug>.html
+(html / "rv").mkdir(exist_ok=True)
+for rv in sorted((raiz / "secciones").rglob("_*-resumen-visual.html")):
+    shutil.copy(rv, html / "rv" / (rv.name[1:].removesuffix("-resumen-visual.html") + ".html"))
+    print(f"resumen visual copiado: rv/{rv.name[1:].removesuffix('-resumen-visual.html')}.html")

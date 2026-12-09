@@ -19,6 +19,9 @@ project:
     - file: secciones/oceano.md
     - file: secciones/ciencia-datos.md
     - file: secciones/tableros.md
+    - title: IA
+      children:
+        - file: secciones/ia/pensamiento-sistemico-aumentado.md
     - file: secciones/vida-laboral.md
     - file: cambios.md
 site:

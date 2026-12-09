@@ -646,3 +646,18 @@ html[data-filtro] .leyenda-tags .tag[aria-pressed="false"] { opacity: .55; }
 .en-construccion-k { font-weight: 500; color: var(--sc-titulo); margin-right: .35rem; }
 .hx:not(.hx-perfil) .hx-s { margin-top: -.15em; }
 html[data-grupo] .grupo .grupo-titulo { margin-top: .6rem; }
+
+/* Resumen visual de los artículos propios (js/resumen-visual.js) */
+details.rv-dd{margin:1rem 0 1.5rem;border:1px solid #dde2ec;border-radius:10px;background:#f4f6fa;overflow:hidden}
+details.rv-dd>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:.7rem 1rem;font-weight:600;color:#0a2f5c}
+details.rv-dd>summary::-webkit-details-marker{display:none}
+details.rv-dd>summary::after{content:"● Abrir tablero";font-size:.8rem;font-weight:600;color:#fff;background:#0a2f5c;border-radius:999px;padding:.2rem .7rem;animation:rv-latido 2.4s ease-in-out infinite}
+details.rv-dd[open]>summary::after{content:"Ocultar";animation:none;background:#5b6577}
+details.rv-dd[open]>summary{border-bottom:1px solid #dde2ec}
+html.dark details.rv-dd{background:#1b2233;border-color:#2e3850}
+html.dark details.rv-dd>summary{color:#9cc3ff}
+@keyframes rv-latido{0%,100%{box-shadow:0 0 0 0 rgba(10,47,92,.35)}50%{box-shadow:0 0 0 6px rgba(10,47,92,0)}}
+@media (prefers-reduced-motion:reduce){details.rv-dd>summary::after{animation:none}}
+
+/* Tablas anchas de los artículos propios: desplazables en el celular */
+article table{display:block;max-width:100%;overflow-x:auto}

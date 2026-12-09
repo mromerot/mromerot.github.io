@@ -26,7 +26,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 CONF = yaml.safe_load((RAIZ / "datos/secciones.yml").read_text(encoding="utf-8"))
 MRWEB = (RAIZ / CONF["mrweb"]["ruta_local"]).resolve()
 URL_BASE = CONF["mrweb"]["url_base"]
-SCRIPTS = ["sidebar-animado.js", "filtro-tags.js", "espanol.js"]
+SCRIPTS = ["sidebar-animado.js", "filtro-tags.js", "espanol.js", "resumen-visual.js"]
 
 fallos: list[str] = []
 
@@ -135,7 +135,12 @@ def compilado() -> None:
     if not html.exists():
         print("  · no hay _build/html (compila con scripts/compilar.sh)")
         return
-    toc = [t["file"] for t in yaml.safe_load((RAIZ / "myst.yml").read_text(encoding="utf-8"))["project"]["toc"]]
+    def archivos(entradas):  # el toc admite grupos con «children» (p. ej. la sección IA)
+        for e in entradas:
+            if "file" in e:
+                yield e["file"]
+            yield from archivos(e.get("children", []))
+    toc = list(archivos(yaml.safe_load((RAIZ / "myst.yml").read_text(encoding="utf-8"))["project"]["toc"]))
     for f in toc:
         ruta = html / ("index.html" if f == "index.md" else f"{f.removesuffix('.md')}/index.html")
         if not ruta.exists():

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen visual · Pensamiento sistémico aumentado por IA</title>
+<style>
+#rv{--tinta:#14213d;--acento:#0a2f5c;--azul:#0279b0;--panel:#f4f6fa;--linea:#dde2ec;--fondo:#fff;--tenue:#5b6577;
+ --c1:#fff1d6;--c2:#fcc88a;--c3:#f39a4c;--c4:#d8572a;--c5:#9e1f1a;
+ --doc:#1f6f43;--rep:#0279b0;--inf:#7a4a00;--pro:#6b3fa0;--par:#9e1f1a;
+ font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);
+ padding:14px;box-sizing:border-box;max-width:1100px;margin:0 auto}
+body{margin:0;background:transparent}
+body.oscuro #rv{--tinta:#e8ecf4;--acento:#9cc3ff;--azul:#5cb8e6;--panel:#1b2233;--linea:#2e3850;--fondo:#121826;--tenue:#a3adc2;
+ --doc:#5fc28c;--inf:#e0a84a;--pro:#b48ae6;--par:#ef6b5f}
+#rv *{box-sizing:border-box}
+#rv a{color:var(--azul)}
+#rv .rv-cab{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+#rv .rv-ins{align-self:flex-start;background:#0a2f5c;color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px}
+body.oscuro #rv .rv-ins{background:#2c5aa0}
+#rv h1{font-size:21px;line-height:1.25;margin:0;font-weight:700}
+#rv .rv-f1{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:12px}
+#rv .rv-pnl{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px}
+#rv .rv-pnl h2{font-size:13px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.05em;color:var(--tenue)}
+#rv .rv-bucles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+#rv .rv-bucles button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:999px;padding:3px 10px;cursor:pointer}
+#rv .rv-bucles button[aria-pressed=true]{background:var(--acento);color:var(--fondo);border-color:var(--acento)}
+#rv .rv-bucle-txt{font-size:12.5px;color:var(--tenue);min-height:36px;margin:2px 0 0}
+#rv svg text{fill:var(--tinta);font-family:inherit}
+#rv .nodo rect{fill:var(--fondo);stroke:var(--linea);stroke-width:1.4;transition:stroke .3s,opacity .3s}
+#rv .nodo{cursor:help;transition:opacity .3s}
+#rv .nodo.on rect{stroke:var(--azul);stroke-width:2.2}
+#rv .arco{fill:none;stroke:var(--tenue);stroke-width:1.6;transition:stroke .3s,opacity .3s,stroke-width .3s}
+#rv .arco.on{stroke:var(--azul);stroke-width:2.4}
+#rv .signo{font-size:13px;font-weight:700;transition:opacity .3s}
+#rv .dim{opacity:.18}
+#rv .etq-bucle{font-size:13px;font-weight:700;fill:var(--c4)!important;transition:opacity .3s}
+#rv .rv-mapa ol{margin:0;padding:0;list-style:none;counter-reset:s}
+#rv .rv-mapa li{counter-increment:s}
+#rv .rv-mapa a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .rv-mapa a::before{content:counter(s);font-size:11px;font-weight:700;color:var(--fondo);background:var(--acento);border-radius:999px;min-width:19px;height:19px;display:inline-flex;align-items:center;justify-content:center}
+#rv .rv-mapa a:hover,#rv .rv-mapa a:focus{background:var(--fondo)}
+#rv .rv-mapa a.caja-on{background:var(--fondo);outline:1.5px solid var(--azul)}
+#rv .rv-cajas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+#rv .caja{position:relative;background:var(--fondo);border:1.5px solid var(--linea);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:border-color .3s,box-shadow .3s}
+#rv .caja.on{border-color:var(--azul);box-shadow:0 0 0 3px color-mix(in srgb,var(--azul) 18%,transparent)}
+#rv .caja.parcial{border-style:dashed;border-color:var(--par)}
+#rv .caja.parcial.on{border-color:var(--azul)}
+#rv .caja h3{margin:0;font-size:13px;color:var(--tenue);font-weight:600}
+#rv .caja .grande{font-size:24px;font-weight:700;line-height:1.15;color:var(--acento)}
+#rv .caja .grande.pal{font-size:19px}
+#rv .caja p{margin:0;font-size:13.5px}
+#rv .mini{height:118px;display:flex;align-items:center;justify-content:center}
+#rv .mini svg{width:100%;height:118px}
+#rv .pie-caja{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--tenue);flex-wrap:wrap}
+#rv .est{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff}
+#rv .est.doc{background:var(--doc)}#rv .est.inf{background:var(--inf)}#rv .est.pro{background:var(--pro)}#rv .est.par{background:var(--par)}
+body.oscuro #rv .est{color:#121826}
+#rv .ir{font-size:12px}
+#rv .rv-accion{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px;margin-bottom:10px}
+#rv .rv-accion h2{font-size:15px;margin:0 0 8px}
+#rv .recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+#rv .recursos a{display:block;background:var(--fondo);border:1px solid var(--linea);border-radius:8px;padding:8px 10px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .recursos a b{display:block;color:var(--azul);font-size:12px;margin-bottom:2px}
+#rv .ruta{display:flex;flex-wrap:wrap;gap:6px}
+#rv .chip{font-size:12px;border-radius:999px;padding:3px 10px;background:var(--c1);color:#14213d;border:1px solid var(--c2)}
+#rv .rv-pie{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--tenue)}
+#rv .rv-pie button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:6px;padding:4px 10px;cursor:pointer}
+#rv .tip{position:fixed;z-index:9;max-width:260px;background:var(--tinta);color:var(--fondo);font-size:12.5px;padding:7px 9px;border-radius:7px;pointer-events:none;opacity:0;transition:opacity .15s}
+#rv .barra{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+#rv .anillo{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)}
+#rv .aparece{opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+#rv .aparece.ya{opacity:1;transform:none}
+#rv .brazo{transform-origin:150px 40px;transition:transform 1.2s cubic-bezier(.3,1.4,.5,1)}
+@media (max-width:620px){
+ #rv .rv-f1,#rv .rv-cajas,#rv .recursos{grid-template-columns:1fr}
+ #rv h1{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){#rv *{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="rv" role="region" aria-label="Resumen visual del artículo Pensamiento sistémico aumentado por IA">
+ <div class="rv-cab">
+  <span class="rv-ins">KN-REV · Resumen visual</span>
+  <h1>La IA abarata integrar; estructurar y verificar siguen siendo humanos</h1>
+ </div>
+
+ <div class="rv-f1">
+  <div class="rv-pnl">
+   <h2>El concepto como sistema</h2>
+   <div class="rv-bucles" role="group" aria-label="Bucles del diagrama">
+    <button type="button" data-b="R1" aria-pressed="false">R1 · Exploración</button>
+    <button type="button" data-b="B1" aria-pressed="false">B1 · Verificación</button>
+    <button type="button" data-b="R2" aria-pressed="false">R2 · Confianza</button>
+    <button type="button" data-b="todo" aria-pressed="true">Todo</button>
+   </div>
+   <svg id="rv-cld" viewBox="0 0 680 400" role="img" aria-label="Diagrama de bucles causales: R1, la IA abarata integrar y abre más conexiones; B1, más conexiones exigen más verificación; R2, la confianza en la IA reduce la verificación y los errores detectados, lo que sostiene la confianza."></svg>
+   <p class="rv-bucle-txt" id="rv-btxt" aria-live="polite">Pasa el cursor por una variable o elige un bucle.</p>
+  </div>
+  <nav class="rv-pnl rv-mapa" aria-label="Mapa del artículo">
+   <h2>Mapa del artículo</h2>
+   <ol id="rv-mapa"></ol>
+  </nav>
+ </div>
+
+ <div class="rv-cajas" id="rv-cajas"></div>
+
+ <div class="rv-accion">
+  <h2>Por dónde empezar</h2>
+  <div class="recursos">
+   <a href="https://doi.org/10.1016/j.procs.2015.03.050" target="_blank" rel="noopener"><b>Qué es pensamiento sistémico</b>Arnold y Wade (2015)</a>
+   <a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener"><b>Dónde ayuda la IA y dónde no</b>Dell'Acqua et al. (2026)</a>
+   <a href="https://doi.org/10.1002/sdr.1782" target="_blank" rel="noopener"><b>Diagramas causales con IA</b>Hosseinichimeh et al. (2024)</a>
+  </div>
+  <div class="ruta" aria-label="Ruta de aprendizaje">
+   <span class="chip">1 Empieza aquí · 3 h</span><span class="chip">2 Fundamentos · 10 h</span><span class="chip">3 Aumento · 3 h</span><span class="chip">4 Estado del arte · 4 h</span><span class="chip">5 Aplica · 6 h</span><span class="chip">6 Consulta</span>
+  </div>
+ </div>
+
+ <div class="rv-pie">
+  <span>Borrador · Fuentes verificadas el 2026-12-09 · 46 fuentes de OpenAlex</span>
+  <button type="button" id="rv-pausa">Pausar recorrido</button>
+ </div>
+ <div class="tip" id="rv-tip" role="tooltip"></div>
+</div>
+
+<script>
+(function(){
+var R=document.getElementById('rv'),$=function(s){return R.querySelector(s)},NS='http://www.w3.org/2000/svg';
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var PAG='/secciones/ia/pensamiento-sistemico-aumentado';
+if(/[?&]oscuro=1/.test(location.search))document.body.classList.add('oscuro');
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function irA(id){try{parent.postMessage({rvIr:id},'*')}catch(e){}}
+function enlace(a,id){a.href=PAG+'#'+id;a.target='_top';a.addEventListener('click',function(e){if(parent!==window){e.preventDefault();irA(id)}})}
+var tip=$('#rv-tip');
+function showTip(t,ev){tip.textContent=t;tip.style.opacity=1;var x=Math.min(ev.clientX+12,innerWidth-270);tip.style.left=x+'px';tip.style.top=(ev.clientY+14)+'px'}
+function hideTip(){tip.style.opacity=0}
+
+/* ---- Mapa del artículo ---- */
+var SECC=[['introduccion','Introducción'],['fundamentos','Fundamentos conceptuales'],['estado','Estado del conocimiento'],['perspectivas','Perspectivas en contraste'],['comparativo','Análisis comparativo'],['sintesis','Síntesis crítica'],['implicaciones','Implicaciones y uso'],['recursos','Recursos y ruta de aprendizaje'],['conclusiones','Conclusiones'],['referencias','Referencias']];
+var ol=$('#rv-mapa');SECC.forEach(function(s){var li=document.createElement('li'),a=document.createElement('a');a.textContent=s[1];a.dataset.id=s[0];enlace(a,s[0]);li.appendChild(a);ol.appendChild(li)});
+
+/* ---- Diagrama causal ---- */
+var N={IA:[90,50,'Uso de IA generativa','Cuánto se apoya la persona en la IA para leer, cruzar y redactar.'],
+ P:[420,50,'Preguntas nuevas','Comprender más abre preguntas que llevan a usar más la IA.'],
+ C:[90,160,'Costo de integrar','Tiempo y esfuerzo para conectar disciplinas, fuentes y datos. La IA lo reduce (Noy y Zhang, 2023).'],
+ X:[255,160,'Conexiones exploradas','Relaciones entre problemas, áreas y datos que se alcanzan a examinar.'],
+ E:[420,160,'Comprensión del sistema','Lo que la persona entiende de la estructura: bucles, retardos, límites.'],
+ V:[255,265,'Carga de verificación','Cuántas conexiones hay que contrastar con evidencia.'],
+ F:[420,265,'Fracción verificada','Parte de las conexiones que sí se contrasta. Baja si la carga crece o si la confianza en la IA desplaza la verificación (Lee et al., 2025).'],
+ S:[585,210,'Conexiones espurias','Relaciones plausibles pero falsas que entran al modelo (alucinaciones, ilusión de comprensión).'],
+ K:[420,360,'Confianza en la IA','Cuánto se confía en la herramienta frente al propio juicio.'],
+ D:[585,360,'Errores detectados','Errores de la IA que la persona descubre al verificar.']};
+var A=[['IA','C','−','R1 B1'],['C','X','−','R1 B1'],['X','E','+','R1'],['E','P','+','R1 B1'],['P','IA','+','R1 B1'],
+ ['X','V','+','B1'],['V','F','−','B1'],['F','S','−','B1'],['S','E','−','B1'],['K','F','−','R2'],['F','D','+','R2'],['D','K','−','R2']];
+var BUC={R1:'R1 · Refuerzo: la IA abarata integrar, se exploran más conexiones, se entiende más y surgen preguntas que llevan a usar más la IA.',
+ B1:'B1 · Balance: más conexiones exigen más verificación; si la capacidad no crece, baja la fracción verificada y entran conexiones espurias que frenan la comprensión.',
+ R2:'R2 · Refuerzo del riesgo: la confianza en la IA reduce la verificación, se detectan menos errores y eso sostiene la confianza.',
+ todo:'Tres bucles. Propuesta propia a partir de la evidencia citada en el artículo. «+» mismo sentido, «−» sentido contrario.'};
+var svg=$('#rv-cld'),W=62,H=19;
+el('defs',{},svg).innerHTML='<marker id="rv-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="currentColor"/></marker>';
+var gA=el('g',{},svg),gN=el('g',{},svg),arcos=[];
+function borde(x1,y1,x2,y2){var dx=x2-x1,dy=y2-y1,t=Math.min(Math.abs(W/(dx||1e-9)),Math.abs(H/(dy||1e-9)));return[x1+dx*t,y1+dy*t]}
+A.forEach(function(a){var p=N[a[0]],q=N[a[1]],s=borde(p[0],p[1],q[0],q[1]),e=borde(q[0],q[1],p[0],p[1]);
+ e=[e[0]-(e[0]-s[0])*0.04,e[1]-(e[1]-s[1])*0.04];
+ var mx=(s[0]+e[0])/2,my=(s[1]+e[1])/2,nx=-(e[1]-s[1]),ny=e[0]-s[0],L=Math.hypot(nx,ny)||1,cx=mx+nx/L*14,cy=my+ny/L*14;
+ var g=el('g',{'data-b':a[3]},gA);g.style.color='var(--tenue)';
+ var pa=el('path',{d:'M'+s[0]+','+s[1]+' Q'+cx+','+cy+' '+e[0]+','+e[1],'class':'arco','marker-end':'url(#rv-fl)'},g);
+ var len=pa.getTotalLength?pa.getTotalLength():200;pa.style.strokeDasharray=len;pa.style.strokeDashoffset=quieto?0:len;
+ var tx=el('text',{x:cx+nx/L*4,y:cy+ny/L*4+4,'text-anchor':'middle','class':'signo'},g);tx.textContent=a[2];
+ tx.style.fill=a[2]==='+'?'var(--doc)':'var(--c4)';arcos.push({g:g,p:pa,len:len,b:a[3]})});
+var nodos={};
+Object.keys(N).forEach(function(k){var n=N[k],g=el('g',{'class':'nodo',tabindex:'0','aria-label':n[2]+': '+n[3]},gN);
+ el('rect',{x:n[0]-W,y:n[1]-H,width:W*2,height:H*2,rx:9},g);
+ var pal=n[2].split(' '),l1=n[2],l2='';if(n[2].length>16){var m=Math.ceil(pal.length/2);l1=pal.slice(0,m).join(' ');l2=pal.slice(m).join(' ')}
+ var t=el('text',{x:n[0],y:n[1]+(l2?-2:4),'text-anchor':'middle','font-size':'11.5'},g);t.textContent=l1;
+ if(l2){var t2=el('text',{x:n[0],y:n[1]+11,'text-anchor':'middle','font-size':'11.5'},g);t2.textContent=l2}
+ g.addEventListener('mousemove',function(ev){showTip(n[3],ev)});g.addEventListener('mouseleave',hideTip);
+ g.addEventListener('focus',function(){$('#rv-btxt').textContent=n[2]+': '+n[3]});nodos[k]=g});
+var EB={R1:[180,105],B1:[490,215],R2:[490,330]};
+Object.keys(EB).forEach(function(b){var t=el('text',{x:EB[b][0],y:EB[b][1],'text-anchor':'middle','class':'etq-bucle','data-b':b},svg);t.textContent='⟳ '+b});
+var NB={R1:['IA','C','X','E','P'],B1:['X','V','F','S','E','P','IA','C'],R2:['K','F','D']};
+function bucle(b){R.querySelectorAll('.rv-bucles button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.b===b))});
+ arcos.forEach(function(a){var on=b==='todo'||a.b.split(' ').indexOf(b)>=0;a.g.classList.toggle('dim',!on);a.p.classList.toggle('on',on&&b!=='todo');a.g.style.color=on&&b!=='todo'?'var(--azul)':'var(--tenue)'});
+ Object.keys(nodos).forEach(function(k){var on=b==='todo'||NB[b].indexOf(k)>=0;nodos[k].classList.toggle('dim',!on);nodos[k].classList.toggle('on',on&&b!=='todo')});
+ R.querySelectorAll('.etq-bucle').forEach(function(t){t.classList.toggle('dim',b!=='todo'&&t.dataset.b!==b)});
+ $('#rv-btxt').textContent=BUC[b]}
+R.querySelectorAll('.rv-bucles button').forEach(function(x){x.addEventListener('click',function(){manual=true;bucle(x.dataset.b)})});
+function drawFlow(){arcos.forEach(function(a,i){a.p.style.transition='none';a.p.style.strokeDashoffset=quieto?0:a.len;a.p.getBoundingClientRect();
+ a.p.style.transition='stroke-dashoffset .9s ease '+(quieto?0:i*0.12)+'s, stroke .3s, opacity .3s';a.p.style.strokeDashoffset=0})}
+
+/* ---- Cajas ---- */
+var CAJAS=[
+ {t:'1 · Qué es',g:'Integrar · Estructurar · Verificar',pal:1,f:'Tres condiciones definen el pensamiento sistémico aumentado.',s:'fundamentos',fu:'Definición de trabajo',e:'pro',el:'Propuesta propia',m:miniTres},
+ {t:'2 · Lo que se sabe',g:'40 %',f:'La IA reduce el tiempo de tareas de integración.',s:'estado',fu:'Noy y Zhang (2023)',e:'doc',el:'Documentado',m:miniBarras},
+ {t:'3 · El límite',g:'60 %',f:'Los modelos recuperan parte de los vínculos causales.',s:'estado',fu:'Hosseinichimeh et al. (2024)',e:'doc',el:'Documentado',m:miniAnillo},
+ {t:'4 · En disputa',g:'Amplificador o sustituto',pal:1,f:'El efecto sobre las habilidades depende de la forma de uso.',s:'perspectivas',fu:'Alubthane (2026); Zhu et al. (2026)',e:'par',el:'Parcial',m:miniBalanza,par:1},
+ {t:'5 · Comparación',g:'4 modos',f:'Solo el modo aumentado reparte integrar, estructurar y verificar.',s:'comparativo',fu:'Análisis comparativo',e:'inf',el:'Inferido',m:miniMatriz},
+ {t:'6 · Cómo usarlo',g:'6 pasos',f:'Delimitar, integrar, estructurar, verificar, provocar, registrar.',s:'implicaciones',fu:'Protocolo mínimo',e:'pro',el:'Propuesta propia',m:miniPasos}];
+var cont=$('#rv-cajas'),anim=[];
+CAJAS.forEach(function(c,i){var d=document.createElement('article');d.className='caja'+(c.par?' parcial':'');d.dataset.s=c.s;
+ d.innerHTML='<h3>'+c.t+'</h3><div class="grande'+(c.pal?' pal':'')+'">'+c.g+'</div><p>'+c.f+'</p><div class="mini"></div><div class="pie-caja"><span>'+c.fu+' · <a class="ir">Ir a la sección</a></span><span class="est '+c.e+'">'+c.el+'</span></div>';
+ enlace(d.querySelector('.ir'),c.s);cont.appendChild(d);anim.push(c.m(d.querySelector('.mini')))});
+
+function svgMini(box,lbl){var s=el('svg',{viewBox:'0 0 300 118',role:'img','aria-label':lbl},box);return s}
+function miniTres(box){var s=svgMini(box,'Integrar lo hace la IA; estructurar y verificar, la persona.'),g=[];
+ [['Integrar','IA','var(--azul)'],['Estructurar','Persona','var(--c4)'],['Verificar','Persona','var(--c4)']].forEach(function(b,i){
+  var x=10+i*98,gg=el('g',{'class':'aparece'},s);el('rect',{x:x,y:22,width:86,height:62,rx:9,fill:'var(--panel)',stroke:b[2],'stroke-width':2},gg);
+  var t=el('text',{x:x+43,y:48,'text-anchor':'middle','font-size':13,'font-weight':700},gg);t.textContent=b[0];
+  var u=el('text',{x:x+43,y:68,'text-anchor':'middle','font-size':11.5},gg);u.textContent=b[1];u.style.fill=b[2];
+  if(i<2){var a=el('path',{d:'M'+(x+88)+',53 l8,0',stroke:'var(--tenue)','stroke-width':2,'marker-end':'url(#rv-fl)'},gg);a.style.color='var(--tenue)'}
+  g.push(gg)});
+ var l=el('text',{x:150,y:108,'text-anchor':'middle','font-size':11},s);l.textContent='La IA integra; la persona estructura y verifica';l.style.fill='var(--tenue)';
+ return function(){g.forEach(function(x,i){x.classList.remove('ya');setTimeout(function(){x.classList.add('ya')},quieto?0:120+i*260)})}}
+function miniBarras(box){var s=svgMini(box,'Tiempo de la tarea: con IA es un 40 % menor que sin IA.'),bs=[];
+ [['Sin IA',1,'var(--tenue)'],['Con IA',0.6,'var(--azul)']].forEach(function(b,i){var y=24+i*40;
+  var t=el('text',{x:8,y:y+17,'font-size':12},s);t.textContent=b[0];
+  el('rect',{x:70,y:y,width:210,height:24,rx:5,fill:'var(--panel)'},s);
+  var r=el('rect',{x:70,y:y,width:0,height:24,rx:5,fill:b[2],'class':'barra'},s);bs.push([r,210*b[1]])});
+ var n=el('text',{x:70,y:110,'font-size':11},s);n.textContent='Tiempo de la tarea (relativo)';n.style.fill='var(--tenue)';
+ return function(){bs.forEach(function(b){b[0].setAttribute('width',0);b[0].getBoundingClientRect();setTimeout(function(){b[0].setAttribute('width',b[1])},quieto?0:60)})}}
+function miniAnillo(box){var s=svgMini(box,'El 60 % de los vínculos y bucles recuperados por la IA; el resto exige revisión experta.'),C=2*Math.PI*40;
+ el('circle',{cx:80,cy:59,r:40,fill:'none',stroke:'var(--panel)','stroke-width':14},s);
+ var a=el('circle',{cx:80,cy:59,r:40,fill:'none',stroke:'var(--azul)','stroke-width':14,'stroke-dasharray':C,'stroke-dashoffset':C,transform:'rotate(-90 80 59)','class':'anillo'},s);
+ var t=el('text',{x:80,y:64,'text-anchor':'middle','font-size':15,'font-weight':700},s);t.textContent='IA';
+ [['Vínculos y bucles','recuperados por la IA','var(--azul)'],['El resto: lo añade','y depura el experto','var(--c4)']].forEach(function(r,i){var y=40+i*40;
+  el('rect',{x:140,y:y-10,width:10,height:10,rx:2,fill:r[2]},s);var u=el('text',{x:156,y:y,'font-size':12},s);u.textContent=r[0];
+  var v=el('text',{x:156,y:y+15,'font-size':12},s);v.textContent=r[1];v.style.fill='var(--tenue)'});
+ return function(){a.style.transition='none';a.setAttribute('stroke-dashoffset',C);a.getBoundingClientRect();a.style.transition='';setTimeout(function(){a.setAttribute('stroke-dashoffset',C*0.4)},quieto?0:60)}}
+function miniBalanza(box){var s=svgMini(box,'Balanza: uso estructurado amplifica; uso no guiado sustituye el pensamiento.');
+ el('path',{d:'M150,40 L150,100 M120,104 L180,104',stroke:'var(--tenue)','stroke-width':3},s);
+ var b=el('g',{'class':'brazo'},s);el('line',{x1:40,y1:40,x2:260,y2:40,stroke:'var(--tinta)','stroke-width':3},b);
+ [[40,'Uso estructurado','amplifica','var(--doc)'],[260,'Uso no guiado','sustituye','var(--c4)']].forEach(function(p){
+  el('line',{x1:p[0],y1:40,x2:p[0],y2:58,stroke:'var(--tinta)','stroke-width':1.5},b);
+  el('rect',{x:p[0]-38,y:58,width:76,height:34,rx:6,fill:'var(--panel)',stroke:p[3],'stroke-width':1.6},b);
+  var t=el('text',{x:p[0],y:72,'text-anchor':'middle','font-size':10.5},b);t.textContent=p[1];
+  var u=el('text',{x:p[0],y:86,'text-anchor':'middle','font-size':11,'font-weight':700},b);u.textContent=p[2];u.style.fill=p[3]});
+ el('circle',{cx:150,cy:40,r:5,fill:'var(--tinta)'},s);
+ return function(){if(quieto)return;b.style.transform='rotate(-9deg)';setTimeout(function(){b.style.transform='rotate(7deg)'},700);setTimeout(function(){b.style.transform='rotate(0deg)'},1500)}}
+function miniMatriz(box){var s=svgMini(box,'Matriz: quién integra, estructura y verifica en cuatro modos de trabajo.'),pts=[];
+ var col=['Integra','Estructura','Verifica'],fil=[['Clásico','PPP'],['Asistida','I0p'],['Delegación','II0'],['Aumentado','IPP']],c={I:'var(--azul)',P:'var(--c4)',p:'var(--c2)','0':'var(--linea)'};
+ col.forEach(function(t,j){var x=el('text',{x:130+j*62,y:12,'text-anchor':'middle','font-size':10.5},s);x.textContent=t;x.style.fill='var(--tenue)'});
+ fil.forEach(function(f,i){var y=30+i*21,t=el('text',{x:8,y:y+4,'font-size':11.5,'font-weight':f[0]==='Aumentado'?700:400},s);t.textContent=f[0];
+  if(f[0]==='Aumentado')el('rect',{x:2,y:y-10,width:296,height:20,rx:5,fill:'none',stroke:'var(--azul)','stroke-width':1.4},s);
+  f[1].split('').forEach(function(v,j){var p=el('circle',{cx:130+j*62,cy:y,r:0,fill:c[v]},s);pts.push(p)})});
+ var ley=el('text',{x:8,y:114,'font-size':10.5},s);ley.innerHTML='<tspan fill="#0279b0">● IA</tspan>   <tspan fill="#d8572a">● Persona</tspan>   <tspan fill="#fcc88a">● A veces</tspan>   <tspan fill="#9aa3b5">● Nadie</tspan>';
+ return function(){pts.forEach(function(p,i){p.setAttribute('r',0);setTimeout(function(){p.setAttribute('r',7)},quieto?0:i*70)})}}
+function miniPasos(box){var s=svgMini(box,'Protocolo mínimo: delimitar, integrar, estructurar, verificar, provocar y registrar.'),g=[];
+ ['Delimitar','Integrar','Estructurar','Verificar','Provocar','Registrar'].forEach(function(n,i){var x=8+(i%3)*98,y=14+Math.floor(i/3)*50,gg=el('g',{'class':'aparece'},s);
+  el('rect',{x:x,y:y,width:88,height:38,rx:8,fill:'var(--panel)',stroke:i===1?'var(--azul)':'var(--c4)','stroke-width':1.5},gg);
+  el('circle',{cx:x+16,cy:y+19,r:10,fill:i===1?'var(--azul)':'var(--c4)'},gg);
+  var k=el('text',{x:x+16,y:y+23,'text-anchor':'middle','font-size':11,'font-weight':700},gg);k.textContent=String(i+1);k.style.fill='#fff';
+  var t=el('text',{x:x+31,y:y+23,'font-size':11.5},gg);t.textContent=n;g.push(gg)});
+ return function(){g.forEach(function(x,i){x.classList.remove('ya');setTimeout(function(){x.classList.add('ya')},quieto?0:i*220)})}}
+
+/* ---- Recorrido ---- */
+var cajas=[].slice.call(R.querySelectorAll('.caja')),idx=-1,timer=null,pausado=quieto,manual=false,ORD=['R1','B1','R2','todo'];
+function resaltar(i){cajas.forEach(function(c,j){c.classList.toggle('on',j===i)});
+ R.querySelectorAll('.rv-mapa a').forEach(function(a){a.classList.toggle('caja-on',i>=0&&a.dataset.id===cajas[i].dataset.s)});
+ if(i>=0)anim[i]();if(!manual)bucle(ORD[(i+ORD.length)%ORD.length])}
+function paso(){idx=(idx+1)%cajas.length;resaltar(idx)}
+function iniciar(){parar();idx=-1;manual=false;drawFlow();anim.forEach(function(f){f()});if(!pausado){paso();timer=setInterval(paso,3000)}else bucle('todo')}
+function parar(){if(timer)clearInterval(timer);timer=null}
+$('#rv-pausa').addEventListener('click',function(){pausado=!pausado;this.textContent=pausado?'Reanudar recorrido':'Pausar recorrido';if(pausado)parar();else{paso();timer=setInterval(paso,3000)}});
+if(quieto)$('#rv-pausa').hidden=true;
+cajas.forEach(function(c,i){c.addEventListener('mouseenter',function(){anim[i]()})});
+
+/* ---- Comunicación con la página (iframe) ---- */
+function alto(){try{parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)},'*')}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(alto).observe(document.body);addEventListener('load',alto);
+addEventListener('message',function(e){var d=e.data||{};if(d.rvTema!==undefined)document.body.classList.toggle('oscuro',!!d.rvTema);if(d.rvReiniciar)iniciar();if(d.rvParar)parar()});
+iniciar();alto();
+})();
+</script>
+</body>
+</html>
