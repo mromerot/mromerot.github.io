@@ -19,6 +19,8 @@ kn:
   hermanos: []
 ---
 
+<div class="pod-lugar pod-src-pensamiento-sistemico-aumentado"></div>
+
 :::{note} Ficha del artículo
 **Tipo:** KN-REV · Revisión de conocimiento · **Nivel:** avanzado · **Estado:** borrador
 
@@ -361,6 +363,7 @@ Queda abierto medir directamente si este modo de trabajo mejora la calidad del p
 |---|---|---|
 | 2026-12-09 | Primera versión | Completo |
 | 2026-12-09 | Resumen visual interactivo (6 cajas y diagrama de bucles); bucle R2 corregido para que cierre; diagrama en vertical | Resumen visual, Análisis comparativo |
+| 2026-12-09 | Pódcast en audio al inicio (guion de Gemini revisado contra el artículo; voces de Gemini TTS) | Audio |
 
 **Uso de IA:** Claude (Opus 5.5, 2026-12-09) ejecutó la búsqueda en OpenAlex, leyó los resúmenes, redactó el borrador y armó la tabla de fuentes, a partir de la pregunta, el nombre del concepto, el nivel y la restricción de fuentes definidos por el autor. Las cifras se tomaron de los resúmenes de OpenAlex, no del texto completo. Requiere verificación humana de: las cifras de cada estudio en su texto completo; la caracterización de Messeri y Crockett (2024), de Burton et al. (2024) y de Cabrera et al. (2008), cuyo resumen no estaba en OpenAlex; y la definición de trabajo, que es propuesta del autor.
 :::
