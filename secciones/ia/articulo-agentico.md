@@ -1,6 +1,6 @@
 ---
-title: "Artículo agéntico"
-subtitle: "Del artículo estático al artículo vivo y agéntico: qué se propone, qué evidencia hay y qué exige convertir el artículo en un sistema mantenido"
+title: "Del artículo estático al artículo vivo y agéntico"
+subtitle: "Qué se propone, qué evidencia hay y qué exige convertir el artículo científico en un sistema mantenido"
 author: "Mauricio Romero Torres"
 date: 2026-12-09
 date-modified: 2026-12-09
@@ -335,6 +335,7 @@ Queda abierto si estas formas sirven fuera de las disciplinas computacionales, y
 | Fecha | Cambio | Alcance |
 |---|---|---|
 | 2026-12-09 | Primera versión, con resumen visual interactivo | Completo |
+| 2026-12-09 | Título cambiado de «Artículo agéntico» a «Del artículo estático al artículo vivo y agéntico»; la dirección de la página no cambia | Título |
 | 2026-12-09 | Pódcast en audio al inicio (guion de Gemini revisado contra el artículo; voces de Gemini TTS) | Audio |
 
 **Uso de IA:** Claude (Opus 5.5, 2026-12-09) leyó las cinco referencias del autor (cuatro a texto completo), ejecutó la búsqueda en OpenAlex, armó la tabla de fuentes y redactó el borrador. La idea central, la pregunta, el esquema y las referencias de partida son del autor. Las cifras de Paper2Agent se tomaron del texto completo; las demás, de los resúmenes de OpenAlex. Requiere verificación humana de: el editorial de Lansky y Wethington (2020), del que solo se leyeron los metadatos; las cifras de los preprints, que pueden cambiar en versiones posteriores; y la plantilla de disponibilidad de agente, que es propuesta del autor.

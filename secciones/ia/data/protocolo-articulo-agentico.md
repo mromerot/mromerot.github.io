@@ -1,4 +1,4 @@
-# Protocolo de búsqueda: Artículo agéntico
+# Protocolo de búsqueda: Del artículo estático al artículo vivo y agéntico
 
 Ejecutado el 2026-12-09. Revisión narrativa con búsqueda documentada. Un solo revisor, con apoyo de IA.
 
