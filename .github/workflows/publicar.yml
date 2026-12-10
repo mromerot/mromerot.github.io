@@ -39,7 +39,7 @@ jobs:
       - name: Comprobar que lo generado está al día con los datos del repo
         run: |
           for f in js/sidebar-animado.js estilo/sistema.css; do test -s "$f" || { echo "Falta $f: corre scripts/construir.py en local"; exit 1; }; done
-          ls secciones/*.md > /dev/null
+          ls desastres.md ia/*.md > /dev/null
       - name: Compilar
         run: myst build --html
       - name: Inyectar los scripts del sidebar animado y del filtro por tipo

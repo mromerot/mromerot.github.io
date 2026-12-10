@@ -26,14 +26,34 @@ for nombre in nombres:
     print(f"{nombre} inyectado en {n} páginas")
 
 # Después de inyectar, para que el tablero no reciba los scripts del portal.
-# Resúmenes visuales de artículos propios: secciones/**/_<slug>-resumen-visual.html → _build/html/rv/<slug>.html
+# Resúmenes visuales de artículos propios: <sección>/_<slug>-resumen-visual.html → _build/html/rv/<slug>.html
 (html / "rv").mkdir(exist_ok=True)
-for rv in sorted((raiz / "secciones").rglob("_*-resumen-visual.html")):
+for rv in sorted(raiz.glob("*/_*-resumen-visual.html")):
     shutil.copy(rv, html / "rv" / (rv.name[1:].removesuffix("-resumen-visual.html") + ".html"))
     print(f"resumen visual copiado: rv/{rv.name[1:].removesuffix('-resumen-visual.html')}.html")
 
-# Pódcast de artículos propios (scripts/podcast.py): secciones/**/audio/<slug>.mp3 → _build/html/audio/<slug>.mp3
+# Pódcast de artículos propios (scripts/podcast.py): <sección>/audio/<slug>.mp3 → _build/html/audio/<slug>.mp3
 (html / "audio").mkdir(exist_ok=True)
-for mp3 in sorted((raiz / "secciones").rglob("audio/*.mp3")):
+for mp3 in sorted(raiz.glob("*/audio/*.mp3")):
     shutil.copy(mp3, html / "audio" / mp3.name)
     print(f"pódcast copiado: audio/{mp3.name}")
+
+# Direcciones viejas: hasta 2026-12-09 las páginas vivían bajo /secciones/ (p. ej. /secciones/ia/<slug>).
+# GitHub Pages no redirige en el servidor: se deja en cada ruta vieja una página que lleva a la nueva,
+# conservando ?tipo=… y #ancla.
+import re  # sin PyYAML: el workflow no lo instala
+n = 0
+for f in re.findall(r"^\s*- file:\s*(\S+)", (raiz / "myst.yml").read_text(encoding="utf-8"), re.M):
+    if f in ("index.md", "acerca.md", "cambios.md"):
+        continue
+    nueva = "/" + f.removesuffix(".md")
+    vieja = html / "secciones" / f.removesuffix(".md") / "index.html"
+    vieja.parent.mkdir(parents=True, exist_ok=True)
+    vieja.write_text(f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Esta página se mudó</title>
+<link rel="canonical" href="https://mromerot.github.io{nueva}"><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={nueva}">
+<script>location.replace("{nueva}"+location.search+location.hash)</script></head>
+<body><p>Esta página se mudó a <a href="{nueva}">mromerot.github.io{nueva}</a>.</p></body></html>
+""", encoding="utf-8")
+    n += 1
+print(f"redirecciones desde /secciones/: {n}")

@@ -1,7 +1,7 @@
 /* Resúmenes visuales de los artículos propios del portal (skill articulo-kn).
    En el .md va <div class="rv-lugar rv-src-<slug>"></div>; este script lo convierte en un desplegable
    <details class="rv-dd"> con un iframe a /rv/<slug>.html (copiado por scripts/inyectar_js.py desde
-   secciones/(subcarpeta)/_<slug>-resumen-visual.html). El iframe se crea al abrirlo por primera vez, ajusta su alto
+   <sección>/_<slug>-resumen-visual.html). El iframe se crea al abrirlo por primera vez, ajusta su alto
    con postMessage({rvAlto}) y pide ir a una sección con postMessage({rvIr}). MyST borra los data-*,
    por eso el slug va en la clase. Sobrevive a la navegación interna de MyST con un MutationObserver. */
 (function(){

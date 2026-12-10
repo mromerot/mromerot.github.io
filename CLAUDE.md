@@ -12,7 +12,7 @@ Portal personal en MyST (book-theme), publicado en https://mromerot.github.io/ c
 **Si cambias un artículo en MR-Web o un producto (libros, tableros, cuadernos), el portal no se entera hasta que repitas los pasos 1 a 3.**
 
 El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions, así que lo generado se guarda en el repo:
-- `secciones/*.md`
+- las páginas de sección `<id>.md` de la raíz (una por sección de `datos/secciones.yml`)
 - los bloques `auto:` de `index.md` y `cambios.md`
 - `estilo/sistema.css`
 - `js/sidebar-animado.js`
@@ -22,7 +22,7 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - No hacer commit, push ni despliegue sin orden explícita del usuario. «Despliega los cambios» = los pasos 1 a 4.
 - La cuenta de `gh` debe estar activa como **mromerot**. Si no, `gh auth switch --user mromerot && gh auth setup-git`. No volver a cambiarla a scr-ungrd.
 - No mezclar repos ni productos de scr-ungrd en este portal.
-- No editar a mano las páginas de `secciones/`, `estilo/sistema.css` ni `js/sidebar-animado.js`: se generan.
+- No editar a mano las páginas de sección de la raíz, `estilo/sistema.css` ni `js/sidebar-animado.js`: se generan.
   - Los cambios a las secciones se hacen en `datos/secciones.yml`.
   - Los estilos, en `estilo/fuente.css`.
   - El script del sidebar, en `js/sidebar-animado.plantilla.js`.
@@ -34,7 +34,7 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 ## Pódcast de un artículo propio
 
 `scripts/podcast.py` (API de Gemini; clave en `~/.config/gemini/api_key`; requiere ffmpeg):
-1. `python3 scripts/podcast.py guion secciones/<sección>/<slug>.md` → borrador `audio/<slug>-guion.md` junto al artículo. **Revisarlo contra el artículo** (cifras, estatus de la evidencia) antes de grabar.
-2. `python3 scripts/podcast.py audio secciones/<sección>/<slug>.md` → `audio/<slug>.mp3` (64 kbps; los tramos quedan en caché en `~/.cache/podcast-portal/`, solo se regraba lo que cambie).
+1. `python3 scripts/podcast.py guion <sección>/<slug>.md` → borrador `audio/<slug>-guion.md` junto al artículo. **Revisarlo contra el artículo** (cifras, estatus de la evidencia) antes de grabar.
+2. `python3 scripts/podcast.py audio <sección>/<slug>.md` → `audio/<slug>.mp3` (64 kbps; los tramos quedan en caché en `~/.cache/podcast-portal/`, solo se regraba lo que cambie).
 3. En el artículo, al inicio: `<div class="pod-lugar pod-src-<slug>"></div>`. `inyectar_js.py` copia el MP3 a `/audio/` y `js/resumen-visual.js` monta el reproductor.
-El nivel gratuito de Gemini no permite los modelos «pro» de voz; `gemini-3.8-flash-tts` exige el hablante por parte (`speechMetadata`) y no acepta instrucción de sistema.
+Tramos de 2800 caracteres (≈2,5 min; un episodio de 12 min ≈ 5-6 peticiones). Los guiones con «# tramo: 1400» conservan el tramo con que se grabaron, para reutilizar la caché. El nivel gratuito permite 10 peticiones de voz al día por modelo y no permite los modelos «pro» de voz; `gemini-3.8-flash-tts` exige el hablante por parte (`speechMetadata`) y no acepta instrucción de sistema.

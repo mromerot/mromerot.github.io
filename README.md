@@ -10,7 +10,7 @@ python3 scripts/verificar.py  # antes de publicar (--sin-red para omitir los enl
 python3 -m http.server 8766 -d _build/html
 ```
 
-- `scripts/construir.py` regenera secciones/, los bloques auto: de index.md y cambios.md, `estilo/sistema.css` y `js/sidebar-animado.js`.
+- `scripts/construir.py` regenera las páginas de sección (<id>.md en la raíz), los bloques auto: de index.md y cambios.md, `estilo/sistema.css` y `js/sidebar-animado.js`.
 - `scripts/verificar.py` comprueba que regenerar no cambie nada, que cada sección tenga tarjetas sin repetir, que las páginas de MR-Web existan, que los enlaces respondan y que el sitio compilado lleve sus scripts; sale con error si algo falla.
 - `scripts/inyectar_js.py` añade el sidebar animado, el filtro por tipo y la traducción de la interfaz al HTML compilado (book-theme no admite scripts propios). Para publicar bajo una ruta: `BASE_URL=/ruta`.
 - Con `myst start` no hay sidebar animado (queda el ícono estático).

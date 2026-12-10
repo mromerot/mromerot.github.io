@@ -16,7 +16,7 @@ kn:
   estado: borrador
   fuentes-verificadas: 2026-12-09
   metodo-busqueda: "Revisión narrativa con búsqueda documentada (OpenAlex y referencias del autor)"
-  hermanos: [secciones/ia/pensamiento-sistemico-aumentado.md]
+  hermanos: [ia/pensamiento-sistemico-aumentado.md]
 ---
 
 <div class="pod-lugar pod-src-articulo-agentico"></div>

@@ -1,7 +1,7 @@
 """Construye el «Sistema de conocimiento» a partir de MR-Web y de los repos de productos.
 
 Escribe:
-- secciones/<id>.md  : una página por sección, con tarjetas HTML agrupadas.
+- <id>.md (en la raíz): una página por sección, con tarjetas HTML agrupadas.
 - index.md           : el panal de inicio y los últimos cambios (entre marcadores <!-- auto:… -->).
 - cambios.md         : el registro de cambios (git log local, sin API).
 - estilo/sistema.css : estilo/fuente.css con los íconos Lucide incrustados como máscaras.
@@ -384,7 +384,7 @@ def html_panal(conteo: dict[str, int]) -> str:
 
     def hx_sec(s):
         n = conteo.get(s["id"], 0)
-        return (f'<a class="hx" href="secciones/{s["id"]}.md"><span class="hx-in">'
+        return (f'<a class="hx" href="{s["id"]}.md"><span class="hx-in">'
                 f'<span class="ico i-{s["icono"]} a-{s["animacion"]}"></span>'
                 f'<span class="hx-t">{e(s["titulo"])}</span>'
                 f'<span class="hx-s">{n} tarjeta{"" if n == 1 else "s"}</span></span></a>')
@@ -542,12 +542,12 @@ def css() -> str:
                   "vertical-align: -0.15em; background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; "
                   "-webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; }")
     # Barra de grupos (js/filtro-tags.js pone <html data-grupo="slug">): solo ese grupo y su botón activo
-    gslugs = sorted({m for f in (RAIZ / "secciones").glob("*.md")
+    gslugs = sorted({m for f in (RAIZ / f"{s['id']}.md" for s in CONF["secciones"])
                      for m in re.findall(r'class="grupo g-([a-z0-9-]+)"', f.read_text(encoding="utf-8"))})
     for g in gslugs:
         reglas.append(f'html[data-grupo="{g}"] .grupo:not(.g-{g}) {{ display: none !important; }}')
     # Filtro por tipo (js/filtro-tags.js pone <html data-filtro="slug">): oculta tarjetas sin el tag y grupos vacíos
-    slugs = sorted({m for f in (RAIZ / "secciones").glob("*.md")
+    slugs = sorted({m for f in (RAIZ / f"{s['id']}.md" for s in CONF["secciones"])
                     for m in re.findall(r'class="tag tag-([a-z0-9-]+)"', f.read_text(encoding="utf-8")) if m != "estado"})
     for s in slugs:
         f = f'html[data-filtro="{s}"]'
@@ -562,7 +562,7 @@ def js_sidebar() -> str:
     """Rellena la plantilla del sidebar con los íconos Lucide (botón del riel, panal e introducción)."""
     import json
     mapa = {"": "house", "cambios": "history", "acerca": "info"}
-    mapa.update({f"secciones/{s['id']}": s["icono"] for s in CONF["secciones"]})
+    mapa.update({s['id']: s["icono"] for s in CONF["secciones"]})
     iconos = {}
     for n in set(mapa.values()) | {"panel-left"} | {p["icono"] for p in CONF["perfiles"]}:
         svg = (RAIZ / "estilo/iconos" / f"{n}.svg").read_text(encoding="utf-8")
@@ -580,8 +580,8 @@ def main() -> None:
     cambiados, resumen, conteo = [], [], {}
     for sec in CONF["secciones"]:
         texto, n, f = pagina_seccion(sec, sidebar)
-        if escribir(RAIZ / "secciones" / f"{sec['id']}.md", texto):
-            cambiados.append(f"secciones/{sec['id']}.md")
+        if escribir(RAIZ / f"{sec['id']}.md", texto):
+            cambiados.append(f"{sec['id']}.md")
         resumen.append((sec["titulo"], n, f))
         conteo[sec["id"]] = n
     lista = cambios()

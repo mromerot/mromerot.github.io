@@ -63,7 +63,7 @@ def secciones() -> list[str]:
     print("2. Tarjetas por sección")
     urls = []
     for sec in CONF["secciones"]:
-        texto = (RAIZ / "secciones" / f"{sec['id']}.md").read_text(encoding="utf-8")
+        texto = (RAIZ / f"{sec['id']}.md").read_text(encoding="utf-8")
         # La pestaña «Todas» repite las tarjetas: se cuentan solo las de fuera de ella o, si no hay pestañas, todas.
         partes = re.split(r":::\{tab-item\} ", texto)
         cuerpo = "".join(partes[2:]) if len(partes) > 2 else texto

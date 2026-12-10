@@ -2,8 +2,8 @@
 """Pódcast en español de un artículo del portal, con la API de Gemini.
 
 Uso:
-  python3 scripts/podcast.py guion secciones/ia/articulo-agentico.md   # borrador del guion (revisarlo antes de grabar)
-  python3 scripts/podcast.py audio secciones/ia/articulo-agentico.md   # graba el guion → audio/<slug>.mp3
+  python3 scripts/podcast.py guion ia/articulo-agentico.md   # borrador del guion (revisarlo antes de grabar)
+  python3 scripts/podcast.py audio ia/articulo-agentico.md   # graba el guion → audio/<slug>.mp3
 
 Archivos (junto al artículo):
   audio/<slug>-guion.md   una línea por turno: «Ana: …» o «Tomás: …». Las líneas que empiezan con # se ignoran.
@@ -20,7 +20,9 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/"
 MODELO_GUION = "gemini-flash-latest"
 MODELO_VOZ = "gemini-3.8-flash-tts"
 VOCES = {"Ana": "Aoede", "Tomás": "Charon"}
-TRAMO = 1400  # caracteres por petición de voz (unos 90 s de audio)
+TRAMO = 2800  # caracteres por petición de voz (unos 2,5 min de audio). Gratis: 10 peticiones/día por modelo.
+# Un guion puede fijar el suyo con una línea «# tramo: N» (los episodios grabados antes del 2026-12-10 usan 1400,
+# para que al corregir una línea se reutilicen sus tramos en caché).
 CACHE = Path.home() / ".cache" / "podcast-portal"
 
 INSTRUCCIONES = """Escribe el guion de un pódcast de divulgación en español latinoamericano, de 8 a 10 minutos (unas 1300 palabras), \
@@ -97,10 +99,15 @@ def turnos(g):
     return out
 
 
-def tramos(ts):
+def largo_tramo(g):
+    m = re.search(r"^#\s*tramo:\s*(\d+)", g.read_text(), re.M)
+    return int(m[1]) if m else TRAMO
+
+
+def tramos(ts, largo=TRAMO):
     grupo, n = [], 0
     for t in ts:
-        if grupo and n + len(t[1]) > TRAMO:
+        if grupo and n + len(t[1]) > largo:
             yield grupo
             grupo, n = [], 0
         grupo.append(t)
@@ -134,11 +141,15 @@ def grabar(grupo):
 def audio(md):
     md, g, mp3 = rutas(md)
     CACHE.mkdir(parents=True, exist_ok=True)
-    partes = list(tramos(turnos(g)))
+    partes = list(tramos(turnos(g), largo_tramo(g)))
     wavs = []
     for i, grupo in enumerate(partes, 1):
         w, cache = grabar(grupo)
-        print(f"  tramo {i}/{len(partes)}: {'en caché' if cache else 'grabado'}")
+        seg = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", w],
+                                   capture_output=True, text=True).stdout)
+        chars = sum(len(x) for _, x in grupo)
+        aviso = "  ¡AVISO: audio corto para su texto, puede estar cortado!" if seg < 0.035 * chars else ""
+        print(f"  tramo {i}/{len(partes)}: {'en caché' if cache else 'grabado'} ({seg:.0f} s, {chars} caracteres){aviso}")
         wavs.append(w)
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False) as f:
         f.writelines(f"file '{w}'\n" for w in wavs)

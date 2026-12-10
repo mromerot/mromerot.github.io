@@ -120,7 +120,7 @@ body.oscuro #rv .est{color:#121826}
 <script>
 (function(){
 var R=document.getElementById('rv'),$=function(s){return R.querySelector(s)},NS='http://www.w3.org/2000/svg';
-var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,PAG='/secciones/ia/articulo-agentico';
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,PAG='/ia/articulo-agentico';
 if(/[?&]oscuro=1/.test(location.search))document.body.classList.add('oscuro');
 function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
 function irA(id){try{parent.postMessage({rvIr:id},'*')}catch(e){}}

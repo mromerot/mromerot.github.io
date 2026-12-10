@@ -3,7 +3,7 @@
    muestran solo las tarjetas con ese tag; otro clic (o «Quitar filtro») lo quita. El estado vive en
    <html data-filtro="…">; las reglas que ocultan tarjetas y grupos vacíos las genera
    scripts/construir.py en estilo/sistema.css, así sobreviven a los re-renders de MyST (pestañas).
-   Enlace directo con filtro: ?tipo=<slug>, p. ej. secciones/desastres?tipo=ficha-de-amenaza */
+   Enlace directo con filtro: ?tipo=<slug>, p. ej. /desastres?tipo=ficha-de-amenaza */
 (function(){
 if(window.__scFiltro)return;window.__scFiltro=1;
 var root=document.documentElement,ruta=location.pathname;

@@ -1,5 +1,5 @@
 # Sistema de conocimiento: libro MyST (book-theme).
-# Las páginas de secciones/, los bloques auto: de index.md y cambios.md y estilo/sistema.css
+# Las páginas de sección (<id>.md en la raíz, una por sección de datos/secciones.yml), los bloques auto: de index.md y cambios.md y estilo/sistema.css
 # los genera scripts/construir.py. Construir: python3 scripts/construir.py && myst build --html
 version: 1
 project:
@@ -10,20 +10,20 @@ project:
   toc:
     - file: index.md
     - file: acerca.md
-    - file: secciones/desastres.md
-    - file: secciones/cambio-climatico.md
-    - file: secciones/gestion-proyectos.md
-    - file: secciones/ciencia-tecnologia.md
-    - file: secciones/educacion.md
-    - file: secciones/biologia-ecologia.md
-    - file: secciones/oceano.md
-    - file: secciones/ciencia-datos.md
-    - file: secciones/tableros.md
+    - file: desastres.md
+    - file: cambio-climatico.md
+    - file: gestion-proyectos.md
+    - file: ciencia-tecnologia.md
+    - file: educacion.md
+    - file: biologia-ecologia.md
+    - file: oceano.md
+    - file: ciencia-datos.md
+    - file: tableros.md
     - title: IA
       children:
-        - file: secciones/ia/pensamiento-sistemico-aumentado.md
-        - file: secciones/ia/articulo-agentico.md
-    - file: secciones/vida-laboral.md
+        - file: ia/pensamiento-sistemico-aumentado.md
+        - file: ia/articulo-agentico.md
+    - file: vida-laboral.md
     - file: cambios.md
 site:
   template: book-theme
