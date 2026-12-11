@@ -68,7 +68,9 @@ def secciones() -> list[str]:
         partes = re.split(r":::\{tab-item\} ", texto)
         cuerpo = "".join(partes[2:]) if len(partes) > 2 else texto
         hrefs = re.findall(r'<a class="tarjeta" href="([^"]+)"', cuerpo)
-        if not hrefs:
+        if not hrefs and not sec.get("fuentes") and not sec.get("productos"):
+            print(f"  · {sec['titulo']}: sin tarjetas todavía (sección del portal sin fuentes en MR-Web)")
+        elif not hrefs:
             mal(f"{sec['titulo']}: sin tarjetas")
             continue
         repetidas = sorted({h for h in hrefs if hrefs.count(h) > 1})

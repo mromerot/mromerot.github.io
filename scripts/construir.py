@@ -386,7 +386,7 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         "",
         f'<div class="seccion-intro"><span class="ico i-{sec["icono"]} a-{sec["animacion"]}"></span><span>{e(sec["intro"])}</span></div>',
         *([f'<div class="en-construccion"><span class="en-construccion-k">En construcción</span> Por ahora '
-           f'{"reúne una tarjeta" if len(todas) == 1 else f"reúne {len(todas)} tarjetas"}; crecerá a medida que se '
+           f'{"reúne una tarjeta" if len(todas) == 1 else (f"reúne {len(todas)} tarjetas" if todas else "no tiene páginas")}; crecerá a medida que se '
            f'publiquen {e(sec.get("crece", "artículos en MR‑Web"))}.</div>'] if len(todas) < POCAS else []),
         "",
         franja,
@@ -500,7 +500,8 @@ def cambios(n_por_repo: int = 80) -> list[dict]:
 
 
 def enlaces_paginas(rutas: list[str], maximo: int = 3) -> str:
-    partes = [f'<a href="{e(url_mrweb(r))}">{e(titulo_pagina(r))}</a>' for r in rutas[:maximo]]
+    url = lambda r: "/" + MIGRADAS[r].removesuffix(".md") if r in MIGRADAS else url_mrweb(r)
+    partes = [f'<a href="{e(url(r))}">{e(titulo_pagina(r))}</a>' for r in rutas[:maximo]]
     resto = len(rutas) - maximo
     return ", ".join(partes) + (f" y {resto} más" if resto > 0 else "")
 

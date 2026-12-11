@@ -60,10 +60,8 @@ secciones:
     titulo: Biología y ecología
     icono: leaf
     animacion: brisa
-    intro: Ecología y conservación. Por ahora comparte con Océano la página de ecología marina.
-    fuentes:
-      - href: ecolyconserv/ecologiayconservacion.qmd
-        grupo: Ecología
+    intro: Biología, ecología y conservación. La ecología marina está en Océano.
+    crece: nuevos artículos del portal
 
   - id: oceano
     titulo: Océano
@@ -205,6 +203,7 @@ iconos_tarjetas:
   paginas:
     grd/plataformas-redes.qmd: network
     vidalaboral/herramientas.qmd: wrench
+    vidalaboral/vidalaboral.qmd: briefcase
   reglas:
     # amenazas
     - {icono: waves, palabras: [tsunami]}

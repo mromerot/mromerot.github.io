@@ -1,0 +1,127 @@
+---
+title: Riesgo por amenazas hidrológicas y meteorologicas
+lang: es
+---
+
+<!-- Migrado de MR-Web: grd/hidrol-meteorologicas/index.qmd → desastres/hidrol-meteorologicas.md (scripts/qmd_a_myst.py) -->
+
+(amenazas-hidrologicas-y-meteorologicas)=
+## Amenazas hidrológicas y meteorológicas
+
+::::::{grid} 1 2 2 2
+::::{card} El Niño / La Niña
+:link: /desastres/hidrol-meteorologicas/elnino
+
+```{image} images/hips2025.png
+```
+
+El fenómeno El Niño-Oscilación del Sur (ENOS) y sus fases cálida y fría: mecanismos climáticos, impactos regionales y monitoreo en Colombia.
+::::
+
+::::{card} Huracanes
+:link: https://mromerot.github.io/web/grd/hidrol-meteorologicas/huracanes.html
+
+```{image} images/Real-Time-Tropical-Cyclones.webp
+```
+
+Ciclones tropicales: histórico, monitoreo en tiempo real y su relevancia para el Caribe y el Pacífico colombiano.
+::::
+
+::::{card} Inundaciones
+:link: /desastres/hidrol-meteorologicas/inundaciones
+
+```{image} images/floodobserv.webp
+```
+
+Inundaciones fluviales y urbanas: instituciones nacionales, sistemas de monitoreo y observatorios globales de inundación.
+::::
+
+::::{card} Inundaciones repentinas
+:link: /desastres/hidrol-meteorologicas/inundaciones-repentinas
+
+```{image} images/hips2025.png
+```
+
+Inundaciones repentinas y avenidas torrenciales: dinámica hidrológica, alerta temprana y lecturas de referencia.
+::::
+
+::::{card} Olas de calor
+:link: /desastres/hidrol-meteorologicas/olasdecalor
+
+```{image} images/hips2025.png
+```
+
+Olas de calor: definición, impactos en salud pública y su intensificación asociada al cambio climático.
+::::
+::::::
+
+(hazard-information-profiles-2025)=
+## ![Hazard information profiles 2025](images/hips2025.png)
+
+(esri-disaster-response-program)=
+# ESRI Disaster Response Program
+
+[![ESRI disaster response](images/esri-drp.webp){width="500"}](https://www.esri.com/en-us/disaster-response/overview)
+
+(hazard-information-profiles-hips-online-reference)=
+## [**2025 Hazard Information Profiles (HIPs) online reference**](https://www.preventionweb.net/drr-glossary/hips#meteorological)
+
+(meteorologico-e-hidrologico)=
+## Meteorológico e Hidrológico
+
+8 grupos de peligros y 53 peligros específicos
+
+| [Peligro específico](https://www.preventionweb.net/drr-glossary/hips?combine=&hips_cluster_type=All&node_type=&order=title&sort=asc "ordenar por peligro específico") | [Identificador](https://www.preventionweb.net/drr-glossary/hips?combine=&hips_cluster_type=All&node_type=&order=field_hip_notation&sort=asc "ordenar por identificador") | [Grupo](https://www.preventionweb.net/drr-glossary/hips?combine=&hips_cluster_type=All&node_type=&order=field_hip_cluster_type&sort=asc "ordenar por clúster") |
+|------------------------|------------------------|------------------------|
+| [Viento](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0301) | MH0301 | Relacionado con el viento |
+| [Tsunami](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0705) | MH0705 | Marina |
+| [Ciclón tropical](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0309) | MH0309 | Relacionado con el viento |
+| [Tornado](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0305) | MH0305 | Relacionado con el viento |
+| [Tormenta](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0103) | MH0103 | Relacionado con la convección |
+| [Deshielo](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0510) | MH0510 | Relacionado con la temperatura |
+| [Inundaciones de aguas superficiales](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0606) | MH0606 | Inundación |
+| [Ciclón subtropical](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0308) | MH0308 | Relacionado con la presión |
+| [Mareas de tormenta](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0704) | MH0704 | Marina |
+| [Marejada ciclónica](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0703) | MH0703 | Marina |
+| [Chubasco](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0304) | MH0304 | Relacionado con el viento |
+| [Inundación por deshielo](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0610) | MH0610 | Inundación |
+| [Tormenta de nieve](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0406) | MH0406 | Precipitación relacionada |
+| [Nieve](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0405) | MH0405 | Precipitación relacionada |
+| [Fumar](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0205) | MH0205 | Litómetros |
+| [Seiche](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0702) | MH0702 | Marina |
+| [Hielo marino (Icebergs)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0706) | MH0706 | Marina |
+| [Niebla de arena](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0204) | MH0204 | Litómetros |
+| [Ola gigante](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0701) | MH0701 | Marina |
+| [Lluvia](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0402) | MH0402 | Precipitación relacionada |
+| [Inundación por encharcamiento (drenaje)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0609) | MH0609 | Inundación |
+| [Ola de calor marina](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0708) | MH0708 | Marina |
+| [Relámpago (Tormenta eléctrica)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0102) | MH0102 | Relacionado con la convección |
+| [Formación de hielo (incluido el hielo)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0509) | MH0509 | Relacionado con la temperatura |
+| [Inundación por acumulación de hielo, incluidos escombros](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0608) | MH0608 | Inundación |
+| [Flujo de hielo](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0707) | MH0707 | Marina |
+| [Ola de calor](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0501) | MH0501 | Relacionado con la temperatura |
+| [Bruma](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0203) | MH0203 | Litómetros |
+| [Granizo](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0404) | MH0404 | Precipitación relacionada |
+| [Inundaciones de aguas subterráneas](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0605) | MH0605 | Inundación |
+| [Escarcha en el suelo](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0508) | MH0508 | Relacionado con la temperatura |
+| [Vidriado](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0507) | MH0507 | Relacionado con la temperatura |
+| [Inundación por desbordamiento de un lago glacial](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0607) | MH0607 | Inundación |
+| [Gale (Vendaval fuerte)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0303) | MH0303 | Relacionado con el viento |
+| [Escarcha (Escarcha)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0505) | MH0505 | Relacionado con la temperatura |
+| [Lluvia helada (Tormenta de hielo)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0506) | MH0506 | Relacionado con la temperatura |
+| [Congelar](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0504) | MH0504 | Relacionado con la temperatura |
+| [Niebla](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0202) | MH0202 | Litómetros |
+| [Inundaciones fluviales](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0604) | MH0604 | Inundación |
+| [Inundación](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0600) | MH0600 | Inundación |
+| [Inundación repentina](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0603) | MH0603 | Inundación |
+| [Ciclón extratropical](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0307) | MH0307 | Relacionado con la presión |
+| [Inundaciones estuarinas (costeras)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0602) | MH0602 | Inundación |
+| [Dzud](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0503) | MH0503 | Relacionado con la temperatura |
+| [Tormenta de polvo o tormenta de arena](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0201) | MH0201 | Litómetros |
+| [Sequía](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0401) | MH0401 | Precipitación relacionada |
+| [Explosión descendente](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0101) | MH0101 | Relacionado con la convección |
+| [Derecho](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0302) | MH0302 | Relacionado con el viento |
+| [Depresión o Ciclón (Zona de Baja Presión)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0306) | MH0306 | Relacionado con la presión |
+| [Ola de frío](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0502) | MH0502 | Relacionado con la temperatura |
+| [Ventisca](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0403) | MH0403 | Precipitación relacionada |
+| [Avalancha](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0801) | MH0801 | Terrestre |

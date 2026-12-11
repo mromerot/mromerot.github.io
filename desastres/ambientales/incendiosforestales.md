@@ -1,0 +1,170 @@
+---
+title: Incendios forestales
+lang: es
+---
+
+<!-- Migrado de MR-Web: grd/ambientales/incendiosforestales.qmd → desastres/ambientales/incendiosforestales.md (scripts/qmd_a_myst.py) -->
+
+(instituciones-nacionales)=
+## Instituciones nacionales
+
+-   UNGRD. [*Link*](https://portal.gestiondelriesgo.gov.co/)
+-   Minambiente. [*Link*](https://www.minambiente.gov.co/cambio-climatico-y-gestion-del-riesgo/como-orientar-la-gestion-del-riesgo-de-desastres-por-incendios-forestales-a-nivel-municipal/)
+-   IDEAM. *Link*
+-   Bomberos de Colombia. *Link*
+
+(instituciones-internacionales)=
+## Instituciones internacionales
+
+-   ARSET – Observaciones de Satélites y Herramientas para el Riesgo, Detección y Análisis de Incendios. [Link](https://appliedsciences.nasa.gov/join-mission/training/spanish/arset-observaciones-de-satelites-y-herramientas-para-el-riesgo))
+-   Brazil. Programa Queimadas. [*Link*](https://terrabrasilis.dpi.inpe.br/queimadas/situacao-atual/)
+-   CopernicusLAC, case 6. [*Link*](https://www.copernicuslac-panama.eu/category/eo-services/use-case-6/)*. [Link](https://www.copernicuslac.terradue.com/).* Incendios: cartografía de eventos, peligro y recuperación.
+-   ESA. Long-term dataset to analyse global fire trend. [*Link*](https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-3/New_long-term_dataset_to_analyse_global_fire_trends)
+-   Fire Information for Resource Management System. NASA. [*Link*](https://firms.modaps.eosdis.nasa.gov/)
+-   Global Wildfire Information System. [*Link*](https://gwis.jrc.ec.europa.eu/apps/gwis_current_situation/)
+-   HMS Smoke Explorer. [*Link*](https://globalfires.earthengine.app/view/hms-smoke)
+-   IFRC. [*Link*](https://www.ifrc.org/es/nuestro-trabajo/desastres-clima-y-crisis/que-es-desastre/incendios-forestales)
+-   MODIS fire data in GRASS GIS. [*Link*](https://ecodiv.earth/post/modis-fire-products-in-grass-gis/)
+-   National Indicative Aggregated Fire Extent Datasets. [*Link*](http://www.environment.gov.au/fed/catalog/search/resource/details.page?uuid=%7B9ACDCB09-0364-4FE8-9459-2A56C792C743%7D)
+-   Transcending the disaster paradigm: Understanding persistence of animal populations in fire-prone environments. Global Change Biology, 2021. [*Link*](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.15925)
+-   10 Years Beyond Bushfires. Community, Resilience and Recovery. Australia. [*Link*](https://mspgh.unimelb.edu.au/centres-institutes/centre-for-health-equity/research-group/beyond-bushfires)
+
+(amenaza-por-incendios-forestales)=
+## Amenaza por incendios forestales
+
+-   Monitoreo de puntos de calor en Colombia. IDEAM. [*link*](https://puntosdecalor.ideam.gov.co/)
+-   Boletines técnicos IDEAM. Boletín de Alertas por Pronóstico de la Amenaza por Incendios de la Cobertura Vegetal (BAICV). [*Link*](https://www.ideam.gov.co/sala-de-prensa/boletines)
+-   PROTOCOLO PARA LA REALIZACIÓN DE MAPAS DE ZONIFICACIÓN DE RIESGOS A INCENDIOS DE LA COBERTURA VEGETAL. IDEAM, 2011. [*Link*](http://www.ideam.gov.co/documents/13257/14369/PROTOCOLO+INCENDIOS+4Oct.pdf) *(dirección anterior del IDEAM, sin respuesta el 30/11/2026; el protocolo principal no se encontró en el sitio nuevo).* Anexos del protocolo: [*Link*](https://ideam.gov.co/sites/default/files/prensa/publicaciones/anexos_protocolo_incendios.pdf)
+-   Procedimiento para la emisión de pronóstico y alertas por incendios de la cobertura vegetal (SPA-P004). IDEAM. [*Link*](https://ideam.gov.co/file-download/download/public/12164)
+-   Reporte semestral de incendios de la cobertura vegetal mediante puntos de calor y eventos registrados. IDEAM. [*Link*](https://ideam.gov.co/file-download/download/public/20678)
+-   Mapping wildfire risk across the US, day by day. NSF NCAR, 2026. [*Link*](https://news.ucar.edu/133092/mapping-wildfire-risk-across-us-day-day). Mapas casi en tiempo real de humedad del combustible vegetal (árboles, arbustos y pastos), a 375 m de resolución, con datos satelitales (VIIRS, ABI), modelos meteorológicos y aprendizaje automático. Visor de mapas: [*Link*](https://fmc.ral.ucar.edu/)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/QWEXzQaYt9s
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/TbvUegDG5E4
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/048w3Z6iFug
+:width: 100%
+```
+
+Amenaza por incendios forestales
+::::
+
+(evaluacion-del-riesgo-de-incendios-forestales)=
+## Evaluación del riesgo de incendios forestales
+
+-   Estrategia E2050. [*Link*](https://www.facebook.com/watch/live/?ref=watch_permalink&v=2636278040002846)
+-   Wildfire hazard and risk assessment. UNDRR. [*Link*](https://www.undrr.org/publication/wildfire-hazard-and-risk-assessment)
+-   A wildfire risk assessment framework for land and resource management. US Forest Service. 2013. [*Link*](https://research.fs.usda.gov/treesearch/56265)
+-   USGS Wildfire Hazard and Risk Assessment Clearinghouse. [*Link*](https://apps.usgs.gov/wildfire_hazard_and_risk_assessment_clearinghouse/).
+-   Wildfire Risk Assessment. Copernicus. [*Link*](https://forest-fire.emergency.copernicus.eu/about-effis/technical-background/wildfire-risk-assessment)
+-   Wild Fire Risk. Carbon Plan. [*Link*](https://carbonplan.org/research/climate-risk?lat=34.25212&lng=-77.90774&zoom=11.31)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/swr4NlX2bVE
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/c3u_H5C7NPo
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/OS-0GYDniqM
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/mU8Wsvh3TVI
+:width: 100%
+Turning data into resilience: ML approach to wildfire risk assessment
+```
+
+```{iframe} https://www.youtube.com/embed/vE7QVqsD1GU
+:width: 100%
+CLIMAAX \| CoP \| Wildfire Risk Assessment: Learning from Regions
+```
+::::
+
+:::{important}
+
+(cuadernos-reproducibles)=
+## Cuadernos reproducibles
+
+(probability-of-fire-jupyter-book-ecmwf.-link)=
+## 🔥 Probability of Fire Jupyter Book, ECMWF. [*Link*](https://ecmwf.github.io/AI-Probability-of-Fire/)
+
+```{figure} ../../recursos-mrweb/grd/images/pof-ecmwf-light.png
+:width: 252
+:align: center
+Logotipo de Probability of Fire (ECMWF, licencia Apache 2.0).
+```
+
+**Probabilidad de incendio (PoF) con datos abiertos del ECMWF.** Recursos compartidos por Francesca Di Giuseppe (ECMWF) en el #30DayMapChallenge, día 27, noviembre de 2026. El equipo está extendiendo su caja de herramientas abierta *Probability of Fire* para que funcione con los pronósticos abiertos del ECMWF:
+
+-   PyroScope, pronóstico global de probabilidad de incendio. Visor web interactivo que permite recorrer el pronóstico día a día. La PoF es la probabilidad diaria de al menos una detección de fuego activo de MODIS en una celda de unos 9 × 9 km: no es probabilidad de ignición, ni área quemada, ni intensidad. Es información de investigación, no un servicio de alerta. [*Link*](https://fdg10371.github.io/pyroscope/). Código: [*Link*](https://github.com/fdg10371/pyroscope)
+-   Cuadernos para construir tu propia PoF a partir de los datos abiertos del ECMWF (Jupyter Book, licencia Apache 2.0). [*Link*](https://enyfeo.github.io/AI-Probability-of-Fire/). Repositorio: [*Link*](https://github.com/enyfeo/AI-Probability-of-Fire). Repositorio original del ECMWF: [*Link*](https://github.com/ecmwf/AI-Probability-of-Fire)
+-   ECMWF Open Data: pronósticos abiertos con licencia CC BY 4.0, insumo de los dos recursos anteriores. [*Link*](https://www.ecmwf.int/en/forecasts/datasets/open-data)
+-   McNorton, J., Di Giuseppe, F., Pinnington, E., Chantry, M. y Barnard, C. (2024). A global probability-of-fire (PoF) forecast. *Geophysical Research Letters, 51*(12), e2023GL107929. Artículo que describe el método; según el visor, el pronóstico tiene habilidad útil hasta 10 días. [*Link*](https://doi.org/10.1029/2023GL107929)
+:::
+
+(comunicacion-del-riesgo-por-incendios-forestales)=
+## Comunicación del riesgo por incendios forestales
+
+-   New good practice guide on Wildfire Risk Awareness and Communication. 2024. European Union. [*Link*](https://civil-protection-knowledge-network.europa.eu/news/new-good-practice-guide-wildfire-risk-awareness-and-communication)
+-   Wildfire risk perception and communication in disadvantaged communities: Insights from Eastern Coachella Valley in Southern California. 2025. International Journal of Disaster Risk Reduction. [*Link*](https://www.sciencedirect.com/science/article/pii/S221242092500010X)
+-   Forest fires risk communication. Operational recommendations to improve social prevention. eFIRECOM project. 2016. [*Link*](https://efirecom.ctfc.cat/docs/RECOM%20ENGLISH_final.pdf)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/8u3F5f47i_M
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/x0ph5r7p2Ao
+:width: 100%
+```
+
+```{iframe} https://player.vimeo.com/video/701418128
+:width: 100%
+```
+
+Comunicación del riesgo por incendios forestales.
+::::
+
+(reduccion-del-riesgo-de-incendios-forestales)=
+## Reducción del riesgo de incendios forestales
+
+-   Propuesta para el manejo integral del fuego en Colombia. 2019. [*Link*.](https://www.researchgate.net/publication/337404249_Propuesta_para_el_manejo_integral_del_fuego_en_Colombia_Proposal_for_an_integrated_fire_management_in_Colombia)
+
+(manejo-de-desastres-de-incendios-forestales)=
+## Manejo de desastres de incendios forestales
+
+-   Red Nacional de Brigadas Forestales Comunitarias. [*Link*](https://storymaps.arcgis.com/stories/94c7a34bfd8b4ae2817eff7b59049faf)
+
+```{iframe} https://www.youtube.com/embed/QRxivg-WbHk
+:width: 100%
+```
+
+(lecturas)=
+## Lecturas
+
+-   Climate change is increasingly affecting fires worldwide. Nature. 2024. [*Link*](https://www.nature.com/articles/s41558-024-02141-9)
+-   Wildfire Fighters, Unmasked in Toxic Smoke, Are Getting Sick and Dying. NYT. 2025. [*Link*](https://www.nytimes.com/2025/08/17/us/wildfire-firefighters-masks-smoke.html)
+-   Wildfires in 2025. Nature Reviews Earth & Environment. 2026. [*Link*](https://www.nature.com/articles/s43017-026-00793-z).
+
+(entrenamiento)=
+## Entrenamiento
+
+-   Copernicus LAC MOOC. [*Link*](https://moodle.copernicuslac-panama.eu/).
+-   ARSET NASA wildfire training. [*LiInk*](https://appliedsciences.nasa.gov/what-we-do/capacity-building/arset/arset-wildland-fire-trainings)
+
+(repos)=
+## Repos
+
+-   Download wildfire hotspots detected by NASA satellites and the Fire Information for Resource Management System (FIRMS). [*Link*](https://github.com/datadesk/nasa-wildfires)
+
+(videos)=
+## Videos

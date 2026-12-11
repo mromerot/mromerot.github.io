@@ -519,3 +519,8 @@ html.dark .pod-dur,html.dark .pod-nota{color:#9aa7bd}
 .ova-cab a{font-size:.85rem;font-weight:500}
 html.dark .ova-caja{background:#121826;border-color:#5cb8e6}
 html.dark .ova-cab{color:#9cc3ff;border-color:#2e3850}
+
+/* Tarjetas de los índices migrados de MR-Web (qmd_a_myst.py: mrw-card → {card}): imagen de 160 px como en MR-Web */
+.myst-card-body img{width:100%;height:160px;object-fit:cover;border-radius:6px;transition:transform .2s}
+.myst-card:hover .myst-card-body img{transform:scale(1.02)}
+.myst-card-body figure,.myst-card-body p{margin:.4rem 0}

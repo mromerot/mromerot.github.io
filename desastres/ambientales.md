@@ -1,0 +1,70 @@
+---
+title: Riesgo por amenazas ambientales
+lang: es
+---
+
+<!-- Migrado de MR-Web: grd/ambientales/index.qmd → desastres/ambientales.md (scripts/qmd_a_myst.py) -->
+
+(amenazas-ambientales)=
+## Amenazas ambientales
+
+::::::{grid} 1 2 2 2
+::::{card} Erosión costera
+:link: /desastres/ambientales/erosioncostera
+
+```{image} images/costero.png
+```
+
+Erosión costera: dinámica litoral, redes de monitoreo y recursos sobre la línea de costa colombiana.
+::::
+
+::::{card} Incendios forestales
+:link: /desastres/ambientales/incendiosforestales
+
+```{image} ../recursos-mrweb/grd/hidrol-meteorologicas/images/hips2025.png
+```
+
+Incendios forestales: instituciones nacionales, condiciones de riesgo y recursos de monitoreo en Colombia.
+::::
+::::::
+
+```{image} ../recursos-mrweb/grd/hidrol-meteorologicas/images/hips2025.png
+:width: 400
+```
+
+[![Integrating disaster risk reduction and biodiversity into national strategies and their implementation: Recommendations and guidance for governments. \[Link\](https://www.undrr.org/publication/documents-and-publications/integrating-disaster-risk-reduction-and-biodiversity).](https://www.undrr.org/sites/default/files/styles/por/public/document_thumbnails/94561.jpg?h=6a9e38f6&itok=Xd3LiX_K){width="250"}](https://www.undrr.org/publication/documents-and-publications/integrating-disaster-risk-reduction-and-biodiversity)
+
+(ambiental)=
+## [**Ambiental**](https://www.preventionweb.net/drr-glossary/hips?combine=&hips_cluster_type=All&node_type&order=title&sort=desc#environmental)
+
+2 grupos de peligros y 24 peligros específicos
+
+| [Peligro específico](https://www.preventionweb.net/drr-glossary/hips?combine=&hips_cluster_type=All&node_type=&order=title&sort=asc "ordenar por peligro específico") | [Identificador](https://www.preventionweb.net/drr-glossary/hips?combine=&hips_cluster_type=All&node_type=&order=field_hip_notation&sort=asc "ordenar por identificador") | [Grupo](https://www.preventionweb.net/drr-glossary/hips?combine=&hips_cluster_type=All&node_type=&order=field_hip_cluster_type&sort=asc "ordenar por clúster") |
+|----|----|----|
+| [incendios forestales](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0205) | EN0205 | Degradación ambiental (silvicultura) |
+| [Pérdida/degradación de humedales](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0304) | EN0304 | Degradación ambiental |
+| [Erosión del suelo](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/gh0403) | GH0403 | Degradación ambiental |
+| [Aumento del nivel del mar](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0402) | EN0402 | Degradación ambiental |
+| [Minería de arena](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0405) | EN0405 | Degradación ambiental |
+| [Intrusión de agua salada](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0302) | EN0302 | Degradación ambiental |
+| [Salinidad y sodicidad](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0303) | EN0303 | Degradación ambiental |
+| [Escorrentía / Contaminación de fuentes no puntuales](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0106) | EN0106 | Degradación ambiental |
+| [Pérdida de permafrost](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0305) | EN0305 | Degradación ambiental |
+| [Acidificación de los océanos](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0401) | EN0401 | Degradación ambiental |
+| [Pérdida de manglares](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0207) | EN0207 | Degradación ambiental |
+| [Degradación de la tierra](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0301) | EN0301 | Degradación ambiental |
+| [Contaminación del aire en el hogar](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0101) | EN0101 | Degradación ambiental |
+| [Especies invasoras del bosque](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0204) | EN0204 | Degradación ambiental (silvicultura) |
+| [Perturbaciones forestales](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0203) | EN0203 | Degradación ambiental |
+| [Declive y muerte regresiva de los bosques](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0202) | EN0202 | Degradación ambiental |
+| [Eutrofización](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0403) | EN0403 | Degradación ambiental |
+| [Desertificación](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0206) | EN0206 | Degradación ambiental |
+| [Deforestación](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0201) | EN0201 | Degradación ambiental (silvicultura) |
+| [Blanqueamiento de corales](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0404) | EN0404 | Degradación ambiental |
+| [Carbono negro](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0104) | EN0104 | Degradación ambiental |
+| [Pérdida de biodiversidad](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0501) | EN0501 | Degradación ambiental |
+| [Contaminación del aire ambiental (exterior)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0103) | EN0103 | Degradación ambiental |
+| [Contaminación del aire (fuente puntual)](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0102) | EN0102 | Degradación ambiental |
+| [Lluvia ácida](https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/en0105) | EN0105 | Degradación ambiental |
+
+[![\[Mapbiomas\](https://plataforma.mapbiomas.org/coverage/coverage_lclu?tl\[id\]=4&tl\[themeKey\]=coverage&tl\[subthemeKey\]=coverage_lclu&tl\[legendKey\]=default&tl\[year\]=2024&tl\[pixelValues\]\[\]=5&tl\[pixelValues\]\[\]=3&tl\[pixelValues\]\[\]=6&tl\[pixelValues\]\[\]=49&tl\[pixelValues\]\[\]=23&tl\[pixelValues\]\[\]=24&tl\[pixelValues\]\[\]=25&tl\[pixelValues\]\[\]=30&tl\[pixelValues\]\[\]=68&tl\[pixelValues\]\[\]=75&tl\[pixelValues\]\[\]=31&tl\[pixelValues\]\[\]=33&tl\[pixelValues\]\[\]=34&tl\[pixelValues\]\[\]=9&tl\[pixelValues\]\[\]=21&tl\[pixelValues\]\[\]=35&tl\[pixelValues\]\[\]=74&tl\[pixelValues\]\[\]=11&tl\[pixelValues\]\[\]=12&tl\[pixelValues\]\[\]=13&tl\[pixelValues\]\[\]=29&tl\[pixelValues\]\[\]=32&tl\[pixelValues\]\[\]=50&tl\[pixelValues\]\[\]=81&tl\[pixelValues\]\[\]=82&t\[regionKey\]=colombia&t\[ids\]\[\]=18-1-1&t\[divisionCategoryId\]=3)](images/mapbiomas.webp){width="400"}](https://plataforma.mapbiomas.org/coverage/coverage_lclu?tl%5Bid%5D=4&tl%5BthemeKey%5D=coverage&tl%5BsubthemeKey%5D=coverage_lclu&tl%5BlegendKey%5D=default&tl%5Byear%5D=2024&tl%5BpixelValues%5D%5B%5D=5&tl%5BpixelValues%5D%5B%5D=3&tl%5BpixelValues%5D%5B%5D=6&tl%5BpixelValues%5D%5B%5D=49&tl%5BpixelValues%5D%5B%5D=23&tl%5BpixelValues%5D%5B%5D=24&tl%5BpixelValues%5D%5B%5D=25&tl%5BpixelValues%5D%5B%5D=30&tl%5BpixelValues%5D%5B%5D=68&tl%5BpixelValues%5D%5B%5D=75&tl%5BpixelValues%5D%5B%5D=31&tl%5BpixelValues%5D%5B%5D=33&tl%5BpixelValues%5D%5B%5D=34&tl%5BpixelValues%5D%5B%5D=9&tl%5BpixelValues%5D%5B%5D=21&tl%5BpixelValues%5D%5B%5D=35&tl%5BpixelValues%5D%5B%5D=74&tl%5BpixelValues%5D%5B%5D=11&tl%5BpixelValues%5D%5B%5D=12&tl%5BpixelValues%5D%5B%5D=13&tl%5BpixelValues%5D%5B%5D=29&tl%5BpixelValues%5D%5B%5D=32&tl%5BpixelValues%5D%5B%5D=50&tl%5BpixelValues%5D%5B%5D=81&tl%5BpixelValues%5D%5B%5D=82&t%5BregionKey%5D=colombia&t%5Bids%5D%5B%5D=18-1-1&t%5BdivisionCategoryId%5D=3)

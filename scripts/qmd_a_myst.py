@@ -16,13 +16,16 @@ Qué hace:
 - enlaces a otras páginas de MR-Web: a la página del portal si ya se migró (datos/migradas.yml), si no a mromerot.github.io/web;
 - copia las imágenes y archivos locales enlazados a la carpeta de destino;
 - marca con <!-- MIGRAR: … --> lo que no sabe convertir (HTML crudo, include, código ejecutable, OJS, revealjs).
-Con --toc añade la página como hija de su sección en myst.yml. Registra el par en datos/migradas.yml.
+Con --toc añade la página como hija de su sección en myst.yml (o de --padre <archivo.md>). Registra el par en
+datos/migradas.yml. Con --indice solo registra el par (un índice de MR-Web que reemplaza una página del portal).
 Sale con código 2 si quedó algo marcado MIGRAR (la página necesita trabajo a mano).
 """
 from __future__ import annotations
 
+import os
 import re
 import shutil
+from urllib.parse import quote, unquote
 import sys
 import unicodedata
 from pathlib import Path
@@ -165,6 +168,9 @@ def emitir(nodos, salida: list[str]):
                     buf.append(h)
             cerrar()
             salida.append(f"{':' * (4 + sub_prof)}")
+        elif ("layout-ncol" in kv or "layout" in kv) and not any(
+                isinstance(h, dict) or h.strip() for h in dentro):
+            pass  # cuadrícula vacía en MR-Web: MyST la rechaza
         elif "layout-ncol" in kv or "layout" in kv:
             ncol = kv.get("layout-ncol", "2")
             if "layout" in kv:
@@ -174,6 +180,24 @@ def emitir(nodos, salida: list[str]):
             salida.append(f"{':' * (4 + sub_prof)}")
         elif cl and set(cl) <= {"column-margin", "column-page", "column-body-outset", "column-screen", "aside"}:
             emitir(dentro, salida)
+        elif "mrw-cards-grid" in cl:  # tarjetas de los índices de MR-Web → grid de cards de MyST
+            salida.append(f"{':' * (4 + sub_prof)}{{grid}} 1 2 2 2")
+            emitir(dentro, salida)
+            salida.append(f"{':' * (4 + sub_prof)}")
+        elif "mrw-card" in cl:
+            cab = next((h for h in dentro if isinstance(h, dict) and "mrw-card-header" in h["cls"]), None)
+            cuerpo = next((h for h in dentro if isinstance(h, dict) and "mrw-card-body" in h["cls"]), None)
+            texto_cab = " ".join(l.strip() for l in (cab["hijos"] if cab else []) if isinstance(l, str) and l.strip())
+            mm = re.search(r"\[([^\]]+)\]\(([^)\s]+)\)", texto_cab)
+            titulo, url = (mm.group(1), mm.group(2)) if mm else (texto_cab, None)
+            salida.append(f"{c}{{card}} {titulo}")
+            if url:
+                salida.append(f":link: {url}")
+            salida.append("")
+            emitir(cuerpo["hijos"] if cuerpo else [h for h in dentro if h is not cab], salida)
+            salida.append(c)
+        elif re.search(r"\{#refs\}", n["crudo"]):
+            emitir(dentro, salida)  # lugar de la bibliografía de Quarto: MyST la pone sola
         else:
             avisos.append(f"Bloque ::: con {n['crudo'].strip()} se dejó sin envoltura.")
             salida.append(f"<!-- MIGRAR: bloque {n['crudo'].strip()} sin equivalente; se dejó solo su contenido -->")
@@ -192,14 +216,25 @@ def url_video(u: str) -> str:
     return u
 
 
-def enlace(dest: str, origen: Path, destino: Path, mig: dict[str, str], copias: set[str]) -> str:
-    """Reescribe un destino de enlace o imagen relativo."""
-    if re.match(r"^[a-z]+:|^#|^/|^mailto:", dest):
+def recurso_destino(rel: str, origen: Path, destino: Path) -> Path:
+    """Dónde va en el portal un archivo de MR-Web (imagen, PDF…): junto a la página si estaba en su carpeta;
+    si no, en recursos-mrweb/ con su ruta de MR-Web (así lo comparten varias páginas)."""
+    try:
+        d = destino.parent / (MRWEB / rel).relative_to(origen.parent)
+    except ValueError:
+        d = RAIZ / "recursos-mrweb" / rel
+    return d.with_name(d.name.replace(" ", "-"))  # MyST no decodifica %20 en las rutas
+
+
+def enlace(dest: str, origen: Path, destino: Path, mig: dict[str, str], copias: dict[str, Path]) -> str:
+    """Reescribe un destino de enlace o imagen relativo (o absoluto desde la raíz de MR-Web, «/grd/…»)."""
+    if re.match(r"^[a-z]+:|^#|^//|^mailto:", dest):
         return dest
     ruta, _, frag = dest.partition("#")
     if not ruta:
         return dest
-    abs_ = (origen.parent / ruta).resolve()
+    ruta = unquote(ruta)
+    abs_ = (MRWEB / ruta.lstrip("/")).resolve() if ruta.startswith("/") else (origen.parent / ruta).resolve()
     try:
         rel = abs_.relative_to(MRWEB).as_posix()
     except ValueError:
@@ -217,13 +252,28 @@ def enlace(dest: str, origen: Path, destino: Path, mig: dict[str, str], copias: 
     if not abs_.exists():
         avisos.append(f"Archivo enlazado que no existe en MR-Web: {dest}")
         return URL_BASE + rel
-    copias.add(rel)
-    return dest  # se copia con la misma ruta relativa junto a la página
+    copias[rel] = recurso_destino(rel, origen, destino)
+    return quote(os.path.relpath(copias[rel], destino.parent).replace(os.sep, "/"))
+
+
+TEXTO_ENLACE = r"(?:\\.|[^\]\\])*"   # texto de enlace o alt, admite corchetes escapados \[ \]
+
+
+def en_linea(l: str, origen: Path, destino: Path, mig, copias) -> str:
+    return re.sub(rf"(!?\[{TEXTO_ENLACE}\])\(([^)\s]+)(\s+\"[^\"]*\")?\)",
+                  lambda m: f"{m.group(1)}({enlace(m.group(2), origen, destino, mig, copias)}{m.group(3) or ''})", l)
 
 
 def linea(l: str, origen: Path, destino: Path, mig, copias, marcas: list[str]) -> list[str]:
+    # varios videos en la misma línea: uno por bloque
+    if len(re.findall(r"\{\{<\s*video", l)) > 1:
+        partes = [x for x in re.split(r"(?=\{\{<\s*video)", l) if x.strip()]
+        out = []
+        for x in partes:
+            out += linea(x, origen, destino, mig, copias, marcas) + [""]
+        return out
     # video
-    m = re.match(r'^\s*\{\{<\s*video\s+"?([^"\s>]+)[^>]*>\}\}\s*(.*)$', l)
+    m = re.match(r'^\s*\{\{<\s*video\s*"?([^"\s>]+)[^>]*>\}\}\s*(.*)$', l)
     if m:
         pie = m.group(2).strip()
         out = [f"```{{iframe}} {url_video(m.group(1))}", ":width: 100%"]
@@ -239,10 +289,12 @@ def linea(l: str, origen: Path, destino: Path, mig, copias, marcas: list[str]) -
     mh = re.match(r"^(#{1,6})\s+(.+?)\s*(\{#([\w-]+)[^}]*\})?\s*$", l)
     if mh:
         texto = re.sub(r"^\*\*(.+)\*\*$", r"\1", mh.group(2).strip())
+        texto = re.sub(r"(!\[[^\]]*\]\([^)]*\))\{[^}]*\}", r"\1", texto)  # imagen con atributos en un título
+        texto = en_linea(texto, origen, destino, mig, copias)
         ancla = mh.group(4) or ancla_quarto(texto)
         return ["", f"({ancla_myst(ancla)})=", f"{mh.group(1)} {texto}"]
     # imagen con atributos
-    mi = re.match(r"^\s*!\[([^\]]*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)\{([^}]*)\}\s*$", l)
+    mi = re.match(r"^\s*!\[(.*)\]\((\S+?)(?:\s+\"[^\"]*\")?\)\{([^}]*)\}\s*$", l)  # el pie puede traer enlaces
     if mi:
         alt, src, at = mi.groups()
         src = enlace(src, origen, destino, mig, copias)
@@ -256,7 +308,13 @@ def linea(l: str, origen: Path, destino: Path, mig, copias, marcas: list[str]) -
         out += ([f":width: {ancho.group(1)}"] if ancho else []) + ([f":align: {alin.group(1)}"] if alin else [])
         if alt and not lab and out[0].startswith("```{image"):
             out.append(f":alt: {alt}")
-        return out + ([alt] if (lab or alt) else []) + ["```"]
+        return out + ([en_linea(alt, origen, destino, mig, copias)] if (lab or alt) else []) + ["```"]
+    # imagen sola en su párrafo con texto alternativo: Quarto la muestra como figura con ese pie
+    ms = re.match(r"^(\s*)!\[(.*)\]\((\S+?)(?:\s+\"[^\"]*\")?\)\s*$", l)  # el pie puede traer enlaces
+    if ms and ms.group(2).strip() and not re.match(r"https?://(?:www\.)?(?:youtube\.com|youtu\.be|vimeo\.com)/", ms.group(3)):
+        sang, alt, src = ms.groups()
+        src = enlace(src, origen, destino, mig, copias)
+        return [f"{sang}```{{figure}} {src}", f"{sang}{en_linea(alt, origen, destino, mig, copias)}", f"{sang}```"]
     # videos escritos como imagen (Quarto los inserta): se sacan de la línea y van como iframe debajo
     videos = []
 
@@ -274,8 +332,7 @@ def linea(l: str, origen: Path, destino: Path, mig, copias, marcas: list[str]) -
     # @usuario (redes sociales): en MyST sería una cita; se escapa. No toca correos, URLs ni @fig-…
     l = re.sub(r"(?<![\w/\\.])@(?!(?:fig|tbl|sec|eq)-)(?=\w)", r"\\@", l)
     # enlaces e imágenes en línea
-    l = re.sub(r"(!?\[[^\]]*\])\(([^)\s]+)(\s+\"[^\"]*\")?\)",
-               lambda m: f"{m.group(1)}({enlace(m.group(2), origen, destino, mig, copias)}{m.group(3) or ''})", l)
+    l = en_linea(l, origen, destino, mig, copias)
     l = re.sub(r"(?<!\!)\[([^\]]+)\]\{[^}]*\}", r"\1", l)          # spans
     l = re.sub(r"(?<![\w@])@(fig|tbl|sec|eq)-([\w-]+)", r"[](#\1-\2)", l)  # referencias cruzadas
     return [l]
@@ -293,15 +350,22 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     marcas: list[str] = []
     if "revealjs" in str(fm.get("format", "")):
         marcas.append("formato revealjs (diapositivas)")
+    for k in list(fm):  # claves escritas con mayúscula (Title:) que Quarto no reconoce
+        if k != k.lower() and k.lower() not in fm and k.lower() in ("title", "subtitle", "author", "date", "description"):
+            fm[k.lower()] = fm.pop(k)
     for k in list(fm):
         if k in FUERA_FM:
             fm.pop(k)
+    if fm.get("bibliography") and not re.search(r"\[@|(?<![\w@\\])@[A-Za-z][\w:-]*\d", cuerpo):
+        fm.pop("bibliography")  # sin citas: la bibliografía sobra (y su ::: {#refs})
+    elif fm.get("bibliography"):
+        marcas.append("citas con bibliography (revisar la bibliografía en MyST)")
     if "categories" in fm:
         fm["tags"] = fm.pop("categories")
     if not fm.get("lang"):
         fm["lang"] = "es"
 
-    copias: set[str] = set()
+    copias: dict[str, Path] = {}
     lineas_in = cuerpo.splitlines()
     # bloques de código especiales primero (para no tocarlos línea a línea)
     salida_pre: list[str] = []
@@ -376,13 +440,13 @@ def registrar(src_rel: str, dst_rel: str):
     MIGRADAS_YML.write_text(cab + yaml.safe_dump(dict(sorted(mig.items())), allow_unicode=True, sort_keys=False), encoding="utf-8")
 
 
-def agregar_toc(dst_rel: str):
-    """Añade - file: <dst> como hija de - file: <sección>.md en myst.yml (sin reescribir el resto)."""
+def agregar_toc(dst_rel: str, padre: str | None = None):
+    """Añade - file: <dst> como hija de - file: <padre> (por defecto <sección>.md) en myst.yml, al final de sus hijas."""
     p = RAIZ / "myst.yml"
     t = p.read_text(encoding="utf-8")
     if re.search(rf"^\s*- file:\s*{re.escape(dst_rel)}\s*$", t, re.M):
         return
-    sec = dst_rel.split("/")[0] + ".md"
+    sec = padre or dst_rel.split("/")[0] + ".md"
     lineas = t.splitlines()
     idx = next((i for i, l in enumerate(lineas) if re.match(rf"^(\s*)- file:\s*{re.escape(sec)}\s*$", l)), None)
     if idx is None:
@@ -390,8 +454,8 @@ def agregar_toc(dst_rel: str):
     sang = re.match(r"^(\s*)", lineas[idx]).group(1)
     if idx + 1 < len(lineas) and lineas[idx + 1].strip() == "children:":
         j = idx + 2
-        while j < len(lineas) and lineas[j].startswith(sang + "    - file:"):
-            j += 1
+        while j < len(lineas) and (lineas[j].startswith(sang + "    - file:") or lineas[j].startswith(sang + "      ")):
+            j += 1  # salta también las hijas de las hijas
         lineas.insert(j, f"{sang}    - file: {dst_rel}")
     else:
         lineas[idx + 1:idx + 1] = [f"{sang}  children:", f"{sang}    - file: {dst_rel}"]
@@ -399,25 +463,29 @@ def agregar_toc(dst_rel: str):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    args = [a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] != "--padre"]
     if len(args) != 2:
         sys.exit(__doc__)
     src_rel, dst_rel = args
     if not (MRWEB / src_rel).exists():
         sys.exit(f"No existe en MR-Web: {src_rel}")
+    if "--indice" in sys.argv:  # índice de MR-Web que reemplaza una página del portal: solo se registra (enlaces y redirecciones)
+        registrar(src_rel, dst_rel)
+        print(f"{src_rel} → {dst_rel} (solo registrado)")
+        return
     destino = RAIZ / dst_rel
     if destino.exists() and "--forzar" not in sys.argv:
         sys.exit(f"Ya existe {dst_rel} (usa --forzar para reescribirlo)")
     texto, marcas, copias = convertir(src_rel, dst_rel)
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(texto, encoding="utf-8")
-    for rel in sorted(copias):
-        dst = destino.parent / Path(rel).relative_to(Path(src_rel).parent)
+    for rel, dst in sorted(copias.items()):
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(MRWEB / rel, dst)
     registrar(src_rel, dst_rel)
     if "--toc" in sys.argv:
-        agregar_toc(dst_rel)
+        padre = sys.argv[sys.argv.index("--padre") + 1] if "--padre" in sys.argv else None
+        agregar_toc(dst_rel, padre)
     print(f"{src_rel} → {dst_rel}" + (f" · {len(copias)} archivos copiados" if copias else ""))
     for a in avisos:
         print("  AVISO ", a)

@@ -11,6 +11,59 @@ project:
     - file: index.md
     - file: acerca.md
     - file: desastres.md
+      children:
+        - file: desastres/amazonas.md
+        - file: desastres/ambientales.md
+          children:
+            - file: desastres/ambientales/erosioncostera.md
+            - file: desastres/ambientales/incendiosforestales.md
+        - file: desastres/biologicos.md
+          children:
+            - file: desastres/biologicos/covid.md
+        - file: desastres/extraterrestre.md
+          children:
+            - file: desastres/extraterrestre/amenazasextraterrestres.md
+        - file: desastres/geologicas.md
+          children:
+            - file: desastres/geologicas/falladeterreno.md
+            - file: desastres/geologicas/riesgosismico.md
+            - file: desastres/geologicas/tsunami.md
+            - file: desastres/geologicas/volcanes.md
+        - file: desastres/hidrol-meteorologicas.md
+          children:
+            - file: desastres/hidrol-meteorologicas/elnino.md
+            - file: desastres/hidrol-meteorologicas/inundaciones.md
+            - file: desastres/hidrol-meteorologicas/inundaciones-repentinas.md
+            - file: desastres/hidrol-meteorologicas/olasdecalor.md
+        - file: desastres/sociales.md
+          children:
+            - file: desastres/sociales/migracion.md
+        - file: desastres/tecnologicas.md
+          children:
+            - file: desastres/tecnologicas/amenazastecnol.md
+        - file: desastres/cienciaytecnologia.md
+          children:
+            - file: desastres/cienciaytecnologia/innovaciones-rrd.md
+            - file: desastres/cienciaytecnologia/cienciaytecnologia.md
+            - file: desastres/cienciaytecnologia/estado-ciencia.md
+            - file: desastres/cienciaytecnologia/hoja-de-ruta-ct.md
+            - file: desastres/cienciaytecnologia/marco-sendai.md
+            - file: desastres/cienciaytecnologia/prioridades-enfoques-principios.md
+            - file: desastres/cienciaytecnologia/tecnologias-innovaciones.md
+        - file: desastres/ciudades.md
+        - file: desastres/cursos.md
+        - file: desastres/plataformas-redes.md
+        - file: desastres/repositorios.md
+        - file: desastres/gestiondelriesgo.md
+        - file: desastres/politica-publica.md
+        - file: desastres/reduccion.md
+          children:
+            - file: desastres/reduccion/reducciondelriesgo.md
+        - file: desastres/sidro.md
+        - file: desastres/sincelejo.md
+        - file: desastres/sat.md
+        - file: desastres/teoria.md
+        - file: desastres/glosario.md
     - file: cambio-climatico.md
     - file: gestion-proyectos.md
     - file: ciencia-tecnologia.md
@@ -21,6 +74,8 @@ project:
         - file: educacion/ova.md
     - file: biologia-ecologia.md
     - file: oceano.md
+      children:
+        - file: oceano/ecologia-conservacion-marina.md
     - file: ciencia-datos.md
     - file: tableros.md
     - file: ia.md

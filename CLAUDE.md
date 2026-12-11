@@ -37,6 +37,13 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - Resumen visual: `<sección>/_<slug>-resumen-visual.html` → `/rv/<slug>.html`, en el artículo `<div class="rv-lugar rv-src-<slug>"></div>`.
 - Objeto virtual de aprendizaje (HTML, CSS y JS puros, sin servidor): `<sección>/_<slug>-ova.html` → `/ova/<slug>.html` (lo copia `inyectar_js.py`), en el artículo `<div class="ova-lugar ova-src-<slug>"></div>`. `js/resumen-visual.js` lo monta como iframe visible; el OVA ajusta su alto y pide ir a una sección con los mismos mensajes que el resumen visual (`rvAlto`, `rvIr`, `rvTema`).
 
+## Páginas migradas desde MR-Web
+
+- `python3 scripts/qmd_a_myst.py <ruta MR-Web> <ruta portal> --toc [--padre <archivo.md>]` convierte una página de Quarto a MyST, copia sus imágenes (las de otras carpetas a `recursos-mrweb/`), la registra en `datos/migradas.yml` y la agrega al menú. Sale con código 2 si dejó algo marcado `<!-- MIGRAR -->`. `--indice` solo registra un índice de MR-Web que reemplaza una página de sección (p. ej. `grd/index.qmd → desastres.md`).
+- **Una vez migrada, la página del portal es la fuente:** se edita aquí, no en MR-Web. No reconvertir con `--forzar` una página que ya tenga cambios a mano (`vida-laboral/herramientas.md`, `vidalaboral.md`: títulos; `desastres/gestiondelriesgo.md`: DOI en español de la OCDE por `hdl.handle.net`, porque MyST cambia los DOI de doi.org por los que da su metadato).
+- `construir.py` lee el archivo del portal para las tarjetas de páginas migradas y enlaza a `/sección/…`.
+- `python3 scripts/redirecciones_web.py` copia `datos/migradas.yml` a `../MR-Web/_migradas.yml` y reescribe allí `docs/<página>.html` como redirección al portal. Después, commit y push en los dos repos.
+
 ## Pódcast de un artículo propio
 
 `scripts/podcast.py` (API de Gemini; clave en `~/.config/gemini/api_key`; requiere ffmpeg):

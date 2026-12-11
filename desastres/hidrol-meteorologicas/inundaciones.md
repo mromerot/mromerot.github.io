@@ -1,0 +1,150 @@
+---
+title: Inundaciones
+lang: es
+---
+
+<!-- Migrado de MR-Web: grd/hidrol-meteorologicas/inundaciones.qmd → desastres/hidrol-meteorologicas/inundaciones.md (scripts/qmd_a_myst.py) -->
+
+(instituciones-nacionales)=
+## Instituciones nacionales
+
+- UNGRD. [*Link*](https://portal.gestiondelriesgo.gov.co/)
+- IDEAM. *Link*
+- Minambiente. *Link*
+- Fondo Adaptación
+- Bomberos de Colombia. *Link*
+
+(instituciones-internacionales)=
+## Instituciones internacionales
+
+- Emergency Copernicus. [*Link*](https://emergency.copernicus.eu/)
+  - Glofas forecasting. [*Link*](https://global-flood.emergency.copernicus.eu/accounts/login/?next=/glofas-forecasting/)
+- European Commission. River Flood Hazard Maps at European and Global Scale. [*Link*](https://data.jrc.ec.europa.eu/collection/id-0054).
+- European Flood Awareness System. [*Link*](https://european-flood.emergency.copernicus.eu/en)
+
+(amenaza-por-inundaciones)=
+## Amenaza por inundaciones
+
+- Manchas de inundación Cordoba. Fondo Adaptación. [*Link*](https://experience.arcgis.com/experience/ac4c70eea5744589bfe36708582f4cb2/page/Inundaciones-C%C3%B3rdoba-2026)
+
+- Inundaciones en La Mojana: cómo los servicios de observación de la Tierra están transformando la gestión de riesgos en Colombia. Copernicus. [*Link*](https://www.copernicuslac-panama.eu/blog-es/inundaciones-en-la-mojana-como-los-servicios-de-observacion-de-la-tierra-estan-transformando-la-gestion-de-riesgos-en-colombia/)
+
+[![\[Space-based Measurement, Mapping, and Modeling of Surface Water For Research, Humanitarian, and Water Resources Applications\](https://floodobservatory.colorado.edu/index.html)](images/floodobserv.webp){width="250"}](https://floodobservatory.colorado.edu/index.html)
+
+- Google Flood Hub. [*Link*](https://sites.research.google/floods/l/5.3575199708240095/-71.1670406542645/6.239875).
+
+- FEMA. Hazus. [*Link*](https://www.fema.gov/flood-maps/products-tools/hazus)
+- Europe floods: new tool to estimate water depth and extent. 2024. [*Link*](https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/europe-floods-new-tool-estimate-water-depth-and-extent-2024-09-20_en).
+- Satellite imaging reveals increased proportion of population exposed to floods. Nature, 2021. [*Link*](https://www.nature.com/articles/s41586-021-03695-w).
+- The fraction of the global population at risk of floods is growing. Nature News. 2021. [*Link*](https://www.nature.com/articles/d41586-021-01974-0).
+- ARSET – Monitoring and Modeling Floods using Earth Observations. NASA. [*Link*](https://appliedsciences.nasa.gov/join-mission/training/english/arset-monitoring-and-modeling-floods-using-earth-observations).
+- Global Floods. [*Link*](https://www.globalfloods.eu/) - What’s in Floodwaters? [*Link*](https://www.scientificamerican.com/article/whats-in-floodwaters/?utm_source=twitter&utm_medium=social&utm_campaign=socialflow).
+- \*\*\*Overview of Web Maps for Flood Monitoring. [*Link*](https://www.un-spider.org/links-and-resources/data-sources/daotm-flood-web-maps)
+
+```{figure} https://blogs.worldbank.org/content/dam/sites/blogs/img/detail/mgr/The_share_of_people_living_in_high-risk_flood_zones.png
+:width: 400
+The share of people living in high-risk flood zones. Source: Rentschler, J, Salhab, M and Jafino, B. 2022. Flood Exposure and Poverty in 188 Countries. Nature Communications. [*Link*](https://blogs.worldbank.org/en/climatechange/flood-risk-already-affects-181-billion-people-climate-change-and-unplanned).
+```
+
+```{figure} https://blogs.worldbank.org/content/dam/sites/blogs/img/detail/mgr/The_share_of_population_that_is_flood-exposed_and_living_und_5_50_per_day_0.png
+:width: 400
+The share of population that is flood-exposed and living und \$5.50 per day. Source: Rentschler, J, Salhab, M and Jafino, B. 2022. Flood Exposure and Poverty in 188 Countries. Nature Communications.
+```
+
+```{figure} https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-023-38297-9/MediaObjects/41467_2023_38297_Fig2_HTML.png?as=webp
+:width: 400
+Percentage of the population in each sub-national administrative region that live on floodplains, which is defined as the 1000-year flood extent. The proportion of the reaches that are in each of the floodplain categories for each region is shown by the top pie charts in each box. The proportion of the population settled on the different types of floodplains is shown by the bottom pie chart in each box. [*Link*](https://www.nature.com/articles/s41467-023-38297-9)
+```
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/4zY6-GdprWA
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/iY64O86eLB8
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/qIaw0IgtkfM
+:width: 100%
+Part 1: Overview of Flood Monitoring Tools based on Remote Sensing Observations
+```
+
+```{iframe} https://www.youtube.com/embed/GWSV3SLi40c
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/z681aaybwCU
+:width: 100%
+Introduction to Flood Risk Management
+```
+::::
+
+(evaluacion-del-riesgo-por-inundaciones)=
+## Evaluación del riesgo por inundaciones
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/swr4NlX2bVE
+:width: 100%
+```
+::::
+
+[![\[From flood maps to mind maps: Participatory systems modelling of floods in Limbe, Cameroon\](https://cdkn.org/story/flood-maps-mind-maps-participatory-systems-modelling-floods-limbe-cameroon). In Limbe, Cameroon, flooding is not just caused by heavy rainfall. Rather from a complex interplay of land-use decisions, poor waste management, weak governance and a lack of infrastructure, with cascading impacts on education, transportation, health, and the economy. Tackling this requires a systems‑thinking approach. The following blog by Dr Lum Sonita Awah, a postdoctoral Fellow at the University of the Free State and an early career research fellow with CDKN, shares how participatory systems modelling can be used to create holistic approaches to flood mitigation and management.](https://cdkn.org/sites/default/files/styles/landscape_extra_large_1200_x_900/public/2025-08/Screenshot%202025-08-28%20at%2009.30.59.png?itok=PXo5CnUc){width="400"}](https://cdkn.org/story/flood-maps-mind-maps-participatory-systems-modelling-floods-limbe-cameroon)
+
+(comunicacion-del-riesgo-por-inundaciones)=
+## Comunicación del riesgo por inundaciones
+
+- Flood risk communication: a fundamental tool for disaster risk management. Prevention web. [*Link*](https://www.preventionweb.net/publication/flood-risk-communication-fundamental-tool-disaster-risk-management)
+
+- Flood Risk Communication Toolbox. US Army Corps of Engineers. [*Link*](https://www.iwr.usace.army.mil/Missions/Risk-Analysis-Gateway/Flood-Risk-Communication-Toolbox/).
+
+- Bridging the gap in flood risk communication: a comparative study of community and organizational social media posts using natural language processing. 2025. [*Link*](https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2025.1553746/full)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/B0hObr47J7s
+:width: 100%
+How to Communicate Flood Risk to the Public
+```
+::::
+
+(reduccion-del-riesgo-de-inundaciones)=
+## Reducción del riesgo de inundaciones
+
+```{iframe} https://www.youtube.com/embed/ZtULL-6IcQg
+:width: 100%
+Planning for Safety: How Land Use Decisions Shape Flood Risk. [*Link*](https://www.aaas.org/events/planning-safety-how-land-use-decisions-shape-flood-risk)
+```
+
+(manejo-de-desastres-por-inundaciones)=
+## Manejo de desastres por inundaciones
+
+::::{grid} 2
+```{iframe} https://player.vimeo.com/video/701418128
+:width: 100%
+```
+::::
+
+(lecturas)=
+## Lecturas
+
+- How to Know Your Flood Risk. NYT. 2025. [*Link*](https://www.nytimes.com/2025/07/15/climate/how-to-know-your-flood-risk.html).
+- Flood hazard potential reveals global floodplain settlement patterns. Nature Comms. 2023. [*Link*](https://www.nature.com/articles/s41467-023-38297-9)
+
+(entrenamiento)=
+## Entrenamiento
+
+- NASA: ARSET - Monitoring and Modeling Floods using Earth Observations. [*Link*](https://appliedsciences.nasa.gov/get-involved/training/english/arset-monitoring-and-modeling-floods-using-earth-observations)
+
+(repositorios)=
+## Repositorios
+
+- A Collection of NASA ARSET Courses for Flood Mapping and Synthetic Aperture Radar (SAR). [*Link*](https://github.com/mebauer/floodmapping-sar).
+
+(videos)=
+## Videos
+
+::::{grid} 2
+```{iframe} https://player.vimeo.com/video/701418128
+:width: 100%
+```
+::::
