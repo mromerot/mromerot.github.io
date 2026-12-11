@@ -170,6 +170,12 @@ excluir:
   - grd/sidro.qmd
   - grd/sincelejo.qmd
   - grd/teoria.qmd
+  - educacion/ova/index.qmd   # reescrita como artículo del portal (ver promovidos)
+
+# Páginas migradas de MR-Web reescritas como artículo propio: su tarjeta va en «Artículos del portal».
+# Siguen en datos/migradas.yml para que la dirección vieja de MR-Web redirija.
+promovidos:
+  - educacion/ova.md
 
 # Páginas de MR-Web que pasaron a otro repo (no al portal): ruta en MR-Web → repo local, archivo en ese repo,
 # dirección publicada y etiqueta del pie de la tarjeta. construir.py toma de allí el texto y la fecha.

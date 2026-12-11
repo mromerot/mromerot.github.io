@@ -27,6 +27,9 @@ PRODUCTOS = {p["id"]: p for p in CONF["productos"]}
 FORZADOS = CONF.get("tipos_forzados", {})
 RESUMIR = set(CONF.get("resumir", []))
 EXCLUIR = set(CONF.get("excluir", []))
+# Páginas migradas de MR-Web reescritas como artículo del portal: llevan tarjeta en «Artículos del portal»
+# (su página de MR-Web va en excluir; datos/migradas.yml se conserva por las redirecciones)
+PROMOVIDOS = set(CONF.get("promovidos", []))
 ICONOS = CONF.get("iconos_tarjetas", {})
 # Páginas de MR-Web ya migradas al portal (scripts/qmd_a_myst.py): ruta en MR-Web → ruta en el portal
 _MIG = RAIZ / "datos/migradas.yml"
@@ -269,7 +272,8 @@ def articulos_propios(sid: str) -> list[dict]:
     """Tarjetas de los artículos propios del portal: <id de sección>/<slug>.md (no los _*.md ni las subcarpetas)."""
     out = []
     for f in sorted((RAIZ / sid).glob("*.md")) if (RAIZ / sid).is_dir() else []:
-        if f.name.startswith("_") or f.relative_to(RAIZ).as_posix() in MIGRADAS.values():
+        if f.name.startswith("_") or (f.relative_to(RAIZ).as_posix() in MIGRADAS.values()
+                                       and f.relative_to(RAIZ).as_posix() not in PROMOVIDOS):
             continue  # las páginas migradas de MR-Web salen con su tarjeta de siempre, no como artículo propio
         m = re.match(r"^---\s*\n(.*?)\n---\s*\n", f.read_text(encoding="utf-8"), re.S)
         fm = (yaml.safe_load(m.group(1)) or {}) if m else {}

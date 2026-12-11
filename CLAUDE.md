@@ -34,6 +34,7 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 ## Artículos propios y objetos virtuales de aprendizaje
 
 - Los artículos propios del portal van en la carpeta con el id de su sección (`ia/<slug>.md`, `educacion/<slug>.md`) y en el toc como hijos de la página de sección (`- file: ia.md` con `children:`). La dirección sigue la carpeta: `/educacion/<slug>`. `construir.py` les hace tarjeta en el grupo «Artículos del portal» de su sección, con título, subtítulo, `kn`, `date-modified` e `icono:` del front matter. El ícono del menú se añade en `fijos` de `construir.py`. IA es una sección sin MR-Web: solo tiene artículos propios.
+- Una página migrada que se reescribe como artículo propio (p. ej. `educacion/ova.md`) pasa a «Artículos del portal» con dos líneas en `datos/secciones.yml`: su ruta del portal en `promovidos` y su ruta de MR-Web en `excluir`. Sigue en `datos/migradas.yml` para que la dirección vieja redirija.
 - Resumen visual: `<sección>/_<slug>-resumen-visual.html` → `/rv/<slug>.html`, en el artículo `<div class="rv-lugar rv-src-<slug>"></div>`.
 - Objeto virtual de aprendizaje (HTML, CSS y JS puros, sin servidor): `<sección>/_<slug>-ova.html` → `/ova/<slug>.html` (lo copia `inyectar_js.py`), en el artículo `<div class="ova-lugar ova-src-<slug>"></div>`. `js/resumen-visual.js` lo monta como iframe visible; el OVA ajusta su alto y pide ir a una sección con los mismos mensajes que el resumen visual (`rvAlto`, `rvIr`, `rvTema`).
 
