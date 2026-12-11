@@ -15,7 +15,10 @@ Qué hace:
 - etiqueta `(ancla)=` antes de cada `## ` con el ancla que crea Quarto, para que sigan sirviendo los enlaces #ancla;
 - enlaces a otras páginas de MR-Web: a la página del portal si ya se migró (datos/migradas.yml), si no a mromerot.github.io/web;
 - copia las imágenes y archivos locales enlazados a la carpeta de destino;
-- marca con <!-- MIGRAR: … --> lo que no sabe convertir (HTML crudo, include, código ejecutable, OJS, revealjs).
+- bloques ```{=html} e include .html: lo simple pasa tal cual; lo que lleva <style>, <svg>, <script>, clases o
+  rutas locales va a bloques-html/<id>.html (iframe que ajusta su alto); los resúmenes visuales de MR-Web se
+  adaptan al contrato del portal (_<slug>-resumen-visual.html junto a la página);
+- marca con <!-- MIGRAR: … --> lo que no sabe convertir (include de .qmd, código ejecutable, OJS, revealjs).
 Con --toc añade la página como hija de su sección en myst.yml (o de --padre <archivo.md>). Registra el par en
 datos/migradas.yml. Con --indice solo registra el par (un índice de MR-Web que reemplaza una página del portal).
 Sale con código 2 si quedó algo marcado MIGRAR (la página necesita trabajo a mano).
@@ -42,6 +45,101 @@ ADMON = {"note": "note", "tip": "tip", "important": "important", "warning": "war
 FUERA_FM = {"format", "editor", "toc", "toc-depth", "toc-title", "toc-location", "execute", "number-sections",
             "code-fold", "jupyter", "engine", "freeze", "page-layout", "title-block-banner"}
 avisos: list[str] = []
+CITAS = [False]                  # la página que se convierte tiene bibliografía
+GENERADOS: dict[Path, str] = {}   # archivos que escribe la conversión (bloques HTML, resúmenes visuales adaptados)
+BLOQUES = RAIZ / "bloques-html"   # inyectar_js.py lo copia a _build/html/bloque/
+
+# Contrato con js/resumen-visual.js (el mismo de los resúmenes visuales del portal): alto, tema y «ir a la sección».
+CONTRATO = """<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')},'*')},true);
+})();</script>"""
+# En el iframe, el alto lo pone el portal según el contenido: si el contenido se redibuja al cambiar el alto de la
+# ventana, crece sin fin. Los manejadores de «resize» solo corren cuando cambia el ancho.
+SOLO_ANCHO = """<script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script>"""
+BASE_CSS = ("*,*::before,*::after{box-sizing:border-box}"
+            "body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;"
+            "font-size:16px;line-height:1.5;color:#212529}"
+            "h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}"
+            "img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}")
+
+
+def documento(cuerpo: str, titulo: str, css: str = "", cabecera: str = "") -> str:
+    """HTML completo para un iframe del portal. Con reglas de tema oscuro propias (quarto-dark) va transparente;
+    sin ellas, sobre fondo blanco para que se lea igual en el tema oscuro del portal."""
+    tema = "quarto-dark" in cuerpo or "quarto-dark" in css or "body.oscuro" in cuerpo
+    fondo = "body{background:transparent}body.oscuro{color:#e6e6e6}" if tema else \
+        "body{background:#fff;border-radius:6px}"
+    return (f'<!DOCTYPE html>\n<html lang="es"><head><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo}</title>'
+            f'<base target="_top">{SOLO_ANCHO}<style>{BASE_CSS}{fondo}</style>'
+            + (f"<style>{css}</style>" if css.strip() else "") + cabecera +
+            f"</head><body>\n{cuerpo}\n{CONTRATO}</body></html>\n")
+
+
+def html_recursos(h: str, origen: Path, destino: Path, mig) -> str:
+    """Reescribe src/href de un bloque que irá en /bloque/: páginas → portal o /web/; archivos → bloques-html/recursos/."""
+    def r(m):
+        at, q, v = m.group(1), m.group(2), m.group(3)
+        if re.match(r"^[a-z]+:|^#|^//|^data:|^\$\{", v) or not v.strip():
+            return m.group(0)
+        ruta, _, frag = v.partition("#")
+        abs_ = (MRWEB / unquote(ruta).lstrip("/")).resolve() if ruta.startswith("/") else (origen.parent / unquote(ruta)).resolve()
+        try:
+            rel = abs_.relative_to(MRWEB).as_posix()
+        except ValueError:
+            return m.group(0)
+        if rel.endswith((".qmd", ".ipynb", ".md", ".html")) and not (abs_.suffix == ".html" and abs_.exists()):
+            return f"{at}={q}{enlace(v, origen, destino, mig, {})}{q}"
+        if not abs_.exists():
+            avisos.append(f"Archivo de un bloque HTML que no existe en MR-Web: {v}")
+            return f"{at}={q}{URL_BASE}{rel}{q}"
+        nuevo = rel.replace(" ", "-")
+        GENERADOS[BLOQUES / "recursos" / nuevo] = abs_   # Path: se copia
+        return f"{at}={q}recursos/{quote(nuevo)}{('#' + frag) if frag else ''}{q}"
+    return re.sub(r'\b(src|href|poster)=(["\'])([^"\']*)\2', r, h)
+
+
+def bloque_html(h: str, origen: Path, destino: Path, mig, css: str, cabecera: str, n: int) -> list[str]:
+    """Un bloque ```{=html} o un include .html de MR-Web. Lo simple (sin estilos, SVG, script ni rutas locales) pasa
+    tal cual a MyST; lo demás va a bloques-html/<id>.html, servido como iframe que ajusta su alto."""
+    visible = re.sub(r"<style\b.*?</style>|<!--.*?-->|<meta\b[^>]*>|<title>.*?</title>|</?(?:html|head|body)\b[^>]*>", "", h, flags=re.S | re.I)
+    if not visible.strip():
+        return []  # solo estilos o metadatos: no hay nada que mostrar
+    if re.search(r'<details[^>]*class="rv-dd"', h) and 'id="rv"' in h:   # resumen visual de MR-Web
+        return resumen_visual(h, origen, destino)
+    simple = not re.search(r"<(style|script|svg|canvas|link|math|img|video|object)\b|\bclass=", h, re.I) and \
+        not re.search(r'\b(?:src|href)="(?!https?:|mailto:|#)', h)
+    if simple:
+        return ["<div>"] + [x for x in h.splitlines() if x.strip()] + ["</div>"]
+    ident = re.sub(r"\.md$", "", destino.relative_to(RAIZ).as_posix()).replace("/", "-").lower() + f"-{n}"
+    GENERADOS[BLOQUES / f"{ident}.html"] = documento(html_recursos(h, origen, destino, mig), ident, css, cabecera)
+    return [f'<div class="bloque-html bloque-src-{ident}"></div>']
+
+
+def resumen_visual(h: str, origen: Path, destino: Path) -> list[str]:
+    """Resumen visual de MR-Web (fragmento <details class="rv-dd">) → documento con el contrato del portal,
+    junto a la página como _<slug>-resumen-visual.html (inyectar_js.py lo copia a /rv/<slug>.html)."""
+    t = re.search(r'class="rv-dd-header-title">(.*?)</span>', h, re.S)
+    titulo = re.sub(r"<[^>]+>", "", t.group(1)).strip() if t else "Resumen visual interactivo del artículo"
+    cuerpo = re.sub(r"^\s*<details[^>]*>\s*<summary>.*?</summary>", "", h, count=1, flags=re.S)
+    cuerpo = re.sub(r"</details>\s*$", "", cuerpo.rstrip())
+    slug = resumen_visual.slug
+    GENERADOS[destino.parent / f"_{slug}-resumen-visual.html"] = documento(cuerpo, titulo)
+    return [f'<div class="rv-lugar rv-src-{slug}">{titulo}</div>']
+
+
+resumen_visual.slug = ""
 
 
 def migradas() -> dict[str, str]:
@@ -68,8 +166,8 @@ def ancla_myst(t: str) -> str:
 
 # ---------- divs de Pandoc (:::) → directivas MyST, con fences anidados bien contados ----------
 
-ABRE = re.compile(r"^(?P<c>:{3,})\s*(?:\{(?P<attr>[^}]*)\}|(?P<cls>[\w-]+))\s*$")
-CIERRA = re.compile(r"^:{3,}\s*$")
+ABRE = re.compile(r"^ {0,3}(?P<c>:{3,})\s*(?:\{(?P<attr>[^}]*)\}|(?P<cls>[\w-]+))\s*$")
+CIERRA = re.compile(r"^ {0,3}:{3,}\s*$")
 
 
 def attrs(s: str) -> tuple[list[str], dict[str, str]]:
@@ -126,6 +224,10 @@ def emitir(nodos, salida: list[str]):
         sub_prof = max([prof(h) for h in dentro if isinstance(h, dict)] or [0])
         c = ":" * (3 + sub_prof)
         callout = next((x for x in cl if x.startswith("callout-")), None)
+        mid = re.search(r"\{[^}]*#([A-Za-z][\w-]*)", n["crudo"])  # {#ancla …}: se conserva como etiqueta MyST
+        if mid and not mid.group(1).startswith("viz") and (callout or not any(
+                k in cl for k in ("panel-tabset", "mrw-cards-grid", "mrw-card"))):
+            salida.extend(["", f"({ancla_myst(mid.group(1))})="])
         if callout:
             tipo = ADMON.get(callout.removeprefix("callout-"), "note")
             titulo = kv.get("title", "")
@@ -228,7 +330,9 @@ def recurso_destino(rel: str, origen: Path, destino: Path) -> Path:
 
 def enlace(dest: str, origen: Path, destino: Path, mig: dict[str, str], copias: dict[str, Path]) -> str:
     """Reescribe un destino de enlace o imagen relativo (o absoluto desde la raíz de MR-Web, «/grd/…»)."""
-    if re.match(r"^[a-z]+:|^#|^//|^mailto:", dest):
+    if dest.startswith("#"):  # ancla en la misma página: sin tildes ni %xx, como las etiquetas MyST
+        return "#" + ancla_myst(unquote(dest[1:])) if len(dest) > 1 else dest
+    if re.match(r"^[a-z]+:|^//|^mailto:", dest):
         return dest
     ruta, _, frag = dest.partition("#")
     if not ruta:
@@ -280,6 +384,9 @@ def linea(l: str, origen: Path, destino: Path, mig, copias, marcas: list[str]) -
         if pie:
             out.append(pie)
         return out + ["```"]
+    # etiquetas de documento HTML pegadas dentro de la página: React no puede hidratarlas (error #418)
+    if re.match(r"^\s*(</?(html|head|body)\b[^>]*>|<!DOCTYPE[^>]*>|<meta\b[^>]*>|<title>.*</title>)\s*$", l, re.I):
+        return []
     if re.search(r"\{\{<\s*(pagebreak|lipsum)", l):
         return []
     if re.search(r"\{\{<", l):
@@ -330,7 +437,9 @@ def linea(l: str, origen: Path, destino: Path, mig, copias, marcas: list[str]) -
             out += ["", f"{sang}```{{iframe}} {url_video(u)}", f"{sang}:width: 100%"] + ([f"{sang}{alt}"] if alt else []) + [f"{sang}```", ""]
         return out
     # @usuario (redes sociales): en MyST sería una cita; se escapa. No toca correos, URLs ni @fig-…
-    l = re.sub(r"(?<![\w/\\.])@(?!(?:fig|tbl|sec|eq)-)(?=\w)", r"\\@", l)
+    if not CITAS[0]:  # con bibliografía, @clave es una cita y se deja
+        l = re.sub(r"(?<![\w/\\.])@(?!(?:fig|tbl|sec|eq)-)(?=\w)", r"\\@", l)
+    l = re.sub(r"`([^`]*)`\{=html\}", r"\1", l)  # HTML en línea de Pandoc
     # enlaces e imágenes en línea
     l = en_linea(l, origen, destino, mig, copias)
     l = re.sub(r"(?<!\!)\[([^\]]+)\]\{[^}]*\}", r"\1", l)          # spans
@@ -348,6 +457,8 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     fm = (yaml.safe_load(fm_m.group(1)) or {}) if fm_m else {}
     cuerpo = txt[fm_m.end():] if fm_m else txt
     marcas: list[str] = []
+    GENERADOS.clear()
+    CITAS[0] = False
     if "revealjs" in str(fm.get("format", "")):
         marcas.append("formato revealjs (diapositivas)")
     for k in list(fm):  # claves escritas con mayúscula (Title:) que Quarto no reconoce
@@ -358,8 +469,30 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
             fm.pop(k)
     if fm.get("bibliography") and not re.search(r"\[@|(?<![\w@\\])@[A-Za-z][\w:-]*\d", cuerpo):
         fm.pop("bibliography")  # sin citas: la bibliografía sobra (y su ::: {#refs})
-    elif fm.get("bibliography"):
-        marcas.append("citas con bibliography (revisar la bibliografía en MyST)")
+    elif fm.get("bibliography"):  # MyST lee .bib con citas [@clave]: se copia el archivo junto a la página
+        CITAS[0] = True
+        bibs = fm["bibliography"] if isinstance(fm["bibliography"], list) else [fm["bibliography"]]
+        for b in bibs:
+            if (origen.parent / b).exists():
+                GENERADOS[destino.parent / b] = (origen.parent / b).resolve()
+            else:
+                marcas.append(f"bibliografía {b} no encontrada")
+    # CSS de cabecera de la página (format: html: include-in-header / css): va a sus bloques HTML
+    css, cabecera = "", ""
+    fmt = (fm.get("format") or {}) if isinstance(fm.get("format"), dict) else {}
+    hh = (fmt.get("html") or {}) if isinstance(fmt.get("html"), dict) else {}
+    for k in ("include-in-header", "css"):
+        v = hh.get(k)
+        for x in (v if isinstance(v, list) else [v] if v else []):
+            if isinstance(x, dict):
+                cabecera += x.get("text", "")
+            elif (origen.parent / x).exists():
+                t = (origen.parent / x).read_text(encoding="utf-8")
+                if k == "css":
+                    css += t
+                else:
+                    css += "\n".join(re.findall(r"<style[^>]*>(.*?)</style>", t, re.S))
+                    cabecera += "".join(re.findall(r"<script.*?</script>", t, re.S))
     if "categories" in fm:
         fm["tags"] = fm.pop("categories")
     if not fm.get("lang"):
@@ -370,8 +503,60 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     # bloques de código especiales primero (para no tocarlos línea a línea)
     salida_pre: list[str] = []
     i = 0
+    nb = 0
     while i < len(lineas_in):
         l = lineas_in[i]
+        mg = re.match(r"^(\s*)(`{3,}|~{3,})(?!\s*\{(?:=html|r|python|ojs|julia|bash)\b)", l)
+        if mg:  # bloque de código normal (p. ej. ejemplos de Quarto): se copia sin tocar
+            fin = i + 1
+            while fin < len(lineas_in) and not re.match(rf"^\s*{re.escape(mg.group(2))}\s*$", lineas_in[fin]):
+                fin += 1
+            salida_pre.extend(lineas_in[i:fin + 1])
+            i = fin + 1
+            continue
+        mt = re.match(r"^:{3,}\s*\{#(viz\d+)\s+\.tableauPlaceholder", l)
+        if mt:  # incrustación de Tableau Public (div + script de la página) → iframe directo a la vista
+            fin = i + 1
+            while fin < len(lineas_in) and not CIERRA.match(lineas_in[fin]):
+                fin += 1
+            trozo = "\n".join(lineas_in[i:fin]).replace("&#47;", "/")
+            nm = re.search(r"<param name='name' value='([^']+)'", trozo)
+            pa = re.search(r"<param name='path' value='([^']+)'", trozo)
+            url = (f"https://public.tableau.com/views/{nm.group(1)}" if nm else
+                   f"https://public.tableau.com/{pa.group(1)}" if pa else None)
+            if url:
+                salida_pre += ["", f"```{{iframe}} {url}?:embed=y&:showVizHome=no", ":width: 100%", "```", ""]
+            else:
+                marcas.append("Tableau sin vista reconocible")
+            i = fin + 1
+            # el script de la página que dimensiona la incrustación ya no hace falta
+            k = i
+            while k < len(lineas_in) and not lineas_in[k].strip():
+                k += 1
+            if k < len(lineas_in) and re.match(r"^`{3,}\s*\{=html\}", lineas_in[k]):
+                f2 = k + 1
+                while f2 < len(lineas_in) and not lineas_in[f2].startswith("```"):
+                    f2 += 1
+                if mt.group(1) in "\n".join(lineas_in[k:f2]):
+                    i = f2 + 1
+            continue
+        mi = re.match(r"^\s*\{\{<\s*include\s+(\S+?)\s*>\}\}\s*$", l)
+        # include solo dentro de un bloque ```{=html}: es el mismo include
+        if not mi and re.match(r"^`{3,}\s*\{=html\}\s*$", l) and i + 2 < len(lineas_in) and re.match(r"^`{3,}\s*$", lineas_in[i + 2]):
+            mi = re.match(r"^\s*\{\{<\s*include\s+(\S+?)\s*>\}\}\s*$", lineas_in[i + 1])
+            if mi:
+                i += 2
+        if mi:
+            inc = (origen.parent / mi.group(1)).resolve()
+            if inc.suffix == ".html" and inc.exists():
+                nb += 1
+                resumen_visual.slug = re.sub(r"^_|-resumen-visual$", "", inc.stem)
+                salida_pre.extend(bloque_html(inc.read_text(encoding="utf-8"), inc, destino, mig, css, cabecera, nb))
+            else:
+                marcas.append(f"include {mi.group(1)}")
+                salida_pre.append(f"<!-- MIGRAR: include {mi.group(1)} -->")
+            i += 1
+            continue
         m = re.match(r"^(`{3,})\s*\{(=html|r|python|ojs|julia|bash)[^}]*\}", l)
         if m:
             fin = i + 1
@@ -379,8 +564,11 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
                 fin += 1
             tipo = m.group(2)
             if tipo == "=html":
-                marcas.append("HTML crudo ```{=html}")
-                salida_pre.append("<!-- MIGRAR: HTML crudo (MyST lo rechaza): pasarlo a un HTML aparte servido por iframe -->")
+                nb += 1
+                resumen_visual.slug = Path(dst_rel).stem + (f"-{nb}" if nb > 1 else "")
+                salida_pre.extend(bloque_html("\n".join(lineas_in[i + 1:fin]), origen, destino, mig, css, cabecera, nb))
+                i = fin + 1
+                continue
             else:
                 marcas.append(f"código ejecutable {tipo}")
                 salida_pre.append(f"<!-- MIGRAR: bloque {tipo} ejecutable (el portal no ejecuta código) -->")
@@ -414,6 +602,8 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     final: list[str] = []
     emitir(arbol(proc)["hijos"], final)
 
+    final = desplegables(final)
+
     # La etiqueta (ancla)= no puede repetirse: numerar las repetidas como hace Pandoc (-1, -2…)
     vistos: dict[str, int] = {}
     for k, l in enumerate(final):
@@ -430,6 +620,49 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     cab = yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=1000).strip()
     nota = f"<!-- Migrado de MR-Web: {src_rel} → {dst_rel} (scripts/qmd_a_myst.py) -->"
     return f"---\n{cab}\n---\n\n{nota}\n\n{cuerpo_out}", marcas, copias
+
+
+def desplegables(lineas: list[str]) -> list[str]:
+    """<details><summary>T</summary> … </details> → {dropdown} de MyST: dentro de HTML, MyST no lee el Markdown
+    (Pandoc sí). Vallas de 8 dos puntos (7, 6… si se anidan) para no chocar con las directivas de dentro."""
+    out, pila, cod, i = [], [], None, 0
+    while i < len(lineas):
+        l = lineas[i]
+        mc = re.match(r"^\s*(`{3,}|~{3,})", l)
+        if cod:
+            out.append(l)
+            if mc and l.strip().startswith(cod) and not l.strip()[len(cod):].strip():
+                cod = None
+            i += 1
+            continue
+        if mc:
+            cod = mc.group(1); out.append(l); i += 1
+            continue
+        md = re.match(r"^\s*<details(\s+open)?[^>]*>\s*(.*)$", l)
+        if md:
+            resto = md.group(2).strip()
+            j = i + 1
+            if not resto:  # el <summary> puede venir en las líneas siguientes
+                while j < len(lineas) and not lineas[j].strip():
+                    j += 1
+                resto = lineas[j].strip() if j < len(lineas) else ""
+                j += 1
+            ms = re.match(r"^<summary>(.*?)</summary>\s*(.*)$", resto, re.S)
+            if ms:
+                c = ":" * (8 - min(len(pila), 4))
+                pila.append(c)
+                out += ["", f"{c}{{dropdown}} {ms.group(1).strip()}"] + ([":open:"] if md.group(1) else []) + [""]
+                if ms.group(2).strip():
+                    out.append(ms.group(2))
+                i = j
+                continue
+        if pila and re.match(r"^\s*</details>\s*$", l):
+            out += ["", pila.pop(), ""]
+            i += 1
+            continue
+        out.append(l)
+        i += 1
+    return out
 
 
 def registrar(src_rel: str, dst_rel: str):
@@ -479,6 +712,12 @@ def main():
     texto, marcas, copias = convertir(src_rel, dst_rel)
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(texto, encoding="utf-8")
+    for dst, contenido in GENERADOS.items():
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        if isinstance(contenido, Path):
+            shutil.copy2(contenido, dst)
+        else:
+            dst.write_text(contenido, encoding="utf-8")
     for rel, dst in sorted(copias.items()):
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(MRWEB / rel, dst)
@@ -486,7 +725,8 @@ def main():
     if "--toc" in sys.argv:
         padre = sys.argv[sys.argv.index("--padre") + 1] if "--padre" in sys.argv else None
         agregar_toc(dst_rel, padre)
-    print(f"{src_rel} → {dst_rel}" + (f" · {len(copias)} archivos copiados" if copias else ""))
+    print(f"{src_rel} → {dst_rel}" + (f" · {len(copias)} archivos copiados" if copias else "")
+          + (f" · {len(GENERADOS)} bloques/recursos generados" if GENERADOS else ""))
     for a in avisos:
         print("  AVISO ", a)
     for m in dict.fromkeys(marcas):

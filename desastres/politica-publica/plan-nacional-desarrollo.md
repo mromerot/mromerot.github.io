@@ -1,0 +1,857 @@
+---
+title: Plan Nacional de Desarrollo 2026-2030
+subtitle: Cómo están organizadas las Bases del PND «Colombia, la Patria Milagro», qué contiene cada eje y qué lugar ocupan los desastres y la ciencia y la tecnología
+author: Mauricio Romero Torres
+date: 2026-11-30
+date-modified: 2026-12-05
+lang: es
+keywords:
+- Plan Nacional de Desarrollo
+- PND 2026-2030
+- Patria Milagro
+- reconstrucción
+- resiliencia
+- Fondo Milagro
+- CTeI
+- sismo del 10 de agosto de 2026
+tags:
+- política pública
+- gestión del riesgo de desastres
+- ciencia y tecnología
+---
+
+<!-- Migrado de MR-Web: grd/politica-publica/plan-nacional-desarrollo.qmd → desastres/politica-publica/plan-nacional-desarrollo.md (scripts/qmd_a_myst.py) -->
+
+:::{note} Sobre este análisis
+
+**Documento analizado:** *Bases del Plan Nacional de Desarrollo 2026-2030. Colombia, la Patria Milagro*, versión del 13 de noviembre de 2026, 496 páginas en PDF. Las páginas citadas son las del PDF, que coinciden con las del índice del documento.
+
+**Qué es:** una lectura de lo general a lo particular. Primero, la estructura del documento y qué es cada nivel. Después, cada eje con sus temas. Luego, dos temas transversales: los desastres y la ciencia y la tecnología. Por último, una lectura a fondo del eje 7, «Reconstrucción, transformación y resiliencia», frente a los instrumentos de gestión del riesgo y de CTeI que trata este sitio.
+
+**Cómo se hizo:** el texto del PDF se segmentó automáticamente en ejes, temas y estrategias a partir del índice. Las menciones se contaron con expresiones regulares y los pasajes se leyeron y clasificaron a mano; el eje 7 se leyó completo. Ver [Método y fuentes](#metodo-y-fuentes).
+
+**Fecha del análisis:** 30 de noviembre de 2026.
+:::
+
+(vision-general)=
+## Visión general
+
+<div class="rv-lugar rv-src-pnd-rv-general">Resumen visual del Plan Nacional de Desarrollo 2026-2030</div>
+
+Las Bases del PND 2026-2030 organizan la acción del Gobierno en **siete ejes**: «La Patria Milagro articula siete ejes en torno a un propósito común: transformar las capacidades del país en bienestar para las familias, libertad económica para los ciudadanos y desarrollo económico sostenible e inclusivo, construido desde las regiones» (p. 318). Cuatro principios rectores atraviesan el plan: la vida, la familia, la libertad y la seguridad (p. 10).
+
+(como-esta-organizado-el-documento)=
+### Cómo está organizado el documento
+
+El documento tiene dos partes:
+
+- **Una parte de visión** (páginas 9 a 98), sin numeración: el capítulo «La Patria Milagro» y un capítulo por eje, escritos como discurso político.
+- **Una parte programática** (páginas 99 a 496), numerada del 1 al 7, con la jerarquía eje → tema → estrategia → iniciativa.
+
+| Nivel | Cuántos | Cómo lo nombra el documento | Qué es en términos de planeación | Ejemplo del eje 5 |
+|---|---|---|---|---|
+| Capítulos de visión | 8 (1 general + 1 por eje) | Sin número | Narrativa política del plan y de cada eje, en las pp. 9-98. Son 8 capítulos: uno general, «La Patria Milagro», y uno de visión por cada uno de los 7 ejes | «Milagro Económico» (pp. 66-93) |
+| **Ejes** | 7 | «Eje» o «Capítulo» (1 a 7) | Gran apuesta de política, con una visión y una meta a 2030. **No es un programa**: agrupa objetivos de varios sectores. Cumple el papel de los «pactos» o «transformaciones» de planes anteriores | 5. Milagro económico: «No hay Patria Milagro sin una economía milagro. Y para eso, la misión es crecer» |
+| **Temas** | 30 | «Tema» o «temática» (x.y) | Un **problema con su diagnóstico** (cifras, causas) y un **objetivo** declarado: «el objetivo de este tema es…». Es el nivel de objetivo | 5.1 Recuperación y fortalecimiento de la inversión privada: «aumentar la inversión productiva y mejorar su ejecución en sectores con capacidad para generar empleo y valor agregado» |
+| **Estrategias** | 123 | «Estrategia» (x.y.z) | **Línea de acción** que agrupa iniciativas. No trae metas, indicadores ni presupuesto propios | 5.1.1 Reglas de juego, seguridad jurídica y estabilidad regulatoria |
+| **Iniciativas** | unas 367 | Subtítulo sin número dentro de la estrategia | El **nivel operativo**: una entidad responsable «implementará», «desarrollará» o «liderará» algo con nombre propio. Aquí aparecen los **programas, planes, sistemas, proyectos y políticas nacionales** | En 5.1.1: «Confianza y calidad regulatoria», «Coordinación de permisos y proyectos estratégicos», «Obras que avanzan» y «Gestión ambiental y capacidad institucional» |
+
+: Jerarquía de las Bases del PND 2026-2030. Los conteos de ejes, temas y estrategias salen del índice; el de iniciativas es una detección automática de subtítulos y es aproximado.
+
+Tres precisiones sobre lo que el documento **no** es:
+
+1. **No es un plan de inversiones.** Las Bases no traen tablas de metas, indicadores con línea base ni montos por estrategia. Remiten una y otra vez al Plan Plurianual de Inversiones, al Marco Fiscal de Mediano Plazo y al Marco de Gasto de Mediano Plazo: casi toda iniciativa queda «sujeta a la disponibilidad de recursos». Las cifras de inversión estarán en el Plan Plurianual y en la ley del plan, que este análisis no revisó.
+2. **Los nombres no dicen el tipo de intervención.** Una iniciativa puede ser un **programa** («Programa de soluciones habitacionales en suelo seguro», 7.1.1), un **plan nacional** («Plan Nacional de Manejo Integral del Fuego», 7.4.1), un **sistema de información** («Sistema Nacional de Información para la Gestión del Riesgo de Desastres», 7.4.1), una **estrategia nacional** («Estrategia Nacional de Pérdidas y Daños», 7.4.1), un **portafolio de proyectos** («Portafolio nacional de proyectos contra la erosión costera», 7.4.1), una **política** («Política nacional de mantenimiento y gestión de activos de infraestructura», 5.1.7) o un **proyecto con nombre propio** («Proyecto Ojo de Águila», 3.1.4). Para saber qué es, hay que leer el verbo y la entidad responsable.
+3. **Los ejes se cruzan.** Muchas iniciativas se declaran «articuladas» con otro eje. Por ejemplo, la vivienda para afectados del sismo está en el eje 5 (5.1.6) y en el eje 7 (7.1.1), y los escenarios deportivos, en el eje 4 (4.4.9) y en el eje 7 (7.1.3).
+
+**Ejemplo: cómo se lee un número del PND (5 → 5.1 → 5.1.1 → iniciativa).** Cuantos más dígitos tiene el número, más concreto es el nivel:
+
+- El **eje 5**, «Milagro económico», es un eje estratégico: una apuesta de política con varios objetivos.
+- El **5.1** es un tema: un problema, el bajo nivel de inversión privada, con un objetivo, aumentarla.
+- El **5.1.1** es una estrategia: la línea de acción sobre reglas de juego y seguridad jurídica.
+- Dentro del 5.1.1, **«Obras que avanzan»** es una iniciativa. Su formato es el de un programa nacional, con una entidad responsable y un alcance definido, aunque el documento no le asigna presupuesto.
+
+(los-siete-ejes)=
+## Los siete ejes
+
+Cada eje tiene su propio resumen visual, con una caja por tema. Debajo de cada resumen se lista cada tema con su objetivo, sus estrategias y sus páginas, y las iniciativas con nombre propio que se detectaron.
+
+(eje-1)=
+### 1. Milagro de las regiones
+
+El eje sitúa a los territorios como protagonistas del desarrollo. Agrupa el país en 13 Regiones Milagro, alrededor de las cuales se estructuran megaproyectos y proyectos de alto impacto, y fortalece las capacidades, la información y la coordinación de los gobiernos territoriales.
+
+*Páginas 99 a 144 · 4 temas · 6 estrategias.*
+
+<div class="rv-lugar rv-src-pnd-rv-eje-1">Resumen visual del eje 1: Milagro de las regiones</div>
+
+(tema-1-1)=
+#### 1.1 Megaproyectos y proyectos de alto impacto regional
+
+**Objetivo.** Convertir necesidades y vocaciones regionales en megaproyectos y proyectos de alto impacto financiables. *(p. 103)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 1.1.1 Inversión estratégica para el desarrollo de las regiones | 123-125 | Megaproyectos de la Patria Milagro; Inversión interjurisdiccional; Proyectos de alto impacto local; Asignación para la Inversión Regional de Megaproyectos y de proyectos de alto impacto regional |
+
+(tema-1-2)=
+#### 1.2 Fortalecimiento de la capacidad institucional territorial
+
+**Objetivo.** Dar a los gobiernos territoriales capacidades para convertir planes y recursos en inversiones. *(p. 125)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 1.2.1 Integración de la medición de capacidades, nueva metodología y asistencia técnica diferencial evaluada por capacidades instaladas | 126-127 | Actualización e implementación de la Política Integral de Asistencia Técnica; Implementación del Programa de Formación para el Desarrollo Territorial y el modelo de gestión de conocimiento; Actualización de los instrumentos de medición |
+| 1.2.2 Modernización de la gestión financiera y asociativa de los territorios | 127-128 | Implementación de una ruta de fortalecimiento de la cooperación y la interjurisdiccionalidad territorial; Implementación de un programa de modernización de la gestión financiera territorial; Programación orientada a resultados |
+
+(tema-1-3)=
+#### 1.3 Información estratégica y modernización de la gestión territorial
+
+**Objetivo.** Información territorial confiable, oportuna e interoperable para planear e invertir. *(p. 129)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 1.3.1 Integración, monitoreo y simplificación de la información territorial | 130-133 | Integración e interoperabilidad de la información territorial; Racionalización de reportes y requerimientos de información territorial; Monitoreo y aprovechamiento estratégico de la información territorial; Reingeniería y trazabilidad de los flujos de regalías; Fortalecimiento del catastro multipropósito para la generación de valor público; Interrelación, interoperabilidad y ventanilla única de catastro–registro; Servicios digitales y participación; Gobierno de datos, automatización e inteligencia territorial; Sostenibilidad del ciclo catastral |
+| 1.3.2 Descentralización de funciones | 133-134 | Formulación e implementación de un programa de descentralización de funciones nacionales; Habilitación de gestores catastrales |
+
+(tema-1-4)=
+#### 1.4 Articulación Nación-territorio
+
+**Objetivo.** Coordinar responsabilidades, financiación, capacidades e información entre Nación y territorios. *(p. 134)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 1.4.1 Articulación Nación-territorio y gobernanza multinivel | 136-141 | Interlocución Nación-regiones; Asignación para la Ciencia, Tecnología e Innovación (CTeI); Fondo de Ahorro y Estabilización (FAE); Metodología técnica de ajuste a la destinación de excedentes del sector propósito general del FONPET; Implementación de una estrategia para la articulación de instrumentos de ordenamiento territorial; Diseño e implementación de agenda de modernización y coordinación de ordenamiento territorial; Redes de ciudades articuladoras del territorio; Zonificación ambiental participativa; Estructuración e implementación de un programa de zonas económicas especiales para atraer inversión productiva |
+
+(eje-2)=
+### 2. Talento, conocimiento e innovación
+
+Conecta la educación, la formación para el trabajo y el talento científico con el desarrollo social y productivo. Aquí la ciencia, la tecnología y la innovación aparecen como formación de talento (tema 2.3).
+
+*Páginas 145 a 172 · 3 temas · 8 estrategias.*
+
+<div class="rv-lugar rv-src-pnd-rv-eje-2">Resumen visual del eje 2: Talento, conocimiento e innovación</div>
+
+(tema-2-1)=
+#### 2.1 Educación transformadora, con calidad y equidad
+
+**Objetivo.** Educación con acceso, permanencia, calidad y equidad, de la primera infancia a la superior. *(p. 147)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 2.1.1 Condiciones y entornos seguros para aprender | 150-152 | Libertad y responsabilidad de las familias para educar como garantía plena de su derecho; Conectividad educativa sostenible para el futuro; Modelo integral de formación tecnológica y digital; Rehabilitación, recuperación y reconstrucción de sedes educativas |
+| 2.1.2 Formación integral, pertinencia de los aprendizajes y equidad | 152-155 | Protección de la vida humana, la familia y la libertad frente al adoctrinamiento ideológico; Dignificación del Maestro como Coprotagonista del Proceso educativo en todos los niveles; Ecosistema de evaluación de la calidad de la educación pertinente y coherente en todos los niveles educativos; Educación económica y financiera para el desarrollo de la Patria Milagro |
+| 2.1.3 Acceso, permanencia y culminación desde la educación inicial a la educación superior sin interrupciones | 156-157 | Plan Nacional de Educación Inicial en el marco de la atención integral a la primera infancia; Mecanismos de acceso, permanencia y graduación para trayectorias educativas completas |
+| 2.1.4 Modernización de los sistemas de información y de gestión de la educación con enfoque territorial | 157-158 | — |
+
+(tema-2-2)=
+#### 2.2 Pertinencia ocupacional y social de los procesos de formación en Colombia
+
+**Objetivo.** Formación para el trabajo con trayectorias continuas y reconocidas por el sector productivo. *(p. 158)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 2.2.1 Educación media y tránsito a la formación posmedia | 161-162 | Acceso a formación de calidad y pertinencia para la proyección laboral de los graduados |
+| 2.2.2 Aprendizaje continuo para la movilidad laboral | 162-165 | SENA 8-80: Aprendizaje a lo largo de la vida; Talento digital para trabajar y prosperar; Apropiación digital en los territorios: redes, incentivos y aprendizaje innovador; Reconversión y actualización de trabajadores: competencias y habilidades verdes; Vida antes, durante y después del podio; Fortalecimiento de habilidades digitales en mujeres |
+| 2.2.3 Oferta formativa conectada con la demanda productiva | 165-167 | Ampliación del modelo dual y virtual en todos los niveles educativos con enfoque territorial; Revisión de la gobernanza del Marco Nacional de Cualificaciones; Subsistema de formación para el trabajo; Mecanismo de seguimiento de las necesidades de talento en tecnologías de la información; Formación dual vinculada a sectores verdes |
+
+(tema-2-3)=
+#### 2.3 Formación para la creación y apropiación del conocimiento
+
+**Objetivo.** Capacidades para generar, apropiar y usar conocimiento científico, tecnológico y de innovación. *(p. 167)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 2.3.1 Talento para la innovación basada en conocimiento | 169-170 | Formación de talento CTeI a lo largo de la vida; Programa de Internacionalización del Sistema Educativo para el desarrollo humano integral; Conocimiento e innovación para transformar la gestión pública |
+
+(eje-3)=
+### 3. Patriotismo constitucional
+
+Agrupa seguridad y defensa, justicia, democracia, víctimas y política exterior, bajo la idea de que la seguridad es la base para proteger los derechos y hacer efectivo el orden constitucional.
+
+*Páginas 173 a 230 · 5 temas · 20 estrategias.*
+
+<div class="rv-lugar rv-src-pnd-rv-eje-3">Resumen visual del eje 3: Patriotismo constitucional</div>
+
+(tema-3-1)=
+#### 3.1 Seguridad y Defensa e Inteligencia Estratégica. Autoridad legítima: El Estado vuelve, permanece y transforma
+
+**Objetivo.** Control territorial permanente y soberanía, con legitimidad y respeto a los derechos humanos. *(p. 176)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 3.1.1 Modelo Nacional de Recuperación, Estabilización y Transformación de Territorios mediante la articulación de operaciones, inteligencia, judicialización y acción estatal para el desarrollo regional | 178-179 | — |
+| 3.1.2 Defensa nacional y protección de las fronteras | 179-179 | — |
+| 3.1.3 Seguridad y convivencia ciudadana para enfrentar el miedo y recuperar la confianza en las instituciones | 179-181 | Formulación de la política pública de seguridad, convivencia ciudadana y justicia |
+| 3.1.4 Fortalecimiento de las capacidades de la Fuerza Pública para enfrentar las amenazas | 181-185 | Fortalecimiento y modernización integral de la capacidad de inteligencia y contrainteligencia de la Fuerza Pública; Desarrollo de las capacidades de ciberdefensa y ciberseguridad de la Fuerza; Modernización, ampliación y sostenimiento de las redes de comunicaciones de la Fuerza Pública; Control de delitos ambientales y recuperación de territorios afectados |
+| 3.1.5 Bienestar del personal de la Fuerza Pública, veteranos y sus familias en reconocimiento a su servicio | 185-186 | Mejoramiento integral de las condiciones de bienestar de los integrantes de la Fuerza Pública y sus familias; Transformación y sostenibilidad del Sistema de Salud de las Fuerzas Militares y la Policía Nacional |
+| 3.1.6 Modernización y transformación: hacia un Sector Defensa y Seguridad eficiente, innovador y sostenible | 186-188 | Modernización del nivel central del sector defensa y seguridad; Política Nacional de Industria de Defensa, Seguridad y Desarrollo de capacidades tecnológicas estratégicas |
+| 3.1.7 Posicionar inteligencia estratégica de carácter civil como referente nacional e internacional | 189-190 | Inteligencia estratégica y contrainteligencia anticipativa y prospectiva para la toma de decisiones |
+
+(tema-3-2)=
+#### 3.2 Acceso efectivo a la justicia
+
+**Objetivo.** Acceso efectivo a la justicia y modelos de justicia territorial. *(p. 190)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 3.2.1 Justicia articulada, descentralizada y efectiva para la resolución de conflictos | 194-196 | Consolidación del Milagro de la Justicia y la Convivencia mediante modelos de justicia territorial |
+| 3.2.2 Gobernanza y capacidades institucionales, tecnológicas y de gestión del conocimiento del sistema de justicia | 197-199 | Generación de evidencia y gestión del conocimiento para la planeación de la justicia; Fortalecimiento de la gestión integral del Ciclo de Defensa Jurídica del Estado |
+| 3.2.3 Justicia transicional articulada para la garantía de derechos y el cumplimiento efectivo de las sanciones propias | 199-200 | — |
+| 3.2.4 Política criminal efectiva para la protección de las personas y la desarticulación del crimen organizado y sus finanzas | 200-202 | Fortalecimiento de la investigación criminal y las ciencias forenses para una política criminal efectiva; Desarticulación del crimen organizado y lucha frontal contra sus finanzas ilícitas |
+| 3.2.5 Transformación integral del sistema penitenciario y carcelario para la seguridad, la justicia y la resocialización | 202-203 | — |
+| 3.2.6 Territorios libres de cultivos ilícitos y respuestas integrales frente al fenómeno de las drogas | 203-205 | — |
+
+(tema-3-3)=
+#### 3.3 Democracia y Participación Ciudadana
+
+**Objetivo.** Voto libre y organizaciones e instancias de participación fortalecidas. *(p. 206)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 3.3.1 Impulsar y promover el ejercicio responsable del derecho al voto mediante pedagogía electoral y mejoras en instrumentos que acompañen la denuncia ciudadana a irregularidades | 208-208 | Promoción de acceso a información y pedagogía electoral |
+| 3.3.2 Fortalecer organizaciones e instancias para la promoción de la participación ciudadana en los territorios | 208-210 | Promoción de la participación ciudadana en los territorios; Impulso y fortalecimiento de la planeación participativa territorial mediante el Sistema Nacional de Planeación (SNP) |
+
+(tema-3-4)=
+#### 3.4 Progreso para los territorios que más han sufrido la guerra, protección y reparación integral
+
+**Objetivo.** Desarrollo en los territorios más afectados por la violencia; protección y reparación de víctimas. *(p. 210)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 3.4.1 Transformación de los territorios que más han sufrido la guerra | 213-215 | Consolidación de la gobernabilidad institucional en el territorio para garantizar el derecho a la paz |
+| 3.4.2 Oportunidades para las víctimas | 215-217 | Fortalecimiento de la atención, asistencia, reparación integral y apoyo en proyectos de vida; Programa Solidario de Reparación Integral Acelerada y Restaurativa; Reparar con oportunidades: empresarismo, empleo y formación para las víctimas del conflicto armado |
+| 3.4.3 Reconciliación y protección de personas y colectivos | 217-219 | Sistema Nacional de Derechos Humanos y Asuntos Internacionales; Fortalecimiento de las capacidades para la implementación de la Política; Diálogo social y construcción de confianza en las relaciones laborales |
+
+(tema-3-5)=
+#### 3.5 Política exterior, diplomacia y cooperación al servicio del interés nacional
+
+**Objetivo.** Diplomacia y cooperación al servicio de la seguridad y los intereses nacionales. *(p. 220)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 3.5.1 Estrategia de Diplomacia y Cooperación Internacional para la Seguridad y Justicia | 221-224 | Estrategia RedEx; Estrategia integral de diplomacia de soberanía territorial y protección de fronteras; Trata de personas y tráfico ilícito de migrantes |
+| 3.5.2 Estrategia para la proyección internacional de los intereses y capacidades nacionales | 224-225 | Colombia, nodo estratégico de las Américas; Colombia integra y lidera a nivel multilateral; Diplomacia comercial y económica para el Desarrollo |
+
+(eje-4)=
+### 4. Milagro social
+
+Es el eje con más estrategias. Reúne salud y alimentación, pobreza y protección social, cuidado, cultura y deporte, vivienda y servicios públicos, y pueblos étnicos.
+
+*Páginas 231 a 316 · 6 temas · 42 estrategias.*
+
+<div class="rv-lugar rv-src-pnd-rv-eje-4">Resumen visual del eje 4: Milagro social</div>
+
+(tema-4-1)=
+#### 4.1 Salud y seguridad alimentaria
+
+**Objetivo.** Mejor salud y nutrición, menos mortalidad evitable y acceso oportuno a los servicios. *(p. 235)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 4.1.1 Salud en las regiones | 237-240 | Salud en las regiones; Talento humano para la transformación territorial del sistema de salud; Política Pública Nacional de Autocuidado y Autogestión de la Salud (PPNAS); Modernización de la infraestructura y dotación hospitalaria para el cierre de brechas territoriales; Resolución temprana de controversias en salud |
+| 4.1.2 Fortalecimiento de la sostenibilidad financiera y la eficiencia del gasto en salud | 240-241 | Eficiencia en la asignación y uso de los recursos del sistema de salud; Saneamiento y fortalecimiento de la solvencia financiera de los actores del sistema de salud |
+| 4.1.3 Transformación digital, desarrollo tecnológico y modernización del sistema de salud | 241-242 | Transformación digital e interoperabilidad del sistema de salud |
+| 4.1.4 Seguridad alimentaria y nutricional: articulación institucional y abastecimiento territorial | 242-243 | Gobernanza y articulación territorial para la seguridad alimentaria y nutricional; Fortalecimiento de los sistemas agroalimentarios locales |
+| 4.1.5 Prevención y atención de la desnutrición infantil y otras formas de malnutrición | 243-244 | Prevención, detección y atención integral de la malnutrición en la primera infancia, infancia y adolescencia |
+
+(tema-4-2)=
+#### 4.2 Prosperidad compartida
+
+**Objetivo.** Superar la pobreza y la vulnerabilidad económica, con protección social adaptativa. *(p. 244)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 4.2.1 Política social inteligente, eficiente, integrada y adaptativa | 247-251 | Fortalecimiento del Registro Social de Hogares; Protección social adaptativa frente a riesgos y choques; Ventanilla Social Integrada; Sistema Nacional de Inclusión Social y Superación de la Pobreza; Modelo de gestión territorial de la oferta social; Sistema de pagos unificados del Estado; Fortalecimiento del Observatorio de Política de la Familia |
+| 4.2.2 Renovación de las bases estadísticas para la planeación nacional y territorial | 251-251 | Encuesta Nacional de Presupuestos de los Hogares |
+| 4.2.3 Inclusión productiva para población pobre y vulnerable | 251-253 | Sistemas alimentarios inclusivos para la generación de ingresos y la superación de la pobreza; Inclusión productiva como camino a la autonomía económica; Inclusión productiva para la población pobre y vulnerable en la Ruta Milagro |
+| 4.2.4 Empleo formal, inclusivo y de calidad, camino hacia la prosperidad | 253-254 | Inclusión laboral y acceso al empleo formal para población pobre y vulnerable; Formalización laboral y protección del empleo; Programa CREA EMPLEO; Inclusión y protección laboral intergeneracional |
+| 4.2.5 Fomento de la economía social y solidaria para el desarrollo socioempresarial de Colombia | 254-256 | Modelos socioempresariales solidarios para la productividad; Consolidación del ecosistema social y solidario; Economía solidaria para la movilidad laboral, social y económica |
+| 4.2.6 Acompañamiento y apoyos económicos para la superación de la pobreza | 256-257 | Ruta integral de oportunidades y autonomía; Programa Colombia; Programa Cuentas Milagro |
+| 4.2.7 Protección económica y seguridad social para una vejez digna | 257-258 | Ampliación de la protección pensional y económica para la vejez; Garantía de continuidad y suficiencia de las pensiones |
+
+(tema-4-3)=
+#### 4.3 Cuidado, autonomía y bienestar
+
+**Objetivo.** Cuidado, protección y bienestar a lo largo de la vida; autonomía de las personas con discapacidad. *(p. 258)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 4.3.1 El milagro de crecer en familia | 261-264 | Transformación de los modelos de atención familiar; Programa el Milagro de Crecer en Familia y protección a la vida humana desde la gestación; Fortalecimiento del cuidado familiar y los procesos de adopción; Modelos de atención dirigidos a la niñez, la adolescencia con discapacidad y sus familias; Atención y protección de la niñez y adolescencia víctima del conflicto armado; Fortalecimiento de la política de protección integral de la niñez y adolescencia |
+| 4.3.2 Envejecimiento saludable, autonomía y bienestar de las personas mayores | 264-265 | Atención integral y comunitaria para las personas mayores |
+| 4.3.3 Atención integral, apoyos y autonomía para una vida independiente | 265-266 | Sistema Nacional Sociosanitario y redes territoriales de servicios; Rehabilitación basada en comunidad y apoyos para la vida independiente |
+| 4.3.4 Inclusión económica, social y deportiva de las personas con discapacidad | 267-268 | Empleo formal y accesible y apoyo al emprendimiento de personas con discapacidad; Deporte, recreación y actividad física inclusivos para personas con discapacidad y sus cuidadores; Inclusión y autonomía digital para las personas con discapacidad |
+| 4.3.5 Mujer, cuidado, autonomía y vida libre de violencias | 268-269 | Empoderamiento económico y productivo de las mujeres; Formación, certificación de competencias y formalización de los servicios de cuidado; Salud integral, autonomía y envejecimiento saludable de las mujeres; Fortalecimiento y articulación nacional de Salvia |
+| 4.3.6 Protección integral y bienestar animal | 269-270 | Política Nacional de Protección y Bienestar Animal 2025–2034 |
+
+(tema-4-4)=
+#### 4.4 Cultura, Deporte, Recreación, Actividad Física y Cohesión Social
+
+**Objetivo.** Más participación cultural, deportiva y recreativa, y cohesión social. *(p. 270)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 4.4.1 Impulso a economías, emprendimientos, empresas e industrias culturales y creativas | 273-274 | Circulación cultural; Financiación y sostenibilidad de economías, emprendimientos, empresas e industrias culturales y creativas |
+| 4.4.2 Protección integral del patrimonio cultural | 274-275 | Fomentar la gestión integral del patrimonio cultural colombiano en los diferentes niveles territoriales |
+| 4.4.3 Formación de públicos, desarrollo de audiencias y consumo cultural | 275-276 | Acceso, participación, disfrute y consumo de bienes, servicios y ofertas culturales; Mediación cultural, formación de públicos y desarrollo de audiencias; Espacios e infraestructura cultural |
+| 4.4.4 Internacionalización de la cultura y cooperación cultural | 276-277 | Circulación y posicionamiento internacional de la cultura colombiana; Cooperación internacional y diplomacia cultural; Cooperación internacional para la protección y gestión del patrimonio cultural |
+| 4.4.5 Fortalecimiento de capacidades de agentes culturales | 277-278 | Potenciar las capacidades del sector cultural; Estímulos e incentivos a la actividad cultural; Promover la cultura como eje generador de valor |
+| 4.4.6 Formación integral y desarrollo del talento deportivo | 278-280 | Ruta de formación deportiva a lo largo del ciclo de vida; Ruta nacional de detección, acompañamiento y tránsito del talento deportivo; Sistema nacional de formación deportiva con reconocimiento laboral; Educación temprana del deportista |
+| 4.4.7 Fomento del Deporte, la recreación y la actividad física | 280-281 | Jornada Deportiva Escolar Complementaria; Ruta Nacional de Recreación y Bienestar; Deporte social comunitario para la convivencia y la seguridad; Sistema territorial de asistencia técnica y cualificación para el fomento |
+| 4.4.8 Fortalecimiento integral y desarrollo deportivo | 281-282 | Buscando el alto rendimiento; Nodos regionales de ciencias aplicadas al deporte |
+| 4.4.9 Infraestructura y financiación territorial para el deporte | 282-283 | Escenarios que Vuelven a Vivir; Alianzas que Transforman el Deporte |
+| 4.4.10 Pertenencia, arraigo y cohesión social | 284-285 | Vínculos con los colombianos en el exterior; Gobernanza y gestión integral de las migraciones; Sistema de gestión del refugio; Vinculación de los connacionales en el exterior y acompañamiento al retorno |
+
+(tema-4-5)=
+#### 4.5 Entorno, vivienda, movilidad y servicios públicos
+
+**Objetivo.** Desarrollo territorial integral: entorno urbano, vivienda, movilidad y servicios públicos. *(p. 285)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 4.5.1 Ciudades revitalizadas | 287-288 | Programa Ciudades Revitalizadas; Programa Nacional de Gestión del Suelo; Política Nacional de Espacio Público |
+| 4.5.2 Acceso a vivienda digna | 289-289 | Acceso a soluciones habitacionales en zonas urbanas y rurales; Colombia país de propietarios |
+| 4.5.3 Movilidad centrada en la ciudadanía | 290-291 | Reforma integral del Código Nacional de Tránsito; Programa Nacional de Ascenso Tecnológico; Movilidad segura para todos; Supervisión inteligente y preventiva del Sector Transporte |
+| 4.5.4 Servicios públicos con calidad, continuidad y asequibilidad | 292-296 | Fortalecimiento de la vigilancia de la calidad del agua para consumo humano; Agua para la Patria, la productividad y la movilización de inversiones; Iniciativa SANAR; Energía confiable en los territorios como prioridad territorial; Energía eléctrica en las regiones como plataforma de desarrollo social |
+| 4.5.5 Tratamiento de aguas residuales y gestión integral de residuos sólidos | 296-297 | Aguas Azules, infraestructura de saneamiento de aguas residuales; Colombia Transforma, de residuos a recursos |
+| 4.5.6 Gestión eficiente e institucionalidad en servicios públicos | 297-298 | Modernización del seguimiento, vigilancia y control de los servicios públicos; Planificación territorial y financiación sostenible del agua potable y saneamiento básico |
+| 4.5.7 Actualización y simplificación del marco normativo e institucional aplicable a las APP del sector | 298-299 | Sostenibilidad para prestadores: giro directo para el pago de subsidios en acueducto, alcantarillado y aseo; AVANZA, más capacidades, mejores servicios y territorios sostenibles |
+
+(tema-4-6)=
+#### 4.6 Desarrollo integral de los pueblos y comunidades étnicas
+
+**Objetivo.** Cerrar brechas de los pueblos étnicos protegiendo su territorio y su cultura. *(p. 300)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 4.6.1 Cierre de brechas en educación, salud y justicia para pueblos y comunidades étnicas | 303-304 | Fortalecimiento de la educación pertinente y diferenciada para pueblos y comunidades étnicas; Acceso a la justicia y coordinación interjurisdiccional; Salud para las regiones con pertinencia intercultural y territorial para pueblos y comunidades étnicas |
+| 4.6.2 Ordenamiento territorial, protección ambiental y diversificación energética | 304-305 | Gobernanza territorial y desarrollo sostenible minero-energético; Generación de capacidades de gestión ambiental; Estatuto Especial para la Amazonía |
+| 4.6.3 Desarrollo de las economías propias, el turismo y el desarrollo productivo | 305-306 | — |
+| 4.6.4 Hábitat y servicios públicos con pertinencia cultural | 306-307 | Soluciones habitacionales, acceso al agua y saneamiento básico en territorios étnicos; Integración de las comunidades étnicas al desarrollo digital del país |
+| 4.6.5 Eficiencia de los sistemas de información estadística y focalización diferencial | 307-308 | Desarrollo de capacidades estadísticas con enfoque diferencial para los pueblos y comunidades étnicas; Gestor integral de información de las comunidades étnicas |
+| 4.6.6 Pervivencia de la cultura de los pueblos y comunidades étnicas | 308-308 | Fortalecimiento de las prácticas culturales de los pueblos y comunidades étnicas; Fortalecimiento de las prácticas deportivas de los pueblos y comunidades étnicas |
+| 4.6.7 Fortalecimiento de capacidades para el desarrollo de los pueblos y comunidades étnicas | 309-310 | Garantías para el desarrollo integral de la niñez, familias y generaciones de los pueblos y comunidades étnicas; Capacidades para la movilidad social y económica de los pueblos y comunidades étnicas |
+
+(eje-5)=
+### 5. Milagro económico
+
+«No hay Patria Milagro sin una economía milagro. Y para eso, la misión es crecer». Busca el crecimiento con inversión privada, transformación productiva (donde está la estrategia central de I+D+i, la 5.2.1), comercio exterior y gestión del agua y la biodiversidad.
+
+*Páginas 317 a 402 · 4 temas · 27 estrategias.*
+
+<div class="rv-lugar rv-src-pnd-rv-eje-5">Resumen visual del eje 5: Milagro económico</div>
+
+(tema-5-1)=
+#### 5.1 Recuperación y fortalecimiento de la inversión privada
+
+**Objetivo.** Más inversión productiva, y mejor ejecutada, en sectores que generan empleo y valor agregado. *(p. 320)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 5.1.1 Reglas de juego, seguridad jurídica y estabilidad regulatoria | 322-326 | Confianza y calidad regulatoria; Coordinación de permisos y proyectos estratégicos; Obras que avanzan; Gestión ambiental y capacidad institucional |
+| 5.1.2 Estabilidad macrofinanciera y gestión de instrumentos de ahorro y financiación para el desarrollo económico | 326-327 | — |
+| 5.1.3 Estructuración y financiación de infraestructura estratégica | 327-330 | Buenas prácticas en la estructuración de proyectos; Regulación financiera para la inversión; Financiación de infraestructura estratégica; Modernización del marco de APP; Sistema General de Regalías y Obras por Regalías |
+| 5.1.4 Inversión que llega, se queda y crece | 330-331 | — |
+| 5.1.5 Explorar y producir para crecer: el sector minero-energético como motor de la Patria Milagro | 331-336 | Política de Recuperación de la Seguridad y Soberanía Energética Nacional; Prospectiva, información estratégica y seguimiento; Hidrocarburos; Energía eléctrica |
+| 5.1.6 Vivienda que impulsa la Patria Milagro | 336-338 | Mejoramiento de vivienda para las familias de la Patria Milagro |
+| 5.1.7 Corredores Nacionales Estratégicos de Infraestructura de Transporte | 338-342 | Vías de la Patria Milagro; Caminos del Tigre; Recuperación de la conectividad vial del occidente del país; Formulación del Plan Intermodal del Chocó; Navegabilidad del río Magdalena; Agilización de las intervenciones en puentes; Ruta social y gestión preventiva de conflictos; Política nacional de mantenimiento y gestión de activos de infraestructura |
+| 5.1.8 Agroindustria: transformación productiva, admisibilidad sanitaria y nuevos mercados | 342-345 | Política de ordenamiento social de la propiedad rural y mercado de tierras; Estrategia ConectaRural; Programa AGRO 360; Hubs de Producción Acuícola y Pesquera Azul Milagro; Zonas francas agroindustriales; Programa Colombia Admisible; Programa Sanidad Territorial y Protección Fronteriza |
+| 5.1.9 Turismo: El Milagro que transforma | 345-347 | Proyectos Turísticos Especiales (PTE); Destinos seguros y competitivos; Naturaleza, patrimonio y nuevos recorridos; Prestadores y emprendimientos locales; Aeropuertos conectados con las regiones; Información para decidir y medir resultados |
+
+(tema-5-2)=
+#### 5.2 Transformación productiva para el desarrollo y empleo formal
+
+**Objetivo.** Conectar conocimiento, tecnología y financiación con las necesidades productivas de cada territorio. *(p. 347)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 5.2.1 Investigación, Desarrollo e Innovación (I+D+i) como motor de productividad | 351-354 | Capacidades científicas y agendas por retos; Inversión y financiación de la innovación; Propiedad intelectual y aprovechamiento del conocimiento; Cooperación y diplomacia científica; Articulación institucional y territorial; Prospectiva, seguimiento y evaluación; Desarrollo de conocimiento y capacidades productivas en jóvenes rurales |
+| 5.2.2 Biotecnología, producción de ingredientes naturales y bioactivos | 354-355 | — |
+| 5.2.3 Ruta Milagro | 355-359 | Cuatro caminos para transformar las empresas; Formalización gradual y cooperativismo productivo; Modernización y financiación para crecer; Calidad y metrología para competir; Información financiera y servicios contables; Supervisión preventiva y recuperación empresarial |
+| 5.2.4 Sofisticación de mercados estratégicos: profundización y eficiencia del mercado financiero | 360-363 | Crédito para modernizar y crecer; Capital para proyectos y nuevos inversionistas; Protección financiera y gestión de riesgos; Pagos, datos y confianza; Rebancarización y segunda oportunidad financiera; Crédito agropecuario a la medida de los productores |
+| 5.2.5 El Sistema Operativo de la Patria Milagro: Transformación digital y conectividad | 363-367 | Infraestructura digital y conectividad para el desarrollo territorial y productivo; Fortalecimiento institucional, financiero y desarrollo del sector TIC; Aprovechamiento efectivo del espectro radioeléctrico; Tecnología e inteligencia artificial para producir mejor; Empresas digitales para transformar la economía; Datos y transformación digital de los sectores productivos; Medios públicos y contenidos digitales; Economía espacial para el desarrollo productivo |
+| 5.2.6 Industria aeronáutica fuerte al servicio de Colombia | 368-369 | Fortalecimiento de la industria aeronáutica; Colombia vuela sostenible; Modelo de ciudad-región-aeropuerto; Innovación de uso dual |
+| 5.2.7 Seguridad y soberanía minero-energética: abastecimiento para impulsar la transformación productiva | 369-373 | Abastecimiento y acceso a gas y combustibles; Expansión eléctrica y seguridad hídrica; Mercado eléctrico y participación de la demanda; Redes inteligentes y ciberseguridad |
+| 5.2.8 Formalización y fortalecimiento empresarial minero | 373-375 | Ruta única y descongestión de la formalización; Acompañamiento para una formalización sostenible; Comercialización legal y trazabilidad; Transformación productiva y alternativas económicas; Cierre minero y sostenibilidad territorial |
+| 5.2.9 Mercado laboral dinámico, acorde con realidades cambiantes | 375-376 | — |
+
+(tema-5-3)=
+#### 5.3 Colombia, socio confiable del mundo
+
+**Objetivo.** Bienes y servicios de mayor valor agregado y una logística que conecte las regiones con el mundo. *(p. 377)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 5.3.1 Logística y corredores de comercio exterior | 378-380 | Plan de Infraestructura de Transporte (PIT); Logística, planeación territorial y conectividad multimodal; Fortalecimiento de la seguridad en la operación logística; Coordinación y transparencia en la cadena de transporte; Renovación, modernización y ascenso tecnológico de las flotas; Facilitación del transporte internacional y armonización normativa |
+| 5.3.2 Mayor vinculación en las cadenas globales de valor | 380-381 | — |
+| 5.3.3 Facilitación del comercio | 381-383 | Modernización de la Ventanilla Única de Comercio Exterior (VUCE); Actualización de protocolos de coordinación entre autoridades de comercio exterior; Esquemas de gestión del riesgo de comercio exterior; Observatorio de Logística e Infraestructura |
+| 5.3.4 Integración energética | 383-384 | — |
+
+(tema-5-4)=
+#### 5.4 Agua, biodiversidad y comunidad
+
+**Objetivo.** Gestionar biodiversidad y servicios ecosistémicos para el agua y modelos productivos sostenibles. *(p. 384)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 5.4.1 Conservación y aprovechamiento sostenible del capital natural | 387-393 | Seguridad hídrica y acceso al agua; Saneamiento y reúso del agua; Gestión de residuos y productividad circular; Agua para la producción agropecuaria; Restauración y recuperación ambiental; Áreas protegidas y conservación voluntaria; Economía azul y protección costera; Transformación y eficiencia energética |
+| 5.4.2 Desarrollo bajo en carbono, acción climática y medios de implementación | 393-394 | — |
+| 5.4.3 Bioeconomía regenerativa y sostenible y Economía circular: de la biodiversidad a los mercados | 394-396 | — |
+| 5.4.4 Medición de cadenas de valor de base natural | 396-396 | — |
+| 5.4.5 Modelo Nacional de Educación, Participación e Inteligencia Ambiental Territorial para la implementación de la Agenda ABC | 397-398 | — |
+
+(eje-6)=
+### 6. Un Estado con propósito
+
+Reorganiza el Estado alrededor de cuatro relaciones: con el ciudadano, con el sector productivo, consigo mismo y con las finanzas públicas.
+
+*Páginas 403 a 444 · 4 temas · 9 estrategias.*
+
+<div class="rv-lugar rv-src-pnd-rv-eje-6">Resumen visual del eje 6: Un Estado con propósito</div>
+
+(tema-6-1)=
+#### 6.1 Con el ciudadano: un Estado que se acerca
+
+**Objetivo.** Servicios del Estado predecibles, transparentes y seguros. *(p. 407)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 6.1.1 Acceso sin fricciones (gobierno digital y acceso híbrido) | 408-410 | Gobierno digital: una sola puerta de entrada al Estado; Información confiable sobre trámites: evolución del SUIT; Acceso híbrido: el Estado digital llega a todos |
+| 6.1.2 Un Estado que anticipa | 410-412 | Registro ampliado de información social y productiva; Aprovechamiento estadístico de datos y registros administrativos al servicio de la ciudadanía; Ecosistema de Información Geoespacial Nacional |
+| 6.1.3 Un Estado que recupera la confianza en los servicios esenciales (regulación, vigilancia y control) | 412-413 | Modernización del Sistema Único de Información de los servicios públicos domiciliarios; Supervisión inteligente y preventiva del Sector Transporte |
+
+(tema-6-2)=
+#### 6.2 Con el sector productivo: un Estado que abre camino
+
+**Objetivo.** Regulación con propósito, trámites simples y compras públicas que abren oportunidades. *(p. 413)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 6.2.1 Un Estado que se quita del camino (mejora normativa y Operación Destrabe) | 416-419 | Mejora normativa: el acumulado (Operación Destrabe); Una sola puerta para la actividad empresarial: integración de ventanillas únicas; Mejora normativa: el flujo (disciplina para no volver a acumular); Innovación pública como aceleradora del destrabe |
+| 6.2.2 Un Estado que abre oportunidades (compras públicas, infraestructura pública digital e inversión) | 419-421 | — |
+
+(tema-6-3)=
+#### 6.3 Consigo mismo: un Estado que se pone en orden
+
+**Objetivo.** Eliminar duplicidades, gastar con propósito e integrar una infraestructura digital común. *(p. 421)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 6.3.1 Un Estado que gasta con calidad (gasto con propósito, servicios compartidos, funciones centrales e infraestructura digital común) | 426-433 | Gasto con propósito: corregir la fragmentación institucional; Gasto con propósito: medidas de ahorro y política de transformación del gasto para el desarrollo; Gasto con propósito: garantizar la continuidad de la ejecución pública; Inteligencia Fiscal Pública: datos para decidir; Servicios compartidos: modelos a distinta escala; Coordinación para la gestión; Movilización de inversión privada y concurrencia de fuentes para proyectos estratégicos; Estrategia Nacional de Pago por Resultados |
+| 6.3.2 Información para decidir: el Departamento Nacional de Planeación como centro de la información para la toma de decisiones y la transparencia | 433-434 | Inventario y racionalización de los sistemas de información; Plataforma única e interoperabilidad de la información para decidir; Tablero de Gobierno con analítica e inteligencia artificial |
+| 6.3.3 Un Estado que responde por lo público (integridad y transparencia, contratación con idoneidad) | 434-437 | Sistema Nacional Anticorrupción; Acceso a la información pública; Integridad pública y prevención de conflictos de intereses; Control social y rendición de cuentas; Servicio con idoneidad: talento público y compra pública profesional |
+
+(tema-6-4)=
+#### 6.4 Estabilidad macroeconómica y sostenibilidad fiscal
+
+**Objetivo.** Cumplir la regla fiscal, recaudar con equidad y focalizar los subsidios. *(p. 438)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 6.4.1 Un Estado que protege las finanzas públicas | 440-441 | Medidas de ajuste fiscal y reducción del gasto; Estabilización y sostenibilidad de la deuda pública; Previsibilidad, liquidez y transparencia en el pago del FEPC y de los subsidios en el FSSRI; Optimización de la focalización de los subsidios en los servicios públicos |
+
+(eje-7)=
+### 7. Reconstrucción, transformación y resiliencia
+
+Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del país. Los temas 7.1 a 7.3 atienden la reconstrucción de los municipios afectados y el 7.4, la prevención y la adaptación en todo el territorio. Su análisis a fondo está en la [última sección](#el-eje-7-frente-a-la-gestion-del-riesgo-y-la-ctei).
+
+*Páginas 445 a 496 · 4 temas · 11 estrategias.*
+
+<div class="rv-lugar rv-src-pnd-rv-eje-7">Resumen visual del eje 7: Reconstrucción, transformación y resiliencia</div>
+
+(tema-7-1)=
+#### 7.1 Reconstrucción física del occidente colombiano
+
+**Objetivo.** Recuperar vivienda, infraestructura para el bienestar y conectividad en el occidente afectado. *(p. 448)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 7.1.1 Reconstrucción Milagro | 453-457 | Programa de soluciones habitacionales en suelo seguro y apto para el desarrollo; Información técnica para sustentar las decisiones de reconstrucción; Renovación y revitalización de áreas afectadas; Plan Nacional de Conocimiento Geocientífico: Geología para la planificación y el desarrollo del País; Apoyo de la minería y del aprovechamiento de materiales a la reconstrucción de la Patria Milagro; Servicio de gas combustible en viviendas reconstruidas afectadas por el sismo; Programa de Reconstrucción Energética Territorial en territorios afectados por eventos naturales; Mejora en la prestación del servicio de energía eléctrica en el Departamento del Chocó |
+| 7.1.2 Recuperación resiliente y sostenibilidad de los sistemas de agua potable y saneamiento básico | 457-458 | Recuperación de la infraestructura de agua potable y saneamiento básico |
+| 7.1.3 Recuperación y reconstrucción resiliente de la infraestructura para el bienestar | 458-460 | Recuperación y reconstrucción de infraestructura educativa afectada; Recuperación de escenarios deportivos y recreativos afectados; Recuperación de espacios e infraestructura cultural afectada |
+| 7.1.4 Recuperación de la infraestructura de transporte | 460-462 | Recuperación de la conectividad del Pacífico; Recuperación de la infraestructura y operación de los sistemas de transporte público afectados por el sismo |
+
+(tema-7-2)=
+#### 7.2 Recuperación productiva de los territorios afectados
+
+**Objetivo.** Recuperar empleo, empresas, agro y tejido científico de los territorios afectados. *(p. 462)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 7.2.1 Recuperación laboral y protección del empleo en los territorios afectados | 466-467 | Protección del empleo para la recuperación y reactivación económica; Mujeres que Avanzan |
+| 7.2.2 Recuperación y fortalecimiento del tejido productivo, científico, tecnológico y empresarial de los territorios afectados | 467-468 | Reactivación y resiliencia turística de los territorios afectados; CTeI Reconstruye y transforma |
+| 7.2.3 Reactivación y recuperación del sector agropecuario | 468-469 | Ruta rápida de reactivación productiva rural para territorios afectados; Estrategia corredores y nodos logísticos para la reconstrucción y el abastecimiento |
+
+(tema-7-3)=
+#### 7.3 Financiación para la reconstrucción
+
+**Objetivo.** Una arquitectura financiera que convierta las necesidades en proyectos financiados y trazables. *(p. 470)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 7.3.1 Arquitectura y Gobernanza para la Financiación de la Recuperación y Recuperación Resiliente | 472-476 | Obras por Impuestos para la reconstrucción; Obras por regalías para la reconstrucción; Trazador presupuestal para la recuperación; Colombia Resiliente; Remesas para la reconstrucción y el desarrollo; Portafolio de proyectos de vivienda de interés social financiables; Proyectos de CTeI para la reconstrucción |
+
+(tema-7-4)=
+#### 7.4 Prevención y adaptación para la resiliencia a nivel nacional
+
+**Objetivo.** Incorporar la gestión del riesgo y la adaptación en la planificación y la inversión del país. *(p. 476)*
+
+| Estrategia | Páginas | Iniciativas con nombre propio (detección automática) |
+|---|---|---|
+| 7.4.1 Territorios seguros y resilientes | 480-485 | Cerrar brechas de conocimiento del riesgo para ordenar el territorio; Predicción y Monitoreo de los Fenómenos ENOS; Sistema de inteligencia climática y de observación de coberturas; Sistema Nacional de Información para la Gestión del Riesgo de Desastres; Portafolio de proyectos de adaptación al cambio climático y gestión del riesgo de desastres; Portafolio nacional de proyectos contra la erosión costera; Reconversión productiva de los sistemas agrícolas y ganaderos; Estrategia Nacional de Pérdidas y Daños; Estrategia Nacional de Anticipación y Gestión del Riesgo climático asociado al ENOS; Plan Nacional de Manejo Integral del Fuego (MIF); Fortalecimiento de los Cuerpos de Bomberos voluntarios, oficiales y aeronáuticos |
+| 7.4.2 Infraestructura Resiliente | 485-488 | Infraestructura Estatal Resiliente; Resiliencia en la recuperación, modernización adaptativa y fortalecimiento de la infraestructura eléctrica; Conectividad digital y comunicaciones resilientes para la recuperación y transformación territorial; Sistemas de agua potable y saneamiento básico con resiliencia climática |
+| 7.4.3 Destrabar los rezagos de la recuperación de desastres | 488-489 | Seguimiento a procesos de recuperación posdesastre |
+
+(desastres-en-el-pnd)=
+## Desastres en el PND
+
+**Los desastres son un eje completo del plan y casi nada más.** De las 280 menciones de términos de desastres, el 81 % (227) está en el eje 7. Fuera de él aparecen en 10 de las 112 estrategias de los otros seis ejes y en el diagnóstico de 3 temas. El criterio de conteo es estricto: «desastre», UNGRD, SNGRD, FNGRD, «gestión del riesgo de desastres», damnificados, sismo o terremoto, El Niño, La Niña o ENOS, inundación, movimiento en masa, incendio forestal, erosión costera, avenida torrencial y amenaza natural. «Resiliencia», «alerta temprana» y «gestión del riesgo» a secas quedaron fuera, porque el documento también los usa para seguridad digital, supervisión financiera, salud o comercio exterior.
+
+| Eje | Menciones | % del total | Estrategias con al menos una |
+|---|---|---|---|
+| 1. Milagro de las regiones | 12 | 4 % | 1 de 6 |
+| 2. Talento, conocimiento e innovación | 1 | 0 % | 1 de 8 |
+| 3. Patriotismo constitucional | 0 | 0 % | 0 de 20 |
+| 4. Milagro social | 15 | 5 % | 5 de 42 |
+| 5. Milagro económico | 7 | 2 % | 3 de 27 |
+| 6. Un Estado con propósito | 0 | 0 % | 0 de 9 |
+| 7. Reconstrucción, transformación y resiliencia | 227 | 81 % | 11 de 11 |
+| Capítulos de visión | 18 | 6 % | — |
+| **Total** | **280** | 100 % | **21 de 123** |
+
+: Menciones de términos de desastres por eje (criterio estricto). La bibliografía de cada eje no se cuenta.
+
+(en-que-niveles-aparece)=
+### En qué niveles aparece
+
+| Nivel | Dónde | De qué manera |
+|---|---|---|
+| **Eje** | Eje 7, completo | Un eje entero dedicado a la reconstrucción tras el sismo y a la resiliencia nacional. Es la mayor jerarquía posible dentro del plan |
+| **Tema** | 7.1 a 7.4; diagnósticos de 1.1, 4.2 y 4.4 | Cuatro temas del eje 7. En 1.1 la gestión del riesgo aparece como necesidad identificada de las Regiones Milagro: exposición a inundaciones, erosión costera y sequías, con débil gestión del riesgo. En 4.2, como brecha: la poca articulación entre protección social y gestión del riesgo |
+| **Estrategia** | Las 11 del eje 7 y 10 de los otros ejes | Ver la tabla siguiente |
+| **Iniciativa** | Unas 30 con nombre propio | Por ejemplo, el SNIGRD, el Plan Nacional de Manejo Integral del Fuego, el trazador presupuestal de gestión del riesgo, «Escenarios que Vuelven a Vivir» y «Protección social adaptativa frente a riesgos y choques» |
+| **Visión** | Capítulos «Milagro Económico» y «Reconstrucción…» | El Fondo Milagro como instrumento central de la reconstrucción. La idea de que «cada inversión será también una decisión sobre el riesgo futuro» (p. 97) |
+
+**Fuera del eje 7, los desastres entran de cuatro maneras** (clasificación del autor a partir de los pasajes):
+
+| Manera | Estrategias | Qué dicen |
+|---|---|---|
+| **Respuesta al sismo dentro de programas sectoriales** | 4.3.1, 4.4.3, 4.4.9, 5.1.6, 5.1.7 | Atención a la niñez en territorios afectados; recuperación de infraestructura cultural; «Escenarios que Vuelven a Vivir» con la UNGRD; flexibilización de requisitos de vivienda para familias acreditadas por el SNGRD; recuperación de la conectividad vial del occidente |
+| **Protección social adaptativa** | 4.2.1 (y 4.2.4) | Registro Social de Hogares interoperable con el Registro Único de Damnificados y con los sistemas de alerta temprana; expansión de transferencias ante emergencias; articulación con el SNGRD; incentivo a la nómina en territorios afectados |
+| **Reducción del riesgo como criterio sectorial** | 2.1.1, 5.4.1 | Rehabilitación de sedes educativas afectadas por desastres e intervenciones de reducción del riesgo con el Fondo Adaptación; portafolio de proyectos contra la erosión costera |
+| **Financiación y gobernanza territorial** | 1.4.1 | Uso del Fondo de Ahorro y Estabilización para obras pendientes en zonas con declaratoria de desastre, en articulación con el seguimiento posdesastre del eje 7 |
+
+(implicaciones)=
+### Implicaciones
+
+**Para la inversión:**
+
+- **Un fondo propio.** El **Fondo Milagro** será «el instrumento central» para financiar la reconstrucción y deberá coordinarse con el Fondo Nacional de Gestión del Riesgo de Desastres (FNGRD) «para prevenir duplicidades y vacíos de cobertura» (pp. 95 y 471). Es un segundo canal de financiación de la gestión del riesgo, paralelo al que crea la Ley 1523 de 2012.
+- **Escala de las necesidades.** El sismo dejó daños por 38,66 billones de pesos y pérdidas por 5,99 billones, cerca del 2,3 % del PIB, y necesidades de recuperación estimadas en 58,29 billones (pp. 449 y 471). Esa escala compite con el resto del plan por el mismo Marco de Gasto de Mediano Plazo.
+- **Los desastres como riesgo fiscal.** El plan los trata como pasivo contingente: un terremoto grande podría costar hasta el 4,52 % del PIB, y los eventos hidrometeorológicos, hasta el 0,85 % cada uno, con presión recurrente por su frecuencia (p. 477). Eso justifica la protección financiera (seguros, crédito contingente, transferencia del riesgo) y la «Arquitectura Financiera para la Reconstrucción, Reactivación y Resiliencia Territorial».
+- **Trazabilidad.** El DNP y la UNGRD actualizarán el **trazador presupuestal de la política de gestión del riesgo**, con identificadores únicos de proyecto, contrato, fuente y beneficiario (p. 474). Si se implementa, permitirá saber cuánto invierte el país en gestión del riesgo, algo que hoy no se puede responder con precisión.
+- **Fuentes que se abren.** Obras por impuestos y por regalías «para la reconstrucción», la asignación de CTeI del Sistema General de Regalías orientada a líneas de reconstrucción, las remesas y la cooperación internacional («Colombia Resiliente»). El Fondo Adaptación cambiará su régimen de contratación y operará con subcuentas por proyecto (p. 482).
+
+**Para otras políticas:**
+
+- **Ordenamiento territorial.** Hay un Inventario Nacional de Suelo Seguro, estudios básicos de amenaza en municipios priorizados y apoyo a la revisión excepcional de los POT (ver la [sección sobre el eje 7](#ordenamiento-territorial)).
+- **Cambio climático.** Se actualizará y adoptará el Plan Nacional de Adaptación al Cambio Climático (PNACC). La UNGRD fortalecerá la política de gestión del riesgo «con enfoque de adaptación al cambio climático». Habrá una Estrategia Nacional de Pérdidas y Daños.
+- **Protección social.** El Registro Social de Hogares y el Registro Único de Damnificados podrán intercambiar información, y la oferta social tendrá un componente adaptativo.
+- **Infraestructura, agua y energía.** Se incorporan criterios de resiliencia en transporte, energía, telecomunicaciones, agua potable y saneamiento, con soluciones basadas en la naturaleza y una política nacional de drenaje urbano resiliente.
+- **Normas de construcción.** La reconstrucción conforme a la NSR-10 y la NTC 4595, y el reforzamiento de la infraestructura estatal (Agencia Virgilio Barco con la UNGRD).
+
+**Lo que no está:**
+
+- El plan **no menciona el Marco de Sendai**, los planes municipales de gestión del riesgo (PMGRD) ni los consejos territoriales de gestión del riesgo.
+- Cita la Ley 1523 de 2012 dos veces, el Decreto 1807 de 2014 una vez y el Plan Nacional de Gestión del Riesgo de Desastres dos veces.
+- La gestión del riesgo aparece como respuesta a un desastre concreto y como criterio de inversión, más que como sistema con instrumentos territoriales propios (*inferido*).
+
+(ciencia-y-tecnologia-en-el-pnd)=
+## Ciencia y tecnología en el PND
+
+**La ciencia, la tecnología y la innovación están repartidas por todo el plan, pero se concentran en dos lugares.** Las menciones cuentan «ciencia», CTeI, I+D, Minciencias, «investigación» e «innovación». La innovación empresarial y la pública también suman, así que el conteo es amplio. En total son 540, y 65 de las 123 estrategias tienen al menos una.
+
+| Eje | Menciones | % del total | Estrategias con al menos una |
+|---|---|---|---|
+| 1. Milagro de las regiones | 20 | 4 % | 3 de 6 |
+| 2. Talento, conocimiento e innovación | 76 | 14 % | 4 de 8 |
+| 3. Patriotismo constitucional | 44 | 8 % | 12 de 20 |
+| 4. Milagro social | 65 | 12 % | 19 de 42 |
+| 5. Milagro económico | 185 | 34 % | 18 de 27 |
+| 6. Un Estado con propósito | 52 | 10 % | 5 de 9 |
+| 7. Reconstrucción, transformación y resiliencia | 32 | 6 % | 4 de 11 |
+| Capítulos de visión | 66 | 12 % | — |
+| **Total** | **540** | 100 % | **65 de 123** |
+
+: Menciones de ciencia, CTeI, I+D, Minciencias, investigación e innovación por eje. La bibliografía no se cuenta.
+
+(en-que-niveles-aparece-1)=
+### En qué niveles aparece
+
+| Nivel | Dónde | De qué manera |
+|---|---|---|
+| **Eje** | Eje 2, «Talento, conocimiento e innovación para el desarrollo» | La CTeI comparte eje con la educación y la formación para el trabajo. No tiene un eje propio |
+| **Tema** | 2.3 Formación para la creación y apropiación del conocimiento; 5.2 Transformación productiva | El tema 2.3 trata el talento científico. El 5.2 trata la CTeI como motor de productividad |
+| **Estrategia** | 2.3.1 Talento para la innovación; **5.2.1 I+D+i como motor de productividad**; 5.2.2 Biotecnología; 5.2.5 Transformación digital; 5.4.3 Bioeconomía; 7.2.2 y 7.3.1 en la reconstrucción | La 5.2.1 es la estrategia central de CTeI del plan |
+| **Iniciativa** | En 5.2.1: agendas por retos, financiación de la innovación, propiedad intelectual, diplomacia científica, articulación institucional y territorial, **prospectiva, seguimiento y evaluación**. En 7.2.2: **«CTeI Reconstruye y transforma»**. En 7.3.1: **«Proyectos de CTeI para la reconstrucción»** | Minciencias aparece como responsable en 18 nodos del documento, 12 de ellos dentro de la 5.2.1 |
+
+(implicaciones-1)=
+### Implicaciones
+
+- **La CTeI se justifica por la productividad.** La estrategia central está dentro del Milagro económico: «convertir el conocimiento en soluciones que eleven la productividad» (p. 351). Las agendas de I+D+i se orientan «a resolver problemas concretos de producción, sostenibilidad y bienestar». La gestión del riesgo no se nombra entre sus retos, pero cabe en «sostenibilidad y bienestar» (*inferido*).
+- **Un solo tablero para tres sistemas.** El plan propone una «única agenda» que articule los sistemas nacionales de CTeI, de competitividad e innovación y de innovación agropecuaria. Partiría de los CODECTI, las CRCI, los CONSEA y los CUEE y de las agendas departamentales. Para la CTeI en gestión del riesgo, eso significa competir por un lugar en agendas definidas sobre todo por la productividad.
+- **Capacidades permanentes de prospectiva.** Minciencias, con el DANE, el DNP y el Observatorio Colombiano de Ciencia y Tecnología, consolidará «capacidades permanentes de prospectiva, vigilancia tecnológica y evaluación» y un tablero público de seguimiento (pp. 353-354). Es el anclaje institucional para hacer prospectiva de CTeI en gestión del riesgo (ver la [sección del eje 7](#prospectiva)).
+- **Regalías para ciencia en la reconstrucción.** La asignación del 10 % del Sistema General de Regalías para CTeI se orientará «hacia líneas priorizadas para la reconstrucción y la resiliencia», mediante el plan bienal de convocatorias, los CODECTI y el OCAD de CTeI (p. 476). Es la principal vía de financiación de ciencia en gestión del riesgo que abre el plan.
+- **La ciencia como víctima del desastre.** El sismo afectó laboratorios, equipos y redes. Con corte al 31 de agosto de 2026 había nueve proyectos del SGR-CTeI afectados, con un impacto mínimo estimado de 582,9 millones de pesos (p. 465). Recuperar la infraestructura científica es parte de la reconstrucción.
+
+**Donde se cruzan desastres y CTeI:**
+
+- en el eje 7: 7.2.2 «CTeI Reconstruye y transforma», 7.3.1 «Proyectos de CTeI para la reconstrucción» y 7.4.1 SNIGRD «con tecnologías para la innovación»;
+- en 5.2.5, aplicaciones geoespaciales y comunicaciones para la gestión del riesgo;
+- en 3.1.4, el «Proyecto Ojo de Águila», con imágenes satelitales también «para atender emergencias».
+
+(el-eje-7-frente-a-la-gestion-del-riesgo-y-la-ctei)=
+## El eje 7 frente a la gestión del riesgo y la CTeI
+
+El eje 7 tiene dos mitades:
+
+- **Los temas 7.1 a 7.3** se ocupan de la **reconstrucción de los municipios afectados por el sismo** del 10 de agosto de 2026: magnitud 7,4, epicentro en San José del Palmar (Chocó), 500 municipios de 16 departamentos afectados.
+- **El tema 7.4** se ocupa de la **prevención y la adaptación en todo el país**.
+
+Esta sección cruza el eje con seis referentes del sitio:
+
+- el artículo de [prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei);
+- los [PMGRD](/desastres/reduccion/pmgrd);
+- el [ordenamiento territorial](/desastres/reduccion/ordenamiento-territorial);
+- la [hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct) del Marco de Sendai;
+- el [Marco de Sendai](/desastres/cienciaytecnologia/marco-sendai);
+- los [sistemas de información para la gestión del riesgo](/desastres/sistemas-informacion).
+
+:::{important} Cómo leer esta sección
+
+Las iniciativas, cifras y citas son del documento (*documentado*). Las correspondencias con los otros instrumentos y las líneas de prospectiva son interpretación del autor (*inferido* o *propuesta propia*), porque el PND no hace esas conexiones de forma explícita.
+:::
+
+(las-iniciativas-del-eje-7)=
+### Las iniciativas del eje 7
+
+| Tema | Estrategia | Iniciativas principales (entidad líder) |
+|---|---|---|
+| 7.1 Reconstrucción física | 7.1.1 Reconstrucción Milagro | Programa de soluciones habitacionales en suelo seguro, con un **Inventario Nacional de Suelo Seguro** (MinVivienda, MinAmbiente, IGAC, UNGRD); información técnica para decidir entre reconstrucción en sitio y reasentamiento, con estudios de amenaza, riesgo y microzonificación (MinVivienda, IGAC, SGC); renovación de áreas afectadas; **Plan Nacional de Conocimiento Geocientífico**, con la Red Sismológica, la Red de Acelerógrafos y los observatorios (SGC); materiales de minería legal y residuos de construcción; gas y energía en viviendas reconstruidas |
+| | 7.1.2 Agua y saneamiento | Recuperación de acueductos y alcantarillados (MinVivienda) |
+| | 7.1.3 Infraestructura para el bienestar | Sedes educativas (NSR-10 y NTC 4595), red pública de salud, escenarios deportivos con la UNGRD, infraestructura cultural y religiosa |
+| | 7.1.4 Transporte | Conectividad del Pacífico; Plan Intermodal del Chocó; transporte público del MIO, Megabús y el SETP de Armenia |
+| 7.2 Recuperación productiva | 7.2.1 Empleo | Incentivo a la nómina; Empleo Temporal de Emergencia; «Mujeres que Avanzan» |
+| | 7.2.2 Tejido productivo y científico | Reactivación turística; plan de reactivación de mipymes; rebancarización; **«CTeI Reconstruye y transforma»** (Minciencias) |
+| | 7.2.3 Agro | Ruta rápida de reactivación productiva rural (ADR, IGAC); pesca y acuicultura (AUNAP); corredores y nodos logísticos |
+| 7.3 Financiación | 7.3.1 Arquitectura y gobernanza | Coordinación FNGRD–Fondo Milagro; índice ICPTR-PS de Findeter; arquitectura financiera (MinHacienda, Grupo Bicentenario); obras por impuestos y por regalías; **trazador presupuestal** (DNP, UNGRD); «Colombia Resiliente»; remesas; vivienda de interés social; **Proyectos de CTeI para la reconstrucción** |
+| 7.4 Prevención y adaptación | 7.4.1 Territorios seguros y resilientes | **Estudios básicos de amenaza para los POT** (MinVivienda); **predicción y monitoreo de ENOS** y sistema de inteligencia climática (IDEAM); **SNIGRD** (UNGRD); portafolio de proyectos de adaptación y gestión del riesgo, PNACC y política de gestión del riesgo con enfoque de adaptación; Fondo Adaptación con SbN; portafolio contra la erosión costera; reconversión agropecuaria; Estrategia Nacional de Pérdidas y Daños; portafolio de herramientas del DNP; estrategia de anticipación ENOS; Plan Nacional de Manejo Integral del Fuego; bomberos |
+| | 7.4.2 Infraestructura resiliente | Infraestructura estatal resiliente; red eléctrica, telecomunicaciones, agua y saneamiento con resiliencia climática; política de drenaje urbano; transporte; proyectos tipo de vivienda posdesastre |
+| | 7.4.3 Rezagos de recuperación | Seguimiento a los planes de acción específicos de declaratorias de desastre en ejecución (UNGRD) |
+
+(prospectiva)=
+### Prospectiva
+
+**Cómo interactúa el artículo de prospectiva con el eje 7.** El artículo de [prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei) concluye que en Colombia no hay un ejercicio nacional de prospectiva de CTeI dedicado a la gestión del riesgo. Propone hacerlo a partir de la vigilancia científica, con los HIPs como taxonomía y conectado con los financiadores. El PND **no usa la palabra «prospectiva» en el eje 7**. Sí trae los tres ingredientes que ese ejercicio necesitaría:
+
+1. **El anclaje institucional.** En 5.2.1, Minciencias consolidará «capacidades permanentes de prospectiva, vigilancia tecnológica y evaluación». En 7.2.2, «CTeI Reconstruye y transforma» quiere pasar «de la evidencia territorial a la acción», con datos abiertos, pilotos evaluados y escalamiento a política pública. Son la etapa 6 del ciclo de prospectiva (priorización, hoja de ruta y seguimiento) y su infraestructura.
+2. **La financiación.** Las convocatorias del SGR-CTeI orientadas a la reconstrucción y la resiliencia (7.3.1) pueden financiar las agendas que salgan del ejercicio.
+3. **Los insumos de anticipación.** El eje 7 tiene escenarios, aunque no los llame prospectiva:
+   - predicciones climáticas a seis meses y proyecciones a 10, 20, 30, 40 y 50 años (IDEAM);
+   - una Estrategia Nacional de Anticipación del riesgo climático asociado al ENOS;
+   - análisis «basado en escenarios de riesgos, daños y pérdidas» en el SNIGRD;
+   - una Estrategia Nacional de Pérdidas y Daños que reconoce «los límites duros y blandos de la adaptación».
+
+   En la tipología de productos del artículo de prospectiva, son escenarios de riesgo futuro (tipo 3) y análisis de vulnerabilidad sistémica (tipo 8).
+
+**Lo que falta para que sea prospectiva** (*inferido*):
+
+- los insumos no están conectados entre sí;
+- no hay un horizonte común;
+- nadie tiene la tarea de convertirlos en prioridades de investigación.
+
+**Propuesta del autor.** El ejercicio nacional de prospectiva de CTeI en gestión del riesgo encaja en el plan de dos maneras:
+
+- como primer producto de las capacidades de prospectiva de la 5.2.1;
+- como insumo del plan bienal de convocatorias del SGR-CTeI para la reconstrucción.
+
+En ambos casos el horizonte sería 2030, el del plan, con una mirada a 2040.
+
+**Líneas de investigación propuestas a partir de las brechas del eje 7** (*propuesta propia*). La brecha está documentada en el PND; la línea de investigación es una propuesta del autor, porque el plan no enumera líneas de investigación:
+
+| # | Brecha (página del PND) | Línea de investigación | Iniciativa del PND que la necesita | Acción de la hoja de ruta de Sendai |
+|---|---|---|---|---|
+| 1 | Daños explicados por la interacción entre intensidad, suelos locales y edificaciones (p. 450) | **Amenaza sísmica, respuesta de sitio y microzonificación** | Información técnica para decidir la reconstrucción; Plan Nacional de Conocimiento Geocientífico | 1.1.4 métodos, modelos y escenarios |
+| 2 | Entre el 65 % y el 75 % de las viviendas no serían sismorresistentes, según el GEM (p. 451) | **Vulnerabilidad del parque construido y reforzamiento de tipologías locales (bahareque, tapia, madera, mampostería)** | Proyectos tipo de vivienda posdesastre; actualización de sistemas constructivos en la NSR-10 | 1.4.4 normas y protocolos |
+| 3 | Doble choque de exceso y déficit de agua; daños de La Niña 2021-2023 iguales al 1,52 % del PIB de 2022 (p. 477) | **Predicción estacional del ENOS y servicios climáticos para decidir** | Predicción y monitoreo de ENOS; estrategia de anticipación ENOS | 4.1.1 alerta temprana multirriesgo |
+| 4 | Corredores únicos sin vías alternas, como Buga–Buenaventura; 2,21 millones de personas sin energía (pp. 451-452) | **Riesgo sistémico e interdependencia de la infraestructura crítica** | Infraestructura resiliente; transporte con redundancia | 4.2.1 protección de infraestructura crítica |
+| 5 | Un sismo grande costaría hasta el 4,52 % del PIB; solo 3 de 20 iniciativas climáticas resultaron financiables (p. 477) | **Economía de los desastres y protección financiera** | Arquitectura financiera; trazador presupuestal | 3.1.4 científicos en el análisis de la inversión |
+| 6 | El 40,4 % de las empresas afectadas no podía operar; informalidad de hasta el 55,6 % en Quibdó (pp. 463-464) | **Recuperación de micronegocios y economías informales** | Reactivación de mipymes; empleo temporal | 4.1.3 estudios de caso de recuperación |
+| 7 | Límites de la adaptación; desplazamiento climático (p. 483) | **Pérdidas y daños no económicos y movilidad humana por el clima** | Estrategia Nacional de Pérdidas y Daños | 3.1.4 pérdidas y daños |
+| 8 | Erosión en el 23 % de la costa pacífica y el 47 % de la caribe (p. 478) | **Soluciones basadas en la naturaleza, infraestructura híbrida y erosión costera** | Portafolio contra la erosión costera; drenaje urbano con SbN | 2.1.5 opciones basadas en ecosistemas |
+| 9 | Brechas en prevención, monitoreo y alerta temprana (p. 479) | **Incendios forestales y manejo integral del fuego** | Plan Nacional de Manejo Integral del Fuego; sistema de observación de coberturas | 3.3.3 observación de la Tierra |
+| 10 | Fragmentación de información, instrumentos y herramientas (p. 477) | **Datos, interoperabilidad e inteligencia artificial para la gestión del riesgo** | SNIGRD; Inventario Nacional de Suelo Seguro; interoperabilidad del catastro | 1.2.2 acceso a datos |
+| 11 | Rezagos de recuperación de desastres anteriores (p. 488) | **Ciencia de la recuperación: evaluar si reconstruir reduce el riesgo** | Seguimiento posdesastre; «CTeI Reconstruye y transforma» | 4.4.1 institucionalizar la recuperación |
+| 12 | Residuos de construcción y demolición del sismo (p. 455) | **Materiales y economía circular para la reconstrucción** | Apoyo de la minería y de los materiales a la reconstrucción | 3.1.5 investigación y herramientas |
+
+(pmgrd)=
+### PMGRD
+
+El PND **no menciona los PMGRD** ni los consejos municipales de gestión del riesgo, pero varias iniciativas del eje 7 llegan al municipio y tocan los pasos del [PMGRD](/desastres/reduccion/pmgrd) (*inferido*):
+
+| Iniciativa del eje 7 | Paso del PMGRD que alimenta | Cómo |
+|---|---|---|
+| Estudios básicos de amenaza en municipios priorizados (7.4.1); información técnica para la reconstrucción (7.1.1) | Paso 5, caracterizar los escenarios (5.2 amenaza, 5.5 análisis a futuro) | Dan la cartografía de amenaza que hoy falta en muchos municipios |
+| SNIGRD con escenarios de riesgo, daños y pérdidas (7.4.1) | Pasos 4 y 5, identificar y caracterizar escenarios | Fuente de antecedentes y de datos de exposición |
+| Portafolio de proyectos de adaptación y gestión del riesgo, con acompañamiento técnico de la UNGRD (7.4.1) | Paso 6, componente programático (fichas, costos, fuentes) | Las acciones del PMGRD pueden convertirse en proyectos del portafolio |
+| Obras por impuestos y por regalías, SGR-CTeI, Fondo Adaptación (7.3.1 y 7.4.1) | Paso 6.6, fuentes de financiación | Amplían las fuentes que el plan municipal puede identificar |
+| Trazador presupuestal (7.3.1) | Paso 7, seguimiento y reporte | Permitiría reportar la ejecución del plan con identificadores comunes |
+| Planes de contingencia y protocolos de agua, energía y telecomunicaciones (7.4.2); bomberos; Manejo Integral del Fuego (7.4.1) | Estrategia municipal de respuesta | Insumos sectoriales para la preparación |
+| Seguimiento a los planes de acción específicos (7.4.3) | Paso 10, armonizar con otros instrumentos | Los planes de acción posdesastre deben reflejarse en el PMGRD |
+
+**La brecha que el PND documenta.** Solo el 14 % de los municipios articulaba su plan de desarrollo con las estrategias de cambio climático del PND (p. 477). Además, 618 municipios tienen bajas capacidades para gestionar el riesgo asociado al déficit de lluvias. Sin un PMGRD actualizado, el municipio no tiene dónde aterrizar las iniciativas nacionales (*inferido*).
+
+(ordenamiento-territorial)=
+### Ordenamiento territorial
+
+El eje 7 es, en buena parte, una agenda de [ordenamiento territorial](/desastres/reduccion/ordenamiento-territorial).
+
+**El dato.** 413 municipios tienen POT adoptados y actualizados, y solo 331 los adoptaron después del Decreto 1807 de 2014 (MVCT, 2025, citado en la p. 477). Por eso «el número de municipios que dispone de estos estudios incorporados en sus instrumentos de ordenamiento territorial es limitado». Es la medición oficial que el artículo de ordenamiento territorial echaba en falta. Confirma el diagnóstico de planes desactualizados y de poca capacidad.
+
+**Las iniciativas:**
+
+- **Inventario Nacional de Suelo Seguro.** Integra información geográfica, catastral, de amenaza y riesgo, de aptitud del suelo y jurídica.
+- **Ajuste excepcional de los POT.** Habrá lineamientos y asistencia para su revisión o ajuste excepcional.
+- **Áreas liberadas por reasentamiento.** Habrá mecanismos de manejo y control para que no se vuelvan a ocupar.
+- **Estudios de riesgo y mitigabilidad.** Se harán estudios básicos y detallados y de microzonificación, y se determinarán las condiciones de riesgo y su mitigabilidad.
+- **Renovación urbana.** Los suelos liberados podrán usarse como espacio público o infraestructura de mitigación.
+- **Catastro.** Habrá mantenimiento permanente del catastro en los municipios afectados.
+- **Financiación del suelo.** Se impulsarán estrategias de financiación del suelo en los instrumentos de ordenamiento.
+
+**Las tensiones** (*inferido*):
+
+- La «revisión o ajuste excepcional» de los POT agiliza la reconstrucción. Pero si los estudios de amenaza no están listos, puede decidir sobre suelo seguro sin la información que exige el Decreto 1807.
+- El inventario de suelo seguro es una herramienta nacional; la decisión de uso del suelo sigue siendo municipal.
+
+(hoja-de-ruta-de-ciencia-y-tecnologia)=
+### Hoja de ruta de ciencia y tecnología
+
+La [hoja de ruta de ciencia y tecnología de Sendai](/desastres/cienciaytecnologia/hoja-de-ruta-ct) tiene 58 acciones agrupadas en cuatro resultados: datos y conocimiento, difusión, seguimiento y capacidades. Varias iniciativas del eje 7 coinciden con acciones concretas, aunque el PND no cite la hoja de ruta (*inferido*):
+
+| Acción de la hoja de ruta | Iniciativa del eje 7 |
+|---|---|
+| 1.1.4 Métodos, modelos y escenarios de riesgo; 1.1.5 evaluaciones integradas | Estudios de amenaza, riesgo y microzonificación; Plan Nacional de Conocimiento Geocientífico |
+| 1.2.2 Acceso a datos, información y tecnología; 2.2.4 acceso a datos de gestión del riesgo | SNIGRD interoperable con la ICDE; datos abiertos de «CTeI Reconstruye y transforma» |
+| 2.1.2 Evaluación del riesgo en la planificación espacial | Estudios básicos para los POT; Inventario Nacional de Suelo Seguro |
+| 2.1.3 Integrar la adaptación y la gestión del riesgo | PNACC; política de gestión del riesgo con enfoque de adaptación |
+| 2.1.5 Opciones de desarrollo basadas en ecosistemas | Fondo Adaptación con SbN; erosión costera; drenaje con infraestructura verde y azul |
+| 3.1.2 Financiar la ciencia y la tecnología para la reducción del riesgo | Proyectos de CTeI para la reconstrucción (SGR-CTeI) |
+| 3.1.4 Científicos en el análisis de la inversión, incluidas pérdidas y daños | Estrategia Nacional de Pérdidas y Daños; portafolio de herramientas del DNP |
+| 3.3.1 Monitorear la inversión en ciencia y tecnología para la reducción del riesgo | Trazador presupuestal de gestión del riesgo (sin marca específica de CTeI) |
+| 3.3.3 Observación de la Tierra y datos geoespaciales | Sistema de inteligencia climática y de observación de coberturas; monitoreo satelital de incendios |
+| 4.1.1 Alerta temprana multirriesgo con información climática | Predicción y monitoreo de ENOS; pronóstico a 10 días |
+| 4.1.3 Estudios de caso de recuperación | Seguimiento a procesos de recuperación posdesastre |
+| 4.2.1 Infraestructura crítica y «reconstruir mejor» | Estrategia de infraestructura resiliente |
+| 4.4.1 Institucionalizar la recuperación; 4.4.2 reasentamiento basado en la ciencia | Planes de acción específicos; información técnica para decidir el reasentamiento |
+
+**Lo que falta frente a la hoja de ruta** (*inferido*):
+
+- las acciones de **difusión** y de **interfaz ciencia–política** (resultado 2), como la síntesis de evidencia para quienes deciden;
+- la **medición de la inversión en ciencia** para la reducción del riesgo (3.3.1): el trazador sigue la inversión en gestión del riesgo, no la de investigación;
+- los **compromisos voluntarios** de Sendai como mecanismo de seguimiento.
+
+(marco-de-sendai)=
+### Marco de Sendai
+
+El PND no nombra el [Marco de Sendai](/desastres/cienciaytecnologia/marco-sendai), pero el eje 7 cubre sus cuatro prioridades y varias de sus siete metas (*inferido*):
+
+| Prioridad de Sendai | Iniciativas del eje 7 |
+|---|---|
+| 1. Comprender el riesgo | Plan Nacional de Conocimiento Geocientífico; estudios de amenaza; predicción de ENOS; SNIGRD; inventario de suelo seguro |
+| 2. Fortalecer la gobernanza | Coordinación FNGRD–Fondo Milagro; seguimiento a los planes de acción por la UNGRD; política de gestión del riesgo con enfoque de adaptación; PNACC; Estrategia de Pérdidas y Daños |
+| 3. Invertir en la reducción del riesgo | Infraestructura resiliente; Fondo Adaptación; protección financiera; portafolios de proyectos; reconversión agropecuaria |
+| 4. Preparación y «reconstruir mejor» | Reconstrucción Milagro con NSR-10; recuperación de agua, energía y telecomunicaciones; bomberos; protocolos de contingencia; Colombia Resiliente |
+
+| Meta de Sendai | Cómo aparece en el eje 7 |
+|---|---|
+| A Mortalidad | «Prevención de las muertes evitables asociadas a desastres» como prioridad del eje |
+| B Personas afectadas | Registro Único de Damnificados; foco en la familia como unidad de atención |
+| C Pérdidas económicas frente al PIB | Daños y pérdidas cercanos al 2,3 % del PIB por el sismo; pasivos contingentes |
+| D Infraestructura crítica y servicios básicos | 5.738 sedes educativas y 506 sedes de salud afectadas; continuidad de agua, energía y comunicaciones |
+| E Estrategias nacionales y locales | Política de gestión del riesgo con enfoque de adaptación; estudios para los POT. No menciona los PMGRD |
+| F Cooperación internacional | «Colombia Resiliente»; Fondo de Respuesta a Pérdidas y Daños; Red de Santiago |
+| G Alerta temprana e información del riesgo | Predicción de ENOS con un índice anual de desempeño de pronósticos y alertas; SNIGRD |
+
+**Implicación** (*inferido*). El eje 7 podría reportarse como contribución nacional al Marco de Sendai, que termina en 2030 como el PND. Para eso, sus iniciativas tendrían que vincularse a los indicadores del Monitor de Sendai. Hacerlo sería poco costoso y daría coherencia internacional al plan.
+
+(sistemas-de-informacion)=
+### Sistemas de información
+
+El eje 7 descansa sobre información. El artículo de [sistemas de información](/desastres/sistemas-informacion) mostró que el SNIGRD se lanzó el 22 de mayo de 2026 solo con datos de la UNGRD y sin integración territorial evaluada. El PND le encarga a la UNGRD fortalecerlo con información «nacional, regional, local y sectorial», interoperable y con análisis de escenarios de riesgo, daños y pérdidas.
+
+Al mismo tiempo, el plan crea o fortalece **otros sistemas que deberán conversar con el SNIGRD**:
+
+| Sistema | Responsable | Relación con el SNIGRD |
+|---|---|---|
+| Sistema de inteligencia climática y de observación de coberturas | IDEAM | Interoperable con el SNIGRD y con el Manejo Integral del Fuego (declarado) |
+| Inventario Nacional de Suelo Seguro | MinVivienda, IGAC, UNGRD | Usa datos de amenaza y riesgo (declarado) |
+| Catastro de los municipios afectados | IGAC | Interoperable con los sistemas de la reconstrucción (declarado) |
+| SIIVRA y SNICC | IDEAM | Articula el SINA con el SNGRD para pérdidas y daños (declarado) |
+| Registro Social de Hogares y Registro Único de Damnificados | DNP, Prosperidad Social, UNGRD | Intercambio de información (4.2.1) |
+| Trazador presupuestal de gestión del riesgo | DNP, UNGRD, MinHacienda | Identificadores únicos de proyecto, contrato, fuente y beneficiario |
+| ICPTR-PS | Findeter | Índice de capacidades para la recuperación pos-sísmica |
+| ICDE | IGAC y otras | Información geoespacial del portafolio de proyectos |
+| Inventario de sistemas y plataforma única de información (6.3.2) | DNP | Racionalización de los sistemas del Estado |
+
+**La paradoja** (*inferido*). El PND diagnostica que la «fragmentación de la información, los instrumentos y las herramientas técnicas» limita la gestión del riesgo (p. 477). Aun así, propone al menos ocho sistemas o plataformas nuevos o fortalecidos. Hay una salida dentro del propio plan: la iniciativa del DNP de inventariar y racionalizar los sistemas de información (6.3.2) podría ordenarlos alrededor del SNIGRD. Si no se hace, la fragmentación puede aumentar.
+
+(sintesis)=
+### Síntesis
+
+1. **El eje 7 es el lugar del riesgo en el PND.** Concentra cuatro de cada cinco menciones de desastres y tiene un fondo propio. Fuera de él, la gestión del riesgo aparece sobre todo como respuesta al sismo y como criterio de inversión.
+2. **Cubre el ciclo completo** (conocer, reducir, recuperar, financiar) **y llega a todo el país** con el tema 7.4. Pero no nombra los instrumentos territoriales del sistema, PMGRD y consejos, ni el Marco de Sendai.
+3. **La CTeI entra por la puerta de la reconstrucción:** «CTeI Reconstruye y transforma» y las regalías de CTeI orientadas a la reconstrucción. Junto con las capacidades de prospectiva de Minciencias (5.2.1), forman la oportunidad más concreta para una agenda de ciencia en gestión del riesgo en 2026-2030.
+4. **Los riesgos de implementación** que el propio documento deja ver:
+   - la doble arquitectura FNGRD–Fondo Milagro;
+   - la dependencia de la disponibilidad de recursos;
+   - la baja capacidad municipal para estructurar proyectos;
+   - la multiplicación de sistemas de información.
+
+(metodo-y-fuentes)=
+## Método y fuentes
+
+- **Segmentación.** El script `grd/data/pnd/segmentar_pnd.py` extrae el texto con `pdftotext` y lee el índice (páginas 2 a 8). Ubica cada encabezado en el cuerpo y asigna a cada eje, tema y estrategia el texto que va hasta el encabezado siguiente. Excluye la bibliografía de cada eje. El resultado está en `grd/data/pnd/pnd_estructura.json`, sin el texto completo.
+- **Iniciativas.** Son los subtítulos sin número dentro de cada estrategia, detectados con reglas sobre el formato: línea corta, sin punto final, entre una línea en blanco y un párrafo. La cifra (367) es aproximada. Reconoce títulos de una o dos líneas; puede omitir iniciativas escritas dentro de un párrafo o incluir algún título que no lo sea.
+- **Conteos.** Expresiones regulares sin distinguir mayúsculas ni tildes, con los criterios descritos en cada sección. Los pasajes de desastres fuera del eje 7 se leyeron uno por uno para clasificarlos.
+- **Resúmenes visuales.** Los genera `grd/data/pnd/resumen_visual/construir_pnd_rv.py` con el constructor común del sitio. Las cifras salen del archivo de estructura y las frases de cada tema resumen el objetivo que declara el documento.
+- **Lectura.** El eje 7 se leyó completo; de los demás ejes, las introducciones de los temas y los pasajes citados.
+- **Límites.**
+  - Es un documento de bases: no se revisaron el Plan Plurianual de Inversiones ni el articulado de la ley.
+  - Una sola persona hizo el análisis, con apoyo de inteligencia artificial.
+  - Las correspondencias con Sendai, la hoja de ruta, los PMGRD y el ordenamiento territorial son interpretación del autor.
+  - El documento da dos cifras de daños del sismo: 38,66 billones de pesos (p. 449) y «más de 40 billones» según el Plan de Acción Específico (p. 471). Aquí se usa la primera.
+
+(referencias)=
+## Referencias
+
+- Bases del Plan Nacional de Desarrollo 2026-2030. *Colombia, la Patria Milagro* (versión del 13 de noviembre de 2026). Documento en PDF, 496 páginas. No se verificó una dirección pública estable del documento.
+- Artículos del sitio usados en la sección del eje 7: [Prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei), [PMGRD](/desastres/reduccion/pmgrd), [Ordenamiento territorial](/desastres/reduccion/ordenamiento-territorial), [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct), [Marco de Sendai](/desastres/cienciaytecnologia/marco-sendai) y [Sistemas de información para la gestión del riesgo](/desastres/sistemas-informacion).
+
+:::{note} Registro de actualización
+:class: dropdown
+
+| Fecha | Cambio | Alcance |
+|---|---|---|
+| 2026-11-30 | Primera versión | Completo |
+| 2026-11-30 | Mejora la detección de iniciativas: reconoce títulos de dos líneas y con punto final, y descarta frases de conexión y títulos cortados. Pasa de unas 276 a unas 367 iniciativas; en el eje 7, de 22 a 43. | Datos |
+| 2026-12-05 | Presentación: niveles en plural en la tabla de jerarquía, con los 8 capítulos de visión explicados (1 general + 1 por eje); título del ejemplo de numeración; tabla de líneas de investigación con la brecha primero y aclaración de que son propuesta del autor. | Forma |
+
+**Uso de IA:** Claude Opus 5.5 (Anthropic) hizo el 30 de noviembre de 2026 la segmentación y los conteos, leyó el eje 7 completo, redactó el análisis siguiendo las instrucciones del autor y generó los resúmenes visuales.
+
+**Requiere verificación humana:**
+
+- la clasificación de las menciones de desastres fuera del eje 7;
+- las correspondencias con Sendai, la hoja de ruta, los PMGRD y el ordenamiento territorial;
+- las doce líneas de investigación propuestas;
+- la lista de iniciativas detectadas automáticamente.
+:::

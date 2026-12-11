@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-trl-6</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="trl">
+<div class="scroll">
+<table>
+<caption>Fuente: Minciencias (2021), <em>Guía técnica para el reconocimiento de Centros de Desarrollo Tecnológico</em>, Figura 1 del anexo de definiciones.</caption>
+<thead><tr><th style="width:3.5rem">Nivel</th><th>Madurez de la tecnología (TRL)</th><th>Preparación social (SRL)</th></tr></thead>
+<tbody>
+<tr><td><b>1</b></td><td>Principios básicos observados y reportados</td><td>Identificar el problema y la preparación de la sociedad</td></tr>
+<tr><td><b>2</b></td><td>Concepto de tecnología o aplicación formulado</td><td>Formular el problema, las soluciones propuestas y su impacto potencial; identificar a los actores relevantes</td></tr>
+<tr><td><b>3</b></td><td>Pruebas de concepto analíticas y experimentales</td><td>Prueba inicial de las soluciones con las partes interesadas relevantes</td></tr>
+<tr><td><b>4</b></td><td>Validación de componentes o subsistemas en laboratorio</td><td>Problema validado mediante pruebas piloto en el entorno pertinente</td></tr>
+<tr><td><b>5</b></td><td>Validación de sistemas o componentes en un entorno relevante</td><td>Soluciones validadas por las partes interesadas del área</td></tr>
+<tr><td><b>6</b></td><td>Validación del prototipo en condiciones cercanas a las reales</td><td>Soluciones demostradas en el entorno relevante, con retroalimentación inicial sobre su impacto</td></tr>
+<tr><td><b>7</b></td><td>Demostración del prototipo en el entorno operativo real</td><td>Refinamiento del proyecto o la solución y, si hace falta, nueva prueba con las partes interesadas</td></tr>
+<tr><td><b>8</b></td><td>Sistema completo y calificado mediante pruebas y demostraciones</td><td>Soluciones y plan de adaptación social completos y calificados</td></tr>
+<tr><td><b>9</b></td><td>Sistema probado y operando con éxito en un entorno real</td><td>Soluciones reales probadas en el entorno relevante</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

@@ -14,7 +14,7 @@ lang: es
 (que-es)=
 ## ¿Qué es?
 
-Libro reproducible, publicado con [MyST](https://mromerot.github.io/web/datascience/myst.html), sobre las amenazas y los riesgos de desastres y climáticos de **Sincelejo** (Sucre). Conserva la estructura y el diseño EVA del libro de [Leticia](/desastres/amazonas) y aplica el marco del [libro de teoría](/desastres/teoria). Es un **diagnóstico exploratorio**: no es una evaluación predial ni estima pérdidas económicas, población expuesta o mortalidad.
+Libro reproducible, publicado con [MyST](/ciencia-datos/myst), sobre las amenazas y los riesgos de desastres y climáticos de **Sincelejo** (Sucre). Conserva la estructura y el diseño EVA del libro de [Leticia](/desastres/amazonas) y aplica el marco del [libro de teoría](/desastres/teoria). Es un **diagnóstico exploratorio**: no es una evaluación predial ni estima pérdidas económicas, población expuesta o mortalidad.
 
 Cubre ocho amenazas, cada una con descripción, amenaza, riesgo, escenarios y medidas:
 

@@ -28,9 +28,14 @@ for nombre in nombres:
 # Después de inyectar, para que el tablero no reciba los scripts del portal.
 # Resúmenes visuales de artículos propios: <sección>/_<slug>-resumen-visual.html → _build/html/rv/<slug>.html
 (html / "rv").mkdir(exist_ok=True)
-for rv in sorted(raiz.glob("*/_*-resumen-visual.html")):
+for rv in sorted(x for x in raiz.rglob("_*-resumen-visual.html") if not ({"_build", "node_modules", ".git"} & set(x.relative_to(raiz).parts))):
     shutil.copy(rv, html / "rv" / (rv.name[1:].removesuffix("-resumen-visual.html") + ".html"))
     print(f"resumen visual copiado: rv/{rv.name[1:].removesuffix('-resumen-visual.html')}.html")
+
+# Bloques HTML de páginas migradas de MR-Web (scripts/qmd_a_myst.py): bloques-html/ → _build/html/bloque/
+if (raiz / "bloques-html").exists():
+    shutil.copytree(raiz / "bloques-html", html / "bloque", dirs_exist_ok=True)
+    print(f"bloques HTML copiados: {len(list((raiz / 'bloques-html').glob('*.html')))}")
 
 # Objetos virtuales de aprendizaje (HTML puro): <sección>/_<slug>-ova.html → _build/html/ova/<slug>.html
 (html / "ova").mkdir(exist_ok=True)

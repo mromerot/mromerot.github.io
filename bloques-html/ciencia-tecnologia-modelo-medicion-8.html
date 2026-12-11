@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-modelo-medicion-8</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="mm">
+<div class="mm-panel">
+  <div class="hd"><small>Escalera de investigadores</small><h4>Qué se exige en cada categoría</h4></div>
+  <div class="mm-seg" data-group="inv" role="group" aria-label="Elegir ventana">
+    <button type="button" data-key="gen" class="on">Ventana general</button>
+    <button type="button" data-key="muj">Ventana para mujeres (Tabla 2)</button>
+  </div>
+  <div class="mm-ladder">
+    <div class="mm-rung r1"><div><h4>Emérito</h4><small>Vitalicio · 65 años o más</small></div><div><small>Formación</small><p>Doctorado o 15 productos tipo A en toda la trayectoria.</p></div><div><small>Producción</small><p>Productos TOP o tipo A, y estar en el 25 % superior de su gran área.</p></div><div><small>Formación de personas</small><p>Director de tesis de doctorado o de trabajos de maestría. Lo evalúa un comité de expertos.</p></div></div>
+    <div class="mm-rung r2"><div><h4>Sénior</h4><small>Hasta la próxima convocatoria</small></div><div><small>Formación</small><p>Doctorado o 15 productos tipo A en toda la trayectoria.</p></div><div><small>Producción</small><p>10 productos TOP o tipo A en los últimos <span data-panel="inv:gen" class="on">10</span><span data-panel="inv:muj">12</span> años.</p></div><div><small>Formación de personas</small><p>4 trabajos de maestría o 1 tesis de doctorado dirigidos en los últimos <span data-panel="inv:gen" class="on">10</span><span data-panel="inv:muj">12</span> años.</p></div></div>
+    <div class="mm-rung r3"><div><h4>Asociado</h4><small>Hasta la próxima convocatoria</small></div><div><small>Formación</small><p>Doctorado, maestría o especialidad clínica, o 7 productos tipo A.</p></div><div><small>Producción</small><p>3 productos tipo A en 10 años y 4 productos adicionales de nuevo conocimiento o desarrollo tecnológico en 5 años.</p></div><div><small>Formación de personas</small><p>1 tesis de doctorado, 2 trabajos de maestría u 8 de pregrado en 5 años.</p></div></div>
+    <div class="mm-rung"><div><h4>Junior</h4><small>Hasta la próxima convocatoria</small></div><div><small>Vía rápida</small><p>Doctor graduado hace máximo 3 años que participa en un proyecto del grupo.</p></div><div><small>Vía ordinaria</small><p>Doctorado, maestría o especialidad clínica, o pregrado con 7 productos.</p></div><div><small>Producción</small><p>1 producto tipo A en la trayectoria y 4 productos de nuevo conocimiento o desarrollo tecnológico en 5 años.</p></div></div>
+  </div>
+  <p class="mut" style="margin-top:14px">Otros integrantes que el sistema tipifica automáticamente:</p>
+  <div class="mm-chips">
+    <span class="mm-chip"><b>ED</b> Estudiante de doctorado (iniciado hace máx. 8 años)</span>
+    <span class="mm-chip"><b>EM</b> Estudiante de maestría o especialidad clínica (máx. 4 años)</span>
+    <span class="mm-chip"><b>EP</b> Estudiante de pregrado</span>
+    <span class="mm-chip"><b>IVD</b> Vinculado con doctorado</span>
+    <span class="mm-chip"><b>IVM</b> Vinculado con maestría</span>
+    <span class="mm-chip"><b>IVE</b> Vinculado con especialización</span>
+    <span class="mm-chip"><b>IVP</b> Vinculado con pregrado</span>
+    <span class="mm-chip"><b>IV</b> Integrante vinculado</span>
+  </div>
+  <p class="mm-src">Fuente: Minciencias (2024), sección 2.1.2 y Tablas 1 y 2, pp. 42–54.</p>
+</div>
+</div>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

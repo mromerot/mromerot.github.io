@@ -1,0 +1,385 @@
+---
+title: Educación en Gestión del Riesgo de Desastres
+lang: es
+---
+
+<!-- Migrado de MR-Web: grd/educacion.qmd → desastres/educacion.md (scripts/qmd_a_myst.py) -->
+
+La educación en gestión del riesgo de desastres (GRD) no se limita a enseñar qué hacer durante un simulacro. Abarca tres tareas que se refuerzan entre sí: **construir y mantener escuelas seguras**, **garantizar que el aprendizaje continúe cuando ocurre una emergencia** y **formar a niñas, niños, jóvenes y adultos en conocimientos, habilidades y comportamientos** para reducir el riesgo y adaptarse al cambio climático. Esas tres tareas son los pilares del Marco Integral de Seguridad Escolar (*Comprehensive School Safety Framework*, CSSF), el referente internacional que organiza este artículo.
+
+El artículo recorre ese marco, la evidencia global más reciente sobre su implementación, el caso de la infraestructura escolar frente a sismos e inundaciones, el marco normativo colombiano (Ley 2427 de 2024 y Ley 2272 de 2022) y los recursos pedagógicos para la niñez, la educación universitaria y los museos de ciencia.
+
+:::{note}
+
+(nota-sobre-las-fuentes)=
+## Nota sobre las fuentes
+Las cifras de la encuesta global provienen del informe de política de GADRRRES (2025). Las cifras del terremoto del 10 de agosto de 2026 provienen de prensa y de balances oficiales con fechas de corte distintas, por lo que **difieren entre fuentes**; se atribuye cada cifra a quien la reporta. Las traducciones de nombres de documentos y entidades son del autor.
+:::
+
+(el-marco-integral-de-seguridad-escolar-cssf)=
+## El Marco Integral de Seguridad Escolar (CSSF)
+
+La Alianza Global para la Reducción del Riesgo de Desastres y la Resiliencia en el Sector Educativo (GADRRRES, por sus siglas en inglés) se creó en 2013 como una alianza de múltiples actores: agencias de la ONU, organizaciones no gubernamentales internacionales, organizaciones humanitarias y de desarrollo, organizaciones juveniles, donantes y fondos multilaterales, y sector privado. Tiene redes regionales en Asia, el Pacífico, las Américas y el Caribe, y África Occidental y Central. Su sitio de referencia sobre el estado de la seguridad escolar es [schoolsafety.gadrrres.net](https://schoolsafety.gadrrres.net/).
+
+El CSSF es un enfoque basado en evidencia para proteger a niñas, niños y sistemas educativos frente a crisis y desastres. Adopta un enfoque de **todas las amenazas y todos los riesgos**: cubre desde riesgos cotidianos hasta desastres y el efecto acumulado de varias crisis simultáneas. Su texto completo está disponible en el [sitio de GADRRRES](https://gadrrres.net/comprehensive-school-safety-framework).
+
+Sus tres pilares son:
+
+1.  **Instalaciones de aprendizaje más seguras**: fortalecer la resiliencia de los sistemas educativos, empezando por los edificios y sus sedes.
+2.  **Gestión de la seguridad escolar y de la continuidad educativa**: mantener abiertas las escuelas y a los niños aprendiendo en tiempos de crisis.
+3.  **Educación para la reducción del riesgo y la resiliencia**: dar a niñas y niños las habilidades, los conocimientos y los comportamientos para prepararse y responder a choques y tensiones.
+
+Los tres pilares se conectan con los enfoques existentes de educación y de reducción del riesgo mediante sistemas y políticas habilitantes que el propio marco define.
+
+Conviene distinguir dos conceptos que suelen confundirse. La **educación para la reducción del riesgo de desastres** se centra en el aprendizaje: cómo estudiantes, docentes y comunidades reconocen amenazas, comprenden vulnerabilidades y toman decisiones que reducen el riesgo, lo que incluye entender cómo se construye socialmente el riesgo y no solo qué hacer en una emergencia. La **seguridad del sector educativo** es más amplia: suma edificios seguros, gestión escolar y continuidad del servicio. El CSSF articula ambas perspectivas.
+
+(de-hyogo-a-sendai-evolucion-de-la-agenda)=
+## De Hyogo a Sendai: evolución de la agenda
+
+El [Marco de Acción de Hyogo 2005–2015](https://www.undrr.org/publication/hyogo-framework-action-2005-2015-building-resilience-nations-and-communities-disasters) situó el conocimiento, la innovación y la educación en su tercera prioridad, con el objetivo de construir una cultura de seguridad y resiliencia. La campaña *Disaster Risk Reduction Begins at School* (2006–2007) contribuyó a posicionar a las escuelas como espacios estratégicos para la prevención.
+
+El [Marco de Sendai 2015–2030](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030) amplió esa visión. La educación se relaciona con la comprensión del riesgo (prioridad 1), la gobernanza (prioridad 2), la inversión en instalaciones resilientes (prioridad 3) y la preparación y continuidad de los servicios (prioridad 4). El cambio central fue pasar de **enseñar sobre los desastres** a **fortalecer la resiliencia del sistema educativo y su contribución a la sociedad**. La actualización del CSSF para 2022–2030 consolidó además el enfoque de amenazas y riesgos múltiples (climáticos, biológicos y otros capaces de interrumpir el aprendizaje), lo que exige observar a la vez la infraestructura, la capacidad institucional y los resultados pedagógicos.
+
+El informe de GADRRRES recuerda, con la campaña #NoNaturalDisasters de UNDRR, una idea que ordena todo lo demás: las amenazas pueden ser naturales, pero los desastres no. Un desastre resulta de la falla de una sociedad para anticipar, aprender, planificar y protegerse frente a una amenaza.
+
+(estado-global-de-la-seguridad-escolar)=
+## Estado global de la seguridad escolar
+
+En 2024, GADRRRES, liderada junto con Save the Children y con apoyo de la Fundación Prudence, aplicó una encuesta global de políticas de seguridad escolar. Participaron 46 países, dos territorios insulares y 21 unidades subnacionales, que representan a más de 330 millones de niñas y niños en edad escolar. La participación fue voluntaria, de modo que los autores advierten que los hallazgos probablemente **sobrestiman** la solidez de las políticas en el mundo y deben leerse como un punto de partida.
+
+| Tema | Hallazgo de la encuesta 2024 |
+|------------------------------------|------------------------------------|
+| Reconocimiento del marco | 51 % de los gobiernos ha endosado el CSSF; solo 31 % lo usa para guiar políticas y planes |
+| Coordinación | 71 % tiene un punto focal de alto nivel; 61 % cuenta con un organismo nacional de coordinación |
+| Continuidad educativa | 94 % tiene políticas o marcos legales, pero solo 54 % desarrolla planes que cubran muchos o la mayoría de riesgos; 30 % reporta que las escuelas los revisan cada año |
+| Infraestructura | Más de 75 % reporta daños por vientos fuertes y sismos; 34 % reporta muertes en escuelas por sismos; 61 % evalúa sistemáticamente sus edificios; solo 13 % financia de forma consistente el mantenimiento y menos de 12 % las mejoras |
+| Cambio climático | 88 % señala afectación de muchas o todas las escuelas; 79 % tiene planes de adaptación, pero solo 21 % ha hecho evaluaciones completas de riesgo climático y ninguno reportó mejoras sistemáticas de edificios por cambio climático |
+| Formación docente | Solo 16 % exige formación docente en reducción del riesgo y 18 % en adaptación al cambio climático; 11 % desarrolla y evalúa esa capacidad |
+| Participación estudiantil | 79 % incluye a estudiantes de todas las edades y capacidades en simulacros; solo 21 % tiene guía sólida para su participación en planes y 35 % la incorpora ampliamente en evaluaciones de riesgo |
+
+El patrón es consistente: **existe reconocimiento y normativa, pero faltan financiación, monitoreo y capacidad de ejecución**. El informe recomienda, entre otras acciones, que los gobiernos endosen e implementen el marco, creen organismos nacionales de coordinación, integren educación y seguridad escolar en los planes de adaptación al cambio climático y refuercen la educación en reducción del riesgo en los currículos con financiación y formación suficientes.
+
+(instrumentos-de-referencia-y-seguimiento)=
+### Instrumentos de referencia y seguimiento
+
+No se ha identificado una hoja de ruta global dedicada exclusivamente a la educación para la RRD que reproduzca la estructura de las 58 acciones de la *Science and Technology Roadmap for the Implementation of the Sendai Framework*. Eso no significa que falten instrumentos operativos o de seguimiento:
+
+| Instrumento | Qué aporta | Qué no debe confundirse |
+|------------------------|------------------------|------------------------|
+| [CSSF 2022–2030](https://gadrrres.net/comprehensive-school-safety-framework) | Marco estratégico global y tres pilares | No es una lista única de acciones calendarizadas |
+| [CSS Targets and Indicators](https://gadrrres.net/comprehensive-school-safety-targets-and-indicators) | Referencia para metas y medición | No es por sí mismo una evaluación nacional |
+| [CSS Policy Survey](https://gadrrres.net/css-policy-survey/) | Encuesta internacional de políticas (2017 y 2024) | No mide exhaustivamente aprendizajes e impacto |
+| [Global Status of School Safety](https://gadrrres.net/global-status-of-school-safety) | Síntesis del estado reportado por los participantes | No es un censo mundial representativo |
+| [Caribbean Safe School Initiative](https://www.undrr.org/publication/caribbean-safe-school-initiative-cssi-thematic-case-view) | Experiencia de hoja de ruta regional | No es una hoja de ruta global |
+| [UNESCO: seguridad escolar](https://www.unesco.org/en/disaster-risk-reduction/school-safety) | Instrumentos especializados, como VISUS | La evaluación física no cubre todo el aprendizaje |
+
+El CSSF puede entenderse como un **equivalente funcional parcial** de una hoja de ruta cuando se lo considera junto con sus metas, orientaciones y encuestas, pero llamarlo formalmente *Roadmap* ocultaría diferencias en secuenciación, responsabilidades y seguimiento de acciones.
+
+Así, la educación para la RRD sí se evalúa internacionalmente, aunque de forma incompleta: GADRRRES aplicó la encuesta en 2017 y 2024, y como la participación y las unidades de análisis varían entre rondas, sus resultados no deben leerse como tendencias globales representativas. El vacío más defendible no es la ausencia de evaluaciones, sino la falta de un diagnóstico **integrado, repetible y verificable** que conecte políticas, recursos, infraestructura, formación docente, enseñanza, investigación, aprendizaje y efectos en la resiliencia.
+
+(infraestructura-escolar-y-desastres)=
+## Infraestructura escolar y desastres
+
+El primer pilar suele ser el más costoso y el más visible cuando falla. El informe de GADRRRES recomienda a los gobiernos identificar, priorizar y reforzar o reemplazar edificios escolares inseguros o antiguos con financiación suficiente; evaluar cada año la exposición del sector educativo a amenazas naturales; limitar la ubicación de escuelas en llanuras de inundación fluviales y costeras; y usar códigos de construcción con monitoreo para que los edificios resistan sismos y vientos fuertes sin colapsar.
+
+La experiencia internacional muestra la escala del problema. Según reportes de organismos humanitarios, el terremoto de Nepal de 2015 dejó más de 8.200 escuelas dañadas o destruidas, los sismos de México de 2017 dañaron o destruyeron cerca de 5.100, y un mes después del terremoto de Haití de 2021 cerca de 70 % de las escuelas del suroeste seguían dañadas o destruidas ([UNICEF](https://www.unicef.org/press-releases/earthquake-leaves-nearly-70-cent-schools-damaged-or-destroyed-southwestern-haiti); [Save the Children vía Theirworld](https://theirworld.org/?p=12155); [DevelopmentAid](https://developmentaid.org/news-stream/post/7296/education-at-risk-for-thousands-of-children-after-successive-earthquakes-in-mexico)). Un análisis del Programa Global para Escuelas Más Seguras del Banco Mundial señala además que los eventos frecuentes de baja intensidad, como inundaciones y tormentas, pueden acumular un impacto mayor que un solo gran desastre ([GFDRR](https://www.gfdrr.org/sites/default/files/1.%20Opening%20Niels.pdf)). Estas cifras provienen de años y métodos distintos y no son comparables entre sí.
+
+(el-caso-colombiano)=
+### El caso colombiano
+
+Colombia llegó al terremoto de 2026 con una brecha de infraestructura conocida. Un diagnóstico del Ministerio de Educación Nacional de 2018, citado por el Laboratorio de Economía de la Educación de la Universidad Javeriana a partir de Findeter, encontró que 10.773 sedes (84 % del universo estudiado) no cumplían la norma sismorresistente NSR-10, y que 24 % presentaba riesgos de origen natural ([LEE, Javeriana, 2025](https://javeriana.edu.co/recursosdb/d/lee/inf-112-infraestructura-educativa-lee-2025)). Las cifras locales son similares o peores: la Secretaría de Educación de Cali reporta que 96 % de sus sedes no cumple total o parcialmente la NSR-10 o la NTC 4595 ([Cali](https://www.cali.gov.co/educacion/publicaciones/151242/plan-municipal-de-infraestructura-educativa/)).
+
+El 10 de agosto de 2026 un sismo de magnitud 7,4, con epicentro en Chocó, puso a prueba esa infraestructura. Las cifras de afectación difieren según la fuente y la fecha de corte:
+
+-   La UNGRD reportó más de **2.198 sedes educativas afectadas** en 19 departamentos, con 796 en Chocó y más de 400 en Caldas ([El Espectador, 13 de agosto](https://www.elespectador.com/educacion/los-mas-de-2000-colegios-que-fracturo-el-terremoto/); [Forbes Colombia, 19 de agosto](https://forbes.co/2026/08/19/actualidad/400-000-estudiantes-y-2-198-sedes-educativas-afectadas/)).
+-   La ministra de Educación informó el 20 de agosto de **3.100 instituciones afectadas, 811 de ellas colapsadas** ([Vanguardia](https://www.vanguardia.com/colombia/2026/08/20/811-colegios-colapsaron-tras-el-terremoto-estas-son-las-alternativas-que-prepara-mineducacion/)).
+-   Seis estudiantes murieron por el colapso de infraestructura educativa en Calima El Darién y Yumbo, en el Valle del Cauca, según el Ministerio.
+-   Más de 400.000 estudiantes tienen su matrícula afectada, según Forbes Colombia.
+
+Estas cifras provienen de prensa y de balances parciales, y siguen cambiando mientras se completa el censo de daños. Antes de citarlas en un documento formal, conviene consultar el mapa de sedes afectadas del Ministerio de Educación y los boletines de la UNGRD.
+
+(continuidad-educativa)=
+## Continuidad educativa
+
+Cuando el edificio falla o es inseguro, el segundo pilar determina cuánto aprendizaje se pierde. La encuesta de GADRRRES muestra que casi todos los gobiernos tienen políticas de continuidad educativa (94 %), pero un tercio las califica de débiles o no aplicadas (34 %), y las necesidades de estudiantes migrantes y refugiados son las menos consideradas (30 % las considera de forma sólida). Las recomendaciones incluyen guías para que cada escuela diseñe y revise sus planes, adaptaciones curriculares y métodos alternativos de entrega, como el aprendizaje por radio.
+
+La respuesta colombiana al terremoto ilustra esas opciones. Según el balance del Ministerio, el plan de choque combina educación virtual donde hay conectividad; conectividad satelital, tabletas y contenidos de Colombia Aprende en zonas rurales; unos 6.000 tutores del Ministerio, parte de los cuales irán a las zonas afectadas; y espacios alternos como iglesias y cajas de compensación mientras se recuperan las sedes. La propia ministra advirtió que el modelo usado durante la pandemia no se puede trasladar de manera exacta a esas zonas.
+
+A nivel de cada establecimiento, la herramienta es el plan escolar de gestión del riesgo. Su fundamento está en la Ley 1523 de 2012 y en lineamientos del Ministerio de Educación, y su nombre y norma han cambiado: fuentes secundarias mencionan los planes escolares de gestión del riesgo (PEGR), la Resolución 592 de 2015 como guía de formulación y, en 2025, un acuerdo del Ministerio que los denomina planes integrales (PEGIR). Esa secuencia normativa **debe verificarse en las fuentes oficiales** antes de usarla en un trabajo formal.
+
+(educacion-para-reducir-el-riesgo-y-adaptarse-al-clima)=
+## Educación para reducir el riesgo y adaptarse al clima
+
+El tercer pilar convierte la escuela en un lugar donde se aprende a reducir el riesgo. La evidencia de la encuesta apunta a tres condiciones para que funcione: docentes formados, estudiantes que participan y currículos con contenido sobre riesgo y clima.
+
+-   **Docentes.** Casi todos los gobiernos (97 %) piden algún aporte de docentes para sus planes de riesgo, pero solo 16 % exige formación docente en reducción del riesgo. Los docentes, además, son personas afectadas por las crisis y requieren apoyo para su propio bienestar.
+-   **Estudiantes.** Niñas y niños identifican amenazas que los adultos no ven y señalan barreras de los planes. Que participen en evaluaciones de riesgo no solo mejora el plan: los equipa para responder.
+-   **Clima.** En 2024, 242 millones de niños sufrieron interrupciones escolares por eventos climáticos según UNICEF, y el informe vincula la educación en cambio climático con la mitigación y la adaptación.
+
+(recursos-para-la-ninez)=
+### Recursos para la niñez
+
+Hay colecciones pensadas para trabajar con niñas y niños y con docentes:
+
+-   Disaster risk reduction for children. UNDRR. [*Link*](https://www.undrr.org/implementing-sendai-framework/sendai-framework-action/disaster-risk-reduction-for-children), con su [glosario para niños](https://www.preventionweb.net/publication/child-friendly-glossary).
+-   Ready Kids. FEMA. [*Link*](https://www.ready.gov/es/kids).
+-   Education for Young People. AIDR Australia. [*Link*](https://schools.aidr.org.au/), con [recursos de enseñanza](https://schools.aidr.org.au/disaster-resilience-education/teaching-resources/#/).
+-   COPE. The Disaster Book Series. [*Link*](https://cope-disaster-champions.com/)
+-   Save the Children. Child-led Disaster Risk Reduction: A practical guide, Part 1. [*Link*](https://resourcecentre.savethechildren.net/document/child-led-disaster-risk-reduction-practical-guide-part-1)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/kKA23uASxeg
+:width: 100%
+COPE Disasters Champions
+```
+
+```{iframe} https://www.youtube.com/embed/XfTKBeWELjY
+:width: 100%
+Disaster Resilience Education for Young People Handbook \| [*Link*](https://knowledge.aidr.org.au/resources/handbook-disaster-resilience-education-for-young-people/)
+```
+::::
+
+(vocabulario-y-educacion-en-cambio-climatico)=
+### Vocabulario y educación en cambio climático
+
+Para trabajar el lenguaje del clima con estudiantes:
+
+-   Climate glossary for young people. UNICEF. [*Link*](https://www.unicef.org/lac/media/19321/file/climate-glossary-for-young-people.pdf)
+-   A Student's Guide to Global Climate Change. EPA. [*Link*](https://archive.epa.gov/climatechange/kids/glossary.html).
+-   Green Vocabulary: Teaching Kids About Climate Change. [*Link*](https://www.performingenglish.net/green-vocabulary-teaching-kids-about-climate-change/).
+-   Vocabulary for a Changing Climate. [*Link*](https://kidsagainstclimatechange.co/vocabulary-for-a-changing-climate/).
+
+Para quienes planifican programas educativos:
+
+-   Climate change education. UNESCO. [*Link*](https://www.unesco.org/en/climate-change/education).
+-   Climate change starter's guidebook: an issues guide for education planners and practitioners. UNESCO. [*Link*](https://unesdoc.unesco.org/ark:/48223/pf0000211136).
+-   How Best to Educate People About Climate Change?. 2024. [*Link*](https://news.climate.columbia.edu/2024/01/22/how-best-to-educate-people-about-climate-change/).
+-   Xu, C. y Iyengar, R. (2023). *Climate Change Education: An Earth Institute Sustainability Primer*. Columbia University Press. [*Link*](https://books.google.com.co/books?id=0brFEAAAQBAJ).
+
+(marco-normativo-colombiano)=
+## Marco normativo colombiano
+
+Dos leyes recientes le dan base legal a la educación en GRD y abren espacios para que jóvenes y servidores públicos participen en ella.
+
+(ley-2427-de-2024-capacitacion-profundizacion-y-ensenanza)=
+### Ley 2427 de 2024: capacitación, profundización y enseñanza
+
+La [Ley 2427 de 2024](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=250916), expedida el 9 de septiembre de 2024, establece la capacitación, la profundización y la enseñanza para la sostenibilidad ambiental, el cambio climático y la gestión del riesgo de desastres. Su objeto es fortalecer esa formación en niñas, niños, adolescentes, jóvenes y adultos a lo largo de su trayectoria educativa, y capacitar a los funcionarios de elección popular y a los servidores públicos.
+
+| Artículo | Qué dispone |
+|------------------------------------|------------------------------------|
+| 2 | Las instituciones de preescolar, básica, media y superior **podrán** incluir estos contenidos, respetando la autonomía institucional y universitaria |
+| 3 | En preescolar, básica y media, los PEI y PEC desarrollarán proyectos pedagógicos o acciones en el PRAE sobre sostenibilidad, clima y GRD, con guías técnicas del MEN, coordinado con MinAmbiente y la UNGRD |
+| 4 y 6 | Se podrá invitar a actores sociales y asesorarse de entidades como la UNGRD, la Cruz Roja, los bomberos, el Servicio Geológico, las CAR y las universidades |
+| 5 | MEN y UNGRD orientarán el **Servicio Social Obligatorio** de estudiantes de media en instancias de gestión del riesgo, en los niveles departamental, distrital y municipal |
+| 8 | MinCiencias publicará cada 13 de octubre, Día Internacional para la Reducción del Riesgo de Desastres, investigaciones de instituciones de media, media técnica y superior de gran impacto |
+| 9 | Estudiantes, docentes y directivos **participarán** en la formulación, actualización o implementación del PRAE y del Plan Escolar de Gestión del Riesgo de Desastres |
+| 10 y 11 | El MEN informará al Congreso los avances y promoverá material pedagógico por contexto y curso de vida |
+| 12 y 13 | Los funcionarios de elección popular recibirán capacitación obligatoria con la ESAP (requisito para la posesión), y las entidades la incluirán en la inducción y reinducción de servidores |
+| 14 | El Gobierno tenía 12 meses para reglamentar la ley |
+
+Dos observaciones. Primero, el artículo 2 usa el verbo "podrán", pero el 3 y el 9 usan "desarrollarán" y "participarán": la obligatoriedad está en los proyectos institucionales y en la participación en el plan escolar, no en un nuevo plan de estudios. Segundo, el plazo de reglamentación del artículo 14 venció hacia septiembre de 2025; **no verifiqué si se expidió el decreto reglamentario**, y conviene hacerlo antes de citar la implementación.
+
+(ley-2272-de-2022-servicio-social-para-la-paz)=
+### Ley 2272 de 2022: Servicio Social para la Paz
+
+La [Ley 2272 de 2022](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=197883#2272), expedida el 4 de noviembre de 2022, creó en su artículo 10 el Servicio Social para la Paz, como alternativa al servicio militar. El artículo 11 fija una duración de doce meses y once modalidades. Dos conectan directamente con este tema:
+
+-   **Modalidad 10:** trabajo con personas damnificadas o afectadas por fenómenos o amenazas naturales.
+-   **Modalidad 11:** promoción de la educación y de las actividades relacionadas con la gestión del riesgo y el cambio climático.
+
+El servicio lo prestan quienes cumplen los requisitos del servicio militar obligatorio, se certifica como equivalente a la libreta militar y se reconoce como experiencia para el primer empleo. Se reglamentó mediante el Decreto 1079 de 2024 ([*Link*](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=249476)).
+
+El efecto combinado de ambas leyes es que existen **dos rutas para que jóvenes se formen y actúen en GRD**: el servicio social obligatorio de la media (Ley 2427, art. 5) y el Servicio Social para la Paz (Ley 2272, art. 11, modalidades 10 y 11).
+
+(plan-nacional-de-formacion)=
+### Plan nacional de formación
+
+El [Plan nacional de capacitación y formación en gestión del riesgo de desastres 2022-2030](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/38718) es el instrumento de la UNGRD para la formación de actores del sistema, y complementa el enfoque escolar de las leyes anteriores.
+
+(educacion-universitaria-y-grd)=
+## Educación universitaria y GRD
+
+La educación superior forma a los profesionales que toman decisiones sobre el territorio y es, a su vez, una comunidad con riesgos propios. El VIII Foro Interuniversitario de Gestión del Riesgo de Desastres y Adaptación al Cambio Climático discutió gobernanza institucional, formación por competencias, investigación, extensión universitaria, sistemas de alerta y voluntariados.
+
+::::::::{dropdown} Programa del VIII Foro Interuniversitario de Gestión del riesgo de desastres y adaptación al cambio climático
+
+-   **Día 1** <https://youtube.com/live/8rIpQlmrljE?feature=share>
+
+    1.  Conferencia magistral: Más allá del aula: Integrando la gestión del riesgo en la vida universitaria
+
+    2.  Gestión, Política Institucional y Gobernanza en la Gestión y Reducción de Riesgos de Desastres
+
+    3.  Aportes del V Foro Internacional en Gestión del Riesgo De Desastres y Adaptación al cambio climático
+
+    4.  Universidad Columbia del Paraguay, Institución de Educación Superior modelo de resiliencia
+
+    5.  Panel: El Sistema Nacional de Gestión del Riesgo de Desastres y las Instituciones de Educación Superior en Colombia.
+
+    6.  Panel: Experiencias exitosas en gestión institucional y gobernanza Universitaria en Gestión del Riesgo de Desastres
+
+    7.  Conferencia: Construcción participativa del Sistema de Alerta y Monitoreo de Antioquia - SAMA, Estado, comunidad y academia
+
+    8.  Conferencia: Sistema de Información para la Gestión del Riesgo de Desastres: Ciencia, Tecnología y el Rol Transformador de la Universidad.
+
+    9.  Conferencia: Gestión de Riesgo de Desastres una mirada desde la extensión Universitaria
+
+    10. Panel: Experiencias exitosas en gestión del riesgo de desastres, cambio climático y sostenibilidad
+
+    11. Conferencia: Dolor evitable, Digna rabia y Acción directa. Experiencia del Observatorio Psicosocial para la Gestión del Riesgo de Desastres
+
+    12. Conferencia: Impacto social de las IES para el desarrollo sostenible
+
+    13. Conferencia: Gestión del Riesgo de Desastres desde el Territorio
+
+    14. Panel: Brigadas de Emergencias y voluntariados como promotores de la gestión el riesgo de emergencias y desastres – De lo reactivo a lo proactivo
+
+-   **Día 2** <https://youtube.com/live/dFubS8-KnGM?feature=share>
+
+    1.  Conferencia: El valor de la Red RiesGIRD LAC como acción presente para un futuro resiliente
+
+    2.  Conferencia: La educación ambiental y la Reducción del Riesgo de desastres en tensión: una lectura crítica del currículum y la política pública chilena desde la voz docente.
+
+    3.  Conferencia: Formación por competencias en Gestión del Riesgo de Desastres
+
+    4.  Conferencia: Procesos de formación en Gestión del Riesgo de Desastres en la Universidad Nacional Hermilio Valdizán.
+
+    5.  Conferencia: De actores pasivos a Agentes de Cambio: Ciencia, Cultura, Juventud y la urgencia de inclusión en la gestión integral del riesgo en LAC.
+
+    6.  Conferencia: Gestión de Riesgos de Desastres y Sostenibilidad Ambiental. Su transversalidad en la Universidad del caribe.
+
+    7.  Panel: Experiencias en formación de Gestión del Riesgo de Desastres, impacto presente para un futuro resiliente
+
+    8.  Panel: La investigación en Gestión del Riesgo de Desastres, retos presentes para un futuro resiliente.
+
+::::::::
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/8rIpQlmrljE
+:width: 100%
+Día 1
+```
+
+```{iframe} https://www.youtube.com/embed/dFubS8-KnGM
+:width: 100%
+Día 2
+```
+
+VIII Foro Interuniversitario
+::::
+
+Para la formación posgradual, un ejemplo internacional son los [módulos de posgrado en reducción del riesgo de desastres de University College London](https://www.ucl.ac.uk/risk-disaster-reduction/study/postgraduate-modules).
+
+(comunicacion-del-riesgo-y-museos-de-ciencia)=
+## Comunicación del riesgo y museos de ciencia
+
+La educación en GRD ocurre también fuera del aula. Los museos y centros de ciencia son espacios de aprendizaje informal donde se comunica el riesgo a públicos amplios. El experto de referencia es John Falk, cuya investigación sobre qué aprenden y recuerdan los visitantes de museos sirve para diseñar exhibiciones y mensajes de riesgo.
+
+:::{tip}
+
+(que-aprenden-o-recuerdan-los-visitantes-en-un-museo-de-ciencia)=
+## Qué aprenden o recuerdan los visitantes en un museo de ciencia
+
+-   Mensajes que apoyan sus necesidades e intereses.
+-   Mensajes que son novedosos, extraños o interesantes.
+-   Mensajes que contienen un alto contenido emocional para el individuo.
+-   Mensajes respaldados por experiencias posteriores (medición *ex post facto*).
+:::
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/m-p8kUrUWd4
+:width: 100%
+Comunicación del riesgo volcánico
+```
+
+```{iframe} https://www.youtube.com/embed/Mn7EgWsnzUo
+:width: 100%
+Global platform for disaster risk reduction, Indonesia 2022
+```
+::::
+
+Un ejemplo en el contexto de amenazas es MacDonald et al. (2017), que evaluaron el impacto de un programa de educación sobre amenazas basado en un museo en estudiantes, docentes y padres.
+
+(lecturas-y-expertos)=
+### Lecturas y expertos
+
+-   **Experto:** John Falk. [*Perfil en Google Scholar*](https://scholar.google.com/citations?user=1hytoUMAAAAJ&hl=en&oi=sra).
+-   Falk, J. H., & Dierking, L. D. (2013). *The Museum Experience Revisited*. [*Link*](https://doi.org/10.4324/9781315417851).
+-   Barriault, C., & Pearson, D. (2010). Assessing exhibits for learning in science centers: A practical tool. *Visitor Studies*, 13(1), 90–106. [*Link*](https://doi.org/10.1080/10645571003618824).
+-   Ma, J., Shahar, E., Eliceiri, K., Mehta, G., & Yu, K. (2019). Shedding light: Integrating bioimaging technologies into the design of an interactive museum exhibit. *DIS 2019 – Proceedings of the 2019 ACM Designing Interactive Systems Conference*. [*Link*](https://doi.org/10.1145/3322276.3322299).
+-   King, D., Ma, J., Armendariz, A., & Yu, K. (2018). Developing Interactive Exhibits with Scientists: Three Example Collaborations from the Life Sciences Collection at the Exploratorium. *Integrative and Comparative Biology*, 58(1), 94–102. [*Link*](https://doi.org/10.1093/icb/icy010).
+-   Kratz, S., & Merritt, E. (2011). Museums and the future of education. *On the Horizon*, 19(3), 188–195. [*Link*](https://www.emerald.com/insight/content/doi/10.1108/10748121111163896/full/html).
+-   MacDonald, E., Johnson, V., Gillies, M., & Johnston, D. (2017). The impact of a museum-based hazard education program on students, teachers and parents. *International Journal of Disaster Risk Reduction*, 21, 360–366. [*Link*](https://doi.org/10.1016/j.ijdrr.2017.01.010).
+-   Martin, A. J., Durksen, T. L., Williamson, D., Kiss, J., & Ginns, P. (2016). The role of a museum-based science education program in promoting content knowledge and science motivation. *Journal of Research in Science Teaching*, 53(9), 1364–1384. [*Link*](https://doi.org/10.1002/tea.21332).
+-   Motschnig, R., & Cornelius-White, J. (2012). Experiential/Significant Learning. *Encyclopedia of the Sciences of Learning* (pp. 1219–1223). Springer US. [*Link*](https://doi.org/10.1007/978-1-4419-1428-6_574).
+
+(hacia-una-evaluacion-nacional-de-la-educacion-en-rrd)=
+## Hacia una evaluación nacional de la educación en RRD
+
+Una evaluación nacional podría responder: **¿qué capacidades posee el sistema educativo colombiano para enseñar, investigar, implementar y sostener la reducción del riesgo de desastres, y qué resultados verificables produce?** No basta con inventariar normas ni contar simulacros: hay que contrastar las políticas declaradas con su aplicación territorial y, cuando sea posible, con competencias demostradas.
+
+| Dimensión propuesta | Qué observar | Ejemplo de indicador |
+|------------------------|------------------------|------------------------|
+| Gobernanza y financiación | Políticas, coordinación y recursos | Secretarías con planes y presupuesto verificables |
+| Currículo y competencias | Integración en planes de estudio | Programas con resultados de aprendizaje explícitos |
+| Formación docente | Formación inicial y continua | Proporción de docentes formados |
+| Infraestructura segura | Exposición, vulnerabilidad y mejoras | Proporción de sedes con evaluación de seguridad |
+| Gestión y continuidad | Preparación y continuidad educativa | Sedes con planes probados y días de clase perdidos |
+| Recursos pedagógicos | Materiales pertinentes y accesibles | Recursos abiertos evaluados y disponibles |
+| Investigación e innovación | Estudios, proyectos y métodos educativos | Publicaciones y proyectos con resultados verificables |
+| Participación y cultura del riesgo | Vínculo escuela–comunidad | Proyectos participativos documentados |
+| Resultados e impacto (transversal) | Aprendizaje, prácticas y resiliencia | Competencias medidas con instrumentos validados |
+
+Estas son **dimensiones preliminares de investigación**, no indicadores oficiales adoptados por UNDRR o GADRRRES. Los denominadores deberán distinguir estudiantes, docentes, establecimientos, sedes y territorios, y los indicadores de impacto requerirán diseños de evaluación más exigentes que los registros administrativos.
+
+La arquitectura propuesta tiene cuatro niveles (condiciones habilitantes, capacidades, implementación y resultados) y permite ver dónde se interrumpe la cadena entre la política pública y la reducción efectiva del riesgo:
+
+```{mermaid}
+flowchart TD
+    A[Marcos internacionales: Hyogo, Sendai y CSSF] --> B[Condiciones habilitantes: políticas, gobernanza y financiación]
+    B --> C[Capacidades: docentes, infraestructura, materiales e investigación]
+    C --> D[Implementación: currículo, gestión escolar y participación]
+    D --> E[Resultados: aprendizaje, continuidad y cultura del riesgo]
+    E --> F[Evaluación nacional periódica y mejora de decisiones]
+    F -. Retroalimentación .-> B
+```
+
+(diferenciar-presencia-implementacion-y-resultados)=
+### Diferenciar presencia, implementación y resultados
+
+| Nivel | Pregunta clave | Evidencia esperada |
+|------------------------|------------------------|------------------------|
+| Declaración | ¿Existe una política o programa? | Norma, plan o currículo |
+| Capacidad | ¿Hay recursos y personas para ejecutarlo? | Presupuesto, personal e infraestructura |
+| Implementación | ¿Se aplica realmente? | Registros auditables y observación |
+| Resultado | ¿Qué cambió en el aprendizaje o la continuidad? | Mediciones comparables y evaluaciones |
+
+Los datos de la encuesta global ilustran la brecha entre niveles: 94 % tiene políticas de continuidad (declaración), pero solo 30 % reporta que las escuelas revisan sus planes cada año (implementación).
+
+(infografia-educacion-en-grd-en-tres-pilares)=
+## Infografía: educación en GRD en tres pilares
+
+<div class="bloque-html bloque-src-desastres-educacion-1"></div>
+
+(conclusion)=
+## Conclusión
+
+La agenda internacional de educación y RRD pasó de promover una cultura de prevención a impulsar sistemas educativos seguros, resilientes y capaces de sostener el aprendizaje frente a amenazas múltiples. El CSSF 2022–2030 es su principal referencia estratégica sectorial, complementada por metas, indicadores y encuestas de políticas. La existencia de la encuesta de 2017 y 2024 impide afirmar que no hay seguimiento, pero deja abierta una oportunidad metodológica: **construir una evaluación nacional que reúna la seguridad escolar y la educación para la RRD en un mismo sistema de evidencias**.
+
+Para Colombia, tras el terremoto de agosto de 2026 y con la Ley 2427 de 2024 en fase de reglamentación, esa evaluación permitiría establecer una línea base, reconocer brechas territoriales y articular educación, ciencia y tecnología y gestión del riesgo. Su principal contribución sería pasar de contabilizar instrumentos existentes a examinar **capacidades efectivas, implementación y resultados**, con una metodología transparente y reproducible.
+
+(lecturas-adicionales)=
+## Lecturas adicionales
+
+-   UNDRR. *Hyogo Framework for Action 2005–2015*. [*Link*](https://www.undrr.org/publication/hyogo-framework-action-2005-2015-building-resilience-nations-and-communities-disasters).
+-   UNDRR. *Sendai Framework for Disaster Risk Reduction 2015–2030*. [*Link*](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030).
+-   GADRRRES. *Comprehensive School Safety Targets and Indicators*. [*Link*](https://gadrrres.net/comprehensive-school-safety-targets-and-indicators).
+-   GADRRRES. *Comprehensive School Safety Policy Survey*. [*Link*](https://gadrrres.net/css-policy-survey/).
+-   UNDRR. *Caribbean Safe School Initiative*. [*Link*](https://www.undrr.org/publication/caribbean-safe-school-initiative-cssi-thematic-case-view).
+-   UNESCO. *Disaster Risk Reduction and Education*. [*Link*](https://www.unesco.org/en/disaster-risk-reduction/education).
+-   GADRRRES (2025). *Global Status of School Safety: Key Findings from the 2024 Comprehensive School Safety Policy Survey*. [*Link*](https://gadrrres.net/files/global-status-of-school-safety-key-findings-policy-brief-1746425466.pdf). Perfiles por país: [*Link*](https://gadrrres.net/2024-css-policy-survey-profiles).
+-   GADRRRES (2022). *Comprehensive School Safety Framework 2022-2030*. [*Link*](https://www.preventionweb.net/publication/comprehensive-school-safety-framework-2022-2030).
+-   IFRC (Federación Internacional de Sociedades de la Cruz Roja y Media Luna Roja). 2011. Guía: Para la sensibilización y educación pública sobre la reducción de riesgos de desastres. Ginebra, Suiza. [*Link*](https://www.preventionweb.net/files/61592_302200publicawarenessddrguidees.pdf).
+-   Education for Sustainable Development and Disaster Risk Reduction. 2014. [*Link*](https://books.google.com.co/books?id=SCM9BAAAQBAJ).
+-   Laboratorio de Economía de la Educación, Pontificia Universidad Javeriana (2025). Infraestructura educativa. [*Link*](https://javeriana.edu.co/recursosdb/d/lee/inf-112-infraestructura-educativa-lee-2025).
+-   Banco Mundial, GFDRR. Programa Global para Escuelas Más Seguras. [*Link*](https://www.gfdrr.org/sites/default/files/1.%20Opening%20Niels.pdf).

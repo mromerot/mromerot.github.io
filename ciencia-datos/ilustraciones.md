@@ -1,0 +1,152 @@
+---
+title: Ilustraciones
+lang: es
+---
+
+<!-- Migrado de MR-Web: datascience/ilustraciones.qmd → ciencia-datos/ilustraciones.md (scripts/qmd_a_myst.py) -->
+
+(ilustraciones-animadas)=
+# Ilustraciones animadas
+
+(colorfigures.vercel.app)=
+## Colorfigures.vercel.app
+
+Fig. 14 — Set de cafetera por goteo (pour-over)
+
+<iframe src="fig14-pourover.html" width="100%" height="650px" style="border: 1px solid #ccc; border-radius: 8px;">
+
+</iframe>
+
+*Ilustración interactiva "Pour-over coffee set" (Fig. 14), creada por April Zhu. Fuente y créditos: [Colorfigures](https://colorfigures.vercel.app/) ([april-zhu.com](https://april-zhu.com/)). Usa los botones (Heat water, Grind beans, Add grounds, Pour water, Serve) para recorrer el proceso de preparación.*
+
+**Cómo se hace una figura así con IA:** esta ilustración no es una imagen generada por un modelo de difusión (texto-a-imagen), sino un dibujo vectorial (SVG) construido por código. Revisando el código fuente de la página se ve que el sitio define un motor común y reutilizable: una proyección isométrica fija, una única fuente de luz para calcular sombreado/sombras, y paletas de color compartidas; cada objeto (tetera, tostadora, esta cafetera, etc.) se arma llamando a una misma función (`mountFigure`) con sus propias piezas en coordenadas x, y, z. Para reproducir el enfoque con un asistente de IA (p. ej. Claude):
+
+1.  Pide primero el "motor" base: funciones de proyección isométrica, reglas de sombreado según un foco de luz fijo y una paleta de colores reutilizable.
+2.  Describe el objeto pieza por pieza (cuerpo, asa, base, etc.) en coordenadas 3D y deja que el asistente traduzca cada pieza a SVG usando esas funciones.
+3.  Itera pidiendo ajustes de proporciones, color o animación hasta lograr el resultado deseado.
+
+El resultado son ilustraciones vectoriales, livianas y perfectamente escalables —y hasta interactivas, como en este ejemplo—, en lugar de imágenes rasterizadas únicas como las que entregan los generadores de imágenes por difusión.
+
+(ilustraciones-animadas-ii)=
+# Ilustraciones animadas II
+
+(como-ilustrar-maquinas-y-herramientas)=
+## Cómo ilustrar máquinas y herramientas
+
+Una máquina se entiende cuando se ve **qué se mueve, en qué orden y por qué**. Los mejores ejemplos de la red comparten cinco decisiones de diseño:
+
+1.  **Un corte que deja ver el interior.** Se quita una pared o se vuelve transparente la carcasa para que se vean las piezas que trabajan.
+2.  **Estructura sobria y color solo para lo que no se ve.** Las piezas van en grises o tonos neutros; el color se reserva para el aire, el calor, el vapor, el agua o la electricidad, que son lo que explica el funcionamiento.
+3.  **Un recorrido por pasos.** En vez de una animación continua, la máquina se explica en 4 a 7 momentos, cada uno con una frase corta y como máximo dos etiquetas.
+4.  **Un modelo que manda.** La animación, los números en pantalla y los textos salen de una misma fuente de datos, para que no se contradigan.
+5.  **Interacción mínima.** Botones de paso, reproducción del ciclo y, si hace falta, un control para cambiar una variable.
+
+(ejemplos)=
+### Ejemplos
+
+-   **Spark to Wheels.** [*Link*](https://spark-to-wheels.vercel.app/). Curso interactivo de Dilum Sanjaya: 32 lecciones animadas en 3D sobre cómo funciona un carro, desde la chispa de la bujía hasta las ruedas (motor de cuatro tiempos, dos tiempos, diésel, rotativo, carburador, inyección, transmisión, frenos y suspensión). Cada lección muestra un sistema a la vez, con sus piezas rotuladas y en marcha. Según su código fuente, las figuras se dibujan con SVG en el navegador, sin motor 3D externo.
+-   **Visualize.** [*Link*](https://github.com/Aaryan1524/Visualize). *Skill* de agente (licencia MIT, versión 3.1.0) para Claude Code, Codex y Antigravity que convierte una petición de una línea (`/visualize explain how a jet engine works`) en una página HTML interactiva. Usa dos «motores»: uno 3D (Three.js en proyección ortográfica, piezas en «arcilla mate» con aristas marcadas y sombreadores para aire, llamas y rocío) para objetos físicos y máquinas, y otro 2D de instrumentos táctiles estilo Braun/Rams para algoritmos y sistemas. Su método es el que más interesa aquí: un modelo de simulación con pruebas unitarias, un guion de 5 a 7 pasos, revisión automática en Chrome sin interfaz, dos revisores independientes (concepto y diseño visual) y narración por voz. Impone un «bloqueo de color»: cuatro tonos neutros para la estructura y colores saturados solo para fuerzas invisibles y piezas activas.
+-   **Bartosz Ciechanowski.** Ensayos interactivos con modelos 3D que el lector gira y manipula: [*Mechanical Watch*](https://ciechanow.ski/mechanical-watch/) (cada pieza de un reloj mecánico, del muelle al segundero) e [*Internal Combustion Engine*](https://ciechanow.ski/internal-combustion-engine/).
+-   **Animagraffs.** [*Link*](https://animagraffs.com/). Infografías 3D animadas de Jacob O'Neal sobre el interior de motores, frenos, altavoces y otros objetos.
+-   **Colorfigures.** [*Link*](https://colorfigures.vercel.app/). Ver la sección anterior: isometría fija, una sola fuente de luz y paletas compartidas.
+
+(ejemplo-agua-potable-a-partir-del-aire-del-desierto)=
+## Ejemplo: agua potable a partir del aire del desierto
+
+El 30 de noviembre de 2026 circuló en X un [trino de \@Rainmaker1973](https://x.com/Rainmaker1973/status/2127300345785110795) sobre el generador atmosférico de agua de Omar Yaghi (Universidad de California, Berkeley), uno de los ganadores del [Premio Nobel de Química 2025](https://www.nobelprize.org/prizes/chemistry/2025/summary/) por las redes metal-orgánicas (*metal–organic frameworks*, MOF). El trino afirma que el aparato produce hasta 1.000 litros diarios de agua potable a partir de aire seco, sin electricidad de la red, solo con luz solar o calor ambiental de baja temperatura.
+
+Conviene separar dos cosas:
+
+-   **El aparato de la foto** se parece al cosechador pasivo que el grupo de Yaghi probó en el Valle de la Muerte y en Berkeley ([Song et al., 2023](https://doi.org/10.1038/s44221-023-00103-7)): un cilindro transparente de doble pared al vacío, con un cartucho de 35 g de MOF-303. Produjo 210 g de agua por kilogramo de MOF al día en el Valle de la Muerte y 285 g en Berkeley, con humedad relativa nocturna de 9,4 % a 36 %.
+-   **Los 1.000 litros diarios** corresponden a las unidades del tamaño de un contenedor que desarrolla [Atoco](https://www.atoco.com/), la empresa de Yaghi, según la prensa ([Tom's Hardware](https://www.tomshardware.com/tech-industry/device-that-can-extract-1-000-liters-of-clean-water-a-day-from-desert-air-revealed-by-2025-nobel-prize-winner-claimed-to-work-in-desert-air-with-20-percent-humidity-or-lower-delivering-off-grid-personalized-water)). No encontré una evaluación revisada por pares de esa cifra.
+
+La ilustración sigue los ejemplos anteriores: corte con carcasa transparente, estructura en grises, color solo para el aire húmedo (azul), el calor (rojo y amarillo), el vapor (verde azulado) y el agua; cinco pasos con una frase cada uno, y datos en pantalla.
+
+<iframe src="fig-agua-del-aire.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px;" title="Cosechador de agua atmosférica con MOF, ilustración interactiva">
+
+</iframe>
+
+*Ilustración interactiva de elaboración propia, hecha con Claude a partir de la descripción del aparato en Song et al. (2023). Es un esquema, no está a escala, y los porcentajes en pantalla son ilustrativos. Usa los botones para recorrer el ciclo o «Reproducir ciclo» para verlo completo.*
+
+(prompt-para-ilustrar)=
+# Prompt para ilustrar
+
+Este es el *prompt* que resume el proceso seguido para la ilustración anterior. Sirve para cualquier máquina o herramienta: se cambia lo que está entre corchetes.
+
+```text
+Actúa como ilustrador técnico y desarrollador web. Crea una ilustración interactiva
+de [MÁQUINA O HERRAMIENTA] que explique cómo funciona, en un único archivo HTML
+autocontenido (SVG + JavaScript, sin librerías externas), para insertar con <iframe>.
+
+1. Investiga antes de dibujar.
+   - Busca una fuente técnica confiable (artículo, manual, patente o ficha del
+     fabricante) y extrae: piezas principales, su disposición y el ciclo de
+     funcionamiento paso a paso.
+   - Separa lo verificado de lo que dicen la prensa o las redes. No inventes cifras;
+     si muestras porcentajes o valores simulados, márcalos como «escala ilustrativa».
+
+2. Motor de dibujo.
+   - Proyección isométrica fija (x abajo-derecha, y abajo-izquierda, z arriba) y una
+     sola fuente de luz arriba a la izquierda: cara superior clara, cara izquierda
+     media, cara derecha oscura.
+   - Funciones reutilizables: caja(x, y, z, ancho, fondo, alto), cilindro entre dos
+     puntos (silueta por envolvente convexa de los dos anillos extremos + tapa
+     visible), línea y tubo en 3D. Dibuja en orden del pintor (de atrás hacia adelante).
+
+3. Estilo.
+   - Estructura en 4 tonos neutros (claro, medio, oscuro, grafito) con contorno fino.
+   - Color saturado SOLO para lo invisible o activo: [aire / calor / vapor /
+     agua / electricidad / fuerza], un color por fenómeno.
+   - Corte o carcasa transparente para mostrar el interior.
+   - Fondo de papel cálido; si el ciclo tiene noche, fondo azul noche.
+
+4. Guion.
+   - Paso 0, vista general con un máximo de 4 etiquetas.
+   - De 4 a 6 pasos del ciclo, cada uno con una frase corta (1–2 oraciones) y como
+     máximo 2 etiquetas con línea guía.
+   - Partículas animadas para los flujos (aire que entra, vapor que sube, gotas que
+     caen) y transiciones suaves de las piezas que se mueven.
+
+5. Interfaz.
+   - Barra inferior con un botón por paso, «Reproducir ciclo» y pausa.
+   - Telemetría discreta arriba a la derecha (fase, hora o tiempo, 1–2 variables)
+     que salga del mismo estado que mueve la animación.
+   - Que funcione a 900 px y a 390 px de ancho; textos en [IDIOMA].
+   - Permite abrir un paso directo con #step=N en la dirección.
+
+6. Verificación.
+   - Revisa en un navegador cada paso a escritorio y celular: sin errores de
+     JavaScript, sin etiquetas encimadas, y que lo que dice cada frase coincida
+     con lo que se ve.
+   - Al final, lista las fuentes usadas y lo que no se pudo verificar.
+```
+
+(ilustraciones-animadas-iii)=
+# Ilustraciones animadas III
+
+(ejemplo-como-camina-un-perro-robot-de-codigo-abierto)=
+## Ejemplo: cómo camina un perro robot de código abierto
+
+Esta sección aplica el *prompt* anterior a [ElectroPup](https://github.com/reubenstr/ElectroPup), un robot cuadrúpedo de unos 4,5 kg que su autor, Reuben ([\@reubenstr](https://github.com/reubenstr)), diseñó, imprimió en 3D y programó en Python. Lo interesante para ilustrar es que el repositorio publica todo: el diseño mecánico, las tarjetas electrónicas y el código de control. Por eso las cifras de la ilustración salen directamente de sus archivos, no de la prensa.
+
+**Qué dice el repositorio** (revisado el 6 de diciembre de 2026):
+
+-   **Estructura y electrónica.** Dos placas de cadera unidas por tubos de fibra de carbono de 12 mm, una Raspberry Pi 5, una tarjeta con dos canales CAN y una batería de seis celdas 18650 en serie (24 V nominales, unos 72 Wh) ([README](https://github.com/reubenstr/ElectroPup#readme); [`docs/notes.txt`](https://github.com/reubenstr/ElectroPup/blob/main/docs/notes.txt)).
+-   **Motores.** Doce actuadores sin escobillas LingKong MG4010E-i10v3, tres por pata (abducción, cadera y rodilla), con reductor 1:10, par nominal de 2,5 N·m y comunicación CAN a 1 Mbit/s. Cada canal CAN maneja seis motores a unos 70 Hz, según el autor.
+-   **Dimensiones.** Muslo y pierna de 140 mm, 338 mm entre caderas delanteras y traseras, 150 mm entre izquierda y derecha, y 200 mm de altura de pie ([`frame_parameters.py`](https://github.com/reubenstr/ElectroPup/blob/main/src/system/quadruped/parameters/frame_parameters.py); [`ik_parameters.py`](https://github.com/reubenstr/ElectroPup/blob/main/src/system/quadruped/parameters/ik_parameters.py)).
+-   **Marcha.** El trote, que es la marcha por defecto, dura 1 s por ciclo, con la mitad del tiempo en apoyo, zancada de 100 mm, paso de 20 mm de alto y las patas en parejas diagonales. El pie recorre una curva de Bézier en el aire y una recta en el apoyo ([`trajectory_planner.py`](https://github.com/reubenstr/ElectroPup/blob/main/src/system/quadruped/trajectory_planner.py); [`gait_planner.py`](https://github.com/reubenstr/ElectroPup/blob/main/src/system/quadruped/gait_planner.py)). Los bucles principal y de movimiento corren cada 10 ms.
+
+La ilustración sigue las reglas de la sección anterior: estructura en grises y color solo para lo que no se ve. El azul es para los datos (mando y bus CAN), el ámbar para la energía de la batería, el verde para la trayectoria y los ángulos, y el rojo para la fuerza del suelo. La animación calcula en vivo la misma marcha del código, con sus parámetros, y resuelve la cinemática inversa de cada pata. Los ángulos de la telemetría salen de ese cálculo.
+
+<iframe src="fig-electropup.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px;" title="Robot cuadrúpedo ElectroPup, ilustración interactiva">
+
+</iframe>
+
+*Ilustración interactiva de elaboración propia, hecha con Claude a partir del repositorio [reubenstr/ElectroPup](https://github.com/reubenstr/ElectroPup). Es un esquema, no está a escala: la posición de los motores se simplificó y la animación va en cámara lenta (×0,4). Los ángulos en pantalla son simulados con los parámetros del código, no medidos en el robot. Para abrir un paso directamente, agrega `#step=N` a la dirección de la figura (de 0 a 5).*
+
+**Lo que no se pudo verificar:**
+
+-   No encontré artículos, notas de prensa ni evaluaciones independientes del robot. Todo lo anterior viene del repositorio y de lo que declara su autor.
+-   El peso (4,5 kg), la frecuencia de unos 70 Hz por canal CAN y la capacidad de la batería son cifras del autor. La capacidad se reporta como «~72 Wh» en el README y como 73,26 Wh en el cálculo de `docs/notes.txt`.
+-   La disposición exacta de cada motor y el sentido de la rodilla se tomaron como aproximación, sin abrir los modelos CAD de Onshape.
+-   El repositorio no declara una licencia. La ilustración no copia su código ni sus imágenes: redibuja el robot y reimplementa la marcha a partir de los parámetros publicados.

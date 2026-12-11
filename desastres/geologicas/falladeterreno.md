@@ -56,6 +56,8 @@ Geohazards. UNAL Medellín. [*Link*](https://geohazards.com.co/visor-geohazard.h
 
 -   \[\@garcia-delgado2022\] \[\@aristizábal2025\]
 
+(refs)=
+
 ------------------------------------------------------------------------
 
 ::::{grid} 2

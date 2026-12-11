@@ -27,11 +27,13 @@ project:
           children:
             - file: desastres/geologicas/falladeterreno.md
             - file: desastres/geologicas/riesgosismico.md
+            - file: desastres/geologicas/sismicidad-colombia.ipynb
             - file: desastres/geologicas/tsunami.md
             - file: desastres/geologicas/volcanes.md
         - file: desastres/hidrol-meteorologicas.md
           children:
             - file: desastres/hidrol-meteorologicas/elnino.md
+            - file: desastres/hidrol-meteorologicas/huracanes.md
             - file: desastres/hidrol-meteorologicas/inundaciones.md
             - file: desastres/hidrol-meteorologicas/inundaciones-repentinas.md
             - file: desastres/hidrol-meteorologicas/olasdecalor.md
@@ -49,24 +51,95 @@ project:
             - file: desastres/cienciaytecnologia/hoja-de-ruta-ct.md
             - file: desastres/cienciaytecnologia/marco-sendai.md
             - file: desastres/cienciaytecnologia/prioridades-enfoques-principios.md
+            - file: desastres/cienciaytecnologia/procesos-grd-ctei.md
             - file: desastres/cienciaytecnologia/tecnologias-innovaciones.md
         - file: desastres/ciudades.md
+        - file: desastres/conocimientodelriesgo.md
         - file: desastres/cursos.md
         - file: desastres/plataformas-redes.md
         - file: desastres/repositorios.md
+        - file: desastres/educacion.md
         - file: desastres/gestiondelriesgo.md
+          children:
+            - file: desastres/sistemas-informacion.md
+        - file: desastres/conocimiento-indicadores.md
+        - file: desastres/manejodedesastres.md
         - file: desastres/politica-publica.md
+          children:
+            - file: desastres/politica-publica/plan-nacional-desarrollo.md
         - file: desastres/reduccion.md
           children:
+            - file: desastres/reduccion/ordenamiento-territorial.md
+            - file: desastres/reduccion/pmgrd.md
             - file: desastres/reduccion/reducciondelriesgo.md
+            - file: desastres/reduccion/soluciones-basadas-naturaleza.md
         - file: desastres/sidro.md
         - file: desastres/sincelejo.md
         - file: desastres/sat.md
         - file: desastres/teoria.md
         - file: desastres/glosario.md
     - file: cambio-climatico.md
+      children:
+        - file: cambio-climatico/gestion-cambio-climatico.md
     - file: gestion-proyectos.md
+      children:
+        - file: gestion-proyectos/skills-proyectos.md
+        - file: gestion-proyectos/conpes.md
+        - file: gestion-proyectos/dofa.md
+        - file: gestion-proyectos/estrategia.md
+        - file: gestion-proyectos/financiacion.md
+          children:
+            - file: gestion-proyectos/financiacion/fondo-verde-clima.md
+        - file: gestion-proyectos/gestionproyectosciencia.md
+        - file: gestion-proyectos/gestiontecnologiainnovacion.md
+        - file: gestion-proyectos/gestion-conocimiento.md
+        - file: gestion-proyectos/impacto.md
+        - file: gestion-proyectos/innovacion.md
+        - file: gestion-proyectos/liderazgo.md
+        - file: gestion-proyectos/linea-base.md
+        - file: gestion-proyectos/mapa-actores.md
+        - file: gestion-proyectos/metodologias-pm.md
+        - file: gestion-proyectos/pestel.md
+        - file: gestion-proyectos/riesgos-proyectos.md
+        - file: gestion-proyectos/sostenibilidad-proyectos.md
+        - file: gestion-proyectos/swot.md
     - file: ciencia-tecnologia.md
+      children:
+        - file: ciencia-tecnologia/bases-datos-ia.md
+        - file: ciencia-tecnologia/cienciareproduc.md
+        - file: ciencia-tecnologia/transdisciplina.md
+        - file: ciencia-tecnologia/desarrollo-tecnologico.md
+        - file: ciencia-tecnologia/escrituraypublicacionacademica.md
+          children:
+            - file: ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica.md
+            - file: ciencia-tecnologia/escrituraypublicacionacademica/parrafos.md
+            - file: ciencia-tecnologia/escrituraypublicacionacademica/revisiones.md
+            - file: ciencia-tecnologia/escrituraypublicacionacademica/typst.md
+        - file: ciencia-tecnologia/futures-toolkit.md
+          children:
+            - file: ciencia-tecnologia/futures-toolkit/herramientas-y-rutas.md
+            - file: ciencia-tecnologia/futures-toolkit/rutas.md
+            - file: ciencia-tecnologia/futures-toolkit/delphi.md
+            - file: ciencia-tecnologia/futures-toolkit/siete-preguntas.md
+            - file: ciencia-tecnologia/futures-toolkit/escaneo-horizonte.md
+            - file: ciencia-tecnologia/futures-toolkit/tres-horizontes.md
+            - file: ciencia-tecnologia/futures-toolkit/mapeo-impulsores.md
+            - file: ciencia-tecnologia/futures-toolkit/foda.md
+            - file: ciencia-tecnologia/futures-toolkit/escenarios.md
+            - file: ciencia-tecnologia/futures-toolkit/vision.md
+            - file: ciencia-tecnologia/futures-toolkit/ruedas-futuro.md
+            - file: ciencia-tecnologia/futures-toolkit/pruebas-estres.md
+            - file: ciencia-tecnologia/futures-toolkit/hojas-ruta.md
+            - file: ciencia-tecnologia/futures-toolkit/backcasting.md
+            - file: ciencia-tecnologia/futures-toolkit/participacion.md
+            - file: ciencia-tecnologia/futures-toolkit/futuros-experienciales.md
+            - file: ciencia-tecnologia/futures-toolkit/otros-escenarios.md
+            - file: ciencia-tecnologia/futures-toolkit/glosario.md
+        - file: ciencia-tecnologia/interfaz-cps.md
+        - file: ciencia-tecnologia/modelo-medicion.md
+        - file: ciencia-tecnologia/trl.md
+        - file: ciencia-tecnologia/prospectiva-ctei.md
+        - file: ciencia-tecnologia/transferencia.md
     - file: educacion.md
       children:
         - file: educacion/entrenador-socratico.md
@@ -77,6 +150,27 @@ project:
       children:
         - file: oceano/ecologia-conservacion-marina.md
     - file: ciencia-datos.md
+      children:
+        - file: ciencia-datos/cienciadedatos.md
+        - file: ciencia-datos/arco.md
+        - file: ciencia-datos/base-datos-rag.md
+        - file: ciencia-datos/bases-de-datos.md
+        - file: ciencia-datos/claude.md
+        - file: ciencia-datos/github.md
+        - file: ciencia-datos/google-colab.md
+        - file: ciencia-datos/graficas-html.md
+        - file: ciencia-datos/grafos-conocimiento-claude.md
+        - file: ciencia-datos/herramientas.md
+        - file: ciencia-datos/hugging-face.md
+        - file: ciencia-datos/ilustraciones.md
+        - file: ciencia-datos/ia.md
+        - file: ciencia-datos/jupyter-notebook.ipynb
+        - file: ciencia-datos/markdown.md
+        - file: ciencia-datos/myst.md
+        - file: ciencia-datos/plataformas.md
+        - file: ciencia-datos/quarto.md
+        - file: ciencia-datos/rust.md
+        - file: ciencia-datos/vs-code.md
     - file: tableros.md
     - file: ia.md
       children:

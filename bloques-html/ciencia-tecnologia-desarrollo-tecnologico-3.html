@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-desarrollo-tecnologico-3</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="mm">
+<div class="mm-flow">
+  <div class="mm-step dark"><span class="n">Vista 1</span><h4>Lo que declaran los grupos</h4><p>GrupLAC y CvLAC (páginas públicas por grupo), tableros de <em>La Ciencia en Cifras</em> y datos abiertos de Minciencias en datos.gov.co.</p></div>
+  <div class="mm-arrow" aria-hidden="true">→</div>
+  <div class="mm-step"><span class="n">Cruce</span><h4>Verificación</h4><p>El número de registro o el certificado que declara el grupo se busca en la base oficial del producto.</p></div>
+  <div class="mm-arrow" aria-hidden="true">→</div>
+  <div class="mm-step hot"><span class="n">Vista 2</span><h4>Lo que existe en el país</h4><p>Registros oficiales: SIC, DNDA, INVIMA, RNC, registro mercantil, catálogos de normas y la encuesta de innovación del DANE.</p></div>
+</div>
+<div class="mm-panel" style="margin-top:14px">
+  <div class="hd"><small>Bases por producto</small><h4>¿Hay una base de datos específica?</h4></div>
+  <div class="mm-tbl"><table>
+    <thead><tr><th>Producto</th><th>Base de datos</th><th>Qué permite</th></tr></thead>
+    <tbody>
+      <tr><td>Diseños industriales, esquemas de circuitos integrados y signos distintivos</td><td>Sistema de Información de Propiedad Industrial (SIPI) de la SIC</td><td>Registros y solicitudes por titular; el CIGEPI publica informes estadísticos mensuales y anuales</td></tr>
+      <tr><td>Software</td><td>Registro de soporte lógico de la DNDA</td><td>Registro voluntario de derechos de autor del software</td></tr>
+      <tr><td>Productos nutracéuticos</td><td>Registros sanitarios del INVIMA</td><td>Productos autorizados</td></tr>
+      <tr><td>Colecciones científicas</td><td>Registro Único Nacional de Colecciones Biológicas (RNC), Instituto Humboldt</td><td>Colecciones registradas</td></tr>
+      <tr><td>Nuevos registros científicos</td><td>SiB Colombia y GBIF</td><td>Registros biológicos publicados</td></tr>
+      <tr><td>Empresas de base tecnológica y creativas</td><td>Registro mercantil (RUES y cámaras de comercio)</td><td>Existencia de la empresa; la condición de base tecnológica la certifica la institución</td></tr>
+      <tr><td>Innovaciones en gestión, procesos y servicios</td><td>Encuesta de Desarrollo e Innovación Tecnológica (EDIT) del DANE</td><td>Estadística agregada de innovación en empresas, no producto a producto</td></tr>
+      <tr><td>Normas, reglamentos y leyes</td><td>Catálogo de ICONTEC, SUIN-Juriscol, Instituto Nacional de Salud e IETS</td><td>Texto vigente; no dicen qué grupo participó</td></tr>
+      <tr><td>Plantas piloto, prototipos, secreto empresarial y conceptos técnicos</td><td>Ninguna pública</td><td>Solo ScienTI, con el certificado del tercero</td></tr>
+    </tbody>
+  </table></div>
+  <p class="mm-src">Fuentes: <a href="https://minciencias.gov.co/la-ciencia-en-cifras/grupos" target="_blank">La Ciencia en Cifras</a>, <a href="https://www.minciencias.gov.co/ciudadano/datosabiertos" target="_blank">datos abiertos de Minciencias</a>, <a href="https://sedeelectronica.sic.gov.co/temas/propiedad-industrial/cigepi/servicios/informe-estadistico-de-propiedad-industrial" target="_blank">informe estadístico de propiedad industrial de la SIC</a>. Los demás registros son de conocimiento general del sistema; verifica su enlace vigente antes de citarlos.</p>
+</div>
+</div>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

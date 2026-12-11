@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-datos-github-1</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="ghf-info">
+<div class="ghf-header">
+<div class="ghf-title">
+<h4>Del archivo al repositorio remoto</h4>
+<p>El recorrido de un cambio, del directorio de trabajo a GitHub</p>
+</div>
+</div>
+<div class="ghf-flow">
+<div class="ghf-stage" style="--sc:#2a78d6">
+<div class="ghf-stage-label">Directorio de trabajo</div>
+<div class="ghf-stage-desc">Los archivos tal como los editas.</div>
+</div>
+<div class="ghf-arrow"><div class="ghf-arrow-glyph">&rarr;</div><span>git add</span></div>
+<div class="ghf-stage" style="--sc:#eda100">
+<div class="ghf-stage-label">Área de preparación<br>(staging)</div>
+<div class="ghf-stage-desc">Los cambios listos para el próximo commit.</div>
+</div>
+<div class="ghf-arrow"><div class="ghf-arrow-glyph">&rarr;</div><span>git commit</span></div>
+<div class="ghf-stage" style="--sc:#7c3aed">
+<div class="ghf-stage-label">Repositorio local</div>
+<div class="ghf-stage-desc">El historial de commits en tu computador.</div>
+</div>
+<div class="ghf-arrow"><div class="ghf-arrow-glyph">&harr;</div><span>git push</span><span>git pull / fetch</span></div>
+<div class="ghf-stage" style="--sc:#1baf7a">
+<div class="ghf-stage-label">Repositorio remoto<br>(GitHub)</div>
+<div class="ghf-stage-desc">La copia compartida con el equipo.</div>
+</div>
+</div>
+<div class="ghf-header ghf-header-2">
+<div class="ghf-title">
+<h4>De la rama al merge</h4>
+<p>Cómo se integra el trabajo de una rama a <code>main</code></p>
+</div>
+</div>
+<div class="ghf-steps">
+<div class="ghf-step"><span class="ghf-step-n">1</span><div><strong>Crear la rama</strong><br><code>git checkout -b</code></div></div>
+<div class="ghf-step"><span class="ghf-step-n">2</span><div><strong>Confirmar cambios</strong><br><code>git commit</code></div></div>
+<div class="ghf-step"><span class="ghf-step-n">3</span><div><strong>Subir la rama</strong><br><code>git push</code></div></div>
+<div class="ghf-step"><span class="ghf-step-n">4</span><div><strong>Abrir pull request</strong><br>proponer los cambios</div></div>
+<div class="ghf-step"><span class="ghf-step-n">5</span><div><strong>Revisar y aprobar</strong><br>code review</div></div>
+<div class="ghf-step"><span class="ghf-step-n">6</span><div><strong>Fusionar</strong><br><code>git merge</code></div></div>
+</div>
+<div class="ghf-footnote">Cada flecha corresponde a un comando definido en la sección "Repositorios" de este artículo, y desarrollado en detalle en "Comandos comunes de Git" y en la chuleta por nivel de dificultad, más abajo.</div>
+</div>
+<style>
+.ghf-info{
+  font-family: inherit;
+  color:#0b0b0b;
+  background:#fcfcfb;
+  border:1px solid rgba(13,17,23,0.12);
+  border-radius:12px;
+  padding:0 0 20px 0;
+  margin:24px 0 8px 0;
+  overflow:hidden;
+  box-shadow:0 4px 14px rgba(0,0,0,0.06);
+}
+.ghf-info h4, .ghf-info p{ margin:0; }
+.ghf-header{
+  background:#0d1117;
+  color:#fff;
+  padding:16px 24px;
+}
+.ghf-header-2{ margin-top:6px; }
+.ghf-title h4{ font-size:1.15rem; font-weight:900; letter-spacing:.2px; }
+.ghf-title p{ font-size:.86rem; opacity:.85; margin-top:2px; }
+.ghf-title code{ background:rgba(255,255,255,0.15); padding:1px 5px; border-radius:4px; }
+.ghf-flow{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:stretch;
+  gap:6px;
+  padding:20px 20px 4px 20px;
+  justify-content:center;
+}
+.ghf-stage{
+  flex:1 1 150px;
+  max-width:190px;
+  background:color-mix(in srgb, var(--sc) 8%, #fcfcfb);
+  border:1px solid color-mix(in srgb, var(--sc) 35%, transparent);
+  border-top:4px solid var(--sc);
+  border-radius:10px;
+  padding:14px 12px;
+  text-align:center;
+}
+.ghf-stage-label{ font-weight:800; font-size:.9rem; margin-bottom:6px; color:#0b0b0b; }
+.ghf-stage-desc{ font-size:.76rem; color:#52514e; line-height:1.35; }
+.ghf-arrow{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  font-size:.7rem;
+  font-weight:700;
+  color:#52514e;
+  min-width:64px;
+  text-align:center;
+}
+.ghf-arrow-glyph{ font-size:1.5rem; color:#0d1117; line-height:1; margin-bottom:2px; }
+.ghf-arrow span{
+  background:#fff;
+  border:1px solid rgba(13,17,23,0.15);
+  border-radius:6px;
+  padding:2px 7px;
+  margin:1px 0;
+  white-space:nowrap;
+}
+.ghf-steps{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  padding:20px 20px 4px 20px;
+  justify-content:center;
+}
+.ghf-step{
+  flex:1 1 140px;
+  max-width:170px;
+  display:flex;
+  gap:8px;
+  align-items:flex-start;
+  background:#f3f6f9;
+  border-radius:10px;
+  padding:10px 12px;
+}
+.ghf-step-n{
+  flex:0 0 auto;
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  background:#0d1117;
+  color:#fff;
+  font-size:.75rem;
+  font-weight:800;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.ghf-step strong{ font-size:.84rem; display:block; margin-bottom:2px; color:#0b0b0b; }
+.ghf-step code{ font-size:.74rem; background:rgba(0,0,0,0.06); padding:1px 4px; border-radius:4px; }
+.ghf-footnote{ margin:16px 24px 0 24px; font-size:.78rem; font-style:italic; color:#898781; }
+@media (max-width:640px){
+  .ghf-flow{ flex-direction:column; }
+  .ghf-arrow{ flex-direction:row; gap:6px; }
+  .ghf-stage{ max-width:100%; }
+  .ghf-step{ max-width:100%; }
+}
+</style>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

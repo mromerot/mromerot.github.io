@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-trl-1</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="trl">
+<ul class="time" aria-label="Línea de tiempo de la escala TRL">
+  <li><b>Mediados de los años setenta · NASA.</b> Primera escala de madurez, con siete niveles, para decidir qué tecnologías podían entrar a una misión espacial.</li>
+  <li><b>1995 · NASA (Mankins).</b> La escala se fija en nueve niveles, con definiciones que hoy son la referencia internacional.</li>
+  <li><b>2013 · ISO 16290.</b> Norma internacional que define los TRL y sus criterios de evaluación para sistemas espaciales.</li>
+  <li><b>2014 · Comisión Europea.</b> Horizonte 2020 adopta el TRL en sus programas de trabajo (Anexo General G), y la escala se extiende a toda la política europea de investigación e innovación.</li>
+  <li><b>2016 · Colciencias, Documento 1602.</b> El TRL se usa para caracterizar el rol de los actores del SNCTeI y relacionarlo con las etapas de I+D+i.</li>
+  <li><b>2021 · Minciencias.</b> La guía técnica para reconocer Centros de Desarrollo Tecnológico (CDT) evalúa el TRL de sus actividades y lo presenta junto a una escala de preparación social (SRL).</li>
+  <li><b>2022 · Minciencias.</b> La <em>Guía para la transferencia de tecnología</em> pide identificar tecnologías transferibles con TRL, CRL, BRL y SRL.</li>
+  <li><b>2025 · Convocatoria 50 del SGR.</b> Los proyectos deben declarar el TRL que esperan alcanzar, coherente con sus trayectorias y productos.</li>
+</ul>
+</div>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-modelo-medicion-2</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="mm">
+<div class="mm-grid">
+  <div class="mm-tile"><span class="n">1</span><h4>Una herramienta de diagnóstico para todo el país</h4><p>Perfiles de producción, índices de colaboración y perfiles de integrantes que muestran capacidades, fortalezas y debilidades de cada grupo. Los cuartiles por área de conocimiento permiten ver dónde está un grupo frente a sus pares.</p></div>
+  <div class="mm-tile"><span class="n">2</span><h4>Información actualizada de investigadores y grupos</h4><p>Bases completas para saber cuántos investigadores tiene el país, en qué áreas trabajan y qué publican, patentan o crean: un mapa del SNCTI alimentado de forma continua.</p></div>
+  <div class="mm-tile"><span class="n">3</span><h4>Conocer la dinámica de los grupos</h4><p>Distinguir niveles de producción, áreas temáticas, compromiso con la formación de investigadores y esfuerzos de apropiación social y divulgación, a partir de lo registrado en ScienTI.</p></div>
+  <div class="mm-tile"><span class="n">4</span><h4>Orientar la política pública</h4><p>Usar los resultados para diseñar políticas de apoyo, fortalecimiento y sostenimiento de grupos y centros, y programas de investigación en temas de importancia nacional.</p></div>
+</div>
+<p class="mm-src">Fuente: Minciencias (2024), secciones 1.1 a 1.3, pp. 12–15.</p>
+</div>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>gestion-proyectos-swot-1</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="swot-info">
+<div class="si-header">
+<div class="si-title">
+<h4>Del SWOT cualitativo a la decisión</h4>
+<p>Cinco métodos para ponderar y priorizar factores y estrategias</p>
+</div>
+<div class="si-callout">
+El SWOT dice <strong>qué</strong> es relevante; estos métodos dicen <strong>cuánto</strong> y <strong>en qué orden</strong>.
+</div>
+<div class="si-note">Ponderar,<br>comparar, decidir.</div>
+</div>
+<div class="si-quadrants">
+<div class="si-card" style="--qc:#5b3ea6">
+<div class="si-card-top">
+<span class="si-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="5" cy="19" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="19" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="19" cy="19" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 6.5V12M12 12L5 17M12 12V17M12 12L19 17" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></span>
+<div>
+<div class="si-card-label">AHP</div>
+<div class="si-card-tag">Jerarquía &middot; comparaciones por pares</div>
+</div>
+</div>
+<p>Pondera factores y grupos del SWOT mediante comparaciones por pares y verifica su consistencia.</p>
+<div class="si-example">Salida: pesos globales de cada factor.</div>
+</div>
+<div class="si-card" style="--qc:#2a78d6">
+<div class="si-card-top">
+<span class="si-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 6H16M6 8V16M18 8V16M8 16L16 8M8 8L16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span>
+<div>
+<div class="si-card-label">ANP</div>
+<div class="si-card-tag">Red &middot; interdependencias</div>
+</div>
+</div>
+<p>Igual que AHP, pero admite relaciones de dependencia y retroalimentación entre factores y grupos.</p>
+<div class="si-example">Salida: pesos límite de una supermatriz.</div>
+</div>
+<div class="si-card" style="--qc:#0d9488">
+<div class="si-card-top">
+<span class="si-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="7" cy="18" r="2" fill="currentColor"/></svg></span>
+<div>
+<div class="si-card-label">Multicriterio</div>
+<div class="si-card-tag">TOPSIS &middot; PROMETHEE &middot; ELECTRE &middot; VIKOR</div>
+</div>
+</div>
+<p>Ordena las estrategias generadas por el SWOT frente a varios criterios simultáneos.</p>
+<div class="si-example">Salida: ranking de estrategias alternativas.</div>
+</div>
+<div class="si-card" style="--qc:#eda100">
+<div class="si-card-top">
+<span class="si-icon"><svg viewBox="0 0 24 24"><path d="M3 16c2-4 4-4 6 0s4 4 6 0 4-4 6 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 20h18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span>
+<div>
+<div class="si-card-label">Fuzzy SWOT</div>
+<div class="si-card-tag">Números difusos &middot; juicio incierto</div>
+</div>
+</div>
+<p>Representa la imprecisión del juicio experto con números difusos en vez de valores exactos.</p>
+<div class="si-example">Salida: pesos desdifusificados.</div>
+</div>
+<div class="si-card" style="--qc:#1baf7a">
+<div class="si-card-top">
+<span class="si-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 10h16M4 16h16M10 4v16M16 4v16" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+<div>
+<div class="si-card-label">QSPM</div>
+<div class="si-card-tag">Matriz de atractividad</div>
+</div>
+</div>
+<p>Cruza factores ponderados del SWOT con estrategias alternativas para puntuar su atractividad.</p>
+<div class="si-example">Salida: Puntaje Total de Atractividad (TAS).</div>
+</div>
+</div>
+<div class="si-cross">
+<h5>Qué resuelve cada método</h5>
+<div class="si-table-wrap">
+<table>
+<thead>
+<tr><th>Método</th><th>Qué resuelve</th><th>Tipo de dato</th><th>Salida típica</th></tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="si-chip"><i style="background:#5b3ea6"></i>AHP</span></td>
+<td>Importancia relativa de factores y grupos del SWOT</td>
+<td>Comparaciones por pares (escala de Saaty)</td>
+<td>Pesos globales con ratio de consistencia</td>
+</tr>
+<tr>
+<td><span class="si-chip"><i style="background:#2a78d6"></i>ANP</span></td>
+<td>Igual que AHP, con dependencias entre factores</td>
+<td>Comparaciones por pares en red (supermatriz)</td>
+<td>Pesos límite tras estabilizar la red</td>
+</tr>
+<tr>
+<td><span class="si-chip"><i style="background:#0d9488"></i>Multicriterio</span></td>
+<td>Ranking de estrategias frente a varios criterios</td>
+<td>Numérico, a menudo alimentado por AHP/ANP</td>
+<td>Orden de estrategias (TOPSIS, PROMETHEE...)</td>
+</tr>
+<tr>
+<td><span class="si-chip"><i style="background:#eda100"></i>Fuzzy SWOT</span></td>
+<td>Imprecisión del juicio experto sobre los factores</td>
+<td>Números difusos / términos lingüísticos</td>
+<td>Pesos y prioridades desdifusificados</td>
+</tr>
+<tr>
+<td><span class="si-chip"><i style="background:#1baf7a"></i>QSPM</span></td>
+<td>Comparación objetiva de estrategias ya formuladas</td>
+<td>Puntajes de atractividad (escala 1-4)</td>
+<td>Puntaje Total de Atractividad (TAS) por estrategia</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="si-flow">
+<div class="si-flow-step"><span>1</span>SWOT cualitativo (F&middot;O&middot;D&middot;A)</div>
+<div class="si-arrow">&#8594;</div>
+<div class="si-flow-step"><span>2</span>Ponderar factores (AHP&middot;ANP&middot;Fuzzy)</div>
+<div class="si-arrow">&#8594;</div>
+<div class="si-flow-step"><span>3</span>Generar estrategias (cruce TOWS)</div>
+<div class="si-arrow">&#8594;</div>
+<div class="si-flow-step"><span>4</span>Priorizar estrategias (Multicriterio&middot;QSPM)</div>
+</div>
+<div class="si-formula">
+<span>AHP&middot;ANP</span><i>+</i><span>Multicriterio</span><i>+</i><span>Fuzzy</span><i>+</i><span>QSPM</span><i>=</i><strong>SWOT cuantificado y priorizado objetivamente</strong>
+</div>
+<div class="si-footnote">El SWOT identifica los factores; estos métodos deciden cuáles pesan más y qué estrategia ejecutar primero.</div>
+</div>
+<style>
+.swot-info{
+  --ink:#0b0b0b; --ink-2:#52514e; --muted:#898781;
+  font-family: inherit;
+  color: var(--ink);
+  background:#fcfcfb;
+  border:1px solid rgba(0,58,112,0.12);
+  border-radius:12px;
+  padding:0 0 22px 0;
+  margin:24px 0 8px 0;
+  overflow:hidden;
+  box-shadow:0 4px 14px rgba(0,0,0,0.06);
+}
+.swot-info h4, .swot-info h5{ margin:0; }
+.swot-info p{ margin:0; }
+.si-header{
+  background:#003A70;
+  color:#fff;
+  padding:22px 24px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:16px;
+  justify-content:space-between;
+}
+.si-title h4{ font-size:1.35rem; font-weight:900; letter-spacing:.2px; }
+.si-title p{ font-size:.92rem; opacity:.9; margin-top:2px; }
+.si-callout{
+  background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.25);
+  border-radius:8px;
+  padding:10px 14px;
+  font-size:.85rem;
+  max-width:340px;
+  line-height:1.4;
+}
+.si-note{
+  font-style:italic;
+  font-size:.82rem;
+  opacity:.85;
+  text-align:right;
+  line-height:1.3;
+  min-width:150px;
+}
+.si-quadrants{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+  padding:22px 24px 6px 24px;
+}
+.si-card{
+  background:color-mix(in srgb, var(--qc) 7%, #fcfcfb);
+  border:1px solid color-mix(in srgb, var(--qc) 35%, transparent);
+  border-left:5px solid var(--qc);
+  border-radius:10px;
+  padding:14px 16px;
+}
+.si-card-top{ display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+.si-icon{ color:var(--qc); flex:0 0 auto; }
+.si-icon svg{ width:26px; height:26px; display:block; }
+.si-card-label{ font-weight:800; font-size:1.02rem; color:var(--ink); }
+.si-card-tag{ font-size:.72rem; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); font-weight:600; }
+.si-card p{ font-size:.88rem; color:var(--ink-2); line-height:1.4; margin-bottom:6px; }
+.si-example{ font-size:.8rem; color:var(--ink); background:rgba(255,255,255,0.6); border:1px dashed color-mix(in srgb, var(--qc) 45%, transparent); border-radius:6px; padding:6px 8px; }
+.si-cross{ padding:18px 24px 4px 24px; }
+.si-cross h5{ font-size:1rem; font-weight:800; color:#003A70; margin-bottom:10px; }
+.si-table-wrap{ overflow-x:auto; }
+.swot-info table{ width:100%; border-collapse:collapse; font-size:.85rem; }
+.swot-info table th{ text-align:left; color:#fff; background:#003A70; padding:8px 10px; font-weight:700; white-space:nowrap; }
+.swot-info table td{ padding:9px 10px; border-bottom:1px solid #e1e0d9; color:var(--ink-2); vertical-align:top; }
+.swot-info table tr:last-child td{ border-bottom:none; }
+.si-chip{ display:inline-flex; align-items:center; gap:5px; font-weight:800; color:var(--ink); white-space:nowrap; }
+.si-chip i{ width:9px; height:9px; border-radius:50%; display:inline-block; }
+.si-flow{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:stretch;
+  gap:8px;
+  padding:20px 24px 4px 24px;
+}
+.si-flow-step{
+  flex:1 1 150px;
+  background:#f3f6f9;
+  border:1px solid rgba(0,58,112,0.15);
+  border-radius:8px;
+  padding:10px 12px;
+  font-size:.82rem;
+  color:var(--ink-2);
+  font-weight:600;
+}
+.si-flow-step span{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:20px; height:20px; border-radius:50%;
+  background:#003A70; color:#fff; font-size:.72rem; font-weight:800;
+  margin-right:6px;
+}
+.si-arrow{ align-self:center; color:#003A70; font-weight:900; font-size:1.1rem; flex:0 0 auto; }
+.si-formula{
+  margin:18px 24px 0 24px;
+  background:#f3f6f9;
+  border-radius:8px;
+  padding:12px 16px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:8px;
+  font-size:.85rem;
+}
+.si-formula span{ background:#fff; border:1px solid rgba(0,58,112,0.2); border-radius:6px; padding:4px 9px; font-weight:700; color:#003A70; }
+.si-formula i{ font-style:normal; color:var(--muted); font-weight:900; }
+.si-formula strong{ color:var(--ink); }
+.si-footnote{ margin:14px 24px 0 24px; font-size:.78rem; font-style:italic; color:var(--muted); }
+@media (max-width:900px){
+  .si-quadrants{ grid-template-columns:repeat(2,1fr); }
+}
+@media (max-width:640px){
+  .si-quadrants{ grid-template-columns:1fr; }
+  .si-header{ flex-direction:column; align-items:flex-start; }
+  .si-note{ text-align:left; }
+  .si-arrow{ transform:rotate(90deg); }
+}
+</style>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

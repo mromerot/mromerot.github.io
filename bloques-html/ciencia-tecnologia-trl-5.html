@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-trl-5</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="trl">
+<div class="grid">
+  <article class="card"><span class="tag">CRL</span><h4>Madurez del cliente</h4><p>¿Existe una necesidad real y clientes o usuarios interesados? Va de una hipótesis vaga sobre el mercado (CRL 1) a ventas repetibles y escalables (CRL 9).</p></article>
+  <article class="card"><span class="tag">TRL</span><h4>Madurez tecnológica</h4><p>¿Qué tan probada está la tecnología? Va de los principios básicos observados (TRL 1) al sistema probado en entorno real (TRL 9).</p></article>
+  <article class="card"><span class="tag">BRL</span><h4>Madurez del negocio</h4><p>¿Hay un modelo viable? Va de una hipótesis de concepto de negocio (BRL 1) a un modelo definitivo que escala con ingresos recurrentes (BRL 9). Avanza en paralelo con el TRL.</p></article>
+  <article class="card"><span class="tag">IPRL</span><h4>Madurez de la propiedad intelectual</h4><p>¿Está protegido lo que hay que proteger? Evalúa y desarrolla una protección adecuada de la propiedad intelectual.</p></article>
+  <article class="card"><span class="tag">TMRL</span><h4>Madurez del equipo</h4><p>¿El equipo tiene las competencias para llevar la idea al siguiente nivel? Evalúa y prepara al equipo humano.</p></article>
+  <article class="card"><span class="tag">FRL</span><h4>Madurez para la financiación</h4><p>¿Está lista la iniciativa para recibir inversión? Evalúa la preparación para conseguir financiación de forma segura.</p></article>
+  <article class="card"><span class="tag">SRL</span><h4>Madurez de la sostenibilidad</h4><p>¿La sostenibilidad está integrada en el modelo? Va de no conocer la Agenda 2030 (SRL 1) a una estrategia que aporta de forma comprobada a los Objetivos de Desarrollo Sostenible (SRL 9).</p></article>
+</div>
+</div>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

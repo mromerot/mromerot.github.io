@@ -212,7 +212,7 @@ def tarjeta_mrweb(ruta: str, texto: str, paginas: int = 0) -> dict:
         "tipo": tipo,
         "estado": ESTADOS.get(str(kn.get("estado", "")).lower()),
         "fecha": f,
-        "url": "/" + MIGRADAS[ruta].removesuffix(".md") if ruta in MIGRADAS else url_mrweb(ruta),
+        "url": "/" + re.sub(r"\.(md|ipynb)$", "", MIGRADAS[ruta]) if ruta in MIGRADAS else url_mrweb(ruta),
         "origen": "Migrada" if ruta in MIGRADAS else "MR-Web",  # «Migrada»: sin etiqueta en el pie
     }
 
@@ -500,7 +500,7 @@ def cambios(n_por_repo: int = 80) -> list[dict]:
 
 
 def enlaces_paginas(rutas: list[str], maximo: int = 3) -> str:
-    url = lambda r: "/" + MIGRADAS[r].removesuffix(".md") if r in MIGRADAS else url_mrweb(r)
+    url = lambda r: "/" + re.sub(r"\.(md|ipynb)$", "", MIGRADAS[r]) if r in MIGRADAS else url_mrweb(r)
     partes = [f'<a href="{e(url(r))}">{e(titulo_pagina(r))}</a>' for r in rutas[:maximo]]
     resto = len(rutas) - maximo
     return ", ".join(partes) + (f" y {resto} más" if resto > 0 else "")

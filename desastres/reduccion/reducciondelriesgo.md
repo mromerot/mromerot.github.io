@@ -10,7 +10,7 @@ lang: es
 (planes-municipales-de-gestion-del-riesgo)=
 # Planes municipales de gestión del riesgo
 
-Ver el artículo [PMGRD](https://mromerot.github.io/web/grd/reduccion/pmgrd.html), sobre cómo formular o actualizar el plan con la guía de la UNGRD (2021).
+Ver el artículo [PMGRD](/desastres/reduccion/pmgrd), sobre cómo formular o actualizar el plan con la guía de la UNGRD (2021).
 
 -   Guía metodológica para la formulación y actualización de planes municipales de gestión del riesgo de desastres (PMGRD). UNGRD. 2021. [*Link*](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/32750)
 
@@ -39,7 +39,7 @@ Lanzamiento de la Guía para Planes Municipales de Gestión del Riesgo
 (ordenamiento-territorial-y-gestion-de-riesgos)=
 # Ordenamiento territorial y gestión de riesgos
 
-Ver el artículo [Ordenamiento territorial y gestión del riesgo de desastres](https://mromerot.github.io/web/grd/reduccion/ordenamiento-territorial.html).
+Ver el artículo [Ordenamiento territorial y gestión del riesgo de desastres](/desastres/reduccion/ordenamiento-territorial).
 
 -   Guía para la Integración de la Gestión del Riesgo de Desastres en los Planes de Desarrollo Territorial 2020 – 2023. UNGRD. [*Link*](http://portal.gestiondelriesgo.gov.co/Paginas/Slide_home/Guia-para-la-Integracion-de-la-GRD-en-los-PDT-2020-2023.aspx).
 -   Minambiente. Gestión del Riesgo en el Ordenamiento Territorial. [*Link*](https://www.minambiente.gov.co/cambio-climatico-y-gestion-del-riesgo/gestion-del-riesgo-en-el-ordenamiento-territorial/). [*Link*](https://archivo.minambiente.gov.co/index.php/gestion-del-riesgo-de-desastres/la-incorporacion-de-riesgo-en-el-ordenamiento-territorial).
@@ -129,7 +129,7 @@ Earthquake loss modelling for (re)insurance
 (soluciones-basadas-en-la-naturaleza-eco-drr)=
 # Soluciones basadas en la naturaleza ECO-DRR
 
-Ver el artículo [Soluciones basadas en la naturaleza](https://mromerot.github.io/web/grd/reduccion/soluciones-basadas-naturaleza.html), que reúne estos recursos con una revisión de la evidencia, el marco colombiano y los retos para aplicarlas.
+Ver el artículo [Soluciones basadas en la naturaleza](/desastres/reduccion/soluciones-basadas-naturaleza), que reúne estos recursos con una revisión de la evidencia, el marco colombiano y los retos para aplicarlas.
 
 -   **UICN**
     -   Disaster risk reduction (Eco-DRR y AbE). [*Link*](https://www.iucn.org/our-work/topic/disaster-risk-reduction).

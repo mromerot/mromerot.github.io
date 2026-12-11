@@ -14,7 +14,7 @@ lang: es
 (que-es)=
 ## ¿Qué es?
 
-Un libro de [MyST](https://mromerot.github.io/web/datascience/myst.html) que reúne solo la teoría y los métodos del análisis de riesgos de desastres y climáticos, sin datos de una ciudad en particular. Sirve de base común para los análisis de ciudades como [SIDRo (Los Rosales)](/desastres/sidro) y Leticia, y para los de nuevas ciudades colombianas.
+Un libro de [MyST](/ciencia-datos/myst) que reúne solo la teoría y los métodos del análisis de riesgos de desastres y climáticos, sin datos de una ciudad en particular. Sirve de base común para los análisis de ciudades como [SIDRo (Los Rosales)](/desastres/sidro) y Leticia, y para los de nuevas ciudades colombianas.
 
 Sigue tres marcos de referencia: el [Handbook de CLIMAAX](https://handbook.climaax.eu), [CCDR-tools](https://gfdrr.github.io/CCDR-tools) (GFDRR, Banco Mundial) y [CLIMADA](https://climada.ethz.ch). Los apoya en fuentes colombianas: la [Ley 1523 de 2012](/desastres/gestiondelriesgo), el Atlas de Riesgo de Colombia (UNGRD, 2019), el índice municipal de riesgo del DNP, la serie *Investigaciones en gestión del riesgo de desastres en Colombia* y la literatura de la hoja de vigilancia tecnológica.
 

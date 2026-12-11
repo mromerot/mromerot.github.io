@@ -1,0 +1,138 @@
+---
+title: Huracanes
+lang: es
+---
+
+<!-- Migrado de MR-Web: grd/hidrol-meteorologicas/huracanes.qmd → desastres/hidrol-meteorologicas/huracanes.md (scripts/qmd_a_myst.py) -->
+
+(instituciones-nacionales)=
+# Instituciones nacionales
+
+# 
+
+(instituciones-internacionales)=
+# Instituciones internacionales
+
+# 
+
+(amenaza-por-ciclones-tropicales)=
+# Amenaza por ciclones tropicales
+
+(historico-de-huracanes)=
+## Histórico de huracanes
+
+-   Historical Hurricane Tracks. NOAA. [*Link*](https://www.climate.gov/maps-data/dataset/historical-hurricane-tracks-gis-map-viewer).
+-   UniSys -  Hurricane/Tropical Data. [*Link*](http://weather.unisys.com/hurricane/).
+
+(visores)=
+## Visores
+
+<div>
+<iframe src="https://re.ssec.wisc.edu/s/t3kpJ5" width="100%" height="700" style="border: 2px solid #333; border-radius: 8px; margin: 20px 0;" allowfullscreen></iframe>
+</div>
+
+[![\[Real Time Tropical Cyclones\](https://polarwx.com/tropical/)](images/Real-Time-Tropical-Cyclones.webp){width="400"}](https://polarwx.com/tropical/)
+
+(evaluacion-del-riesgo-por-ciclones-tropicales)=
+# Evaluación del riesgo por ciclones tropicales
+
+# 
+
+(comunicacion-del-riesgo-por-ciclones-tropicales)=
+# Comunicación del riesgo por ciclones tropicales
+
+# 
+
+(reduccion-del-riesgo-de-ciclones-tropicales)=
+# Reducción del riesgo de ciclones tropicales
+
+# 
+
+(manejo-de-desastres-por-ciclones-tropicales)=
+# Manejo de desastres por ciclones tropicales
+
+# 
+
+(lecturas)=
+# Lecturas
+
+-   The
+
+(entrenamiento)=
+# Entrenamiento
+
+-   Cope
+
+(repositorios)=
+# Repositorios
+
+-   Download
+
+(videos)=
+# Videos
+
+```{iframe} https://www.youtube.com/live/gtQCroUAfTI
+:width: 100%
+Simposio Internacional de Gestión del Riesgo y Cambio Climático en Pequeñas Islas del Caribe
+```
+
+**CICLONES TROPICALES**
+
+-   Historical Hurricane Tracks – GIS Map Viewer. NOAA. [*Link*](https://www.climate.gov/maps-data/dataset/historical-hurricane-tracks-gis-map-viewer).[*Link*](https://coast.noaa.gov/digitalcoast/tools/hurricanes.html).
+-   El futuro de las costas en la era de los megahuracanes. El Pais. 2021. [*Link*](https://elpais.com/planeta-futuro/2021-01-18/el-futuro-de-las-costas-en-la-era-de-los-megahuracanes.html?fbclid=IwAR0e2kKsvMg5Ronfh7sqYHobpGWcWlN2LDKlFoL7awhMWPTEScX1RX2mUag).
+-   Evaluación de áreas susceptibles a la inundación por marea de tormenta generada por huracanes en el archipiélago de San Andrés, Providencia y Santa Catalina, Colombia. Boletín Científico CIOH. [*Link*](https://ojs.dimar.mil.co/index.php/CIOH/article/view/465).
+-   Tropical Cyclone Risk Model – Geoscience Australia. [*Link*](https://researchdata.edu.au/tropical-cyclone-risk-model/1241854). [*Github*](https://github.com/GeoscienceAustralia/tcrm).
+-   Assessing tropical cyclone risks using geospatial techniques. 2018. [*Link*](https://www.sciencedirect.com/science/article/abs/pii/S014362281730259X#!).
+-   Tropical cyclone disaster management using remote sensing and spatial analysis: A review. [*Link*](https://www.sciencedirect.com/science/article/abs/pii/S2212420916304794).
+-   Mapping Global Earthquakes and Hurricane tracks with R. [*Link*](http://david-lallemant.com/mapping-global-earthquakes-and-hurricane-tracks-with-r-2/).
+-   International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4. [*Link*](https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01552).
+-   50 Reefs Global Coral Ocean Warming, Connectivity and Cyclone Dataset. [*Link*](https://doi.org/10.14264/uql.2019.782).
+-   Protocolo nacional de alerta por ciclones tropicales. UNGRD. [*Link*](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/32580)
+-   CIMSS. [*Link*](https://tropic.ssec.wisc.edu/).
+-   **Efectos del cambio climático sobre los huracanes.**
+    -   Global increase in major tropical cyclone exceedance probability over the past four decades. PNAS. 2020. [*Link*](https://www.pnas.org/content/117/22/11975.short).
+    -   Evidence that hurricanes are getting stronger. PNAS. 2020. [*Link*](https://www.pnas.org/content/117/24/13194).
+    -   Response of Global Tropical Cyclone Activity to Increasing CO <sub>2</sub>: Results from Downscaling CMIP6 Models. 2020. [*Link*](https://journals.ametsoc.org/configurable/content/journals$002fclim$002f34$002f1$002fjcliD200367.xml?t:ac=journals%24002fclim%24002f34%24002f1%24002fjcliD200367.xml).
+    -   Declining tropical cyclone frequency under global warming. Nature. 2022. [*Link*](https://www.nature.com/articles/s41558-022-01388-4).
+    -   Ocean currents show global intensification of weak tropical cyclones. Nature. 2022. [*Link*](https://www.nature.com/articles/s41586-022-05326-4).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/T5RkjYjyVC8
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/KLXAJCciIbg
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/6G3Q9QTYQdg
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/At0Issg8PTk
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/oPIVifB3iDs
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/nj-mFnvWjiU
+:width: 100%
+```
+::::
+
+**TORMENTAS CONVECTIVAS**
+
+-   Wakimoto, R. M. (2015). Mesoscale Meteorology: Microbursts. In Encyclopedia of Atmospheric Sciences: Second Edition. [Link](https://doi.org/10.1016/B978-0-12-382225-3.00224-3).
+-   Bolgiani, P., Fernández‐González, S., Valero, F., Merino, A., García‐Ortega, E., Sánchez, J. L., & Martín, M. L. (2020). Simulation of Atmospheric Microbursts Using a Numerical Mesoscale Model at High Spatiotemporal Resolution. Journal of Geophysical Research: Atmospheres, 125(4). [*Link*](https://doi.org/10.1029/2019JD031791).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/GBRDWMM8BdA
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/LZAMoxTERzs
+:width: 100%
+```
+::::

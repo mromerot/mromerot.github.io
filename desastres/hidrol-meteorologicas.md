@@ -19,7 +19,7 @@ El fenómeno El Niño-Oscilación del Sur (ENOS) y sus fases cálida y fría: me
 ::::
 
 ::::{card} Huracanes
-:link: https://mromerot.github.io/web/grd/hidrol-meteorologicas/huracanes.html
+:link: /desastres/hidrol-meteorologicas/huracanes
 
 ```{image} images/Real-Time-Tropical-Cyclones.webp
 ```

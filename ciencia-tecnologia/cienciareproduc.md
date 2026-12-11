@@ -1,0 +1,255 @@
+---
+title: Ciencia reproducible
+lang: es
+---
+
+<!-- Migrado de MR-Web: cyt/cienciareproduc.qmd → ciencia-tecnologia/cienciareproduc.md (scripts/qmd_a_myst.py) -->
+
+(que-es-la-ciencia-reproducible)=
+## Qué es la ciencia reproducible
+
+La ciencia reproducible es la práctica de documentar y compartir los datos, el código y los métodos de una investigación de forma que otra persona —o el mismo investigador, meses después— pueda repetir el análisis y llegar a los mismos resultados. No es lo mismo que la *replicabilidad*, que exige repetir todo el estudio (incluida la recolección de datos) y obtener conclusiones equivalentes: la reproducibilidad se refiere estrictamente a poder reconstruir el análisis a partir de los mismos datos. La distinción importa porque, según una encuesta de *Nature* a más de 1.500 investigadores, más del 70 % ha intentado sin éxito reproducir el experimento de otro científico, y más de la mitad ha fallado en reproducir sus propios experimentos —una de las referencias más citadas sobre la llamada "crisis de reproducibilidad" en ciencia. [*Link*](https://www.nature.com/articles/533452a)
+
+La **ciencia abierta** es el marco más amplio en el que se inscribe la reproducibilidad: no solo busca que un análisis pueda repetirse, sino que todo el ciclo de la investigación —datos, métodos, software, publicaciones— sea accesible para quien quiera revisarlo, reutilizarlo o construir sobre él. La **Recomendación sobre Ciencia Abierta de la UNESCO** (2021), el primer instrumento normativo internacional sobre la materia, adoptado por unanimidad por 193 países, ofrece la definición y los principios compartidos de referencia. [*Link*](https://www.unesco.org/en/open-science/about) El **Consejo Internacional de Ciencia (ISC)** —la organización que agrupa a las principales academias y uniones científicas del mundo— respaldó esa recomendación y sostiene su propia declaración sobre ciencia abierta como parte de su visión de la ciencia como bien público global. [*Link*](https://council.science/statement-on-open-science/)
+
+En la práctica, que unos datos sean "abiertos" no basta: también deben ser utilizables. Los **principios FAIR** (*Findable, Accessible, Interoperable, Reusable*), formulados por Wilkinson y colegas en *Scientific Data* (2016), son el estándar de referencia para que los datos científicos —abiertos o no— puedan encontrarse, accederse, integrarse y reutilizarse de forma sistemática. [*Link*](https://www.nature.com/articles/sdata201618)
+
+(recursos-para-ciencia-abierta)=
+## Recursos para ciencia abierta
+
+Varias instituciones ofrecen formación abierta y gratuita en ciencia abierta y gestión de datos de investigación:
+
+-   La Universidad de Arizona pone a disposición las grabaciones y diapositivas de sus talleres de gestión de datos. [*Link*](https://data.library.arizona.edu/data-management/workshops-events/workshop-slides-recordings).
+-   **MANTRA**, de la Universidad de Edimburgo, es un curso en línea gratuito para quienes gestionan datos digitales como parte de un proyecto de investigación. [*Link*](https://mantra.ed.ac.uk/).
+-   **NASA Open Science 101 (TOPS)**, el curso introductorio de la NASA sobre ciencia abierta, disponible como curso ([*Link*](https://science.nasa.gov/open-science/tops/)) y como módulo interactivo ([*Link*](https://nasa.github.io/Transform-to-Open-Science/take-os101/)), con su repositorio abierto en GitHub ([*GIT*](https://github.com/nasa/Transform-to-Open-Science/tree/main)) y un [boletín de noticias](https://nasa.github.io/Transform-to-Open-Science/signup/#:~:text=past%20newsletter%20releases.) con sus actualizaciones.
+
+A escala global, dos infraestructuras complementan esta formación. El **Center for Open Science (COS)** y su plataforma **OSF (Open Science Framework)** permiten preregistrar estudios, alojar datos y materiales, y publicar preprints de forma gratuita. [*Link*](https://www.cos.io/) · [*Link*](https://osf.io/) La **Research Data Alliance (RDA)** —el foro internacional impulsado originalmente por la Comisión Europea, la NSF de Estados Unidos y el gobierno australiano— es la red donde más de 11.000 profesionales de datos de investigación de 145 países desarrollan estándares comunes de interoperabilidad, incluida la adopción práctica de los principios FAIR. [*Link*](https://www.rd-alliance.org/)
+
+(como-crear-una-propuesta-para-el-manejo-de-datos)=
+## Cómo crear una propuesta para el manejo de datos
+
+Un plan de gestión de datos (DMP) es un documento que describe cómo tratará sus datos durante un proyecto y qué sucede con los datos una vez finalizado el proyecto. Dichos planes generalmente cubren todo o parte del ciclo de vida de los datos, desde el descubrimiento, la recopilación y la organización de datos, hasta el aseguramiento de la calidad / control de calidad, la documentación y el uso de la información (Michener, 2015).
+
+-   Ten Simple Rules for Creating a Good Data Management Plan. PloS. 2015. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004525).
+-   IPBES Data Management Tutorials. [*Link*](https://zenodo.org/record/4020374#.YZrpsb3MJuX).
+-   **DMPTool**, la herramienta gratuita de la California Digital Library para redactar un DMP a partir de plantillas específicas por financiador —incluidas las de NSF y NIH—, con orientación pregunta por pregunta y opción de agregar colaboradores al plan. [*Link*](https://dmptool.org/).
+
+(publicacion-reproducible)=
+## Publicación reproducible
+
+La publicación reproducible extiende la misma lógica de la ciencia abierta al artículo final: en lugar de un PDF estático, el manuscrito, sus figuras y sus resultados se generan directamente a partir del código y los datos, de modo que todo el proceso de análisis y de escritura puede auditarse y volver a ejecutarse. Herramientas como Quarto, Typst, MyST y Shiny sostienen hoy esa práctica, y revistas y plataformas como la *Journal of Open Source Software* (JOSS) —que exige artefactos de software revisados por pares junto con cada publicación— muestran cómo esa lógica ya opera en la publicación científica real. [*Link*](https://joss.theoj.org/)
+
+(quarto)=
+### Quarto
+
+Quarto es el sistema de publicación científica reproducible de Posit (antes RStudio): combina texto, código —en R, Python, Julia u Observable JS— y resultados en un mismo documento fuente, exportable a HTML, PDF, sitios web, libros o presentaciones (este mismo sitio está construido con Quarto). Los siguientes recursos cubren desde la introducción al sistema hasta flujos de publicación completos:
+
+-   What is Quarto. [*Link*](https://ucsb-meds.github.io/creating-quarto-websites/).
+-   Quarto Guide. [*Link*](https://quarto.org/docs/guide/).\*\*\*
+-   Slides. Reproducible Publications w/ Python and Quarto. Tom Mock. [*Link*](https://thomasmock.quarto.pub/python/#/TitleSlide)
+-   Resources nrennie. [*Link*](https://nrennie.rbind.io/talks/rladies-edinburgh-quarto/slides#/resources).
+-   Posit workshops. [*Link*](https://posit.co/blog/workshops-at-posit-conf-2024/).
+-   Isabella Velasquez. [*Link*](https://connect.posit.cloud/ivelasq/content/0190c2c9-dd44-d440-0f97-f3b3bf073d0f)
+-   Quartificate is to transform Google Docs into Quarto books. [*Link*](https://docs.ropensci.org/quartificate/).
+-   Awsome Quarto. The most up to date curated list of [Quarto®](https://quarto.org/) docs, talks, tools, examples & articles the internet has to offer. [*Link*](https://github.com/mcanouil/awesome-quarto)
+-   Reproducible, dynamic, and elegant books with Quarto. Mine Centinkaya. [*Link*](https://mine-cetinkaya-rundel.github.io/quarto-books-conf24/#/title-slide)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/BoiW9UWDLY0
+:width: 100%
+Reproducible Manuscripts with Quarto - posit::conf(2023)
+```
+
+```{iframe} https://www.youtube.com/embed/_f3latmOhew
+:width: 100%
+Get started with Quarto \| Mine Çetinkaya-Rundel
+```
+
+```{iframe} https://www.youtube.com/embed/wZ9pZOFSCko
+:width: 100%
+Publishing a Quarto website through GitHub Pages (updated)
+```
+
+```{iframe} https://www.youtube.com/embed/YVa5cdkypbw
+:width: 100%
+BioC 2022 - Hello, Quarto!
+```
+
+```{iframe} https://www.youtube.com/embed/yvi5uXQMvu4
+:width: 100%
+Welcome to Quarto Workshop! \| Led by Tom Mock, RStudio
+```
+
+```{iframe} https://www.youtube.com/embed/8uRcB34Hhsw
+:width: 100%
+Introducing Positron, a new data science IDE - posit conf 2024
+```
+
+```{iframe} https://www.youtube.com/embed/t8qtcDyCRFA
+:width: 100%
+Quarto blogs
+```
+
+```{iframe} https://www.youtube.com/embed/fsfoqpQYN2k
+:width: 100%
+Quarto books
+```
+
+```{iframe} https://www.youtube.com/embed/iOmMjcciKRA
+:width: 100%
+Citaciones
+```
+::::
+
+(typst)=
+### Typst
+
+Typst es un sistema de composición tipográfica (*typesetting*) más reciente, pensado como alternativa más rápida y simple a LaTeX, y ya integrado como motor de salida en PDF dentro de Quarto:
+
+-   Typst web page. [*Link*](https://typst.app/home).
+-   Typst with quarto. [*Link*](https://quarto.org/docs/blog/posts/2026-03-31-typst-books-and-more/)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/NTGkb4FCLhM
+:width: 100%
+What is Typst? \| A new markup-based typesetting system
+```
+
+```{iframe} https://www.youtube.com/embed/JIbr1CwGvco
+:width: 100%
+Typst: La Herramienta Definitiva para Documentos Modernos
+```
+
+```{iframe} https://www.youtube.com/embed/NTGkb4FCLhM
+:width: 100%
+How to Make High Quality PDFs with Quarto and Typst
+```
+
+```{iframe} https://www.youtube.com/embed/craiBTTCeWk
+:width: 100%
+Typst: A New Markup-Based Typesetting System \| Posit Conf 2024
+```
+
+```{iframe} https://www.youtube.com/embed/idgZjnDIS1s
+:width: 100%
+```
+::::
+
+(myst-and-curvenote)=
+### Myst and Curvenote
+
+MyST (*Markedly Structured Text*) es el motor de publicación reproducible que impulsa, entre otros, el programa de cuadernos reproducibles *Notebooks Now* de la AGU (American Geophysical Union); Curvenote es la plataforma construida sobre ese mismo ecosistema para publicar artículos y cuadernos ejecutables:
+
+-   Curvenote. [*Link*](https://curvenote.com/)
+-   AGU Notebooks. La Palma Seismicity 2021. [*Link*](https://notebooks-now.github.io/submission-myst-full/)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/1BWYLzQd8Ds
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/LviMD9zE3FM
+:width: 100%
+```
+::::
+
+(shiny)=
+### Shiny
+
+Shiny permite construir aplicaciones web interactivas directamente desde R o Python, útil para exponer un análisis reproducible como una herramienta que otros pueden explorar sin necesidad de ejecutar el código:
+
+-   Shiny assistant. [*Link*](https://gallery.shinyapps.io/assistant).
+    -   Info [*Link*](https://shiny.posit.co/blog/posts/shiny-assistant/)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/fJNKdwdVQ8Q
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/d7l4EZYlZE0
+:width: 100%
+```
+
+Shiny
+::::
+
+(markdown)=
+### Markdown
+
+Revise también la sección [Markdown](/ciencia-datos/markdown) de Ciencia de datos.
+
+Markdown es un lenguaje de marcado ligero que permite añadir elementos de formato a documentos de texto sin formato. Creado por [John Gruber](https://daringfireball.net/projects/markdown/) en 2004, Markdown es actualmente uno de los lenguajes de marcado más populares del mundo. Markdown se puede usar para todo. Se usa para crear sitios web, documentos, notas, libros, presentaciones, correos electrónicos y documentación técnica. Markdown es independiente de la plataforma.
+
+![](https://mdg.imgix.net/assets/images/markdown-flowchart.png?auto=format&fit=clip&q=40&w=1080)
+
+-   Markdown Guide Org. [*Link*](https://markdownguide.offshoot.io/basic-syntax/) \*\*\*
+-   The Markdown Guide. [*Link*](https://www.markdownguide.org/book/).
+-   Markdown Cheatsheets. [*Link*](https://michaelcurrin.github.io/dev-cheatsheets/cheatsheets/markdown/)
+-   Rich content editors. [*Link*](https://markdownguide.offshoot.io/tools/)
+    -   Dillinger. [*Link*](https://dillinger.io/).
+    -   Prosemirror. [*Link*](https://prosemirror.net/).
+    -   StackEdit. [*Link*](https://stackedit.io/)
+
+(static-site-generators)=
+### Static site generators
+
+Un generador de sitios estáticos construye páginas HTML a partir de archivos de texto plano —a menudo Markdown—, sin depender de una base de datos ni de procesamiento en el servidor: el mismo principio detrás de este sitio, construido con Quarto. Estos son otros generadores y comparativas de referencia:
+
+-   Mkdocs. Project documentation with Markdown. [*Link*](https://www.mkdocs.org/)*.*
+    -   Materials for Mkdocs. [*Link*](https://squidfunk.github.io/mkdocs-material/)*.*
+-   Sphinx. [Link](https://www.sphinx-doc.org/en/master/).
+-   Jekyll. [*Link*](https://jekyllrb.com/)
+-   Fast Api. [*Link*](https://fastapi.tiangolo.com/)*.*
+-   MyST. [*Link*](https://mystmd.org/guide)*.*
+-   Quarto. [*Link*](https://quartopub.com/)
+-   Books
+    -   Quire. [*Link*](https://quire.getty.edu/)
+-   Awesome Static Web Site Generators. [*Link*](https://github.com/myles/awesome-static-generators).
+-   Introduction to Static Site Generators. [*Link*](https://chrisdaaz.github.io/static-web-scholcomm/tutorials/static-site-generators/)*.*
+-   How to choose the right static site generator. [*Link*](https://about.gitlab.com/blog/comparing-static-site-generators/)*.*
+-   The top five static site generators for 2025. [*Link*](https://cloudcannon.com/blog/the-top-five-static-site-generators-for-2025-and-when-to-use-them/)*.*
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/Q-YA_dA8C20
+:width: 100%
+How To Create STUNNING Code Documentation With MkDocs Material Theme
+```
+
+```{iframe} https://www.youtube.com/embed/xlABhbnNrfI
+:width: 100%
+Material for MkDocs: Full Tutorial To Build And Deploy Your Docs Portal
+```
+
+```{iframe} https://www.youtube.com/embed/YGzBF-2wAWU
+:width: 100%
+SciPy Proceedings 2025. MyST Markdown and Curvenote
+```
+::::
+
+(diagramas)=
+## Diagramas
+
+Los diagramas son parte de la documentación reproducible cuando, en lugar de insertarse como una imagen estática, se generan a partir de texto plano versionable junto con el resto del documento —el mismo principio que sostiene el código y los datos reproducibles. Mermaid y Graphviz son las dos herramientas de referencia para esto:
+
+-   Mermaid. [*Link*](https://mermaid.js.org/)
+-   Graphviz. [*Link*](https://graphviz.org/)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/xlABhbnNrfI
+:width: 100%
+Mermaid
+```
+
+```{iframe} https://www.youtube.com/embed/nVEe11Z5HSA
+:width: 100%
+**Graphviz**
+```
+::::
+
+```{mermaid}
+flowchart LR
+  A[Hard edge] --> B(Round edge)
+  B --> C{Decision}
+  C --> D[Result one]
+  C --> E[Result two]
+```

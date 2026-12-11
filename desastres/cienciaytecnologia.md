@@ -66,7 +66,7 @@ Revisión de diez listas globales y nacionales (ISC, UNDRR, IRDR, OMM, WCRP, OMS
 ::::
 
 ::::{card} Procesos GRD y CTeI
-:link: https://mromerot.github.io/web/grd/cienciaytecnologia/procesos-grd-ctei.html
+:link: /desastres/cienciaytecnologia/procesos-grd-ctei
 
 ```{image} ../recursos-mrweb/grd/images/procesos-subprocesos-grd.png
 ```

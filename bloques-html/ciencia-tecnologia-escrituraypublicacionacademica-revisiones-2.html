@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-escrituraypublicacionacademica-revisiones-2</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<style>
+.prisma-flow{display:grid;grid-template-columns:2.2rem 1fr 1fr;gap:.6rem .9rem;margin:1.5rem 0;font-size:.85rem;line-height:1.35;}
+.prisma-flow .fase{writing-mode:vertical-rl;transform:rotate(180deg);background:#155a8a;color:#fff;font-weight:700;text-align:center;border-radius:6px;padding:.4rem 0;display:flex;align-items:center;justify-content:center;}
+.prisma-flow .caja{border:1.5px solid #155a8a;border-radius:6px;padding:.55rem .7rem;background:#fff;position:relative;}
+.prisma-flow .caja.excl{border-color:#888;background:#f6f6f6;}
+.prisma-flow .caja.main::after{content:"→";position:absolute;right:-.85rem;top:50%;transform:translateY(-50%);color:#555;font-weight:700;}
+.prisma-flow .flecha{grid-column:2;text-align:center;color:#555;font-weight:700;line-height:1;margin:-.35rem 0;}
+.prisma-flow .vacio{grid-column:3;}
+@media (max-width:560px){.prisma-flow{grid-template-columns:1.6rem 1fr;}.prisma-flow .caja.excl{grid-column:2;}.prisma-flow .caja.main::after{content:"";}.prisma-flow .flecha{grid-column:2;}}
+</style>
+<div class="prisma-flow" role="figure" aria-label="Diagrama de flujo PRISMA 2020 simplificado">
+  <div class="fase" style="grid-row:span 1;">Identificación</div>
+  <div class="caja main"><strong>Registros identificados</strong> en bases de datos (n = ) y en registros (n = )</div>
+  <div class="caja excl"><strong>Registros eliminados antes del tamizaje:</strong> duplicados (n = ); marcados como no elegibles por herramientas automáticas (n = ); otras razones (n = )</div>
+
+  <div></div><div class="flecha">↓</div><div class="vacio"></div>
+
+  <div class="fase" style="grid-row:span 5;">Tamizaje</div>
+  <div class="caja main"><strong>Registros tamizados</strong> por título y resumen (n = )</div>
+  <div class="caja excl"><strong>Registros excluidos</strong> (n = )</div>
+  <div class="flecha">↓</div><div class="vacio"></div>
+  <div class="caja main"><strong>Reportes buscados</strong> para recuperar el texto completo (n = )</div>
+  <div class="caja excl"><strong>Reportes no recuperados</strong> (n = )</div>
+  <div class="flecha">↓</div><div class="vacio"></div>
+  <div class="caja main"><strong>Reportes evaluados</strong> para elegibilidad (n = )</div>
+  <div class="caja excl"><strong>Reportes excluidos, con sus razones:</strong> razón 1 (n = ); razón 2 (n = ); …</div>
+
+  <div></div><div class="flecha">↓</div><div class="vacio"></div>
+
+  <div class="fase">Incluidos</div>
+  <div class="caja"><strong>Estudios incluidos</strong> en la revisión (n = )<br>Reportes de los estudios incluidos (n = )</div>
+  <div class="vacio"></div>
+</div>
+<p style="font-size:.85rem;color:#555;text-align:center;margin-top:-.5rem;">Versión simplificada del diagrama de flujo PRISMA 2020 para revisiones nuevas con búsquedas en bases de datos y registros. Adaptado de Page et al. (2021), CC BY 4.0.</p>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

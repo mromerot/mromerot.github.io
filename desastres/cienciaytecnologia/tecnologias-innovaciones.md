@@ -295,7 +295,7 @@ Para cada tecnología del inventario (T01 a T30) se propone registrar la misma f
 3. **Estado del arte.** Leer las revisiones de Sun et al. (2020) y Khan et al. (2023) (2 horas).
 4. **Profundiza.** Elegir una tecnología emergente y leer su revisión: Yu y He (2022) para gemelos digitales, Mohd Daud et al. (2022) para drones o Albahri et al. (2024) para inteligencia artificial confiable (2 horas).
 
-**Ver también:** [30 innovaciones para la reducción del riesgo](/desastres/cienciaytecnologia/innovaciones-rrd) · [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/prioridades-enfoques-principios) · [Ciencia y tecnología](/desastres/cienciaytecnologia/cienciaytecnologia) · [Prospectiva de CTeI](https://mromerot.github.io/web/cyt/prospectiva-ctei.html).
+**Ver también:** [30 innovaciones para la reducción del riesgo](/desastres/cienciaytecnologia/innovaciones-rrd) · [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/prioridades-enfoques-principios) · [Ciencia y tecnología](/desastres/cienciaytecnologia/cienciaytecnologia) · [Prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei).
 
 (conclusiones)=
 ## Conclusiones

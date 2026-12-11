@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-tecnologia-trl-11</title><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<div class="trl">
+<div class="scroll">
+<table>
+<caption>Ejemplo ilustrativo, construido para explicar la escala; no describe un proyecto real.</caption>
+<thead><tr><th style="width:4.5rem">TRL</th><th>Qué se tiene</th><th>Evidencia que lo respalda</th><th>Preparación social (SRL) que debería acompañarlo</th></tr></thead>
+<tbody>
+<tr><td><span class="tag">1–2</span></td><td>Relación entre lluvia, nivel del río y tiempo de respuesta de la cuenca; concepto de alerta con sensores de bajo costo</td><td>Revisión de literatura y nota técnica del concepto</td><td>Problema y actores identificados: juntas de acción comunal, consejo municipal de gestión del riesgo</td></tr>
+<tr><td><span class="tag">3–4</span></td><td>Sensor ultrasónico y algoritmo de umbrales probados en laboratorio y con series históricas</td><td>Informe de calibración y validación retrospectiva del algoritmo</td><td>Primera prueba de la solución con líderes comunitarios</td></tr>
+<tr><td><span class="tag">5–6</span></td><td>Estación piloto instalada en un tramo del río, con transmisión de datos y alertas de prueba</td><td>Informe del piloto: disponibilidad, falsas alarmas, tiempos de aviso</td><td>Solución validada y demostrada con la comunidad; protocolo de respuesta en borrador</td></tr>
+<tr><td><span class="tag">7–8</span></td><td>Red operando en la cuenca durante una temporada de lluvias, con mantenimiento y manual de operación</td><td>Informe de temporada y verificación frente a eventos reales</td><td>Plan de adaptación social calificado: simulacros, roles definidos, protocolo adoptado</td></tr>
+<tr><td><span class="tag">9</span></td><td>Sistema integrado al Sistema Nacional de Gestión del Riesgo y operado por la entidad territorial</td><td>Registros de operación en varios eventos y de alertas emitidas</td><td>Solución probada en el entorno real y sostenida por sus usuarios</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

@@ -320,7 +320,7 @@ No puede medirse la tercera dimensión, la **adopción**: si el país usa la inn
 3. **Estado del arte.** Revisar la Tabla 4 del informe del estado de la CTeI y el artículo [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/prioridades-enfoques-principios) (1 hora).
 4. **Profundiza.** Ejecutar `contar_innovaciones.py` y revisar a mano las coincidencias de las cinco innovaciones más frecuentes (2 horas).
 
-**Ver también:** [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/prioridades-enfoques-principios) · [Ciencia y tecnología](/desastres/cienciaytecnologia/cienciaytecnologia) · [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct) · [Prospectiva de CTeI](https://mromerot.github.io/web/cyt/prospectiva-ctei.html) · [GitHub e innovación en GRD](https://mromerot.github.io/web/cyt/github-innovacion-grd.html).
+**Ver también:** [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/prioridades-enfoques-principios) · [Ciencia y tecnología](/desastres/cienciaytecnologia/cienciaytecnologia) · [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct) · [Prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei) · [GitHub e innovación en GRD](https://mromerot.github.io/web/cyt/github-innovacion-grd.html).
 
 (conclusiones)=
 ## Conclusiones

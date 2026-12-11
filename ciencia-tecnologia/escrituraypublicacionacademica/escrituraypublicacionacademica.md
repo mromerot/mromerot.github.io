@@ -1,0 +1,1103 @@
+---
+title: Escritura y publicación académica
+kn:
+  tipo: MTH
+  subtipo: curso
+  estructura: original
+  pregunta: ¿Cómo se escribe y se publica un artículo científico, de la oración a la divulgación?
+  proposito: Material del curso de escritura y publicación académica dictado por el autor
+  audiencia: Estudiantes de posgrado, investigadores y equipos técnicos
+  nivel: introductorio
+  alcance: Escritura en español e inglés; publicación en revistas científicas; énfasis en Colombia
+  estado: consolidado
+  fuentes-verificadas: 2026-11-29
+  metodo-busqueda: 'Curso: recursos seleccionados por el autor; enlaces revisados de forma automática el 2026-11-29'
+  hermanos:
+  - cyt/escrituraypublicacionacademica/parrafos.qmd
+  - cyt/escrituraypublicacionacademica/revisiones.qmd
+  - cyt/escrituraypublicacionacademica/typst.qmd
+lang: es
+---
+
+<!-- Migrado de MR-Web: cyt/escrituraypublicacionacademica/escrituraypublicacionacademica.qmd → ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica.md (scripts/qmd_a_myst.py) -->
+
+<div class="rv-lugar rv-src-escritura">Resumen visual interactivo del artículo</div>
+
+(lectura-y-videos-de-introduccion-al-tema)=
+# Lectura y videos de introducción al tema
+
+Leer y escribir bien no es un lujo estilístico: la Misión de Sabios 2020 lo plantea como condición para que un país piense y se transforme, y Steven Pinker ha mostrado, con datos y con humor, por qué buena parte de la prosa académica falla en comunicar incluso cuando la investigación detrás es sólida. Los videos y lecturas de esta sección exploran ese problema desde ángulos complementarios —la lingüística cognitiva de Pinker, la crítica editorial de *The Chronicle* y *Why Academics Stink at Writing*— y desembocan en una lista de principios prácticos, los "mandamientos de la escritura académica", que sirven de punto de partida para el resto de la página: escribir oración por oración, reescribir sin miedo a borrar, y priorizar la claridad sobre la ostentación.
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/7_jkXN8dsaE
+:width: 100%
+Por qué es importante saber leer y escribir. Mision de sabios 2020 (1:44-1:48). "*Un país que no sabe leer y escribir es un país que no sabe pensar. Un país que no sabe pensar* *es un país que no puede entrar en la innovación*."
+```
+
+```{iframe} https://www.youtube.com/embed/9AN2tbfSGm4
+:width: 100%
+Why Do Academics Write So Poorly?
+```
+::::
+
+- Steve Pinker
+
+  - Why Academics Stink at Writing by Steven Pinker. [*Link*](https://www.google.com/search?q=Why+Academics+Stink+at+Writing+by+Steven+Pinker&rlz=1C5OZZY_enCO1132CO1132&oq=Why+Academics+Stink+at+Writing+by+Steven+Pinker&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzEzNGowajSoAgCwAgE&sourceid=chrome&ie=UTF-8#:~:text=Why%2DAcademics%2DStink,2016/06%20%E2%80%BA%20Wh...)
+  - *Por qué los académicos apestan cuando escriben*. [***Link***](https://davidlabaree-com.translate.goog/2021/07/08/pinker-why-academics-stink-at-writing/?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es-419&_x_tr_pto=nui)
+  - Lingüística, Estilo y Escritura en el Siglo 21. Steven Pinker. [*Link*](https://www.youtube.com/watch?v=OV5J6BfToSw)*.*
+  - Why academic writing stinks and how to fix it. [*Link*](https://www.chronicle.com/article/why-academics-stink-at-writing-and-how-to-fix-it/)
+  - On bad and good writing. [*Link*](https://www.youtube.com/watch?v=IMVOHeQYCUY)*.*
+
+- The best way to teach people critical thinking is to teach them to write. [*Link*](https://x.com/ScholarshipfPhd/status/1929240865907618048)
+
+:::{tip} **Mandamientos de la escritura académica** (Algunos basados en [Hugh Kearns](https://twitter.com/ithinkwellHugh))
+
+  - La escritura se realiza oración por oración.
+  - Sin buenas oraciones no hay buenos párrafos. Sin párrafos no hay manuscrito (artículo, artículo científico, capítulo o informe).
+  - Sujeto-verbo-predicado es la estructura más poderosa en redacción.
+  - *KISS* (keep it simple, stupid).
+  - Sin lectura, no hay escritura.
+  - ¿Puedo expresarlo en menos palabras?
+  - La mala escritura, precede la buena escritura (para escribir bien, primero hay que escribir mal). No tener miedo a eliminar lo escrito.
+  - Escribir es esencialmente reescribir (pero necesita identificar la mala escritura y saber reparar lo que está mal escrito).
+  - Es mejor entregar un 80% de 100%, que entregar un 0% de 100%.
+  - Escriba sus vivencias, sorprenda al lector y dígale algo que no sepa.
+:::
+
+(la-oracion)=
+# La oración
+
+La oración es la unidad mínima de la escritura académica: sin dominar su construcción —sujeto, verbo y predicado, y las reglas de concordancia y puntuación del español— es difícil sostener párrafos o argumentos más largos. Los textos de Héctor Campos y Hortensia Martínez, junto con la gramática de referencia de la RAE, cubren esa base gramatical en español, mientras que el análisis de *Piled Modifiers, Buried Verbs* muestra, con ejemplos tomados de la ciencia política, cómo el exceso de sustantivaciones y verbos "enterrados" vuelve ilegible incluso a la prosa académica en inglés. Entender cómo aprende el cerebro es, además, un insumo para mejorar el propio proceso de escritura y de reescritura.
+
+- De la oración simple a la oración compuesta. 1993. Héctor Campos. [*Link*](https://books.google.com.co/books?id=elBtphM7K3wC&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)
+- Construir bien en español: la corrección sintáctica. Hortensia Martínez, 2005. [*Link*](https://books.google.com.co/books?id=S4yeEGoP1dUC&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false).
+- Gramática y ortografía básicas de la lengua española. RAE. [*Link*](https://www.rae.es/obras-academicas/gramatica/gramatica-y-ortografia-basicas-de-la-lengua-espanola).
+- Piled Modifiers, Buried Verbs, and Other Turgid Prose in the *American Political Science Review*. [*Link*](https://www.cambridge.org/core/journals/ps-political-science-and-politics/article/abs/piled-modifiers-buried-verbs-and-other-turgid-prose-in-the-american-political-science-review/A69D5F1A3CB222EFA4DCAE8993FACC72#)
+- Aprender a aprender. Entender cómo funciona nuestro cerebro para mejorar nuestro proceso creativo y de escritura.
+
+(el-parrafo)=
+# El párrafo
+
+El párrafo es la unidad donde una idea se desarrolla por completo, y esta sección reúne los manuales de referencia más citados en inglés y español sobre cómo construirlo: desde *La cocina de la escritura* de Daniel Cassany hasta los clásicos universitarios *Strategies for Successful Writing* (Reinking y von der Osten) y *Steps to Writing Well* (Wyrick), destacados más abajo. El *Writer's Diet* y *Trees, Maps, and Theorems* ofrecen pruebas rápidas para diagnosticar prosa "grasa" o mal estructurada, mientras que el banco de frases de la Universidad de Manchester cataloga los tipos de párrafo más comunes en un artículo científico. Para una guía extensa sobre cómo construir la oración temática de un párrafo, ver la página de [párrafos](/ciencia-tecnologia/escrituraypublicacionacademica/parrafos) de esta misma sección.
+
+- La cocina de la escritura. Cassany, Daniel. Anagrama. 2006. [*Link*](http://www.anagrama-ed.es/libro/argumentos/la-cocina-de-la-escritura/9788433913920/A_162). 2021 [*Link*](https://books.google.com.co/books?id=vHIZEAAAQBAJ&printsec=frontcover&dq=La+cocina+de+la+escritura+Daniel+Cassany&hl=es-419&sa=X&redir_esc=y#v=onepage&q=La%20cocina%20de%20la%20escritura%20Daniel%20Cassany&f=false)
+- Strategies for Successful Writing A Rhetoric, Research Guide, Reader and Handbook. 2015. James A. Reinking, Robert A. von der Osten. [*Link*](https://books.google.com.co/books?id=c1m6BwAAQBAJ). [*Link*](https://www.pearson.com/us/higher-education/program/Reinking-Strategies-for-Successful-Writing-A-Rhetoric-Research-Guide-Reader-and-Handbook-Plus-My-Lab-Writing-with-e-Text-Access-Card-Package-10th-Edition/PGM202268.html?tab=contents).
+- Steps to Writing Well with Additional Readings. Jean Wyrick. Cengage Learning. 2021. [*Link*](https://books.google.com.co/books?id=oJQMEAAAQBAJ)*, [link](https://www.cengagebrain.com.mx/shop/isbn/9781337899796)*.
+- Exploring Writing: Sentences and Paragraphs. 2005. [*Link*](https://books.google.com.co/books?id=i0QuPwAACAAJ&).
+- Effective Academic Writing 1: The Paragraph. Alice Savage, Masoud Shafiei. [*Link*](https://books.google.com.co/books?id=Z15_QwAACAAJ&).
+- The Writer’s Diet. [*Link*](http://writersdiet.com/).
+- Trees, maps, and theorems. [*Link*](http://www.principiae.be/X0300.php).
+- Web de Publicaciones Chicago Press. [*Link*](http://www.press.uchicago.edu/ucp/books/series/CGWEP.html).
+- Tipos de párrafo. The University of Manchester. [*Link*](https://www.phrasebank.manchester.ac.uk/).
+
+(lea-esto)=
+## Lea esto 👇🏼
+
+::::{tab-set}
+
+(strategies-for-successful-writing)=
+:::{tab-item} Strategies for Successful Writing
+
+![](../../recursos-mrweb/cyt/images/paste-1.png)
+
+Strategies for Successful Writing A Rhetoric, Research Guide, Reader and Handbook. 2015. James A. Reinking, Robert A. von der Osten. [*Link*](https://books.google.com.co/books?id=c1m6BwAAQBAJ). [*Link*](https://www.pearson.com/us/higher-education/program/Reinking-Strategies-for-Successful-Writing-A-Rhetoric-Research-Guide-Reader-and-Handbook-Plus-My-Lab-Writing-with-e-Text-Access-Card-Package-10th-Edition/PGM202268.html?tab=contents).
+
+(steps-to-writing-well)=
+:::
+:::{tab-item} Steps to Writing Well
+
+![](../../recursos-mrweb/cyt/images/paste-2.png)
+
+Steps to Writing Well with Additional Readings. Jean Wyrick. Cengage Learning. 2021. [*Link*](https://books.google.com.co/books?id=oJQMEAAAQBAJ)*, [link](https://www.cengagebrain.com.mx/shop/isbn/9781337899796)*.
+:::
+::::
+
+(argumentacion)=
+## Argumentación
+
+Argumentar es distinto de narrar o describir: exige conectar evidencia con una conclusión de forma explícita y defendible. El modelo de Stephen Toulmin (*The Uses of Argument*) y el estudio práctico del argumento de Trudy Govier son las referencias clásicas para entender esa estructura —dato, garantía, respaldo, conclusión—, mientras que Ernest Nagel, desde la filosofía de la ciencia, examina cómo se justifica el conocimiento científico mismo. Erduran y Jiménez-Aleixandre han llevado esa teoría a la enseñanza de las ciencias, mostrando que argumentar con pruebas es una competencia que se enseña y se evalúa, no solo un talento natural. La nota de *Nature* sobre *key concepts for making informed choices* conecta esa competencia con la toma de decisiones basada en evidencia fuera del aula.
+
+- La estructura de la ciencia. Nagel, E., Editorial Paidós, 2006. [*Link*](https://books.google.com.co/books?id=TD2P5I3zGrEC&printsec=frontcover&hl=es&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false).
+- 10 Ideas Clave. Competencias en argumentación y uso de pruebas. Jimenez, 2010. [*Link*](https://books.google.com.co/books?id=q_A4e536y3wC&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false).
+- Key concepts for making informed choices. Nature 2019. [*Link*](https://wordpress.com/block-editor/post/mauricioromerot.wordpress.com/346).
+- A Practical Study of Argument, Cengage Learning. Govier, T. 2009. [*Link*](https://books.google.es/books?id=IUxXbUvDiswC&printsec=frontcover&hl=es&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false).
+- The Uses of Argument, Cambridge University Press. Toulmin, S. E. 2003. [*Link*](https://books.google.com.co/books?id=8UYgegaB1S0C&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false).
+- Argumentation in Science Education: Perspectives from Classroom-Based Research, Springer. Erduran, S. and M. Aleixandre. 2007. [*Link*](https://www.springer.com/gp/book/9781402066696).
+- Natural Language → Knowledge Graph. [*Link*](https://github.com/varunshenoy/GraphGPT).
+
+(el-estilo-cientifico)=
+# El estilo científico
+
+El estilo científico busca precisión y economía antes que ornamento. Esta sección separa dos tipos de referencias: los textos generales sobre cómo escribir con estilo, y los manuales institucionales que fijan las convenciones formales —citación, mayúsculas, puntuación— que un manuscrito debe seguir antes de someterse a una revista.
+
+(textos-de-referecia)=
+## Textos de referecia
+
+Steven Pinker resume en *The Sense of Style* buena parte de lo que separa la prosa clara de la prosa académica típica, y los manuales de Troyka/Hesse y de Hacker/Sommers son referencias de aula ampliamente usadas en inglés para gramática y estilo de redacción universitaria. Los dos videos que acompañan la sección —la charla de Pinker sobre lingüística y estilo, y la introducción a la séptima edición del manual APA— resumen esa misma tensión entre estilo personal y convención editorial.
+
+- Simon & Schuster Handbook for Writers, 10th Edition. By Lynn Quitman Troyka, Doug Hesse. Pearson. 2013. [*Link*](https://books.google.com.co/books?id=NppKBAAAQBAJ).
+- Pinker, S. The Sense of Style: The Thinking Person's Guide to Writing in the 21st Century. New York, NY: Penguin. [*Link*](https://stevenpinker.com/publications/sense-style-thinking-persons-guide-writing-21st-century).
+- A Writers Reference. Diana Hacker, Nancy Sommers. 2016. [*Link*](https://books.google.com.co/books?id=Hvq6DAAAQBAJ).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/OV5J6BfToSw
+:width: 100%
+Lingüística, Estilo y Escritura en el Siglo 21 - con Steven Pinker
+```
+
+```{iframe} https://www.youtube.com/embed/H5JWKbrHOAE
+:width: 100%
+Introducing the 7th Ed. APA Style Publication Manual
+```
+
+Escribiendo con estilo
+::::
+
+(manuales-de-estilo)=
+## Manuales de estilo
+
+Cada disciplina y editorial impone sus propias reglas de forma, y esta lista reúne los manuales de citación y formato más usados en ciencias sociales y naturales: APA (en sus ediciones en inglés y español), el CSE Manual para ciencias biológicas, y el Chicago Manual of Style, cuyo blog *Shop Talk* resuelve dudas puntuales como el uso de guiones o las mayúsculas después de dos puntos. El manual del Servicio Geológico Colombiano muestra cómo una institución nacional adapta estas convenciones a su propio contexto editorial, mientras que la guía de la RAE sobre lenguaje inclusivo aborda un debate normativo vigente en español. *Cómo se hace una tesis*, de Umberto Eco, cierra la lista como referencia clásica sobre el oficio completo de investigar y escribir, más allá de la corrección formal.
+
+- Manual de publicaciones de Ia American Psychological Association
+  - Tercera edición. [*Link*](https://books.google.com.co/books?id=PQf-CAAAQBAJ).
+  - Séptima (inglés) y cuarta edición (español). [*Link*](https://apastyle.apa.org/).
+  - APA Style CENTRAL for Students. [*Link*](http://www.apastyle.org/products/asc-for-students.aspx).
+- Scientific Style and Format: The CSE Manual for Authors, Editors, and Publishers. [*Link*](https://books.google.com.co/books?id=aCsjngEACAAJ).
+- The Chicago Manual of Style. [*Link*](https://www.chicagomanualofstyle.org/16/contents.html).
+  - Chicago Style Workout 62: Dashes. [*Link*](https://cmosshoptalk.com/2022/02/22/chicago-style-workout-62-dashes).
+  - When to Capitalize after a Colon. [*Link*](https://cmosshoptalk.com/2022/02/15/when-to-capitalize-after-a-colon/).
+- Manual del estilo del Servicio Geológico Colombiano. [*Link*](https://libros.sgc.gov.co/index.php/editorial/catalog/book/74).
+- **RAE**. Lenguaje inclusivo. [*Link*](https://www.rae.es/espanol-al-dia/los-ciudadanos-y-las-ciudadanas-los-ninos-y-las-ninas)*, [Link](https://www.rae.es/sites/default/files/Informe_lenguaje_inclusivo.pdf).*
+- Cómo se hace una tesis. Umberto Eco. 2014. [*Link*](https://books.google.com.co/books?id=6i0lBQAAQBAJ&dq=como+escribir+una+tesis+umberto+eco&source=gbs_navlinks_s)
+
+:::{tip}
+
+(elementos-de-estilo)=
+## Elementos de estilo
+
+- Running-heads. CMS. [*Link*](https://www.chicagomanualofstyle.org/search.html?clause=run-in+heading)*.*
+:::
+
+(el-papel-del-editor-y-procesos-editoriales)=
+# El papel del editor y procesos editoriales
+
+Publicar un libro o un artículo involucra a un editor cuyo trabajo casi nunca es visible para el lector final: define el alcance, cuida la coherencia y la ética de la publicación, y coordina el proceso entre autores, revisores y producción. El *white paper* del Council of Science Editors describe ese rol y sus responsabilidades a nivel internacional, mientras que el *Manual de edición académica* de Jorge Beltrán y la *Guía básica de procesos editoriales*, ambos de la Editorial de la Universidad Nacional de Colombia, lo aterrizan al contexto de una editorial universitaria colombiana. La guía del Chicago Manual of Style sobre cómo se producen libros y revistas completa el panorama desde la producción editorial en inglés. En Colombia, MinCiencias reconoce esta labor con un currículo propio para editores, y el caso Sokal —incluido más abajo— sigue siendo la referencia obligada sobre los límites de la revisión editorial cuando falla.
+
+- Currículo del editor. Minciencias. [*Link*](https://minciencias.gov.co/content/curriculo-del-editor).
+- Cómo cargar libros a Google Books. [*Link*](https://support.google.com/books/partner/answer/107073?hl=en).
+- El Escándalo Sokal. [*Link*](https://es.m.wikipedia.org/wiki/Esc%C3%A1ndalo_Sokal).
+- Alternativas a OJS. [*Link*](https://paideiastudio.net/alternativas-a-ojs-6-opciones).
+- Editor workshop Coalition for Publishing Data in the Earth and Space Sciences. [*Link*](https://copdess.org/editor-workshop-webinar-series/)
+  - The Intersection of the Data Repository and Journal Workflow — Coordination of Data Preservation with the Paper Peer-Review Process.
+  - Overview of the Software Citation Guidance for Authors and Journals by the FORCE11 Software Citation Implementation Working Group
+  - Rubric for Models and Model Data — Best Practices for Preservation and Replicability
+
+- Editor Roles and Responsibilities. Council of Science Editors. [*Link*](https://www.councilscienceeditors.org/resource-library/editorial-policies/white-paper-on-publication-ethics/2-1-editor-roles-and-responsibilities/).
+- Manual de edición académica. Jorge Beltrán. Editorial Universidad Nacional de Colombia. [*Link*](https://www.uneditorial.com/manual-de-edicion-academica-sistemas-de-informacion.html). [*Link*](https://editorial.unal.edu.co/fileadmin/recursos/editorial/guias/guia-basica-procesos-editoriales.pdf).
+- Guía básica de procesos editoriales. Editorial Universidad Nacional de Colombia. [*Link*](https://editorial.unal.edu.co/fileadmin/recursos/editorial/guias/guia-basica-procesos-editoriales.pdf).
+- How Books and Journals Are Produced. [*Link*](https://www.chicagomanualofstyle.org/help-tools/production-technologies.html).
+
+(nuevas-formas-de-publicacion-de-libros)=
+# Nuevas formas de publicación de libros
+
+Herramientas como Quarto, Bookdown y GitBook han cambiado la forma de escribir y publicar libros técnicos: permiten combinar texto, código y datos en un mismo documento fuente, y generar versiones en HTML, PDF y EPUB desde ese mismo origen, en vez de depender de un procesador de texto tradicional. *The Epidemiologist R Handbook* y *Reproducible Medical Research with R* son ejemplos de libros técnicos construidos así, igual que *R for Data Science* de Hadley Wickham. Para quienes escriben en LaTeX, Overleaf ofrece un entorno colaborativo en la nube con plantillas listas para libros y artículos; para todos los formatos, entender la sintaxis básica de Markdown es el punto de partida común. Este mismo sitio está construido con Quarto.
+
+- Quarto. [*Link*](https://quartopub.com/)
+  - Creating a book. [*Link*](https://quarto.org/docs/books/)
+- Ejemplo libro Quarto.
+  - [*Link*](https://github.com/hadley/r4ds). [*Link*](https://openintro-ims.netlify.app/data-hello)*.*
+- Bookdown. [*Link*](https://bookdown.org/).
+  - Bookdown: Authoring Books and Technical Documents with R Markdown. [*Link*](https://bookdown.org/yihui/bookdown/).
+  - Escritura de libros con bookdown. [*Link*](https://rubenfcasal.github.io/bookdown_intro/).
+- The Epidemiologist R Handbook. [*Link*](https://epirhandbook.com/).
+- Reproducible Medical Research with R. [*Link*](https://bookdown.org/pdr_higgins/rmrwr/).
+- Gitbook. [*Link*](https://www.gitbook.com/)
+- Overleaf. [*Link*](https://www.overleaf.com/learn/latex/Tutorials). Books templates. *Link*.
+- Markdown syntax. [*Link*](https://daringfireball.net/projects/markdown/syntax).
+
+(herramientas)=
+# Herramientas
+
+Esta es la lista más heterogénea de la sección: agrupa software —y cada vez más inteligencia artificial— para las distintas tareas que rodean la escritura académica. Grammarly, Writefull y el *Writer's Diet Test* ayudan a pulir gramática y estilo; Scite.ai permite ver si una cita respalda o contradice un hallazgo, un tema que *Nature* ha cubierto en varios artículos sobre IA generativa aplicada a la escritura científica (*Robo-writers*, *Poor English skills?*). La subsección sobre plagio distingue detectores para español (PlagScan, Plagium) e inglés (Turnitin, iThenticate) y enlaza casos colombianos de fraude académico documentados por *La Silla Vacía* y la UNAL. Connected Papers y *litsearchr* sirven para explorar literatura y diseñar estrategias de búsqueda sistemática, mientras que SciTLDR, Paper Digest y Quillbot automatizan resumen y parafraseo, con las mismas advertencias sobre calidad y uso responsable que documenta *Nature* en *Auto articles* y el NYT en *A.I. Is Mastering Language*. Umberto Eco cierra la lista con sus 36 reglas (irónicas) para escribir bien, y unos ejercicios de redacción en cartografía social y diálogo de saberes complementan el enfoque más técnico del resto de la sección.
+
+- **Gramática y estilo**
+  - Grammarly. [*Link*](https://app.grammarly.com/)*.*
+  - Writefull. [*Link*](https://writefull.com/).
+  - The WritersDiet Test. [*Link*](http://writersdiet.com/?page_id=4).
+  - Writing Clarity Calculator. [*Link*](http://writingclaritycalculator.com/).
+  - IA Writter. [*Link*](https://ia.net/es/writer).
+  - Selecting vocabulary: Academic word list. [*Link*](http://www.uefap.com/vocab/select/awl.htm?utm_content=buffera660d&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer).
+- **Vocabulary**.
+  - Scite.ai tracks positive and negative citations. [*Link*](https://scite.ai/). [*Link*](https://www.nature.com/articles/d41586-020-01324-6).
+  - Robo-writers: the rise and risks of language-generating AI. Nature, 2021. [*Link*](https://www.nature.com/articles/d41586-021-00530-0#ref-CR2).
+  - Poor English skills? New AIs help researchers to write better. Nature. 2022. [*Link*](https://www.nature.com/articles/d41586-022-02767-9).
+- **Plagio**
+  - 10 Types of Plagiarism in Research. [*Link*](https://www.wiley.com/network/researchers/submission-and-navigating-peer-review/10-types-of-plagiarism-in-research?hootPostID=3095d30299084add258f76762d80796a).
+  - Plagiarism detectors are a crutch, and a problem. Nature. [*Link*](https://www.nature.com/articles/d41586-019-00893-5).\*\*
+  - Cómo la tesis de Jennifer Arias puede afectar la cultura científica del País. [*Link*](https://www.lasillavacia.com/historias/historias-silla-llena/como-la-tesis-de-jennifer-arias-puede-afectar-la-cultura-cientifica-del-pais/?fbclid=IwAR0TjPCkw764NAHiWRNirrYd1y3oKTWHNHyTNzZilokzGbJ23PxHLMPp82U).
+  - Plagio ¿qué es y cómo actúa la legislación colombiana frente a este? UNAL 2020. [*Link*](http://www.unperiodico.unal.edu.co/pages/detail/plagio-que-es-y-como-actua-la-legislacion-colombiana-frente-a-este/).
+  - Así son los talleres clandestinos que producen miles de investigaciones científicas falsas. [*Link*](https://www.elconfidencial.com/tecnologia/ciencia/2022-12-26/talleres-clandestinos-investigaciones-falsas_3546695/).
+- **Español**
+  - PlagScan. [*Link*](https://www.plagscan.com/es/).\*\*\*
+  - Plagium. [*Link*](http://www.plagium.com/).
+- **Inglés**
+  - Ithenticate. [*Link*](http://www.ithenticate.com/)
+  - Turnitin. [*Link*](https://www.turnitin.com/).
+  - Plagiarism Checker. [*Link*](http://www.plagiarismchecker.com/).
+  - Copyscape. [*Link*](https://www.copyscape.com/).
+- **Para resumir artículos** (esto debe actualizarse)
+  - Auto articles: an experiment in AI-generated content. Nature. [*Link*](https://www.natureindex.com/news-blog/auto-articles-an-experiment-in-ai-generated-content).
+  - Paper Digest. [*Link*](https://www.paper-digest.com/).
+  - SCITLDR. [*Link*](https://scitldr.apps.allenai.org/).
+  - tl;dr: this AI sums up research papers in a sentence. Nature. [*Link*](https://www.nature.com/articles/d41586-020-03277-2).
+  - Summarization. Huggingface. [*Link*](https://huggingface.co/tasks/summarization).
+- **Para parafresear texto** (esto debe actualizarse)
+  - Quillbot. [*Link*](https://quillbot.com/).
+- **Para explorar la literatura científica**
+  - Connected papers. [*Link*](https://www.connectedpapers.com/).
+  - Drowning in the literature? These smart software tools can help. [*Link*](https://www.nature.com/articles/d41586-021-02346-4).
+  - **litsearchr** an R package to facilitate quasi-automatic search strategy development for systematic reviews. [*Link*](https://elizagrames.github.io/litsearchr/).
+- **Referencias bibliográficas**
+  - AnyStyle. [*Link*](https://anystyle.io/).
+- **Para transformar texto a voz**
+  - Natural readers. [*Link*](https://www.naturalreaders.com/).
+- **AI. Para pensar en lo que viene** (esto debe actualizarse)
+  - A.I. Is Mastering Language. Should We Trust What It Says? NYT 2022 [*Link*](https://www.nytimes.com/2022/04/15/magazine/ai-language.html).
+  - Escritores están empezando a utilizar inteligencia artificial para producir novelas rápidamente. [*Link*](https://www.dw.com/es/escritores-est%C3%A1n-empezando-a-utilizar-inteligencia-artificial-para-producir-novelas-r%C3%A1pidamente/a-62569707).
+  - Poor English skills? New AIs help researchers to write better. Nature. 2022. [*Link*](https://www.nature.com/articles/d41586-022-02767-9).
+  - Best Practices for Using AI When Writing Scientific Manuscripts, 2023. [*Link*](https://pubs.acs.org/doi/10.1021/acsnano.3c01544)
+- **Herramientas de inteligencia artificial** (esto debe actualizarse)
+  - How To Use ChatGPT To Create AI Art Prompts. [*Link*](https://medium.com/mlearning-ai/how-to-use-chatgpt-to-create-ai-art-prompts-7a63e402814d)
+
+  - Co-STORM. Get a Wikipedia-like report on your topic with. [*Link*](https://storm.genie.stanford.edu/)
+
+:::{tip}
+
+**Umberto Eco’s 36 Rules for Writing Well [Link](https://www.openculture.com/2021/06/umberto-ecos-36-rules-for-writing-well-in-english-or-italian.html).**
+
+- *Avoid alliterations, even if they’re manna for morons.*
+- *Avoid clichés: they’re like death warmed over.*
+- *Never generalize.*
+- *Hold those quotes. Emerson aptly said, “I hate quotes. Tell me only what you know.”*
+- *Don’t write one-word sentences. Ever.*
+- *Recognize the difference between the semicolon and the colon: even if it’s hard.*
+- *Do you really need rhetorical questions?*
+- *Be concise; try expressing your thoughts with the least possible number of words, avoiding long sentences– or sentences interrupted by incidental phrases that always confuse the casual reader– in order to avoid contributing to the general pollution of information, which is surely (particularly when it is uselessly ripe with unnecessary explanations, or at least non indispensable specifications) one of the tragedies of our media-dominated time.*
+- *Don’t be emphatic! Be careful with exclamation marks!*
+- *No need to tell you how cloying preteritions are.*
+:::
+
+- **Ejercicios de redacción**
+  - Teach With These 13 Times Columns. NYT. 2023. [*Link*](https://www.nytimes.com/2023/01/04/learning/lesson-plans/teach-with-these-13-times-columns.html).
+  - Del diálogo de saberes a la negociación cultural.Recuperar, deconstruir, resignificar y recrear saberes. 2015. Revista Red Pensar. [*Link*](https://ojs.redpensar.ulasalle.ac.cr/index.php/redpensar/article/view/77).
+  - El poder de la Cartografía Social en las prácticas contrahegemónicas o La Cartografía Social como estrategia para diagnosticar nuestro territorio. 2006. [*Link*](http://beu.extension.unicen.edu.ar/xmlui/handle/123456789/365).
+
+(donde-esta-la-informacion-cientifica)=
+# Dónde está la información científica
+
+Esta es una lista de las principales bases de datos de artículos científicos y libros. Algunas de estas son gratuitas, otras por suscripción institucional. No se listan casas editoriales (e.g. Springer o Elsevier). Consulte su biblioteca para conocer sus suscripciones vigentes. No se presentan bases de datos especializadas como las de medicina, química, derecho o educación.
+
+Para saber cuáles de estas bases tienen búsqueda con inteligencia artificial, API, servidores MCP o modelos propios, y cuánto cuestan, consulte [Bases de datos con IA](/ciencia-tecnologia/bases-datos-ia).
+
+- **Mundiales**
+- ***Por suscripción***
+- Scopus. \*[Link](https://www.scopus.com/).\*\*[Link-PUJ](https://javeriana.libguides.com/az.php)\*
+  - Videos de entrenamiento. [*Link*](https://www.youtube.com/playlist?list=PLybnJ-_lBeFYde-V1TR9-s-6Ef1NhZIC9).
+- Web of Science. [*Link*](http://apps.webofknowledge.com/)*.*
+  - Entrenamiento. [*Link*](http://clarivate.libguides.com/webofscienceplatform).
+  - Videos. [*Link*](https://www.youtube.com/user/WoSTraining).
+- ASTM. [*Link*](https://www.astm.org/)*.*
+- ***Abiertos***
+  - Dimensions. [*Link*](https://www.dimensions.ai/).
+    - Videos entrenamiento.[*Link*](https://dimensions.freshdesk.com/support/solutions/articles/23000018802-how-to-search-in-dimensions). [*Link*](https://www.youtube.com/channel/UCUweBvolfJTXEAxDCc5lntQ).
+    - Producción para Covid. [*Link*](https://l.facebook.com/l.php?u=https%3A%2F%2Ft.co%2F1HfeaRv4wx%3Famp%3D1%26fbclid%3DIwAR3my8MP12w-gI7VwS_pORTQQgbxZ-wMXiDZ1I48-N2PuD9DtTGIN-G61vk&h=AT2h_360FADm3nMf-yWLT185f4tn4MOOEluce2px8IHDvKVbd7FhV2L5PAlbfs7KRkLeLc_Tdv_yiUtAJoojgKOJNCylKH6lE9Gn8fd6XIq4YbRg7aOuGLYrorlPDocOndGHAsj7Yc2rLY8O4Qykf-8&__tn__=-UK-R&c%5B0%5D=AT0IlQMCWSnRTK5SUm-Pt0J-3TaHxn0qMA8aR2TyiT0TgSnuAYMo1_OyDV4fXtORPhY7lT-aE5zmsRBEeJI4OLH02Lv9FHv_r8rtAIVYYx009wRwJu-VLbib8EiiixQimB4JPv4T7enAigr3ki9RhTz9Y2bqHc8e71aTVW41gccbpUc).
+    - Dimensions API Lab. [*Link*](https://api-lab.dimensions.ai/).
+  - Open Alex. [Link](https://openalex.org/)
+    - Technical documentation. [*Link*](https://docs.openalex.org/)
+    - Cuadernos en github. [*Link*](https://github.com/ourresearch)
+  - Google Académico. [*Link*](https://scholar.google.com/)*.*
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/ycoHc8flx8U
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/DLKUgbw7FV4
+:width: 100%
+```
+
+The OpenAlex API Part 1 and 2
+::::
+
+- Semantic Scholar. [*Link*](https://www.semanticscholar.org/).
+- Bielefeld Academic Search Engine. [Link](https://www.base-search.net/).
+- Ovid. [*Link*](http://ovidsp.tx.ovid.com/)*.*
+- ROR. [*Link*](https://ror.org/scope/).
+- Proquest. [*Link*](http://search.proquest.com/)*.*
+- Ulrichweb. [*Link*](http://ulrichsweb.serialssolutions.com/)*.*
+- zbMath. [*Link*](https://zbmath.org/).
+- Lens. [*Link*](https://www.lens.org/).
+- Google Dataset Search. [*Link*](https://datasetsearch.research.google.com/).
+- DOI
+  - Search doi. [*Link*](https://dx.doi.org/)
+  - Short doi. [*Link*](http://shortdoi.org/)
+- **Latinoamericanas**
+  - Scielo. [*Link*](http://www.scielo.org/).
+  - Latindex. [*Link*](http://www.latindex.org/).
+  - Redalyc. [*Link*](https://www.redalyc.org/home.oa).
+  - Dialnet. [*Link*](https://dialnet.unirioja.es/).
+- **Libros**
+  - Google Books. [*Link*](https://books.google.com/).
+  - Amazon Books. [*Link*](https://www.amazon.com/books-used-books-textbooks/).
+  - WorldCat. [*Link*](https://www.worldcat.org/).
+- **Bases de datos de videos académicos**. Además de Youtube, estos son algunos enlaces útiles.
+  - Oregon State University. [*Link*](https://media.oregonstate.edu/).
+  - Learning Centre JCU. [*Link*](https://www.jcu.edu.au/students/learning-centre).
+  - Integration and Application Network. Imágenes. [*Link*](http://ian.umces.edu/imagelibrary/).
+  - MIT Open Courseware. [*Link*](https://ocw.mit.edu/index.htm).
+  - Open Yale Courses. [*Link*](https://oyc.yale.edu/).
+
+(bibliometria)=
+# Bibliometría
+
+La bibliometría estudia cómo se mide la producción científica —citas, factor de impacto, índice h— y qué tan bien (o mal) esas métricas capturan la calidad real de una investigación. Robert Merton describió ya en 1968 el "efecto Mateo" por el cual los investigadores reconocidos acumulan aún más reconocimiento, y desde entonces *Science* y *Nature* han publicado sistemáticamente sobre los sesgos de estas métricas y las alternativas que han surgido para corregirlos (el CWTS Leiden Ranking, el Eigenfactor, la propia crítica de *Nature* al factor de impacto). Junto a esas lecturas, la sección reúne herramientas prácticas que acompañan todo el ciclo de trabajo con literatura científica: gestores de referencias (Zotero, Mendeley, EndNote), formas de encontrar el texto completo de un artículo y de leerlo de forma estratégica, y herramientas para escribir de forma colaborativa (Overleaf, Google Docs). No son bibliometría en sentido estricto, pero son los pasos previos y posteriores a cualquier análisis bibliométrico serio.
+
+- Bibliometrics for Librarians. [*Link*](https://pdoehle.github.io/bibliometrics-for-librarians/).
+- **Lecturas para uso de bases de datos y métricas de la ciencia**
+  - Citation Performance Indicators — A Very Short Introduction. 2017. [*Link*](https://scholarlykitchen.sspnet.org/2017/05/15/citation-performance-indicators-short-introduction/)
+  - Contra el pensamiento mágico de la bibliometría. [*Link*](https://listserv.rediris.es/cgi-bin/wa?A2=IWETEL;a5e19177.2207a&S=).
+  - Collaboration in an invisible college. Price D, Beaver D. 1966. American Psychologist. [*Link*](https://www.researchgate.net/profile/Donald_Beaver2/publication/17263883_Collaboration_in_an_invisible_college/links/54070ff80cf23d9765a8342e.pdf).
+  - Games academics play and their consequences: how authorship, *h* -index and journal impact factors are shaping the future of academia. 2019. [*Link*](https://royalsocietypublishing.org/doi/10.1098/rspb.2019.2047).
+  - New tools for measuring academic performance. Science. 2017. [*Link*](http://www.sciencemag.org/careers/features/2017/02/new-tools-measuring-academic-performance?utm_source=sciencecareers&utm_medium=facebook&utm_campaign=CPOfeature-11041).
+  - Open-access megajournals lose momentum. Science. 2019. [*Link*](https://science.sciencemag.org/content/365/6458/1067)
+  - Rethinking impact factors: better ways to judge a journal. Nature. 2019. [*Link*](https://www.nature.com/articles/d41586-019-01643-3).
+  - Seven Myths in Bibliometrics. About facts and fiction in quantitative science studies. 2013. [*Link*](http://www.tandfonline.com/doi/abs/10.1080/09737766.2008.10700836).
+  - Scientific literature: Information overload. Nature. 2016. [*Link*](http://www.nature.com/naturejobs/science/articles/10.1038/nj7612-457a?WT.mc_id=TWT_NatureNews)
+  - Science and inequality. Nature. 2016. [*Link*](http://www.nature.com/news/science-s-1-how-income-inequality-is-getting-worse-in-research-1.20651?WT.mc_id=FBK_NA_1609_FHNEWSFSCIENCES1PERCENT_PORTFOLIO). [*Link*](http://www.nature.com/news/socio-economic-inequality-in-science-is-on-the-rise-1.20654?WT.ec_id=NATURE-20160922&spMailingID=52357585&spUserID=MjA1NjE1MDUwMQS2&spJobID=1003755044&spReportId=MTAwMzc1NTA0NAS2). [*Link*](http://www.nature.com/news/science-and-inequality-1.20652?WT.ec_id=NATURE-20160922&spMailingID=52357585&spUserID=MjA1NjE1MDUwMQS2&spJobID=1003755044&spReportId=MTAwMzc1NTA0NAS2).
+  - The holy grail of science policy: Exploring and combining bibliometric tools in search of scientific excellence. Scientometrics. 2003. [*Link*](http://www.cwts.nl/tvr/documents/avr-holygrail.pdf).
+  - The matthew effect in science: The reward and communication systems of science are considered. Science. Merton R. 1968. [*Link*](http://www.garfield.library.upenn.edu/merton/matthew1.pdf)
+  - Time to remodel the journal impact factor. Nature. 2016. [*Link*](http://www.nature.com/news/time-to-remodel-the-journal-impact-factor-1.20332?WT.mc_id=TWT_NatureNews).
+  - The quiet rise of the NIH’s hot new metric. Nature. 2016. [*Link*](http://www.nature.com/news/the-quiet-rise-of-the-nih-s-hot-new-metric-1.20957).
+  - Torres-Salinas, D. web page. [*Link.*](https://sites.google.com/go.ugr.es/torressalinas/talks?authuser=0)
+  - How to Use the Science Citation Index. 1967. Video. [*Link*](https://www.youtube.com/watch?v=abNZ66ZLbjU), [*Link*](https://www.youtube.com/watch?v=qowEMw8TZds).
+  - How will you judge me if not by impact factor? Nature 2018. [*Link*](https://www.nature.com/articles/d41586-018-05467-5?fbclid=IwAR2_v449dj0Ts8lpdQ5vA1JtmpeD10AaKdFH7Zf5XN2hzZLZDISvABuFPBo).
+  - What do citation counts measure? A review of studies on citing behaviour. Journal of Documentation. 2008. [*Link*](http://pubman.mpdl.mpg.de/pubman/item/escidoc:1758962/component/escidoc:1758961/BornmannLutzCitingBehavior.pdf).
+  - Zipf, Power-laws, and Pareto - a ranking tutorial. [*Link*](http://www.hpl.hp.com/research/idl/papers/ranking/ranking.html)*. [Link](http://power%20laws%2C%20pareto%20distributions%20and%20zipf%27s%20law/). [Link](http://tuvalu.santafe.edu/~aaronc/powerlaws/data.htm).*
+
+Science of Science Summer School. [*Link*](https://s4.scienceofscience.org/).
+
+Retos de la medición de la CTeI
+
+- **Administrador de referencias bibliográficas**
+- EndNote. [*Link*](http://community.thomsonreuters.com/ts/?category.id=endnote). Training. [*Link*](http://endnote.com/training).
+- Mendeley. [*Link*](https://www.mendeley.com/). Cómo usar Mendeley. [*Link*](http://bibliolab.co/como-usar-mendeley/)
+- ReadCube Papers (antes Papers). [*Link*](https://about.readcube.com/).
+- Citedrive (for Overleaf, LaTeX, and R Markdown users). [*Link*](https://citedrive.com/).
+- Zotero. [*Link*](https://www.zotero.org/). Zotero Scihub. [*Link*](https://github.com/ethanwillis/zotero-scihub). Acceso Webdav: [Nextcloud](https://docs.nextcloud.com/server/latest/user_manual/es/files/access_webdav.html), [Koofr](https://koofr.eu/blog/posts/koofr-with-zotero-via-webdav)
+- Para Google Docs: Paperpile. [*Link*](https://paperpile.com/). Using Zotero with Google Docs. [*Link*](https://www.zotero.org/support/google_docs).
+- Adding references to EndNote from a Word document. [*Link*](https://guides.library.uwa.edu.au/c.php?g=595333&p=4118568).
+- Crossref. Get persistent links for your reference list or bibliography. [*Link*](https://doi.crossref.org/simpleTextQuery).\*\*
+- Find journal Title abbreviations. [*Link*](http://library.stanford.edu/guides/find-journal-abbreviations)*.* Caltech Library. [*Link*](https://www.library.caltech.edu/journal-title-abbreviations).
+
+```{iframe} https://www.youtube.com/embed/BdOrncz0NYQ
+:width: 100%
+```
+
+- **Cómo encontrar los pdfs del texto completo de una publicación:**
+  - Utilice las suscripciones a revistas y bases de datos de su institución.
+  - Instale el pluggin para Chrome EndNote Click (antes Kopernio) [*Link*](https://kopernio.com/).
+  - Buscar la publicación en Google Scholar, luego busque si el pdf está disponible.
+  - Busque en la página personal de los autores \> escriba a los autores.
+  - Busque en otros servicios como Academia, Twitter, o en google con el comando: *titulo* filetype:pdf
+  - Open Access Button. [*Link*](https://openaccessbutton.org/)
+- **Cómo leer un paper**
+  - How to (seriously) read a scientific paper. [*Link*](https://www.sciencemag.org/careers/2016/03/how-seriously-read-scientific-paper).
+  - How to read a paper. [*Link*](https://drive.google.com/file/d/1AvaXdTNU1LPd1ShdUfV2fsxQtZzW2aFT/view).
+  - Resumir un paper. Owl Purdue. Synthesizing Sources. [*Link*](https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html)
+- **Lecturas:**
+  - Defrosting the Digital Library: Bibliographic Tools for the Next Generation Web. PLoS Comput Biol. 2008. [*Link*](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000204)
+  - Strategic Reading, Ontologies, and the Future of Scientific Publishing. Science. 2009. [*Link*](http://science.sciencemag.org/content/325/5942/828).
+  - Research Weaving: Visualizing the Future of Research Synthesis. Tree. 2018. [*Link*](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(18)30278-7).
+  - Relationship between conservation biology and ecology shown through machine reading of 32,000 articles. Con Bio, 2010. [*Link*](https://conbio.onlinelibrary.wiley.com/doi/full/10.1111/cobi.13435).
+  - Lithium-Ion Batteries A Machine-Generated Summary of Current Research. Springer, 2019. [*Link.*](https://link.springer.com/book/10.1007/978-3-030-16800-1)
+  - Covid-19
+    - Scientists are drowning in COVID-19 papers. Can new tools keep them afloat? Science. [**Link**](https://www.sciencemag.org/news/2020/05/scientists-are-drowning-covid-19-papers-can-new-tools-keep-them-afloat#).
+    - Waste in covid-19 research. BMJ. [*Link*](https://www.bmj.com/content/369/bmj.m1847).
+
+```{iframe} https://www.youtube.com/embed/r-7gQw8eRM0
+:width: 100%
+```
+
+- **Trabajo colaborativo**
+  - Overleaf - Latex Collaborative Writing. [*Link*](https://www.overleaf.com/).
+  - Authorea. .
+  - Manuscripts. [*Link*](https://www.manuscriptsapp.com/).
+  - Google Colaboratory. [*Link*](https://colab.research.google.com/notebooks/intro.ipynb).
+  - Or simply use Google Docs or Word online.
+  - Trello. [*Link*](https://trello.com/).
+  - How to manage a multi-author megapaper. .
+  - Three ways to collaborate on writing. [*Link*](https://www.natureindex.com/news-blog/three-ways-to-collaborate-on-writing).
+  - This simple tool can help you manage multiple research projects. [*Link*](https://www.natureindex.com/news-blog/simple-tool-can-help-manage-multiple-research-science-projects).
+  - How to collaborate more effectively: 5 tips for researchers. [*Link*](https://www.natureindex.com/news-blog/how-to-collaborate-more-effectively-five-tips-for-researchers-science).
+  - Synchronized editing: the future of collaborative writing. [*Link*](https://www.nature.com/articles/d41586-020-00916-6).
+- **DoaThon**
+  - Open doathon. [*Link*](https://doathon.opencon.community/)
+
+(revision-y-sintesis-de-eviencia)=
+# Revisión y síntesis de eviencia
+
+Una revisión sistemática o un meta-análisis sintetizan lo que ya se sabe sobre una pregunta, con un método explícito y reproducible que los distingue de una revisión narrativa tradicional; los cursos de Coursera y de OLI, junto con el trabajo del Evidence Synthesis Hackathon, cubren ese método paso a paso, desde la búsqueda hasta el análisis de sesgo de publicación. El *topic modelling* aplicado a la evidencia sobre soluciones climáticas naturales (*Nature Sustainability*, 2024) muestra cómo estas técnicas también sirven para mapear literatura a gran escala y no solo para sintetizar estudios individuales. La lista de herramientas con IA —Elicit, Scispace, SWIFT-Review, Research Rabbit— refleja un cambio reciente y acelerado: buena parte del trabajo manual de tamizaje y extracción de datos de una revisión sistemática ya puede apoyarse en modelos de lenguaje, aunque con los mismos límites de verificación que exige cualquier síntesis de evidencia rigurosa.
+
+- **Topic modelling**
+  - Global evidence of human well-being and biodiversity impacts of natural climate solutions. Nature sustainability. 2024. [*Link*](https://www.nature.com/articles/s41893-024-01454-z#Sec13)
+- **Revisión y Meta-Análisis**
+  - Systematic Reviews and Meta-Analysis Open & Free. 2026. [*Link*](https://oli.cmu.edu/courses/systematic-reviews-and-meta-analysis-o-f/)
+  - Introduction to Systematic Review and Meta-Analysis. Coursera. [*Link*](https://www.coursera.org/learn/systematic-review).
+  - How researchers can improve the quality of systematic reviews. Nature. 2019. [*Link*](https://www.natureindex.com/news-blog/how-researchers-can-improve-the-quality-of-systematic-reviews).
+  - Research Weaving: Visualizing the Future of Research Synthesis. TREE. 2019. [*Link*](https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(18)30278-7).
+  - Lecture 1 - scoping and searching studies for meta-analysis \| Hard-Boiled Synthesis (Fall 2020). [*Link*](https://youtu.be/rM4MQA5hU6c).
+  - Evidence Synthesis Hackathon. [*Link*](https://www.eshackathon.org/projects.html). [*Link*](https://twitter.com/eshackathon).
+- **Herramientas con AI**
+  - [NoteBook LM](https://notebooklm.google/).
+  - [Abstrackr](http://abstrackr.cebm.brown.edu/account/login)
+  - Leveraging artificial intelligence to enhance systematic reviews in health research: advanced tools and challenges. 2024. [*Link*](https://systematicreviewsjournal.biomedcentral.com/articles/10.1186/s13643-024-02682-2).
+  - [Scispace](https://typeset.io/). Literature search; Data extraction
+    - What is SciSpace. [*Link*](https://libguides.library.arizona.edu/ai-researchers/scispace).
+  - [Elicit.org](https://elicit.com/). Literature search; Data extraction; Synthesis
+  - [SWIFT-Review](https://www.sciome.com/swift-review/). Identifying research question; Screening; Data extraction; Synthesis
+  - [Research Rabbit](https://www.researchrabbit.ai/). Literature mapping.
+  - [Connected papers.](https://www.connectedpapers.com/)
+
+ESMARConf2023: Workshop 1 - Test, adjust for and report publication bias
+
+(traduccion-y-moocs)=
+# Traducción y Mooc´s
+
+Escribir en un segundo idioma —casi siempre inglés— sigue siendo una barrera real para publicar, y esta sección reúne dos tipos de respuesta a ese problema. Por un lado, herramientas de traducción asistida como DeepL, más precisas para textos técnicos que un traductor genérico, y diccionarios especializados como Linguee y WordReference. Por otro, cursos masivos (MOOC) que enseñan a escribir directamente en el idioma de destino: desde *Writing in the Sciences* de Stanford y los cursos de escritura académica en español de Coursera, hasta programas más específicos como la escritura jurídica de la Universidad de los Andes o los cursos de puntuación de la RAE. Combinar ambas estrategias —traducir con apoyo técnico mientras se estudia el idioma de forma estructurada— suele dar mejores resultados que depender de una sola.
+
+- **Traducción** (además de Google Translate)
+  - Deepl. [*Link.*](https://www.deepl.com/Translator)
+  - Linguee. [*Link*](http://www.linguee.es/).
+  - Word Reference. [*Link*](http://www.wordreference.com/es/).
+- **Otros recursos para autores**
+  - Springer's Author Academy. .
+  - Resources for authors. Wiley. .
+  - Nature toolbox. Toolbox: Nature's hub for scientific software, apps and online tools. [*Link*](http://www.nature.com/news/toolbox).
+  - Purdue Online Writting Lab. [*Link*](https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html).
+- **MOOC'S**
+  - **Inglés**
+    - Principles of Written English. edX. [*Link*](https://courses.edx.org/courses/BerkeleyX/ColWri2.1x/3T2013/courseware/c7ca27002260401c826f66e17daff0d1/2ec8c927a35845988547d330e0631618/). Writing in the sciences. Stanford, hoy en Coursera. [*Link*](https://www.coursera.org/learn/sciwrite).Learn English, British Council. [*Link*](https://learnenglish.britishcouncil.org/).Master Classes Nature. [*Link*](https://masterclasses.nature.com/).Getting published in peer review by Professor Joshua Cinner. CGIAR. [*Link*](https://fish.cgiar.org/news-and-updates/multimedia/getting-published-peer-review-professor-joshua-cinner).Purdue OWL. [*Link*](https://owl.english.purdue.edu/).How to Write and Publish a Scientific Paper. Coursera. [*Link*](https://www.coursera.org/learn/how-to-write-a-scientific-paper) Toefl. edX. [*Link*](https://www.edx.org/course/toeflr-test-preparation-insiders-guide-etsx-toeflx).
+  - **Español**
+    - Fundamentos de la escritura. [Link](https://www.coursera.org/learn/escritura-esp).
+    - Fundamentos de la escritura académica. [*Link*](https://www.coursera.org/learn/escritura-academica-esp)*.*
+    - Redacción de documentos empresariales de gran impacto. [*Link*](https://www.coursera.org/learn/escritura-en-negocios).
+    - LEO. Universidad de los Andes. [*Link*](http://leo.uniandes.edu.co/index.php/escritura-sec-menu).
+    - Sexta edición del curso en línea «Corrección ortográfica: la puntuación». RAE. [*Link*](http://www.rae.es/noticias/sexta-edicion-del-curso-en-linea-correccion-ortografica-la-puntuacion).
+    - Curso Breve de Escritura Jurídica. Universidad de los Ándes. [*Link*](https://justicia.uniandes.edu.co/index.php/eventos/8-blog/16-escriturajuridica).
+    - Manual de escritura juridica. [*Link*](https://www.derechopenalenlared.com/libros/manual-de-escritura-juridica.pdf)
+
+(titulo)=
+# Título
+
+El título es lo primero —y a veces lo único— que se lee de un artículo, y su forma tiene consecuencias medibles: la evidencia reunida aquí muestra que los títulos más cortos reciben más citas y que el uso de guiones puede afectar negativamente la visibilidad de un artículo en algunos índices. Más allá de la forma, conviene decidir primero qué tipo de título se necesita, ya que no comunican lo mismo un título que anuncia un resultado, uno que plantea una pregunta y uno que describe solamente el tema del estudio.
+
+- Existen al menos cinco formas de escribir un título: como resultado/conclusión, como objetivo, como hipótesis/explicación, como pregunta y como título de película.
+- The advantage of short paper titles. 2015. [*Link*](https://royalsocietypublishing.org/doi/10.1098/rsos.150266).
+- Do hyphens in article titles harm citation counts? 2019. [*Link*](https://www.cwts.nl/blog?article=n-r2x254). [*Link*](https://ieeexplore.ieee.org/document/8708940).
+- The 10 most common mistakes when choosing a title for your paper. [*Link*](https://www.annaclemens.com/blog/get-ask-academic-professional-development-funding).
+
+(resumen)=
+# Resumen
+
+El resumen debe poder leerse de forma independiente del resto del artículo y transmitir, en pocas frases, la pregunta, el método, el hallazgo principal y su implicación. La guía de *Nature* para construir un "summary paragraph" formaliza esa estructura de cuatro partes y es aplicable, con ajustes menores, a la mayoría de resúmenes científicos, incluso fuera de las revistas del grupo Nature.
+
+- How to construct a Nature summary paragraph. Nature. [*Link*](https://www.nature.com/documents/nature-summary-paragraph.pdf).
+
+(autoria)=
+# Autoria
+
+Decidir quién firma un artículo, y en qué orden, genera más conflictos de los que parece. La taxonomía CRediT ofrece una respuesta concreta: en vez de una lista de nombres, describe catorce roles específicos (conceptualización, análisis, redacción, supervisión, entre otros) que cada autor puede reclamar, lo que hace explícito quién hizo qué. Identificadores como ORCID y ResearcherID resuelven un problema relacionado —distinguir autores con nombres iguales o similares— y son cada vez más exigidos por revistas y agencias de financiación. El artículo sobre el "efecto acompañante" (*chaperone effect*) en PNAS documenta, además, cómo la coautoría con investigadores más séniores mejora el desempeño posterior de autores junior, lo que conecta la autoría con la pregunta más amplia de la mentoría en la carrera científica. taxonomy. . [*Link*](https://www.cell.com/pb/assets/raw/shared/guidelines/CRediT-taxonomy.pdf).
+- Orcid. [Link](https://orcid.org/).
+- ResearcherID. [*Link*](https://www.researcherid.com/).
+- Google Académico. [*Link*](https://scholar.google.com/).
+- Guía para crear perfiles de autor. [*Link*](https://guiastematicas.bibliotecas.uc.cl/IP_academica/buenaspracticas/orcid).
+- Authorship issue explained. Indian J Plast Surg. 2010. [*Link*](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010799/#).
+- The chaperone effect in scientific publishing. PNAS 2018. [*Link*](https://www.pnas.org/content/115/50/12603).
+- One mentor isn’t enough. Here’s how I built a network of mentors. [*Link*](https://www.sciencemag.org/careers/2021/03/one-mentor-isnt-enough-heres-how-i-built-network-mentors).
+
+```{iframe} https://www.youtube.com/embed/o9LvfGFv1D4
+:width: 100%
+```
+
+(introduccion)=
+# Introducción
+
+Una buena introducción no solo describe un tema: plantea un problema, lo justifica y lo cierra en una pregunta, hipótesis u objetivo verificable. *How To Choose a Good Scientific Problem* (Molecular Cell) trata precisamente ese primer paso, mientras que la distinción entre enfoque deductivo (de la teoría a los datos) e inductivo (de los datos a la teoría) determina cómo se plantea el resto del argumento. Formular bien el objetivo es, en la práctica, la parte más técnica de este ejercicio: la prueba SMART (específico, medible, alcanzable, relevante, limitado en el tiempo) y la taxonomía de Bloom para elegir el verbo correcto son herramientas prácticas para pasar de una intención vaga a un objetivo redactado en forma verificable —acción, sujeto y detalle—, con su hipótesis o pregunta de investigación correctamente delimitada.
+
+- How To Choose a Good Scientific Problem. 2009. Molecular Cell. [*Link*](https://www.sciencedirect.com/science/article/pii/S1097276509006418).
+- De la teoría a los datos o de los datos a la teoría (aproximación deductiva vs inductiva).
+  - Ejemplo. Black holes and quantum information. [*Link*](https://asset-pdf.scinapse.io/prod/2998851352/2998851352.pdf).
+- Tema vs. temática. Problema vs problemática. [*Link*](https://fundeu.do/tematica-no-es-lo-mismo-que-tema/)
+- **Objetivo, hipótesis o pregunta.**
+- Causal assumptions and causal inference in ecological experiments. Tree, 2021. .
+- Causal Inference in R Workshop. [*Link*](https://github.com/malcolmbarrett/causal_inference_r_workshop).
+- **Hipotesis**
+  - When are hypotheses useful in ecology and evolution? Ecology and Evolution. 2021. [*Link*](https://onlinelibrary.wiley.com/doi/10.1002/ece3.7365).
+- **Preguntas**
+  - Finding a Good Research Question, in Theory. Science. 2012. [*Link*](https://www.science.org/doi/full/10.1126/science.335.6075.1439-a).
+  - Developing great research questions. AJHP 2008. [*Link*](https://doi.org/10.2146/ajhp070276).
+  - Setting a research question, aim and objective. Nurse Reesearcher. 2014. [*Link*](https://journals.rcni.com/nurse-researcher/setting-a-research-question-aim-and-objective-nr.23.4.19.s5).
+- **Escritura de objetivos**
+- **Prueba de redacción de objetivo** (forma)
+  - Las tres partes básicas de un buen objetivo, son: 1) la acción (verbo en infinitivo), 2) el objeto sobre el que recae la acción (sujeto) y 3) la descripción de la acción (a veces detalles)
+  - Ejemplo: 1) proveer 2) trabajos 3) en el sector industrial
+- **Prueba SMART** (fondo)
+  - SMART. [*Link*](https://www.dropbox.com/es/business/resources/smart-goals).
+  - Qué son los objetivos SMART. [*Link*](https://www.tableau.com/es-mx/learn/articles/smart-goals-criteria#:~:text=El%20m%C3%A9todo%20SMART%20afirma%20que,crear%20m%C3%A9tricas%20y%20metas%20concretas.).
+  - **S** pecific (específico) = variables independientes, dependientes y conceptos clave
+  - **M** easurable (medible) = producto, entregable, VD, VI
+  - **A** chievable (alcanzable) = ¿puedo lograrlo con mis recursos?)
+  - **R** elevant or **R** ealistic (realista) = ¿es útil?)
+  - **T** ime-bound (limitado en el tiempo) = cronograma y presupuesto
+- **Uso de verbos en objetivos**
+  - Taxonomía de Bloom. [*Link*](https://www3.gobiernodecanarias.org/medusa/edublog/cprofestenerifesur/2015/12/03/la-taxonomia-de-bloom-una-herramienta-imprescindible-para-ensenar-y-aprender/).
+
+(metodos)=
+# Métodos
+
+La sección de métodos debe permitir que otra persona repita el estudio, y buena parte de la llamada "crisis de replicación" en ciencia se origina justo ahí: diseños poco documentados, un uso cuestionable del valor *p* (la propuesta de bajar el umbral a 0.005 en JAMA, y el llamado de *Nature* a moverse "más allá de los valores *p*"), y errores de medición que rara vez se reportan. El *manifesto for reproducible science* (Nature Human Behaviour, 2017) resume en cinco principios cómo prevenir estos problemas desde el diseño mismo del experimento, mientras que *Causal Inference: The Mixtape* aborda un problema más de fondo: distinguir correlación de causalidad al diseñar y analizar un estudio observacional o experimental.
+
+- **Diseño experimental**
+- A manifesto for reproducible science. 2017. Nature Human Behaviour. [*Link*](http://www.nature.com/articles/s41562-016-0021).
+- Causal Inference: The Mixtape. [*Link*](https://mixtape.scunning.com/introduction.html).
+- Collection. Scientific Rigour and Reproducibility. [*Link.*](https://www.nature.com/collections/byblhcfwhw)
+- Verification, Validation, and Confirmation of Numerical Models in the Earth Sciences. Science. 1994. [*Link*](https://www.science.org/doi/10.1126/science.263.5147.641).
+- El agite. El gato y la caja. 2019. [*Link*](https://elgatoylacaja.com.ar/el-agite/).
+- Experimental Design Assistant. NC3R. [*Link*](https://eda.nc3rs.org.uk/).
+- How To Make Your Data Analysis Notebooks More Reproducible. [*Link*](https://github.com/karthik/rstudio2019).
+- Measurement error and the replication crisis. 2017. Science. [*Link*](http://science.sciencemag.org/content/355/6325/584.full?utm_source=sciencemagazine&utm_medium=facebook-text&utm_campaign=gelman-11067).
+  - ***P-value***
+  - The Proposal to Lower *P*  Value Thresholds to.005. Jama. [*Link*](https://jamanetwork.com/journals/jama/fullarticle/2676503).
+  - Scientists rise up against statistical significance. [*Link*](https://www.nature.com/articles/d41586-019-00857-9).
+  - Moving beyond *P*  values: data analysis with estimation graphics. [*Link*](https://www.nature.com/articles/s41592-019-0470-3).
+  - Science Forum: Ten common statistical mistakes to watch out for when writing or reviewing a manuscript. [*Link*](https://elifesciences.org/articles/48175).
+  - Collection. Interdisciplinary science. Nature. [*Link*](https://www.nature.com/news/interdisciplinarity-1.18295).
+  - Collection. Co-production of research. Nature. [*Link*](https://www.nature.com/collections/nnqkvntryl).
+
+(datos-fair-y-disponibilidad-de-datos)=
+## Datos FAIR y disponibilidad de datos
+
+Los principios FAIR —que los datos sean localizables (*findable*), accesibles, interoperables y reutilizables— se han convertido en el estándar de facto para la gestión de datos científicos desde su publicación en *Scientific Data* en 2016, y organismos como la UNESCO los han adoptado dentro de su agenda de ciencia abierta. En la práctica, esto significa depositar datos y código en un repositorio citable (Zenodo, Figshare, Dryad) con una declaración de disponibilidad de datos, seguir buenas prácticas de formato y documentación, y escribir código verificable por otros: los artículos de *Nature* reunidos aquí muestran tanto casos exitosos (la revisión rápida de código durante la pandemia) como advertencias de que la ciencia abierta, mal implementada, puede terminar reproduciendo las mismas inequidades que pretende resolver.
+
+- **FAIR Science** (findable, accessible, interoperable and reusable)
+  - Make scientific data FAIR. Nature 2019. [*Link*](https://www.nature.com/articles/d41586-019-01720-7#ref-CR2).
+  - The FAIR Guiding Principles for scientific data management and stewardship. [*Link*](https://www.nature.com/articles/sdata201618).
+  - Data management made simple. Nature. [*Link*](https://www.nature.com/articles/d41586-018-03071-1).
+  - Does your code stand up to scrutiny? Nature. [*Link*](https://www.nature.com/articles/d41586-018-02741-4).
+  - A call for clean code to effectively communicate science. [*Link*](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13961)
+  - Everyone needs a data-management plan. Nature. [*Link*](https://www.nature.com/articles/d41586-018-03065-z).
+  - Depositing and reporting of reagents: Accelerating open and reproducible science. [*Link*](https://blogs.plos.org/plos/2019/05/depositing-and-reporting-of-reagents-accelerating-open-and-reproducible-science/).
+  - Special Topics In Data Science: Reproducibility for Data Science\*\*\*. [*Link*](https://canvas.uw.edu/courses/1354201).
+  - Data Management Services. Stanford. [*Link*](https://library.stanford.edu/research/data-management-services)
+    - Best practices for file formats. [*Link*](https://library.stanford.edu/research/data-management-services/data-best-practices/best-practices-file-formats)
+  - Better Science through Better Data 2019 (#SciData19). [*Link*](https://figshare.com/collections/Better_Science_through_Better_Data_2019_SciData19_/4740722).
+  - Critiqued coronavirus simulation gets thumbs up from code-checking efforts. Nature. [*Link*](https://www.nature.com/articles/d41586-020-01685-y).
+  - Open science. Webinar Elsevier. [*Link*](https://www.brighttalk.com/service/player/en-US/theme/default/channel/15611/webcast/414950/play?showChannelList=true).
+  - UNESCO Open Science. [*Link*](https://www.unesco.org/en/natural-sciences/open-science).
+  - Data management and best practice for plant science. Nature. [*Link*](https://www.nature.com/articles/nplants201786).
+  - The Overlap Between FAIR for Research Software and Open Science. 2022. [*Link*](https://zenodo.org/record/6340732#.YlxRyJPMLx6)
+  - Open science, done wrong, will compound inequities. Nature 2022. [*Link*](https://www.nature.com/articles/d41586-022-00724-0).
+  - Introducing the FAIR Principles for research software. Scientific Data 2022. [*Link*](https://www.nature.com/articles/s41597-022-01710-x).
+  - Journal of Statistical Software. [*Link*](https://www.jstatsoft.org/index).
+- **Videos Fair Science**
+  - Science as Amateur Software Development. [*Link*](https://youtu.be/zwRdO9_GGhY?t=1).
+  - Leiden University Libraries & Elsevier Seminars on Reproducible Research. [*Link*](https://www.youtube.com/playlist?list=PL-vTxWFyVBpEllXo6thA8ZQ_OpYkThIfQ).
+
+```{iframe} https://www.youtube.com/embed/nWaM6XmQEmU
+:width: 100%
+```
+
+- **Data Availability.**
+  - Zenodo. [*Link*](https://zenodo.org/).
+  - GitHub. [*Link*](https://github.com/).
+  - Nature. Data Availability Statements. .
+  - Figshare. [*Link*](https://figshare.com/).
+  - Dryad. [*Link.*](http://datadryad.org/)
+  - Colaboratory - Google. [*Link*](https://colab.research.google.com/notebooks/intro.ipynb).
+  - re3data. [*Link*](https://www.re3data.org/)
+  - Dataone. [*Link*](https://www.dataone.org/)
+  - Research Data Management and Sharing. Coursera. [*Link*](https://www.coursera.org/learn/data-management/home/welcome).
+  - University of Cambridge Research Data Management. [*Link*](https://www.data.cam.ac.uk/).
+  - Lista de repositorios.[*Link*](https://www.nature.com/sdata/policies/repositories).
+  - The Wild World of Data Repositories. [*Link*](https://ropensci.org/commcalls/dec2020-datarepos/).
+  - Supercharge your research: a ten-week plan for open data science. Nature. [*Link*](https://www.nature.com/articles/d41586-019-03335-4?utm_source=twitter&utm_medium=social&utm_content=organic&utm_campaign=NGMT_2_JNC_Nature).
+  - Make code accessible with these cloud services. Nature. [*Link*](https://www.nature.com/articles/d41586-019-03366-x?utm_source=twitter&utm_medium=social&utm_content=organic&utm_campaign=NGMT_2_JNC_Nature).
+  - Data project checklist. [*Link*](https://www.fast.ai/2020/01/07/data-questionnaire/).
+  - Eleven tips for working with large data sets. Nature. [*Link*](https://www.nature.com/articles/d41586-020-00062-z).
+- **Articulos de ejemplo open science**
+  - Diversification insulates fisher catch. Science. [*Link*](https://advances.sciencemag.org/content/6/8/eaaz0587).
+
+```{iframe} https://player.vimeo.com/video/492310551
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/Y9uLH9cWitg
+:width: 100%
+```
+
+(resultados.-figuras-y-tablas)=
+# Resultados. Figuras y Tablas
+
+Una figura bien hecha comunica más rápido que un párrafo, pero también es más fácil de hacer mal: las "Ten Simple Rules for Better Figures" (PLoS) y la guía de gráficos de *Annual Reviews* coinciden en principios básicos —jerarquía visual clara, ejes bien etiquetados, colores con propósito— que se repiten en casi toda la bibliografía reunida aquí. *Beyond Bar and Line Graphs* (PLoS Biology) va más allá y cuestiona por qué se siguen usando gráficos de barras para mostrar datos que en realidad son distribuciones, un problema que las galerías de ejemplos en R (From Data to Viz, R Graph Gallery) ayudan a resolver mostrando alternativas ya codificadas. La sección reúne, además, recursos para tablas, mapas, ilustración científica e infografías, y un banco de herramientas (Biorender, Mind the Graph, bancos de íconos e imágenes abiertas) para producir ese material sin depender de un ilustrador profesional.
+
+```{image} https://static01.nyt.com/images/2019/04/11/science/11xp-blackhole-promo/a1cd57e2943a4dd491463ad5df755a52-superJumbo.png?quality=75&auto=webp
+:width: 300
+```
+
+- Rewriting results sections in the language of evidence. TREE. 2022. [*Link*](https://doi.org/10.1016/j.tree.2021.10.009).
+- Publishing Figures: Eight Tips for Achieving High-Quality Results A training resource of the ISMTE. [*Link*](https://slideplayer.com/slide/8087580/).
+- The Glamour of Graphics - William Chase. [*Link*](https://resources.rstudio.com/rstudio-conf-2020/the-glamour-of-graphics-william-chase).
+- Ten Simple Rules for Better Figures. PLoS. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833).
+- Error bars in experimental biology. JBC. [*Link*](http://jcb.rupress.org/content/177/1/7).
+- Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm. PLoS. [*Link*](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128).
+- How can we make better graphs? An initiative to increase. Pharmaceutical Statistics. [*Link*](https://onlinelibrary.wiley.com/doi/full/10.1002/pst.1912).
+- Journal of Biogeography. Figures: the Art of Science. [*Link*](https://journalofbiogeographynews.org/2020/07/15/figures-the-art-of-science/).
+- Annual Reviews Graphics Guide. [*Link*](https://www.annualreviews.org/pb-assets/Authors%20Assets/AR-Graphics-Guide-1553624162667.pdf).
+- A protocol for conducting and presenting results of regression-type analyses. 2017. Methods in ecology and evolution. [*Link*](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12577/abstract?wol1URL=/doi/10.1111/2041-210X.12577/abstract&regionCode=CO&identityKey=73d4045a-5635-4e82-b17f-04bbb0b75423).
+- Science–graphic art partnerships to increase research impact. Communications Biology, 2019. [*Link*](https://www.nature.com/articles/s42003-019-0516-1).
+- Algunos sitios de ejemplo para gráficas en R
+  - From data to viz. [*Link*](https://www.data-to-viz.com/).\*\*\*
+  - r-graph gallery. [*Link*](http://www.r-graph-gallery.com/).
+  - A Compendium of Clean Graphs in R. [*Link*](http://shinyapps.org/apps/RGraphCompendium/index.php).
+  - Fundamentals of Data Visualization. Claus O. Wilke. [*Link*](https://serialmentor.com/dataviz/).
+  - BBC Visual and Data Journalism cookbook for R graphics. [*Link*](https://bbc.github.io/rcookbook/).
+- **Tablas**
+  - R Data.table. [*Link*](https://github.com/Rdatatable/data.table).
+  - R gt package. [*Link*](https://gt.rstudio.com/)
+  - 10+ Guidelines for Better Tables in R. [*Link*](https://themockup.blog/posts/2020-09-04-10-table-rules-in-r/).
+- **Mapas**
+  - NYTimes. Ejemplo. [*Link*](https://www.nytimes.com/interactive/2022/world/europe/ukraine-maps.html).
+- **Ilustración científica**
+  - Visualizing Science: Illustration and Beyond. Scientific American. [*Link*](https://blogs.scientificamerican.com/sa-visual/visualizing-science-illustration-and-beyond/).
+  - A microbiome silver bullet for honey bees. Science. [*Link*](https://science.sciencemag.org/content/367/6477/504/tab-figures-data)
+  - OUR FAVORITE SCIENCE ILLUSTRATIONS OF 2019. Science. [*Link*](https://vis.sciencemag.org/illustrationsof2019/).
+  - The Guild Handbook of Scientific Illustration. [*Link*](https://books.google.com.co/books?id=hF3IDwAAQBAJ&printsec=frontcover&hl=es&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false)
+  - The Science Book: Big Ideas Simply Explained. [*Link*](https://books.google.com.co/books?id=Z4eKBgAAQBAJ&printsec=frontcover&dq=The+Science+Book:+Big+Ideas+Simply+Explained&hl=es&sa=X&ved=0ahUKEwiLu9Tp08PoAhUySN8KHTA4CE8Q6AEIKjAA#v=onepage&q=The%20Science%20Book%3A%20Big%20Ideas%20Simply%20Explained&f=false).
+  - Preparing Scientific Illustrations. Springer. [*Link*](https://www.springer.com/gp/book/9780387945811).
+  - GNSI. [*Link*](https://www.gnsi.org/). Charla. [*Link*](https://www.facebook.com/gnsiart/videos/2161928834078467/).
+- **Infografías**
+  - Infografías: El poder del storytelling visual. [*Link*](https://books.google.com.co/books?id=vB7UurQuCBwC&printsec=frontcover&dq=Infographic+Design:+Visual+Storytelling+With+Information+and+Data&hl=es-419&sa=X&ved=2ahUKEwjWqMXFvqH3AhWDRjABHQiMC8MQ6AF6BAgLEAI#v=onepage&q&f=false).
+- **Recursos para ilustración y figuras**
+  - Mind the graph. [*Link*](https://mindthegraph.com/).
+  - Biorender. [*Link*](https://biorender.com/).
+  - Biocoins. [*Link*](https://bioicons.com/)*.*
+  - Reactome. [*Link*](https://reactome.org/icon-lib)
+  - The noun project. [*Link*](https://thenounproject.com/).
+  - Health icons. [*Link*](https://healthicons.org/).
+  - SVGrepo SVG Vectors and Icons. [*Link.*](https://www.svgrepo.com/)
+  - **Bancos de imagenes abiertos**
+    - Pixabay. [*Link*](https://pixabay.com/es/).
+    - Unplash. [*Link*](https://unsplash.com/es).
+    - Freepik. [*Link*](https://www.freepik.es/).
+    - Pexels. [*Link*](https://www.pexels.com/es-es/).
+  - Iconos.
+    - Iconduck. [*Link*](https://iconduck.com/).
+    - SVG Repo. [*Link*](https://www.svgrepo.com/).
+  - Diagram.net. [*Link*](https://app.diagrams.net/).
+- **Software**
+  - Figma. [*Link*](https://www.figma.com/)
+  - Inkscape. [*Link*](https://inkscape.org/es/).
+- <https://youtu.be/3IuoK07YDds>
+
+(discusion-conclusiones)=
+# Discusión, Conclusiones
+
+La discusión es la sección donde los resultados dejan de ser solo datos y se convierten en un aporte: ahí se interpreta el hallazgo principal, se compara con lo que otros estudios han encontrado, se reconocen las limitaciones del propio diseño y se explicita qué tan lejos se puede generalizar la conclusión. Un error frecuente es repetir los resultados en vez de discutirlos, o extraer conclusiones que el propio diseño metodológico no permite sostener. *(Sección pendiente de referencias curadas; ver los principios de diseño reproducible en la sección de Métodos como punto de partida.)*
+
+(agradecimientos)=
+# Agradecimientos
+
+Los agradecimientos reconocen contribuciones que no alcanzan el nivel de autoría —financiación, asistencia técnica, revisión del manuscrito— y son, cada vez más, un espacio con reglas propias: muchas revistas exigen declarar explícitamente la fuente de financiación y el consentimiento de las personas mencionadas. El *Funder Registry* de Crossref estandariza justamente esa declaración, asignando un identificador único a cada entidad financiadora para que la trazabilidad de fondos públicos y privados sea verificable más allá del texto del agradecimiento.
+
+- Ver manuales de estilo.
+- Funder registry. [Link](https://www.crossref.org/services/funder-registry/).
+
+(seleccion-de-revista-para-publicacion)=
+# Selección de revista para publicación
+
+Elegir dónde publicar combina criterios de visibilidad, costo y legitimidad. Los buscadores de revista de Wiley y Elsevier automatizan la primera aproximación por tema y alcance, mientras que los distintos rankings —Scimago, Eigenfactor, CiteScore, Journal Citation Reports, CWTS Leiden— miden cosas distintas (citas, prestigio, alcance disciplinar) y conviene no depender de uno solo. Publicar primero como *preprint* en arXiv, bioRxiv o SciELO Preprints acelera la difusión antes de la revisión por pares, una práctica cada vez más aceptada según *PNAS*, aunque exige verificar la política de cada revista al respecto. La lista de referencias sobre editoriales depredadoras y la controversia del acceso abierto (documentada en *Paywall: The Movie*) advierten sobre el riesgo opuesto: revistas que cobran por publicar sin ofrecer una revisión editorial real.
+
+- **Herramientas**
+  - Wiley find a journal. .
+  - Elsevier Journal Finder. [*Link*](http://journalfinder.elsevier.com/)*.*
+- **Ranking de revistas**
+  - Scimago Journal Rank. [*Link*](http://www.scimagojr.com/).
+  - The Eigenfactor Metrics. [*Link*](http://www.eigenfactor.org/).
+  - CiteScore. [*Link*](https://www.scopus.com/sources).
+  - Journal Citation Reports. [*Link*](https://clarivate.com/webofsciencegroup/solutions/journal-citation-reports/).
+  - CWTS Leiden Ranking. [*Link*](http://www.leidenranking.com/).
+  - Journal Scholar Metrics. [*Link*](http://www.journal-scholar-metrics.infoec3.es/layout.php?id=home)*.*
+  - Nature Index. [*Link*](http://www.natureindex.com/).
+  - Citation Performance Indicators — A Very Short Introduction. [*Link*](https://scholarlykitchen.sspnet.org/2017/05/15/citation-performance-indicators-short-introduction/).
+- **Preprints**
+  - Ten simple rules to consider regarding preprint submission. PLoS. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005473).Preprint servers facilitate scientific discourse. PNAS. 2017. [*Link*](http://www.pnas.org/content/114/48/12630.full).
+  - Wiley’s Preprints Policy. .
+- **Lista de servidores de preprints [*Link*](https://en.wikipedia.org/wiki/List_of_preprint_repositories)**
+  - bioRxiv. [*Link*](https://www.biorxiv.org/).
+  - arXiv. [*Link*](https://arxiv.org/).
+  - Preprints. [*Link*](https://www.preprints.org/).
+  - Research Square. [*Link*](https://www.researchsquare.com/).
+  - Scielo preprints. [*Link*](https://preprints.scielo.org/index.php/scielo).
+- **Predatory Publishers**.
+  - Predatory publishers are corrupting open access. Nature. 2012. [*Link.*](http://www.nature.com/news/predatory-publishers-are-corrupting-open-access-1.11385)
+- **Controversia del acceso abierto**
+  - Pay Wall The Movie. [*Link*](https://paywallthemovie.com/).
+
+```{iframe} https://www.youtube.com/embed/zAzTR8eq20k
+:width: 100%
+```
+
+(envio-del-articulo)=
+# Envío del artículo
+
+Enviar un artículo implica más que subir un PDF a la plataforma de la revista: exige una carta de presentación que justifique por qué ese manuscrito le interesa a esa revista en particular. La nota del *LSE Impact Blog* sobre la complejidad creciente del proceso de envío documenta un problema real: cada revista tiene su propio sistema, formato de referencias y checklist, lo que consume tiempo que podría dedicarse a mejorar el manuscrito mismo.
+
+(como-escribir-un-cover-letter)=
+## Cómo escribir un *cover letter*
+
+Una buena carta de presentación no repite el resumen: explica por qué el hallazgo es relevante para los lectores de esa revista específica, y por qué llega en el momento adecuado. Las guías de *Nature*, *Nature Geoscience* y *Science* reunidas aquí coinciden en una misma estructura breve: qué se hizo, por qué importa, y por qué esa revista es el lugar correcto para publicarlo.
+
+- Crafting cover letters. Nature Geoscience. [*Link*](https://www.nature.com/articles/s41561-021-00824-y).
+- How to write a cover letter. Nature. [*Link*](http://blogs.nature.com/methagora/2013/09/how-to-write-a-cover-letter.html).
+- Initial submission Nature journals. .
+- Writing a winning cover letter. Science. [*Link*](http://www.sciencemag.org/careers/2014/08/writing-winning-cover-letter).
+- Why has submitting a manuscript to a journal become so difficult? A call to simplify an overly complicated process. [*Link*](http://blogs.lse.ac.uk/impactofsocialsciences/2017/05/10/why-has-submitting-a-manuscript-to-a-journal-become-so-difficult-a-call-to-simplify-an-overly-complicated-process/).
+
+(revision-por-pares)=
+# Revisión por pares
+
+:::{note}
+
+(busqueda-de-pares)=
+## Busqueda de pares
+
+Encontrar revisores adecuados es, cada vez más, trabajo del propio autor: muchas revistas piden sugerir candidatos al enviar el manuscrito. Las guías de SAGE, Taylor & Francis y BMC coinciden en los mismos criterios —experticia temática, ausencia de conflicto de interés, historial de revisión— y en Colombia el CvLAC de MinCiencias permite buscar pares por área temática y trayectoria documentada.
+
+- Tools for finding reviewers and how to use them. SAGE. [*Link*](https://us.sagepub.com/en-us/sam/tools-for-finding-reviewers-and-how-to-use-them)
+- How to find peer reviewers - an editor's guide. [*Link*](https://editorresources.taylorandfrancis.com/managing-peer-review-process/how-to-find-peer-reviewers-an-editors-guide/)
+- Finding Peer Reviewers. BMC. [*Link*](https://www.biomedcentral.com/about/foreditors/manuscript-handling-information/selecting-peer-reviewers)
+- Búsqueda de pares en Colombia por CvLac. [*Link*](https://scienti.minciencias.gov.co/ciencia-war/jsp/enRecurso/IndexRecursoHumanoBusquedaTematica.jsp).
+:::
+
+La revisión por pares sigue siendo el mecanismo principal de control de calidad de la ciencia, pero también uno de los más cuestionados: COPE documenta casos de manipulación sistemática del proceso, y *Nature* ha publicado repetidamente sobre cómo mejorar tanto la calidad de las revisiones como la forma de responder a ellas sin quedar a la defensiva. La discusión más reciente incorpora el papel de la inteligencia artificial en este proceso —el video de COPE sobre IA y revisión por pares lo aborda directamente— como una herramienta de apoyo que no reemplaza el juicio experto del revisor humano.
+
+- Nature master classes. Focus on Peer Review. [*Link*](https://masterclasses.nature.com/focus-on-peer-review-online-course/16605550)
+- Editing of reviewer comments: Forum discussion topic March 2020. [*Link*](https://publicationethics.org/editing-reviewer-comments-forum-discussion-topic-march-2020).
+- Cases in publication ethics. [*Link*](https://publicationethics.org/cases).
+- How small changes to a paper can help to smooth the review process. Nature. [*Link*](https://www.nature.com/articles/d41586-019-01431-z).
+- How not to respond to reviewers: Eight simple tips. Nature. 2016 [*Link*](http://blogs.nature.com/naturejobs/2016/08/19/how-not-to-respond-to-reviewers-eight-simple-tips/).
+- Let’s make peer review scientific. [*Link*](http://www.nature.com/news/let-s-make-peer-review-scientific-1.20194?WT.ec_id=NATURE-20160707&spMailingID=51772103&spUserID=MjA1NTkxOTIzMgS2&spJobID=960792730&spReportId=OTYwNzkyNzMwS0)*.*
+- Web of Science (antes Publons). Track your research impact. [*Link*](https://www.webofscience.com/wos/op/).
+- The Importance of Quality Control in Medical Writing. [*Link*](http://blog.amwa.org/the-importance-of-quality-control-in-medical-writing).
+- Ten simple rules for writing a response to reviewers. [*Link*](http://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1005730).
+- What is the future of peer review in ecology?[*Link*](http://www.britishecologicalsociety.org/video-future-peer-review-ecology/?platform=hootsuite)*.*
+- What Makes a Good Peer Review: Peer Review Week 2016. [*Link*](https://methodsblog.com/2016/09/20/what-makes-a-good-review/amp/?__twitter_impression=true).
+- *Cómo realizar una revisión por pares. [Enlace](https://docs.google.com/presentation/d/1z6SFEyqb2-qjMKYR7Z_t6wslYGetKG_LqG0tlyxPjIU/edit?usp=sharing)*
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/HJYB1IaS598
+:width: 100%
+COPE. Artificial intelligence and peer review
+```
+
+```{iframe} https://www.youtube.com/embed/C0cchYD9hpY
+:width: 100%
+How to master peer review
+```
+
+```{iframe} https://www.youtube.com/embed/x1H3bG-HNX0
+:width: 100%
+Peer Reviewer Training – How to Get Published EURAXESS
+```
+
+Revisión por pares
+::::
+
+(post-publicacion-y-divulgacion)=
+# Post-publicación y divulgación
+
+Publicar un artículo no es el final del proceso: sin una estrategia de divulgación, un buen hallazgo puede quedar sin lectores. Esta sección reúne canales concretos —Twitter/X, el periodismo científico de medios como el *NY Times* o *El País*, los perfiles de investigador en Google Académico y ORCID, el propio blog personal— y una lista de actividades prácticas y secuenciales para después de publicar: compartir en redes con los coautores etiquetados, actualizar el CvLAC y los perfiles profesionales, depositar los datos en un repositorio citable, ofrecer el artículo como material de clase, y considerar un artículo divulgativo o una infografía (con herramientas como Venngage) para llegar a una audiencia no especializada. Las lecturas de *Nature* y PNAS incluidas advierten, además, sobre los límites de esta promoción: la sobre-simplificación en prensa y la lógica de "publicar o perecer" pueden distorsionar tanto la comunicación como la ciencia misma si se vuelven el objetivo central.
+
+- **Twitter**
+  - Twitter for Scientists. [*Link*](https://t4scientists.com/)
+  - 10 tips for tweeting research. Nature. [*Link*](https://www.natureindex.com/news-blog/ten-tips-tweeting-research-academic).
+  - How academics should use Twitter. [*Link*](https://www.natureindex.com/news-blog/how-academics-should-use-twitter-social-media).
+  - For scientists skittish about Twitter, here's a plan. [*Link*](https://www.natureindex.com/news-blog/why-scientists-are-reluctant-to-tweet-plan).
+  - On Birds, Twitter and Teaching. NYTimes. [*Link*](https://dotearth.blogs.nytimes.com/2011/05/05/on-birds-twitter-and-teaching/).
+  - The role of Twitter in the life cycle of a scientific publication. PeerJ. [*Link*](https://peerj.com/preprints/16/).
+  - The top 50 science stars of Twitter. Science 2018. [*Link*](http://www.sciencemag.org/news/2014/09/top-50-science-stars-twitter).
+  - La influencia de Twitter sobre el impacto de tus artículos científicos. [*Link*](https://francis.naukas.com/2019/04/22/la-influencia-de-twitter-sobre-el-impacto-de-tus-articulos-cientificos/).
+  - The Kardashian index: a measure of discrepant social media profile for scientists. [*Link*](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-014-0424-0).
+- **Periodismo científico**
+  - Sección de ciencia NY Times. [*Link*](https://www.nytimes.com/video/science).
+    - Ejemplo NY Times. [*Link*](https://www.nytimes.com/2017/05/15/health/pesticides-epa-chlorpyrifos-scott-pruitt.html)
+  - Sección de ciencia El Pais de España. [*Link*](https://elpais.com/elpais/ciencia.html).
+  - Science journalism can be evidence-based, compelling — and wrong. 2017. Nature. [*Link*](http://www.nature.com/news/science-journalism-can-be-evidence-based-compelling-and-wrong-1.21591?WT.mc_id=TWT_NatureNews).
+- **Lecturas en comunicación científica**
+  - Evaluating big deal journal bundles. [*Link*](http://www.pnas.org/content/111/26/9425.abstract).
+  - Fewer numbers, better science. Nature. 2016. [*Link*](http://www.nature.com/news/fewer-numbers-better-science-1.20858?WT.mc_id=TWT_NatureNews).
+  - Higgs would not find his boson in today's 'publish or perish' research culture. The Guardian. 2016. [*Link*](https://www.theguardian.com/commentisfree/2014/feb/14/higgs-boson-publish-or-perish-science-culture?CMP=share_btn_tw).
+  - Languages Are Still a Major Barrier to Global Science. Plos Biology. 2016. [*Link*](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2000933).
+  - Demasiados papers. El Pais. [*Link*](https://elpais.com/elpais/2019/02/18/ciencia/1550484222_682428.html).
+- **Publicar en la web.**
+  - Gitbooks. [*Link*](https://www.gitbook.com/). Ejemplos [*Link*](https://universidad-de-los-andes.gitbooks.io/). [*Link*](https://volaya.github.io/libro-sig/index.html).
+  - R-Markdown. [*Link*](https://rmarkdown.rstudio.com/).
+- **Actividades post-publicación ([*Link*](https://youtu.be/k1pKfD_B9Rw))**
+  - Nature authors tips for promoting your research. .
+  - Wiley Editing Services. Extend the reach and impact of your research. [*Link*](https://wileyeditingservices.com/en/article-promotion/).
+- **Lista de actividades**
+- **Comparta su trabajo en sus redes sociales**
+  - Publique su trabajo en redes sociales como Twitter, Facebook y otras redes. Comparta el enlace a su capítulo, emplee hashtags relevantes para su tema y etiquete a los coautores.
+  - También se recomienda hacerlo en los grupos de Whatsapp y similares.
+- **Actualice su perfil profesional**
+  - Resalte este logro profesional actualizando su perfil de LinkedIn, página web personal, hoja de vida del servidor público, CvLAC o similares.
+- **Utilice plataformas de intercambio de investigaciones**
+  - Cree o actualice su perfil de Google Académico para seguir las citas de su publicación y visibilizar su nombre en los resultados de búsqueda de Google Académico.
+  - También actualice perfiles de investigador en Orcid, ResearchGate, Mendeley, Academia.edu, Loop y en sociedades científicas.
+- **Si cuenta con un blog resalte los puntos clave de su trabajo.**
+  - Los blogs pueden ser una herramienta útil para explicar o ampliar su investigación para un público más general. Si mantiene un blog personal o contribuye a un blog en su campo, considere escribir una entrada sobre su capítulo.
+- **Videos**
+  - Los videos son cada vez más populares para compartir información e ideas. En un video de YouTube podría resumir el alcance y hallazgos clave de su capítulo, como también podría proporcionar más detalles sobre su investigación y métodos.
+- **Haga que los resultados de su investigación se puedan compartir y descubrir**
+  - Puede optar por depositar los datos de investigación en repositorios de datos científicos. Al hacer que los datos de su investigación estén disponibles, puede ayudar a promover su publicación y fomentar las citas.
+  - Una lista de repositorios es: <https://www.nature.com/sdata/policies/repositories>
+- **Promocione su trabajo dentro de su institución**
+  - Comparta su trabajo con sus colegas cercanos, emplee el capítulo como material de clase con sus estudiantes, y fomente su uso en su red profesional para que se emplee como fuente de estudio o de referencia.
+- **Comunique su trabajo como un artículo divulgativo**
+  - Comparta el valor de su investigación a través de un artículo divulgativo. Puede contactar un periodista científico que le ayude a conectar lo conceptual con lo práctico para hacer que su investigación sea comprensible para una audiencia general.
+  - Su oficina de prensa o el periodista científico puede ayudarle a encontrar un titular y una imagen que llamen la atención de su capítulo.
+  - Intente publicar el artículo divulgativo en periódicos nacionales, portales de noticias, comunicados de prensa, blog, o en boletines.
+- **Creación de infografías**
+  - Comunicar visualmente su investigación en una infografía atractiva y compartirla por redes sociales puede resumir su investigación de una manera comprensible para una audiencia general.
+  - Venngage. [*Link*](https://es.venngage.com/).
+
+"Publishing in Academic Journals" - Part of How to Get Published EURAXESS webinar series. [*Enlace*](https://euraxess.ec.europa.eu/worldwide/north-america/publishing-academic-journals-part-how-get-published-euraxess-webinar)
+
+(etica-en-la-publicacion)=
+# Ética en la publicación
+
+La ética editorial cubre desde la manipulación de datos hasta el "shopping" de factor de impacto o la fabricación de citas, y COPE (Committee on Publication Ethics) documenta casos reales de manipulación sistemática del proceso editorial que van mucho más allá del plagio individual. Los principios de integridad científica actualizados por la OSTP estadounidense en 2022 reflejan una tendencia más amplia: ante el aumento de *papermills* y publicaciones fraudulentas a escala industrial, agencias y editoriales están endureciendo sus políticas. La lista de controversias éticas reunida abajo funciona como un catálogo de referencia rápida para reconocer estas faltas —desde el *p-hacking* hasta la reutilización indebida de texto— antes de que aparezcan en un manuscrito propio.
+
+- OSTP Advancing New Scientific Integrity Principles. [*Link*](https://www.aip.org/fyi/2022/ostp-advancing-new-scientific-integrity-principles).
+- Systematic manipulation of the publication process. COPE. [*Link*](https://doi.org/10.24318/cope.2019.2.23)
+- **Controversias éticas**
+  - Consent to publish identifiable information (including Acknowledgements)
+  - Data or image fabrication/falsification or "massaging" (e.g., p-hacking, HARKing)
+  - Data sharing (ignoring FAIR principles; inappropriate sharing of sensitive data)
+  - Duplicate submission/publication
+  - Hoax submissions
+  - Inadequate/selective reporting of research (irreproducible research and bias)
+  - Inappropriate references/poor attribution
+  - Journal IF "shopping"
+  - Papermills
+  - Peer review manipulation or bias Plagiarism (ideas as well as text)
+  - Propaganda disguised as scholarly work
+  - Text recycling /redundant publication
+  - Unethical research (e.g., vulnerable groups, lack of consent, handling of animals etc-)
+
+(otros-temas-en-publicacion-academica)=
+# Otros temas en publicación académica
+
+(cultura-y-productividad-en-la-escritura-academica)=
+## Cultura y productividad en la escritura académica
+
+Buena parte de estas lecturas cuestiona la cultura de "publicar o perecer": la evidencia de que los artículos más narrativos se citan más (ScieDevNet), la crítica al factor de impacto como medida de calidad (*Nature Biomedical Engineering*), y las notas sobre por qué la presión por publicar termina bajando la calidad de lo publicado, incluso cuando exigir más horas de trabajo no mejora los resultados (*Times Higher Education*, *Science*). Procrastinar, según la nota de *NYTimes* incluida aquí, tampoco es un problema de pereza sino de gestión emocional frente a esa misma presión.
+
+- **Lecturas redacción científica**
+  - Artículos científicos: mientras más narrativos, más citados. ScieDevNet. [*Link*](http://m.scidev.net/america-latina/comunicacion/noticias/articulos-cientificos-mientras-mas-narrativos-mas-citados.html) Challenge the impact factor. Nature Biomedical Engineering. 2017. [*Link*](https://www.nature.com/articles/s41551-017-0103).English Communication for Scientists. Unit 2: Writing Scientific Papers Scitable. [*Link*](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/118519636#bookContentViewAreaDivID).Novelist Cormac McCarthy’s tips on how to write a great science paper. Nature 2018. [*Link*](https://www.nature.com/articles/d41586-019-02918-5).The British Ecological Society Short Guide to Scientific Writing. [*Link*](http://besjournals.onlinelibrary.wiley.com/hub/journal/10.1111/(ISSN)1365-2664/journal-resources/guide-to-scientific-writing.html?platform=hootsuite).Tips. [*Link*](https://dynamicecology.wordpress.com/2018/08/27/put-your-take-home-message-at-the-top-of-your-slides/amp/?__twitter_impression=true). [*Link*](http://journals.sagepub.com/doi/full/10.1177/1075547018781917). [*Link*](https://dynamicecology.wordpress.com/2018/03/05/when-writing-tell-us-your-biological-results/).Science Writing: Some Tips for Beginners. Science. 2005. [*Link*](http://www.sciencemag.org/careers/2005/05/science-writing-some-tips-beginners)*.*Scientific writing: A very short cheat sheet. Nature 2016. [*Link*](http://blogs.nature.com/naturejobs/2016/10/28/scientific-writing-a-very-short-cheat-sheet/).
+  - Starting a Career in Science Writing. Science. 2005. [*Link*](http://www.sciencemag.org/careers/2005/05/starting-career-science-writing).
+  - The 1-hour workday. Science. 2016. [*Link*](http://science.sciencemag.org/content/353/6300/718).
+  - The pressure to publish pushes down quality. [*Link*](http://www.nature.com/news/the-pressure-to-publish-pushes-down-quality-1.19887?WT.ec_id=NATURE-20160512&spMailingID=51353744&spUserID=MjA1NjE1MDUwMQS2&spJobID=921389953&spReportId=OTIxMzg5OTUzS0)*.*
+  - What Types of Medical Writing Are There?. [*Link*](http://blog.amwa.org/what-types-of-medical-writing-are-there).
+  - You do not need to work 80 hours a week to succeed in academia. Times Higher Education. 2015. [*Link*](https://www.timeshighereducation.com/blog/you-do-not-need-work-80-hours-week-succeed-academia).
+  - Hablar es un instinto, escribir un arte. 2020. [Link](https://www.letraslibres.com/espana-mexico/ciencia-y-tecnologia/hablar-es-un-instinto-escribir-un-arte).
+  - Editorial—A plea for scholarly writing. [*Link*](https://doi.org/10.1093/icb/icn072).
+
+(politica-cientifica-y-revistas-colombianas)=
+## Política científica y revistas colombianas
+
+La relación entre ciencia y política pública colombiana aparece aquí desde varios ángulos: la crítica de *Nature* a que el mundo en desarrollo necesita más que cifras de inversión en ciencia, y el seguimiento de UN-Radio al modelo Publindex de clasificación de revistas —uno de los instrumentos de política científica más discutidos en el país—, incluida una evaluación crítica de su diseño original bajo Colciencias.
+
+- **Política científica**
+  - The developing world needs more than numbers. Nature 2017. [*Link*](http://www.nature.com/news/the-developing-world-needs-more-than-numbers-1.21395?WT.ec_id=NATURE-20170202&spMailingID=53329754&spUserID=MjA1NjE1MDUwMQS2&spJobID=1100183226&spReportId=MTEwMDE4MzIyNgS2).
+  - Publindex. Unal Radio. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/un-analisis/article/publindex.html).
+- **Revistas científicas colombianas**
+  - UN-Radio. Publindex. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/un-analisis/article/publindex.html)*. [Link](http://unradio.unal.edu.co/nc/detalle/cat/hipotesis/article/publindex-1.html).*
+  - Contribución a la evaluación del modelo Publindex de Colciencias. [*Link*](https://www.youtube.com/watch?v=pNyyvdtM6ag).
+  - Artículos revistas revista ASUC. 2019. [*Link*](http://aseuc.org.co/unilibros/uflip/Unilibros-de-Colombia-26-2019/page_18.html).
+
+(tendencias-en-publicacion-academica)=
+## Tendencias en publicación académica
+
+Las megarevistas (*megajournals*) y el rechazo creciente al factor de impacto como medida de calidad son, según estas lecturas de *Nature* y JAMA, las dos fuerzas que más están reconfigurando el negocio editorial académico, junto con la reorganización de los contratos entre editoriales y sociedades científicas. La charla de Isidro Aguillo sobre revistas académicas latinoamericanas aterriza esta discusión global a la región, mostrando visibilidad y calidad editorial muy desiguales entre países.
+
+```{iframe} https://www.youtube.com/embed/2u9gdpSM4iI
+:width: 100%
+Revistas Académicas Latinoamericanas. Isidro Aguillo. Fundación Konrad Lorenz 2019.
+```
+
+- **Tendencias en publicación académica**
+  - Megajournals. [*Link*](http://blogs.springeropen.com/springeropen/2016/06/13/a-few-words-on-sound-science-megajournals-and-an-announcement-about-springerplus/).
+  - Tag Publishing at Nature Journal. [*Link*](http://www.nature.com/nature/archive/subject.html?code=479).
+  - Beat it, impact factor! Publishing elite turns against controversial metric. Nature. 2016. [*Link*](https://www.nature.com/news/beat-it-impact-factor-publishing-elite-turns-against-controversial-metric-1.20224).
+  - The Beginning of the End of Publisher-Society Partner Contracts. 2022. [*Link*](https://scholarlykitchen.sspnet.org/2022/10/24/the-beginning-of-the-end-of-publisher-society-partner-contracts/).
+  - The Rapid Growth of Mega-Journals. Threats and Opportunities. JAMA. 2023. [*Link*](https://jamanetwork.com/journals/jama/fullarticle/2802853).
+  - Science Editor. [*Link.*](https://www.csescienceeditor.org/issue/fall-2019-%e2%80%a2-vol-42-no-3/)
+  - A proposal for the future of scientific publishing in the life sciences. PloS. [*Link*](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000116).
+- **Procastinar**
+  - Procrastinar no es un asunto de holgazanería, sino de manejo de las emociones. NYTimes. [*Link*](https://www.nytimes.com/es/2019/03/26/como-evitar-la-procrastinacion/).
+
+(eventos-moocs-y-otros-formatos)=
+## Eventos, MOOCs y otros formatos
+
+El resto de esta miscelánea cubre formatos y logística que rodean la publicación pero no encajan en ninguna otra sección: software para organizar congresos y eventos híbridos (Swapcard, Hopin, Whova), plataformas para construir un MOOC propio, un par de documentales sobre ciencia (*Particle Fever*, *Chasing Coral*) y notas sobre diagramación e ilustración científica que complementan lo ya visto en la sección de Resultados, Figuras y Tablas.
+
+- **Organización de eventos** - **Congresos**
+  - Swapcard. [*Link*](http://app.swapcard.com/).Event Managment System Indico. [*Link*](https://sandbox.getindico.io/).
+  - Conference app. Event Pilot. [*Link*](https://ativsoftware.com/).
+  - RingCentral Events (antes Hopin). [*Link*](https://hopin.com/).
+  - Attendify. [*Link*](https://attendify.com/).
+  - Accelevents. [*Link*](https://www.accelevents.com/).
+  - Whova. [*Link*](https://whova.com/)
+  - Peewah. [*Link*](https://peewah.co/)
+  - Bizzabo. [*Link*](https://www.bizzabo.com/pricing#broadcast)
+  - 17 Conference Apps to Improve the Attendee Experience. [*Link*](https://memberclicks.com/blog/conference-app/)
+  - Agenda
+    - Ejemplo de agenda en Calendario Gmail. [*Link*](https://calendar.google.com/calendar/u/0/embed?height=650&wkst=1&bgcolor=%23ffffff&ctz=America/Bogota&mode=AGENDA&&dates=20220627/20220629&showTitle=0&showNav=0&showDate=0&showPrint=1&showTabs=1&showCalendars=1&showTz=1&src=Y19wdmY2Y3FibjRlcWw0ZHMyMG1tbWpkbmZpNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23A79B8E). [*Como*](https://help.edublogs.org/embed-google-calendar-page/).
+- **Cómo construir un MOOC.**
+  - Eduvolución. [*Link*](https://eduvolucion.com/index.html).
+  - Making a MOOC. [*Link*](https://harvardx.harvard.edu/blog/making-mooc).
+  - The MOOC pivot. Science. [*Link*](http://science.sciencemag.org/content/363/6423/130.summary).
+- **Películas temas científicos**
+  - Particle fever. [*Link*](https://www.youtube.com/watch?v=Rikc7foqvRI).
+  - Chasing coral. [*Link*](http://www.chasingcoral.com/).
+- **Diagramación, diseño**
+  - The design decisions behind *Nature* ’s new look.[*Link*](https://www.nature.com/articles/d41586-019-03083-5).
+- **Ilustración**
+  - Visualizing Science: Illustration and Beyond. [*Link*](https://blogs.scientificamerican.com/sa-visual/visualizing-science-illustration-and-beyond/).
+
+(serie-ten-simple-rules-de-plos)=
+## Serie "Ten Simple Rules" de PLoS
+
+PLOS Computational Biology mantiene desde hace más de una década una serie editorial de artículos breves y prácticos —"Ten Simple Rules"— que cubre, en formato de lista, casi todos los temas de esta página: cómo escribir, revisar, referenciar, estructurar un artículo o colaborar con éxito. Es, en ese sentido, un complemento transversal a todo lo demás en este documento, más que un tema aparte.
+
+- [**Ten simple rules series**](https://journals.plos.org/ploscompbiol/search?filterJournals=PLoSCompBiol&q=Ten+simple%20rules%20&page=1) [**PLoS**](https://journals.plos.org/ploscompbiol/search?filterJournals=PLoSCompBiol&q=Ten+simple%20rules%20&page=1)
+  - Ten Simple Rules for Writing a PLOS Ten Simple Rules Article. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003858).
+  - Ten Simple Rules for Reviewers. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0020110).
+  - Ten simple rules for responsible referencing. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006036).
+  - Ten simple rules for structuring papers. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619).
+  - Ten Simple Rules for Experiments? Provenance. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004384).
+  - Ten Simple Rules for Better Figures. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833).
+  - Ten Simple Rules for a Successful Collaboration. [Link](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0030044).
+  - Ten Simple Rules for Getting Published. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.0010057).
+  - Ten simple rules for writing a response to reviewers. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005730).
+  - Ten simple rules for scientists: Improving your writing productivity. [*Link*](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006379).
+
+(diapositivas-posters-y-presentaciones)=
+# Diapositivas, pósters y presentaciones
+
+Comunicar un trabajo en vivo —en una charla, un póster o una presentación de diapositivas— exige reglas distintas a las de un artículo escrito: menos texto, una sola idea por diapositiva y un mensaje central que se entienda aunque la audiencia solo recuerde una frase. Las "Ten Simple Rules for Effective Presentation Slides" de PLoS y las guías sobre cómo hacer un mejor póster en menos tiempo cubren ese formato visual, mientras que hablar en público trae sus propios obstáculos psicológicos —el síndrome del impostor y el efecto Dunning-Kruger, documentados en varias de las lecturas de esta sección— que conviene reconocer antes de subir a un escenario. Formatos estructurados como PechaKucha imponen restricciones de tiempo y diapositivas que, paradójicamente, suelen mejorar la claridad de la charla.
+
+- Slidev. [*Link*](https://www.producthunt.com/posts/slidev).
+- **Pósters y diapositivas**
+  - Ten simple rules for effective presentation slides. PloS. *Link*.
+  - Template here: [https://osf.io/ef53g](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa05tRFNadjJTeDJUZ1F4Ri0wMkxNZzN2Tmtod3xBQ3Jtc0ttdnhEcXJCQ2Y4UGoya1dGM0FhVmk3YW5hdHJMRno5MUdaVFZKTXphZlNjZGl4ZnRMU1VlSjRPQ2J1SndZTlNLVllseFIzckd6T0R0c2hiR2lGcU5CRHFoTUdrWEZDdG5fbW01VGItQlNOQnZPM3RvTQ&q=https%3A%2F%2Fosf.io%2Fef53g%2F)
+  - How to create a better research poster in less time.
+- **Charlas**
+  - Cómo parecer inteligente en tu charla TEDx.
+- **Presentación en público**
+  - How I conquered my fear of public speaking and learned to give effective presentations. Science. [*Link*](https://www.sciencemag.org/careers/2019/08/how-i-conquered-my-fear-public-speaking-and-learned-give-effective-presentations).
+  - Efecto Dunning-Kruger. [*Link*](https://es.wikipedia.org/wiki/Efecto_Dunning-Kruger)*.*
+  - Sindrome del impostor. [*Link*](https://es.wikipedia.org/wiki/S%C3%ADndrome_del_impostor). [*Link*](https://www.forbes.com/sites/ashleystahl/2017/12/10/feel-like-a-fraud-heres-how-to-overcome-imposter-syndrome/#17a2efdd4d31). [*Link*](https://www.theguardian.com/commentisfree/2017/sep/19/fraud-impostor-syndrome-confidence-self-esteem).
+    - Imposter Syndrome Treat the Cause, Not the Symptom. JAMA. 2019. [*Link*](https://jamanetwork.com/journals/jama/fullarticle/2740724).
+  - Think Well. [*Link*](https://www.ithinkwell.com.au/research).
+  - PechaKucha. [*Link*](https://es.wikipedia.org/wiki/PechaKucha).
+
+(otras-lecturas-y-videos)=
+# Otras lecturas y videos
+
+Esta es una miscelánea de lecturas que no encajan en el ciclo de escritura y publicación propiamente dicho, pero que informan la cultura y la psicología detrás del trabajo científico: desde el análisis de Cass Sunstein sobre arquitectura de decisiones (*nudge*) hasta las notas de *Nature* y *Science* sobre por qué persiste la creencia de que trabajar más horas equivale a producir mejor ciencia. *Taking distrust of science seriously* (EMBO Reports) y *We need a science of philanthropy* comparten un mismo hilo conductor con el resto del sitio: la ciencia no opera en el vacío, y entender el comportamiento humano —la reducción de la carga cognitiva, la desconfianza pública, los incentivos de carrera— es tan relevante para un investigador como dominar su propia disciplina.
+
+```{iframe} https://www.youtube.com/embed/UNkB0RfCkQA
+:width: 100%
+```
+
+- Cass Sunstein, el arquitecto de las decisiones. El Pais. 2017. [*Link*](http://elpaissemanal.elpais.com/confidencias/cass-sunstein/)*. [Link](https://scholar.google.com/citations?user=ddq2_gkAAAAJ&hl=es&oi=sra)*.
+- How Chronic Fatigue Syndrome Affects Your Metabolism. Psmag. [*Link*](https://psmag.com/how-chronic-fatigue-syndrome-affects-your-metabolism-f4682f9d1b67#.nkcbhflls).
+- Reducing cognitive load. [*Link*](https://drk-lo.github.io/lotterhoslabprotocols/ReducingCognitiveLoad/)
+- The state of the nation starts in your street. The Conversation. 2017. [*Link*](https://theconversation.com/hugh-mackay-the-state-of-the-nation-starts-in-your-street-72264?utm_medium=email&utm_campaign=Latest%20from%20The%20Conversation%20for%20February%202%202017%20-%206661&utm_content=Latest%20from%20The%20Conversation%20for%20February%202%202017%20-%206661+CID_12897e0ff5d26b0f332db2b898153bd5&utm_source=campaign_monitor&utm_term=Hugh%20Mackay%20the%20state%20of%20the%20nation%20starts%20in%20your%20street).
+- Taking distrust of science seriously. EMBO Reports. 2017. [*Link*](http://embor.embopress.org/content/early/2017/05/30/embr.201744294.full).
+- Workplace habits: Full-time is full enough. Some scientists are fighting a toxic belief that a 50-hour working week is 'slacking off'. [*Link*](http://www.nature.com/nature/journal/v546/n7656/full/nj7656-175a.html?WT.mc_id=TWT_NatureNews&sf84131996=1).
+- We need a science of philanthropy. Nature. 2017. [*Link*](http://www.nature.com/news/we-need-a-science-of-philanthropy-1.22100?WT.mc_id=TWT_NatureNews&sf86800362=1).
+- WORKING LIFE. A retirement ‘hobby’. 2017. Science. [*Link*](http://science.sciencemag.org/content/355/6324/542.full?utm_source=sciencemagazine&utm_medium=facebook-text&utm_campaign=6324workinglife-10896).
+- The Rise of the Scientist-Bureaucrat. Survival Guide for Researchers in the 21st Century. [*Link*](https://link.springer.com/book/10.1007/978-3-030-12326-0).
+
+(cursos-de-actualizacion-profesional)=
+## Cursos de actualización profesional
+
+Dos programas puntuales de educación continua: uno en conservación biológica con el Smithsonian, y otro de preparación para el examen IELTS, necesario para estudiar o publicar en inglés en muchos programas de posgrado.
+
+- George Mason University. Smithsonian Conservation Biology Institute. [*Link*](http://smconservation.gmu.edu/).
+- IELTS Academic Test Preparation. Edx. [*Link*](https://www.edx.org/course/ielts-academic-test-preparation-uqx-ieltsx-0).
+
+(asociaciones-profesionales)=
+## Asociaciones profesionales
+
+La *National Association of Science Writers* agrupa a periodistas y divulgadores científicos en Estados Unidos, y es un punto de referencia para quienes buscan formación, redes de contacto u oportunidades en periodismo científico.
+
+- The National Association of Science Writers. [*Link*](https://www.nasw.org/).
+
+(varios---utilidades-en-word)=
+## **Varios** - Utilidades en Word
+
+Dos funciones de Word que ahorran trabajo manual en documentos largos con capítulos: la numeración automática de figuras y tablas por capítulo, y la creación de índices que se actualizan solos al editar el texto.
+
+- Construir tabla de contenido en Word para documento con capítulos. [*Link*.](https://support.office.com/en-us/article/Add-chapter-numbers-to-captions-in-Word-76aa8706-3453-4a72-ad5c-b87d90ce1698)
+- Creación y actualización de índices. [*Link*](https://support.office.com/es-es/article/creaci%C3%B3n-y-actualizaci%C3%B3n-de-%C3%ADndices-cc502c71-a605-41fd-9a02-cda9d14bf073).
+
+(ciencia-y-politica)=
+## Ciencia y política
+
+Que haya pocos científicos en cargos de decisión política tiene consecuencias: las notas de *Nature* incluidas aquí (*Expect knowledge*, *If you want to win the game, you must join in*) sostienen que la comunidad científica pierde influencia cuando delega por completo la interlocución con el poder político a otros actores. El artículo del periódico de la UNAL sobre conocimiento ancestral y cáncer aporta un contrapunto necesario: reconocer el valor de otros sistemas de conocimiento no equivale a equipararlos sin evidencia con el conocimiento médico validado científicamente, una distinción que agencias y sociedad suelen mezclar. Para un desarrollo más completo de esta relación entre ciencia, política y sociedad, ver la [interfaz ciencia-política-sociedad](/ciencia-tecnologia/interfaz-cps) en esta misma sección.
+
+- Cuatro motivos por los que hacen falta más científicos en política. [*Link*](http://www.huffingtonpost.es/manuel-souto/cuatro-motivos-por-los-qu_b_11718424.html).
+- Expect knowledge. [*Link.*](http://www.nature.com/news/expect-knowledge-1.19771?WT.ec_id=NATURE-20160421&spMailingID=51196306&spUserID=MjA1NjE1MDUwMQS2&spJobID=902556060&spReportId=OTAyNTU2MDYwS0)
+- If you want to win the game, you must join in. [*Link.*](http://www.nature.com/news/if-you-want-to-win-the-game-you-must-join-in-1.9580)
+- Ninguna comunidad ancestral y milenaria conoce más sobre cáncer que la medicina moderna. Periódico UNAL. [*Link*](https://unperiodico.unal.edu.co/pages/detail/ninguna-comunidad-ancestral-y-milenaria-conoce-mas-sobre-cancer-que-la-medicina-moderna/).
+
+(ciencia-en-colombia)=
+## Ciencia en Colombia
+
+Scienti —heredado de Colciencias y hoy administrado por MinCiencias— es la plataforma oficial donde se registran grupos, investigadores y productos de CTeI en Colombia, y es la fuente primaria detrás de casi cualquier indicador nacional de ciencia. El Observatorio Colombiano de Ciencia y Tecnología (OCyT) traduce esos datos en indicadores comparables año a año, mientras que el Sistema General de Regalías (SGR) del DNP es, desde 2012, uno de los mecanismos de financiación de CTeI más importantes del país al canalizar recursos de regalías hacia proyectos regionales de ciencia, tecnología e innovación.
+
+- Scienti - Colciencias. [*Link*](http://www.colciencias.gov.co/scienti)
+- Observatorio colombiano de ciencia y tecnología. [*Link*](http://ocyt.org.co/es-es/)
+  - Informe Anual de Indicadores de Ciencia y Tecnología 2018. [*Link*](http://www.ocyt.org.co/proyectos-y-productos/informe-anual-de-indicadores-de-ciencia-y-tecnologia-2018/).
+- DNP, SGR. Ciencia, Tecnología e Innovación. [Link](https://www.sgr.gov.co/Inversi%C3%B3n/CienciaTecnolog%C3%ADaeInnovaci%C3%B3n.aspx).
+
+(podcast-en-ciencia)=
+## Podcast en ciencia
+
+Varias universidades colombianas mantienen espacios sonoros regulares de divulgación científica: UN Radio, de la Universidad Nacional, produce *Hablemos de física* e *Hipótesis*, mientras que la Javeriana y la Universidad Nacional (con Metacampus) tienen sus propios espacios de investigación de impacto. Son un formato liviano para mantenerse al día con la ciencia que se produce en el país sin depender exclusivamente de artículos técnicos.
+
+- Hablemos de física. UNradio. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/hablemos-de-fisica.html).
+- Hipótesis. UNradio. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/hipotesis/article/extension-facultad-de-ciencias.html).
+- Investigación de impacto. U Javeriana. [*Link*](http://www.javeriana.edu.co/javerianaestereo/podcast/index.php?cat=InvestigacindeImpacto).
+- Metacampus. Universidad Nacional. [*Link*](http://metacampus.unal.edu.co/index.php?id=118&no_cache=1).
+
+(como-funciona-la-ciencia-el-metodo-cientifico)=
+## Cómo funciona la ciencia, el método científico
+
+Entender cómo avanza realmente la ciencia —no la versión simplificada de "hipótesis, experimento, conclusión" que enseñan los libros de texto, sino el ciclo real de preguntas, ecuaciones, cálculo, experimentación, teoría y principios que se corrigen unos a otros— ayuda a escribir con más honestidad sobre el propio proceso de investigación. La clase de Leonard Susskind sobre Boltzmann y la flecha del tiempo es un ejemplo de cómo un concepto físico fundamental se fue construyendo por aproximaciones sucesivas, no de una sola vez.
+
+- *Preguntas, ecuaciones, cálculos, experimento, teoría, leyes y principios*. Boltzmann and the Arrow of Time: A Recent Perspective. [*Link*](https://www.cornell.edu/video/leonard-susskind-1-boltzmann-and-the-arrow-of-time/s417).

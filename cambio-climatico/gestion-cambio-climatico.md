@@ -1,0 +1,457 @@
+---
+title: Gestión del cambio climático
+lang: es
+---
+
+<!-- Migrado de MR-Web: gcc/gestion-cambio-climatico.qmd → cambio-climatico/gestion-cambio-climatico.md (scripts/qmd_a_myst.py) -->
+
+(instituciones-internacionales)=
+# Instituciones internacionales
+
+-   United Nations
+    -   Climate Change. [*Link*](https://www.un.org/en/sections/issues-depth/climate-change/).
+    -   Programa para el medio ambiente. [*Link*](https://www.unep.org/es).
+-   Intergovernmental Panel on Climate Change - IPCC. [*Link*](https://archive.ipcc.ch/home_languages_main_spanish.shtml).
+    -   Summary for Policymakers. [*Link*](https://www.ipcc.ch/sr15/chapter/spm/).
+    -   [AR6 Synthesis Report](https://www.ipcc.ch/report/ar6/syr/). [*Link*](https://www.ipcc.ch/report/ar6/syr)
+    -   Graphics Global Warming. IPCC. [*Link*](https://www.ipcc.ch/sr15/graphics/).
+-   Objetivos de Desarrollo Sostenible. [*Link*](https://www.undp.org/).
+-   Banco Mundial
+    -   Country profile. [*Link*](https://climateknowledgeportal.worldbank.org/country/colombia).
+    -   Climate Risk Country Profiles. [*Link*](https://climateknowledgeportal.worldbank.org/country-profiles)
+
+(instituciones-nacionales)=
+# Instituciones nacionales
+
+-   Sistema de Información Ambiental para Colombia - SIAC. [*Link*](http://www.siac.gov.co/).
+-   Ministerio de Ambiente.
+    -   Sistema Nacional de Cambio Climático- SISCLIMA. [Link](http://www.cambioclimatico.gov.co/directorio-del-cambio-climatico).
+        -   Comisión Intersectorial de Cambio Climático -CICC.
+            -   Comité de Gestión Financiera - CGF Nodos Regionales de Cambio Climático
+    -   Tercera comunicación de cambio climático. [*Link*](http://www.cambioclimatico.gov.co/3ra-comunicacion-cambio-climatico).
+    -   Estrategia Climática de Largo Plazo de Colombia E2050. [*Link*](https://e2050colombia.com/).
+-   Departamento Nacional de Planeación.
+    -   Dirección de Ambiente y Desarrollo Sostenible. [*Link*](https://www.dnp.gov.co/programas/ambiente/Paginas/cambio-climatico.aspx).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/fjJS2kRiQ4Y
+:width: 100%
+Sexto Reporte del IPCC: ¿Qué nos dice para Colombia y LATAM? - Los bosques en el Sistema Tierra
+```
+
+```{iframe} https://www.youtube.com/embed/tJbbjuV_m1A
+:width: 100%
+Los escenarios de cambio climático en Colombia
+```
+::::
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/w020KlALIjc
+:width: 100%
+E2050 de Colombia
+```
+
+```{iframe} https://www.youtube.com/embed/4v9T0QaI7ZU
+:width: 100%
+Riesgo por cambio climático en Colombia
+```
+::::
+
+(informes-de-estado-nacionales)=
+# Informes de estado nacionales
+
+-   *Escenarios de Cambio* *Climático de la Cuarta Comunicación Nacional de Colombia*. 2024. [*Link*](https://ideamcol-my.sharepoint.com/:b:/g/personal/estudios_ideam_gov_co/EQ5y55p6RmBKmTuLxYCbBEMBVcjsM7woJtzfYskTNgiCPw?e=1jUgXP)
+
+-   Usos y no usos de los Escenarios de Cambio Climático. 2024. Visor story maps. [*Link*](https://visualizador.ideam.gov.co/portal/apps/storymaps/stories/660ec48de9454157b54adc074b1f38fd)
+
+-   **Marco normativo**
+
+-   **Ley 1931 de 2018 (Ley de cambio climático)** ver glosario. [*Link*](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=87765). \*\*\*
+
+-   CONPES 3700 de 2011*. [Link](https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3700.pdf)*.
+
+-   Decreto 4147 de 2011. [*Link*](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/20501).
+
+-   Ley 1523 de 2012. [*Link*](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47141).
+
+-   Ley 1450 de 2011. [*Link*](https://www.procuraduria.gov.co/portal/media/file/docs/ddr/CompiladoNormativo_Parte3.pdf).
+
+-   Plan Nacional de Desarrollo 2014 - 2018.
+
+-   **Decreto 298 de 2016. Sistema Nacional de Cambio Climático**. [*Link*](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68173)
+
+-   **Política Nacional de Cambio Climático**. [*Link*](http://www.cambioclimatico.gov.co/directorio-del-cambio-climatico).
+
+-   Ley 1844 de 2017 (se aprueba el Acuerdo de París). [*Link*](http://www.secretariasenado.gov.co/senado/basedoc/ley_1844_2017.html).
+
+-   CONPES 3934 de 2018 (estrategia implementación ODS). [*Link*](https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/3918.pdf).
+
+-   Plan Nacional de Desarrollo 2018 - 2022.
+
+-   **Instrumentos**
+
+    -   Plan Nacional de Adaptación al Cambio Climático - PNACC. [*Link*](https://www.dnp.gov.co/programas/ambiente/CambioClimatico/Paginas/Plan-Nacional-de-Adaptacion.aspx).
+        -   Articulación de las agendas de gestión del riesgo y de cambio climático. [*Link*](https://fondoaccion.org/2020/08/28/cambio-climatico-retos-y-desafios-para-una-mejor-alineacion-en-instrumentos-de-politica-y-planeacion-territorial/).
+    -   Estrategia Colombiana de Desarrollo Bajo en Carbono. [*Link*](https://www.minambiente.gov.co/cambio-climatico-y-gestion-del-riesgo/estrategia-colombiana-de-desarrollo-bajo-en-carbono-ecdbc/).
+    -   Estrategia integral de control a la deforestación y gestión de los bosques. [*Link*](https://www.minambiente.gov.co/direccion-de-bosques-biodiversidad-y-servicios-ecosistemicos/control-a-la-deforestacion-2/).
+    -   Registro nacional de reducción de emisiones de GEI - RENARE. [*Link*](https://www.minambiente.gov.co/cambio-climatico-y-gestion-del-riesgo/renare/).
+    -   Acciones de mitigación nacionalmente aceptadas- NAMAs.
+    -   Planes integrales de gestión del cambio climático sectoriales. [*Ejemplo*](https://www.minvivienda.gov.co/viceministerio-de-agua-y-saneamiento-basico/gestion-institucional/cambio-climatico)*.*
+    -   Planes integrales de gestión del cambio climático territoriales. [*Link*](https://www.minambiente.gov.co/cambio-climatico-y-gestion-del-riesgo/planes-integrales-de-gestion-del-cambio-climatico-territorial/).
+    -   Contribución nacionalmente determinada - NDC.
+    -   Presentación Plan Estratégico Nacional de Investigación Ambiental - PENIA. [*Link*](https://www.minambiente.gov.co/wp-content/uploads/2021/12/PLAN-ESTRATEGICO-NACIONAL-DE-INVESTIGACION-AMBIENTAL-PENIA-2021-2030_12.pdf).
+
+```{figure} images/escenarios.webp
+ESCENARIOS DE CAMBIO CLIMÁTICO CUARTA COMUNICACIÓN NACIONAL DE COLOMBIA
+```
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/A3ZEkGpCjK8
+:width: 100%
+Resultados de los Escenarios de Cambio Climático en Colombia
+```
+
+```{iframe} https://www.youtube.com/embed/fjJS2kRiQ4Y
+:width: 100%
+Sexto Reporte del IPCC: ¿Qué nos dice para Colombia y LATAM? - Los bosques en el Sistema Tierra
+```
+
+```{iframe} https://www.youtube.com/embed/1z9IQ1bsTgU
+:width: 100%
+```
+::::
+
+(lecturas)=
+## Lecturas
+
+-   Climate policies that achieved major emission reductions: Global evidence from two decades. Science. 2024. [*Link*](https://www.science.org/doi/10.1126/science.adl6547).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/GkZlYDxp_WE
+:width: 100%
+Sistema Nacional Ambiental
+```
+
+```{iframe} https://www.youtube.com/embed/ahjKkxVVCVA
+:width: 100%
+Presentación Plan Estratégico Nacional de Investigación Ambiental - PENIA
+```
+
+```{iframe} https://www.youtube.com/embed/_9MUEtrVVp8
+:width: 100%
+```
+::::
+
+(informes-de-estado-lationamericanos)=
+# Informes de estado lationamericanos
+
+(lecturas-1)=
+## Lecturas
+
+-   South America is becoming warmer, drier, and more flammable. Nature. 2024. [*Link*](https://www.nature.com/articles/s43247-024-01654-7).
+
+(informes-de-estado-mundiales)=
+# Informes de estado mundiales
+
+-   The 2024 state of the climate report: Perilous times on planet Earth. Bioscience, 2024. [*Link*](https://academic.oup.com/bioscience/advance-article/doi/10.1093/biosci/biae087/7808595?login=false).
+-   State of the Climate in Latin America and the Caribbean 2022. WMO. [*Link*](https://wmo.int/publication-series/state-of-climate-latin-america-and-caribbean-2022)
+-   State of the Climate in Latin America and the Caribbean 2023. WMO. [*Link*](https://wmo.int/publication-series/state-of-climate-latin-america-and-caribbean-2023)
+-   CMIP6: the next generation of climate models explained. [*Link*](https://www.carbonbrief.org/cmip6-the-next-generation-of-climate-models-explained/)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/dXBzFNEwoj8
+:width: 100%
+Keeling curve
+```
+
+```{iframe} https://www.youtube.com/embed/j3SvG2nBCTM
+:width: 100%
+Jena Experiment
+```
+
+```{iframe} https://www.youtube.com/embed/AlAzLlrMXWM
+:width: 100%
+```
+::::
+
+-   **Curva Keeling**. [*Link*](https://scripps.ucsd.edu/programs/keelingcurve/). [Datos](http://scrippsco2.ucsd.edu/data/atmospheric_co2/primary_mlo_co2_record).
+
+<!-- -->
+
+-   The role of methane. [*Link*](https://m.box.com/shared_item/https%3A%2F%2Fcornell.app.box.com%2Fs%2F7j1pds0efeptwtb6wh9erumpn454enlt).
+
+(adaptacion-al-cambio-climatico)=
+# Adaptación al cambio climático
+
+-   Does climate change cause disasters? How citizens, academics, and leaders explain climate-related risk and disasters in Latin America and the Caribbean. 2021. [*Link*](https://doi.org/10.1016/j.ijdrr.2021.102173).
+-   Integrating Disaster Risk Reduction and Climate Change Adaptation in the UN Sustainable Development Cooperation Framework. UNDRR. [*Link*](https://www.undrr.org/publication/integrating-disaster-risk-reduction-and-climate-change-adaptation-un-sustainable).
+-   Adaptation Gap Report 2022. [*Link*](https://www.unep.org/resources/adaptation-gap-report-2022).
+-   Casos de estudio en adaptación al cambio climático Experiencias del sector empresarial colombiano. [*Link*](https://fondoaccion.org/wp-content/uploads/2021/09/210922-casos-de-estudio-adaptacion-1.pdf).
+-   Is indigenous knowledge serving climate adaptation? Evidence from various African regions. 2022. [*Link*](https://onlinelibrary.wiley.com/doi/10.1111/dpr.12664)
+-   Weapons of the vulnerable? A review of popular resistance to climate adaptation. 2023. [*Link*](https://www.sciencedirect.com/science/article/pii/S0959378023000225?via%3Dihub)
+
+(financiamiento-de-proyectos)=
+# Financiamiento de proyectos
+
+(buscadores)=
+## Buscadores
+
+-   Climate Project Explorer. [*Link*](https://climateprojectexplorer.org/)
+-   HCLTech Grant for Climate Action. [*Link*](https://americas-grant.hcltech.com/)
+
+(financiamiento-de-proyectos-de-adaptacion-al-cambio-climatico)=
+## Financiamiento de proyectos de adaptación al cambio climático
+
+-   ¿Qué es el financiamiento climático?. DNP. [*Link*.](https://mrv.dnp.gov.co/MRV/Paginas/Que-es-el-financiamiento-clim%C3%A1tico.aspx)
+-   Estrategia Nacional de Financiamiento Climático. [*Link*](https://mrv.dnp.gov.co/Publicaciones/Documents/ESTRATEGIA%20NACIONAL%20DE%20FINANCIAMIENTO%20ClIM%C3%81TICO.pdf). [*Link*](http://www.cambioclimatico.gov.co/sala-de-prensa/-/asset_publisher/0vf4WcNOcZT7/content/entrega-del-marco-para-la-estrategia-colombiana-de-financiamiento-climatico-).
+    -   Directorio de fuentes de financiamiento climático nacionales (DNP). [*Link*](https://colaboracion.dnp.gov.co/CDT/Ambiente/Finanzas%20del%20Clima/Anexo%20-%20Directorio%20Fuentes%20de%20Financiamiento%20Nov%202018.pdf).
+    -   Guía de uso del directorio. [*Link*](https://colaboracion.dnp.gov.co/CDT/Ambiente/Finanzas%20del%20Clima/Guia%20metodologica%20Directorio%20Fuentes%20de%20Financiamiento%20Financiamiento%20Climatico%202018.pdf).
+    -   MRV de financiamiento climático. [*Link*](https://mrv.dnp.gov.co/Paginas/inicio.aspx).
+-   Financiamiento climático y NDCs en América Latina: guía para facilitar el acceso a fuentes internacionales. Euroclima. [*Link*](https://euroclimaplus.org/seccion-publicaciones/tipo-de-documentos/estudios-tematicos-publicaciones/financiamiento-climatico-y-ndcs-en-america-latina-guia-para-facilitar-el-acceso-a-fuentes-internacionales).
+-   The Climate Toolbox. [*Link*](https://ndcpartnership.org/ndc-toolbox).
+-   Financiamiento climático en Colombia - monitoreo, reporte y verificación (MRV) DNP. [*Link*](https://mrv.dnp.gov.co/Paginas/inicio.aspx).
+-   Alianza del Pacífico MRV.
+    -   **Punto de partida y sostenibilidad del MRV de financiamiento climático en Colombia**. Serie de reportes de línea base. [*Link*](https://drive.google.com/drive/folders/1QImxNTvMPFGxAyp5kP25urF4IOvGdJ4E).
+-   Green Climate Fund. [*Link*](https://www.greenclimate.fund/).
+    -   Funding Proposal template. [*Link*](https://www.greenclimate.fund/document/funding-proposal-template).
+-   COP26: Delivering on \$100 billion climate finance. [*Link*](https://commonslibrary.parliament.uk/cop26-delivering-on-100-billion-climate-finance/).
+-   The broken \$100-billion promise of climate finance — and how to fix it. Nature 2021. [*Link*](https://www.nature.com/articles/d41586-021-02846-3).
+-   COP26: where does all the climate finance money go? [*Link*](https://www.ft.com/content/d9e832b7-525b-470b-89db-6275853315dd).
+-   The Playbook for Climate Finance. [*Link*](https://www.nature.org/en-us/what-we-do/our-insights/perspectives/climate-finance-playbook-guide/?src=s_p.gc.x.cop26.stake).
+
+(experiencias-de-uso-del-sistema-de-monitoreo-reporte-y-verificacion.-mrv-de-financiamiento-climatico)=
+## Experiencias de uso del sistema de Monitoreo, Reporte y Verificación. MRV de financiamiento climático
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/6F4HePeKyRY
+:width: 100%
+Experiencias de uso del sistema de Monitoreo, Reporte y Verificación. MRV de financiamiento climático
+```
+
+```{iframe} https://www.youtube.com/embed/WkazUJ2PKvc
+:width: 100%
+VII Evento Finanzas del Clima 2020 - Día 3
+```
+::::
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/v-vW85uL2_w
+:width: 100%
+Grupo de Finanzas del Clima. Sesión 1
+```
+
+```{iframe} https://www.youtube.com/embed/tqwHVUkbySk
+:width: 100%
+Grupo de Finanzas del Clima. Sesión 2.
+```
+::::
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/LBReqhV9wsU
+:width: 100%
+Curso Finanzas del Clima
+```
+
+```{iframe} https://www.youtube.com/embed/0ukzcQFihoI
+:width: 100%
+Finanzas del Clima 2022
+```
+::::
+
+-   Curso virtual Finanzas del Clima. DNP. [*Link*](https://finanzasdelclima.dnp.gov.co/Paginas/Curso-Finanzas-del-Clima-2021.aspx)
+
+(mitigacion)=
+# Mitigación
+
+-   Mitigación: reducción de las emisiones de gases de efecto invernadero.
+-   Mitigación (Ley 1931)
+    -   ***Mitigación de Gases de Efecto Invernadero:** Es la gestión que busca reducir los niveles de emisiones de gases de efecto invernadero en la atmósfera a través de la limitación o disminución de las fuentes de emisiones de gases de efecto invernadero y el aumento o mejora de los sumideros y reservas de gases de efecto invernadero. Para efectos de esta ley, la mitigación del cambio climático incluye las políticas, programas, proyectos, incentivos o desincentivas y actividades relacionadas con la Estrategia Colombiana de Desarrollo Bajo en Carbono y la Estrategia Nacional de REDD+ (ENREDO+)*
+-   **Nationally Determined Contributions.**
+    -   The Climate Toolbox. [*Link*](https://ndcpartnership.org/ndc-toolbox).
+
+(adaptacion)=
+# Adaptación
+
+-   Adaptación: estrategias a largo plazo para reducir la exposición, la susceptibilidad y mejorar la capacidad de afrontamiento de las comunidades a los peligros y amenazas del cc.
+-   Adaptación (Ley 1931)
+    -   ***Adaptación al cambio climático:** Es el proceso de ajuste a los efectos presentes y esperados del cambio climático. En ámbitos sociales de decisión corresponde al proceso de ajuste que busca atenuar los efectos perjudiciales y/o aprovechar las oportunidades beneficiosas presentes o esperadas del clima y sus efectos. En los socioecosistemas, (sic) el proceso de ajuste de la biodiversidad al clima actual y sus efectos puede ser intervenido por la sociedad con el propósito de facilitar el ajuste al clima esperado.*
+
+(soluciones-basadas-en-la-naturaleza)=
+# Soluciones basadas en la naturaleza
+
+-   IUCN **Nature-based Solutions for people and plane**t. [*Link*](https://www.iucn.org/theme/nature-based-solutions).
+
+-   IUCN Global Standard for NbS. [*Link*](https://www.iucn.org/theme/nature-based-solutions/resources/iucn-global-standard-nbs)
+
+-   MOOC-Nature-based Solutions for Disaster and Climate Resilience. [*Link*](https://www.edx.org/course/nature-based-solutions-for-disaster-and-climate-resilience).
+
+-   EbA tools navigator. [*Link*](https://toolsnavigator.friendsofeba.com/search?).
+
+-   PEDRR Ecosystem for Disaster Risk Reduction and Adaptation. [*Link*](https://pedrr.org/).
+
+-   Putting Nature to Work: Integrating Green and Gray Infrastructure for Water Security and Climate Resilience. World Bank. [*Link*](https://www.worldbank.org/en/news/feature/2019/03/21/green-and-gray). [*Link*](https://www.worldbank.org/en/news/infographic/2019/03/21/green-gray).
+
+-   Nature-based Solutions: Scaling Private Sector Uptake for Climate Resilient Infrastructure in Latin America and the Caribbean. 2019. IADB. [*Link*](https://publications.iadb.org/en/nature-based-solutions-scaling-private-sector-uptake-climate-resilient-infrastructure-latin-america).
+
+-   Nature-based Solutions vital for risk governance. UNDRR. [*LInk*](https://www.undrr.org/news/nature-based-solutions-vital-risk-governance).
+
+-   Words into Action: Nature-based solutions for disaster risk reduction. [*Link*](https://www.undrr.org/publication/words-action-nature-based-solutions-disaster-risk-reduction).
+
+-   Nature-Based Solutions to Climate Change Adaptation in Urban Areas. 2017. [*Link*](https://link.springer.com/book/10.1007/978-3-319-56091-5).
+
+    -   Integrating the Grey, Green, and Blue in Cities: Nature-Based Solutions for Climate Change Adaptation and Risk Reduction. [*Link*](https://link.springer.com/chapter/10.1007/978-3-319-56091-5_6).
+
+-   Autores clave
+
+    -   Timon McPhearson. [*Link*](https://scholar.google.com/citations?user=RAHabGIAAAAJ&hl=en&oi=sra).
+    -   Yaella Depietri. [*Link*](https://scholar.google.com/citations?user=cy82iOgAAAAJ&hl=en&oi=sra).
+
+-   Herramienta para la gestión de los riesgos climáticos en el sector empresarial. Fondo Acción. [*Link*](https://fondoaccion.org/2021/09/15/herramienta-para-la-gestion-de-los-riesgos-climaticos-en-el-sector-empresarial/).
+
+    -   Noticia en La República [*Link*](https://www.larepublica.co/empresas/empresas-nacionales-podran-autoevaluar-su-proceso-de-adaptacion-al-cambio-climatico-3337089).
+    -   Casos de estudio en adaptación al cambio climático. [*Link*](https://fondoaccion.org/2021/09/15/herramienta-para-la-gestion-de-los-riesgos-climaticos-en-el-sector-empresarial/).
+
+-   Curso SbN en ciudades - Clase #1: Términos y conceptos clave sobre SbN. [*Link*](https://cityadapt.com/webinar/curso-sbn-en-ciudades-clase-1-terminos-y-conceptos-clave-sobre-sbn/). [*Link*](https://www.youtube.com/watch?v=qfSqfxV3GuU&list=PL6A3t8fdYVUKJ-qykhCoBa1IqkmrfmtHM&index=3).
+
+-   **UICN** - Eco-DRR: What are IUCN's solutions?. [*Link*](https://www.iucn.org/es/node/24798).
+
+-   Disaster Risk Reduction. [*Link*](https://www.iucn.org/es/node/19177).
+
+-   **ONU.** Programa para el medio ambiente. Ecosystem-based disaster risk reduction. [*Link*](https://www.unenvironment.org/explore-topics/disasters-conflicts/what-we-do/risk-reduction/ecosystem-based-disaster-risk).
+
+-   **World bank**. Nature-based Solutions: a Cost-effective Approach for Disaster Risk and Water Resource Management. [*Link*](https://www.worldbank.org/en/topic/disasterriskmanagement/brief/nature-based-solutions-cost-effective-approach-for-disaster-risk-and-water-resource-management).
+
+-   
+
+-   
+
+Building Ambition and Rigour on Nature-based Solutions to Climate Change
+
+Escalando las Soluciones basadas en la Naturaleza en las políticas públicas de AL y el Caribe
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/2BgupOmPNOA
+:width: 100%
+Building Ambition and Rigour on Nature-based Solutions to Climate Change
+```
+
+```{iframe} https://www.youtube.com/embed/RVEkVELlsBY
+:width: 100%
+Escalando las Soluciones basadas en la Naturaleza en las políticas públicas de AL y el Caribe
+```
+::::
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/N_-1uzRt6sU
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/qfSqfxV3GuU
+:width: 100%
+```
+::::
+
+-   **Curso "Integración de Soluciones Basadas en la Naturaleza (SBN) en la planificación urbana. 2022. [*Link*](https://www.youtube.com/@solucionesbasadasenlanatur3309/streams)**
+    -   Sesión 1. Introducción Curso "INTEGRACIÓN DE SBN EN LA PLANIFICACIÓN URBANA" - Carolina Figueroa. [*Link*](https://youtu.be/NyPRZeD3fEg).
+    -   Sesión 2. Biodiverciudades: Su enfoque y el papel de las SBN en su materialización. Diana Ruiz. [*Link*](https://youtu.be/6-yWAeuiYtQ).
+    -   Sesión 3: Oferta y demanda de soluciones basadas en la naturaleza en ciudades - Cristina Franco. [*Link*](https://youtu.be/puahhZiUB_s).
+    -   Sesión 4: Herramientas de lectura y análisis espacial para la planificación urbana - Esteban Rossi. [*Link*](https://youtu.be/8YTACghti3s).
+    -   Sesión 5: Análisis de Vulnerabilidad y adaptación al cambio climático -Manuel Winograd -Sergio Angon. [*Link*](https://youtu.be/g9pVoC7fzoo).
+    -   Sesión 6: Ciudad futuro y Soluciones Basadas en la Naturaleza. [*Link*](https://youtu.be/LKg0PU9ten4).
+    -   Sesión 7: Sostenibilidad y resiliencia de las ciudades colombianas - Camila Londoño (IDOM). [*Link*](https://www.youtube.com/watch?v=QGP8RfrrH9o).
+    -   Sesión 8. Priorización de áreas para crear SBN en áreas Urbanas. [*Link*](https://www.youtube.com/watch?v=N14LDQhUyyI).
+    -   Sesión 9: Conversatorio ecología y paisajismo- Juan Carlos Caicedo, Edgar Mazo, Diana Wiesner. [*Link*](https://www.youtube.com/watch?v=sdyVKo83Ayk).
+    -   Sesión 10: Principios de paisaje urbano y periurbano - Gloria Aponte. [*Link*](https://www.youtube.com/watch?v=QHIu9o6c5zA).
+    -   Sesión 11: Gestión y valoración de los servicios ecosistémicos urban- Erik Gomez-Baggethun. [*Link*](https://www.youtube.com/watch?v=UKkqpd9AkOQ).
+    -   Sesión extra: CityAdapt - SBN en ciudades de Centro América- Marta Moneo y Leyla Zelaya. [*Link*](https://www.youtube.com/watch?v=5j9Nx9adRYw).
+    -   Sesión 12: Humedales y SUDS como SBN para la adaptación al cambio climático. [*Link*](https://www.youtube.com/watch?v=TUdpgVLNE1g).
+    -   Sesión 13: Soluciones Basadas en la Naturaleza en herramientas de planificación urbana y periurbana. [*Link*](https://www.youtube.com/watch?v=K1zGJzC2i1Q).
+    -   Sesión 14. Oportunidades y desafíos para incorporar SBN en formulación y contratación de proyectos. [*Link*](https://www.youtube.com/watch?v=dQltoMs5B1U).
+    -   Sesión 15: Financiación de las SBN a través del sector público - Oscar Perez. [*Link*](https://www.youtube.com/watch?v=txCr73eLzlk).
+    -   Sesión 16: Oportunidades de financiación de las SBN a través del sector privado. [*Link*](https://www.youtube.com/watch?v=_inpd7_wYTY).
+
+**TEMAS DE ACTUALIDAD**
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/NyPRZeD3fEg
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/6-yWAeuiYtQ
+:width: 100%
+```
+::::
+
+-   The Great Displacement. Climate Change and the Next American Migration. [*Link*](https://www.simonandschuster.com/books/The-Great-Displacement/Jake-Bittle/9781982178253).
+-   La movilidad humana derivada de desastres y el cambio climático en Centroamérica. 2021. [*Link*](https://kmhub.iom.int/es/biblioteca-virtual/la-movilidad-humana-derivada-de-desastres-y-el-cambio-climatico-en-centroamerica).
+
+(innovacion)=
+# Innovación
+
+```{iframe} https://www.youtube.com/embed/Svldpo8CueA
+:width: 100%
+Accelerating climate innovation
+```
+
+-   Events at the GCF-GEF Pavilion in the Area C P122 in the Blue Zone. [*Link*](https://gcfgefcop.org/programme).
+
+(recursos-de-educacion)=
+# Recursos de educación
+
+-   Escuela de formación en cambio climático MinAmbiente. [Link](https://escueladeformacion.minambiente.gov.co/index.php).
+
+(metodos-colaborativos-para-proyectos)=
+# Métodos colaborativos para proyectos
+
+-   Six modes of co-production for sustainability. Nature 2021. [*Link*](https://www.nature.com/articles/s41893-021-00755-x#citeas)
+    -   researching solutions
+
+    -   empowering voices
+
+    -   brokering power
+
+    -   reframing power
+
+    -   navigating differences
+
+    -   reframing agency
+-   Using the Knowledge to Action Framework in practice: a citation analysis and systematic review. Implementation Science, 2014. [*Link*](https://implementationscience.biomedcentral.com/articles/10.1186/s13012-014-0172-2).
+-   Knowledge-to-Action (KTA) Framework. WHO. [*Link*](https://www.who.int/reproductivehealth/topics/best_practices/greatproject_KTAframework/en/)
+
+(carbono)=
+## Carbono
+
+-   Balance de carbono
+    -   Global Carbon Budget 2021. [*Link*](https://essd.copernicus.org/preprints/essd-2021-386/).
+-   The Global South Climate Database. [*Link*](https://www.carbonbrief.org/global-south-climate-database/).
+
+(indicadores-ambientales)=
+### Indicadores ambientales
+
+-   Environmental indicators, modelling and outlooks. OECD. [*Link*](https://www.oecd.org/env/indicators-modelling-outlooks/).
+
+(modelamiento-ecologico)=
+### Modelamiento ecológico
+
+-   Species distribution models. [Link](http://bccvl.org.au/).
+-   Niche modeling videos. [*Link*](https://www.youtube.com/user/PATA0421/videos).
+
+(problemas-ambientales)=
+### Problemas ambientales
+
+-   Deforestation and Coca Cultivation Rooted in Twentieth-Century Development Projects. Bioscience. 2016. [*Link*](http://bioscience.oxfordjournals.org/content/early/2016/09/22/biosci.biw118.abstract).
+-   Brazil's worst mining disaster: Corporations must be compelled to pay the actual environmental costs. Ecological Applications, 2016. [*Link*](http://onlinelibrary.wiley.com/doi/10.1002/eap.1461/abstract;jsessionid=06DF010B75DB911D484358CEFFD4838E.f01t01#.WA-vlaxwyT8.twitter).
+
+(atribucion)=
+# Atribución
+
+-   Advances in attribution. Nature. 2024. [*Link*](https://www.nature.com/articles/s41558-024-02189-7)
+
+-   10: Detection and Attribution of Climate Change: from Global to Regional. IPCC. [*Link*](https://www.ipcc.ch/report/ar5/wg1/detection-and-attribution-of-climate-change-from-global-to-regional/)
+
+-   What is Attribution?. NOAA. [*Link*](https://psl.noaa.gov/csi/whatis/)
+
+```{iframe} https://www.youtube.com/embed/_9LL2X3Uayc
+:width: 100%
+Qué es la atribución del
+```

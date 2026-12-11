@@ -37,7 +37,7 @@ Riesgo volcánico: instituciones nacionales de monitoreo, actividad reciente y r
 ::::
 
 ::::{card} Sismicidad de Colombia
-:link: https://mromerot.github.io/web/grd/geologicas/sismicidad-colombia.html
+:link: /desastres/geologicas/sismicidad-colombia.ipynb
 
 ```{image} ../recursos-mrweb/grd/images/hips2025.png
 ```

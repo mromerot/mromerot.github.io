@@ -1,0 +1,581 @@
+---
+title: Conocimiento del riesgo de desastres
+lang: es
+---
+
+<!-- Migrado de MR-Web: grd/conocimientodelriesgo.qmd → desastres/conocimientodelriesgo.md (scripts/qmd_a_myst.py) -->
+
+```{figure} https://www.quindio.gov.co/home/docs/items/item_107/gestion_del_riesgo.jpg
+:width: 450
+:align: center
+Procesos de la gestión del riesgo de desastres acorde con la ley 1523 de 2012
+```
+
+- Ley 1523 de 2012. Por la cual se adopta la Política Nacional de Gestión del Riesgo de Desastres y se establece el Sistema Nacional de Gestión del Riesgo de Desastres y se dictan otras disposiciones. [*Link*](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=47141)*.* - Decreto [1807](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=59488). [pdf](http://portal.gestiondelriesgo.gov.co/Documents/SRR/decrerto_1807_19_%20septiembre_2014.pdf#search=Decreto%201807)
+- Decreto Ley 4147 de 2011. [*Link*](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=44600#:~:text=Enti%C3%A9ndase%20la%20gesti%C3%B3n%20del%20riesgo,desastres%2C%20con%20el%20prop%C3%B3sito%20expl%C3%ADcito) - Ley 1931 de 2018 (Ley de cambio climático) por la cual se establecen directrices para la Gestión del Cambio Climático. Ver glosario. [*Link*](https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=87765).
+- Plan Nacional de Gestión del Riesgo 2015-2025. Sistema Nacional para la Gestión del Riesgo de Desastres [*Link*](http://portal.gestiondelriesgo.gov.co/Paginas/Plan-Nacional-de-Gestion-del-Riesgo.aspx).
+- Visor de desastres y emergencias. UNGRD. 2023. [*Link*](https://lookerstudio.google.com/reporting/a850fdeb-1229-4623-8a35-13895d4ec484).
+- Visor de información territorial para Municipios. UNGRD. [*Link*](https://lookerstudio.google.com/u/0/reporting/80f58632-3355-46d1-8177-a765552fef91/page/mqD7D)
+
+(introduccion-a-la-grd)=
+# Introducción a la GRD
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/GAMzrlqlRis
+:width: 100%
+What is the critical infrastructure that keeps society running? \| UNDRR. [*Lista*](https://www.youtube.com/playlist?list=PLBDwPnveHho86Fndz-Q2XRiER5IWicESC)
+```
+
+```{iframe} https://www.youtube.com/embed/xjlPmSXj24Y
+:width: 100%
+Integrated Approach to Disaster Risk Management:Prevent, Residual risk Prepare, Respond, Recover Videos introductorios
+```
+::::
+
+(amenazas)=
+# Amenazas
+
+- The 2025 update of the UNDRR-ISC Hazard Information Profiles (HIPs). 2025. [*Link*](https://www.preventionweb.net/publication/2025-update-undrr-isc-hazard-information-profiles-hips)
+  - Hazard Information Profiles (HIPs) online reference. [*Link*](https://www.preventionweb.net/drr-glossary/hips).
+
+(monitoreo-de-las-amenazas)=
+## Monitoreo de las amenazas
+
+(visores-colombia)=
+### Visores Colombia
+
+- SAMA Antioquía. DAGRAN. [*Link*](https://dagran.antioquia.gov.co/sama)*.*
+- SIATA. Valle de Aburrá. [*Link*](https://siata.gov.co/sitio_web/index.php/).
+
+(recursos)=
+### Recursos
+
+- Remote Sensing Tutorials. Government of Canada. [*Link*](https://www.nrcan.gc.ca/maps-tools-and-publications/satellite-imagery-and-air-photos/tutorial-fundamentals-remote-sensing/9309).
+- Gee-community-catalog. [*Link*](https://gee-community-catalog.org/).
+- Geemap. [*Link*](https://geemap.org/#introduction).
+- Cloud-Based Remote Sensing with Google Earth Engine: Fundamentals and Applications. [*Link*](https://www.eefabook.org/)
+
+(escenarios-de-riesgo)=
+## Escenarios de riesgo
+
+- Effectiveness of California earthquake scenarios in motivating mitigation. Earthquake spectra. 2025. [*Link*](https://journals.sagepub.com/doi/abs/10.1177/87552930241312712).
+
+```{iframe} https://www.youtube.com/embed/jalz-bcZjWE
+:width: 100%
+SimCenter: A computational framework to simulate the impacts of natural hazards
+```
+
+(lecturas)=
+## Lecturas
+
+- Rethinking policy on high mountain cascading hazards. Nature Geoscience. 2025. [*Link*](https://www.nature.com/articles/s41561-025-01834-w).
+
+  - *"Marcos globales como el Marco de Sendai y los Objetivos de Desarrollo Sostenible de las Naciones Unidas siguen tratando los multiamenazas como eventos individuales coexistentes, en lugar de como interacciones en cascada\^[6,7](https://www.nature.com/articles/s41561-025-01834-w#ref-CR7 "Los 17 objetivos. Naciones Unidas https://sdgs.un.org/goals (2025).")[.](https://www.nature.com/articles/s41561-025-01834-w#ref-CR6 "Marco de Sendai para la Reducción del Riesgo de Desastres 2015-2030 (Oficina de las Naciones Unidas para la Reducción del Riesgo de Desastres, 2015).") Igualmente\^ crítico es que las políticas tampoco tienen suficientemente en cuenta la frecuencia y la magnitud de los fenómenos extremos que cambian con el clima, lo que significa que los intervalos de recurrencia de los peligros estimados a partir de estadísticas históricas ya no representan con precisión el riesgo. Sin un cambio fundamental de perspectiva, las políticas, y por ende su implementación, seguirán subestimando la magnitud y la complejidad de las interacciones en cascada, especialmente en las regiones de alta montaña."*
+
+(vulnerablidad)=
+# Vulnerablidad
+
+(fisica)=
+## Física
+
+- The use of empirical vulnerability functions to assess the response of buildings to tsunami impact: Comparative review and summary of best practice. Tarbotton, et al. Earth Science Reviews. [*Link*](https://www.sciencedirect.com/science/article/abs/pii/S0012825215000112?via%3Dihub)
+
+(social)=
+## Social
+
+- Indicador de Condiciones de Vulnerabilidad Urbana. 2023. GFDRR. [*Link*](https://www.gfdrr.org/en/publication/urban-vulnerability-index-colombia).
+- Lineamientos para el análisis de la vulnerabilidad social en los estudios de la gestión municipal del riesgo de desastres. UNGRD. 2017. [*Link*](https://repositorio.gestiondelriesgo.gov.co:8443/handle/20.500.11762/24756).
+
+[PDC. Vulnerability Indicators](https://analytics.pdc.org/global-risk-index/). PDC’s vulnerability analysis measures the physical, environmental, social, and economic conditions and processes that increase susceptibility of communities and systems to the damaging effects of hazards. Multiple factors influencing disaster outcomes, including those linked to poverty and development, are considered in the analysis.
+
+```{iframe} https://public.tableau.com/shared/R2D23ZFPD?:embed=y&:showVizHome=no
+:width: 100%
+```
+
+(articulos-cientificos)=
+## Artículos científicos
+
+- Análisis espacial de las condiciones de vulnerabilidad social, económica, física y ambiental en el territorio colombiano. Perspectiva Geográfica, 2017. [*Link*](https://revistas.uptc.edu.co/index.php/perspectiva/article/view/5956)
+- We need to predict the people disasters will hit, not just the places. Nature 2025. [*Link*](https://www.nature.com/articles/d41586-025-01968-2).
+- Territorial vulnerability assessment frame in Colombia: Disaster risk management. Villegast et al. 2017. IJDRM. [*Link*](https://www.sciencedirect.com/science/article/abs/pii/S2212420916305210?via%3Dihub)*.*
+- Framing vulnerability, risk and societal responses: the MOVE framework. Natural Hazards. 2013. [*Link*](https://link.springer.com/article/10.1007/s11069-013-0558-5).
+- Social vulnerability in Colombia. 2020. IJDRR. [*Link*](https://www.sciencedirect.com/science/article/abs/pii/S2212420920313741). \*\*\*
+- Social vulnerability in a multi-hazard context: a systematic review. Environmental Research Letters. 2022. [*Link*](https://iopscience.iop.org/article/10.1088/1748-9326/ac5140).
+- Cardona, O.D.: The need for rethinking the concepts of vulnerability and risk from a holistic perspective: a necessary review and criticism for effective risk management. In: Indicators of Risk Management and Vulnerability Reduction: Case Studies in Latin American Urban Areas, United Nations University, Institute for Environment and Human Security (2011). [*Link*](https://www.researchgate.net/publication/254267457_The_Need_for_Rethinking_the_Concepts_of_Vulnerability_and_Risk_from_a_Holistic_Perspective_A_Necessary_Review_and_Criticism_for_Effective_Risk_Management1).
+- Explaining differential vulnerability to climate change: A social science review. Wires Climate Change. 2018. [*Link*](https://wires.onlinelibrary.wiley.com/doi/10.1002/wcc.565).
+- Understanding human vulnerability to climate change: A global perspective on index validation for adaptation planning. [Science of The Total Environment](https://www.sciencedirect.com/journal/science-of-the-total-environment). 2022. [*Link*](https://www.sciencedirect.com/science/article/pii/S0048969721051408).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/gRnvx75D0W8
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/IJ821FSOJlI
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/xDrZlxeNt3w
+:width: 100%
+```
+::::
+
+(evaluacion-del-riesgo)=
+# Evaluación del riesgo
+
+::::{tab-set}
+
+(revision-metodos)=
+:::{tab-item} Revisión Métodos
+
+[![](images/BID.png){width="200"}](https://publications.iadb.org/es/revision-de-metodos-y-herramientas-de-software-para-evaluacion-de-riesgo-de-desastres)
+
+Revisión de métodos y herramientas de software para evaluación de riesgo de desastres. [*Link*](https://publications.iadb.org/es/revision-de-metodos-y-herramientas-de-software-para-evaluacion-de-riesgo-de-desastres)
+
+(tab-b)=
+:::
+:::{tab-item} Tab B
+
+Content for `Tab B`
+:::
+::::
+
+(metodologias)=
+## Metodologias
+
+- Understanding disaster risk: foundational concepts and principles. UNDRR. [*Link*](https://www.preventionweb.net/understanding-disaster-risk#components).
+
+  - Why reducing risk matters
+  - Components of risk
+  - Risk drivers
+  - Key concepts
+  - The DRR glossary
+  - Engage in DRR
+
+- Disaster, Planning and Development: Managing Natural Hazards to Reduce Loss. OEA. [*Link*](https://www.oas.org/DSD/publications/Unit/oea54e/begin.htm#Contents)*,* [*Link*](https://www.oas.org/DSD/publications/Unit/oea54e/ch13.htm).
+
+- Bernal G.A., Cardona OD., Marulanda M.C., Carreño ML. (2021) Dealing with Uncertainty Using Fully Probabilistic Risk Assessment for Decision-Making. In: Eslamian S., Eslamian F. (eds) Handbook of Disaster Risk Reduction for Resilience. Springer, Cham. <https://doi.org/10.1007/978-3-030-61278-8_14>
+
+- Oregon Natural Hazards Risk Assessment Upgrade. [*Link*](https://www.oregon.gov/lcd/nh/pages/risk-assessment-upgrade.aspx)*. [Link](https://www.oregon.gov/lcd/NH/Pages/Mitigation-Plan-Update.aspx). [Youtube](https://www.youtube.com/playlist?list=PLtwNVSIg2TZiYZBdo5pRNY7bsx9dp5PF1)*
+
+- How to develop a risk and vulnerability assessment. 2025. JRC. [*Link*](https://publications.jrc.ec.europa.eu/repository/handle/JRC142117)
+
+```{image} images/Oregon.webp
+:width: 500
+```
+
+(metodologias-de-fema)=
+## Metodologías de FEMA
+
+- National Risk Index Documentation. [*Link*](https://www.fema.gov/flood-maps/products-tools/national-risk-index).
+- National Risk Index for Natural Hazards. [*Visor*](https://hazards.fema.gov/nri/map).
+- [National Risk Index Hazard Info Table](https://www.arcgis.com/home/item.html?id=1cb56c682f6f4ce08a07ff372a7908b0#)
+- Updating the Indicators of Disaster Risk and Risk Management for the Americas. 2011. [*Link*](https://www.idrimjournal.com/article/11719-updating-the-indicators-of-disaster-risk-and-risk-management-for-the-americas).
+- Earthquake Hazard Maps. [*Link*](https://www.fema.gov/es/emergency-managers/risk-management/earthquake/hazard-maps).
+- Flood Map. [*Link*](https://www.fema.gov/glossary/flood-map).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/9e0MjJCRmlw
+:width: 100%
+Physical and social vulnerability for the multi-hazard risk analysis of components and systems
+```
+
+```{iframe} https://www.youtube.com/embed/TpOX6iZfrnk
+:width: 100%
+Mapping Risk: The National Risk Index for Natural Hazards
+```
+
+```{iframe} https://player.vimeo.com/video/1125240152
+:width: 100%
+Risk Modeling and Management for Natural Disasters: Innovation by the Numbers. [*Link*](https://www.nationalacademies.org/event/45862_10-2025_risk-modeling-and-management-for-natural-disasters-innovation-by-the-numbers?status=attended&eventID=295324&ID=59353658#webcast)
+```
+::::
+
+(herramientas-para-el-analisis-de-riesgos)=
+## Herramientas para el análisis de riesgos
+
+- The CAPRA (Probabilistic Risk Assessment) Platform. [*Link*](https://ecapra.org/).
+- **Cuadernos de trabajo** ([ver repositorios](https://mromerot.github.io/web/grd/repositorios.html))
+- **Software**
+  - WORLD BANK CLIMATE AND DISASTER RISK SCREENING TOOLS. [*Link*](https://climatescreeningtools.worldbank.org/)
+  - Risk Data Library. Country Climate & Disaster Risk Screening Tools. [*Link*](https://gfdrr.github.io/CCDR-tools/home.html#).
+  - Risk Changes. An open-source Spatial Decision Support tool for the analysis of Dynamic Multi-Hazard risk. [Link.](https://riskchanges.org/app/#/app)
+    - Documentation. [*Link*](https://sdss-documentation.readthedocs.io/en/latest/)*.*
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/xi1CbjxIfNU
+:width: 100%
+Introduction
+```
+
+```{iframe} https://www.youtube.com/embed/Q3bXq9YZN-Q
+:width: 100%
+Hazard
+```
+::::
+
+- **Artículos científicos**
+
+  - A review of risk analysis methods for natural disasters. Nat Hazards 100, 571–593. Sun, R. et al. 2020. [Link](https://doi.org/10.1007/s11069-019-03826-7)
+  - Hybrid loss exceedance curve (HLEC) for disaster risk assessment. Velazquez et al. 2020. [Link](https://link.springer.com/article/10.1007/s11069-013-1017-z)
+  - Assessing global exposure and vulnerability towards natural hazards: the Disaster Risk Index. Peduzzi, et al. 2009, Nat. Hazards Earth Syst. [Link](https://nhess.copernicus.org/articles/9/1149/2009/)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/xtkGBrkzpFI
+:width: 100%
+Lesson 2：Six steps of disaster risk assessment
+```
+
+```{iframe} https://www.youtube.com/embed/TGH4FMUIEHg
+:width: 100%
+Building resilience to compound and cascading disaster risks
+```
+
+```{iframe} https://www.youtube.com/embed/nVumCbPk5jg
+:width: 100%
+Webinar Modern Technology in Disaster Management: The Challenges
+```
+
+```{iframe} https://www.youtube.com/embed/y0NrU2Okn3c
+:width: 100%
+Integrated Risk management in Civil Protection
+```
+
+```{iframe} https://www.youtube.com/embed/cp-AhYEnb4w
+:width: 100%
+Modelo mundial de riesgo en la infraestructura
+```
+
+```{iframe} https://www.youtube.com/embed/D_y4oKbWdHI
+:width: 100%
+Risk Analysis for Civil Protection
+```
+
+```{iframe} https://www.youtube.com/embed/928a8sH-NRg
+:width: 100%
+Using Exceedance Probabilities for Disaster Management
+```
+
+Evaluación del riesgo
+::::
+
+(evaluacion-del-riesgo-en-la-infraestructura)=
+## Evaluación del riesgo en la infraestructura
+
+- Global Infrastructure Risk Model and Resilience Index. [*Link*](https://driconnect.cdri.world/e-learning/global-infrastructure-risk-model-and-resilience-index)
+
+(evaluacion-del-riesgo-en-la-infraestructura-escolar)=
+## Evaluación del riesgo en la infraestructura escolar
+
+- Webinar 'Community Hazard Risk Tools: Structural Fragility and Vulnerability and System Reliability Mapping' by the UNESCO Chair in DRR & RE, UCL. [*Link*](https://www.ucl.ac.uk/epicentre/news/2025/apr/community-hazard-risk-tools-structural-fragility-and-vulnerability-and-system).
+  - [Github repository](https://github.com/jieunbyun/mbnpy_tutorial).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/kco588k24Pw
+:width: 100%
+Community Hazard Risk Tools: Structural Frag. and Vuln. and System Reliability Mapping Day 1
+```
+
+```{iframe} https://www.youtube.com/embed/OG8-fhavhl0
+:width: 100%
+Day 2
+```
+::::
+
+(comunicacion-del-riesgo)=
+# Comunicación del riesgo
+
+```{figure} https://www.preventionweb.net/sites/default/files/2024-10/RiCA-Pocket-Guide-V7-27.09.24_Page_46_Image_0001.jpg
+:width: 800
+:align: left
+Comunicación del riesgo
+```
+
+- Disaster Risk Communication Hub. [*Link*](https://www.preventionweb.net/hubs/disaster-risk-communication-hub)
+- Global Platform elevates risk communication as essential for disaster risk reduction. 2025. [*Link*](https://www.undrr.org/news/global-platform-elevates-risk-communication-essential-disaster-risk-reduction).
+- Principles of Risk Communication Worksheets Now Available for Hazards Practitioners. Natural Hazard Center. [*Link*](https://hazards.colorado.edu/news/center-news/new-principles-of-risk-communication-worksheets-available-for-hazards-practitioners).
+- The SAGE Handbook of Risk Communication. 2014. [*Link*](https://books.google.com.co/books?hl=es&lr=&id=-3pZDwAAQBAJ&oi=fnd&pg=PT97&dq=social+construction+of+risk&ots=bWFFKqvkiI&sig=CXoZkM7Fb12-cvTGlAZIhJJZPBc&redir_esc=y#v=onepage&q&f=false).
+- First Responder Communication Strategies Interim Workshop. 2024. [*Link*](https://www.identitiesandcollectivebehaviour.com/interim-workshop)
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/BVBiE7x_yKg
+:width: 100%
+Effective disaster risk communication can save lives and livelihoods \| UNDRR
+```
+
+```{iframe} https://www.youtube.com/embed/gMDhH3B6vFE
+:width: 100%
+Response 1: Effective risk and warning communication during natural hazards
+```
+
+```{iframe} https://www.youtube.com/embed/8guftNAU7Kg
+:width: 100%
+Module 1.2: What is Risk Communication
+```
+
+Risk communication
+::::
+
+(percepcion-del-riesgo)=
+# Percepción del riesgo
+
+- The social-psychological determinants of climate change risk perceptions: Towards a comprehensive model. 2015. [*Link*](https://www.sciencedirect.com/science/article/abs/pii/S0272494414001170).\*\*\*
+- Risk perceptions of COVID-19 around the world. *Journal of Risk Research*. 2020. [*Link*](https://www.tandfonline.com/doi/full/10.1080/13669877.2020.1758193).
+- Determinants and Measurement of Climate Change Risk Perception, Worry, and Concern. *Climate Science.* 2017*. [Link](https://doi.org/10.1093/acrefore/9780190228620.013.318).*
+- The Feeling of Risk. New Perspectives on Risk Perception. Paul Slovic. 2010. [*Link*](https://www.routledge.com/The-Feeling-of-Risk-New-Perspectives-on-Risk-Perception/Slovic/p/book/9781849711487).
+- American Risk Perceptions: Is Climate Change Dangerous? 2005. [*Link*](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1540-6261.2005.00690.x).
+- Global Warming Risk Perceptions in India. 2020. [*Link*](https://onlinelibrary.wiley.com/doi/full/10.1111/risa.13574).
+- 2021 Global Risks Scientists’ Perceptions survey. [*Link*](https://council.science/current/news/open-call-for-nominations-2021-global-risks-scientists-perceptions-survey/).
+- Future Earth Risk Perception Report 2020. [*Link*](https://futureearth.org/wp-content/uploads/2020/02/RPR_2020_Report.pdf).
+- What shapes perceptions of climate change. 2010. [*Link*](https://wires.onlinelibrary.wiley.com/doi/10.1002/wcc.41).
+- Sentiment analysis. 2022. Text mining for information professionals. [*Link*](https://link.springer.com/chapter/10.1007/978-3-030-85085-2_7).
+- Lineamientos para el análisis de la vulnerabilidad social en los estudios de la gestión municipal del riesgo de desastres. UNGRD. 2017. [*Link*](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/24756).
+- **Colombia**
+  - Modelo de análisis de la vulnerabilidad psicosocial en la gestión del riesgo de desastres. 2017. [*Link*](https://doi.org/10.24857/rgsa.v11i2.1309).
+- **Investigadores**:
+  - Anthony Leiserowitz. [*Link*](https://scholar.google.com/citations?hl=en&user=Hom2eGsAAAAJ&view_op=list_works&sortby=pubdate).
+  - Paul Slovic. [*Link*](https://scholar.google.com/citations?hl=en&user=y8g8WY4AAAAJ&view_op=list_works).
+  - Douglas Paton. [*Link*](https://scholar.google.com/citations?hl=en&user=3luSZvYAAAAJ&view_op=list_works).
+  - Lennart Sjöberg. [*Link*](https://scholar.google.com/citations?user=SF8DdSoAAAAJ&hl=en&oi=sra).
+  - Sander van der Linden. [*Link*](https://scholar.google.com/citations?user=gUnA_QQAAAAJ&hl=en&oi=ao).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/dNgrKQo0gMg
+:width: 100%
+Risk perception in modern society
+```
+
+```{iframe} https://https://youtu.be/xDrZlxeNt3w
+:width: 100%
+Dr. Paul Slovic: How Risk and Emotions Affect Decision Making
+```
+
+```{iframe} https://www.youtube.com/embed/HuVZiEdMylk
+:width: 100%
+Why we disagree
+```
+
+```{iframe} https://www.youtube.com/embed/rvmcvAkoA_E
+:width: 100%
+Messaging for climate and weather disaster risk reduction
+```
+::::
+
+<video width="640" controls>
+
+<source src="https://d3c33hcgiwev3.cloudfront.net/7GphbYWUQVOqYW2FlOFTOw.processed/full/720p/index.webm?Expires=1752019200&Signature=gwkC~s6x1RwG5fsjEEMpKtbyqktTzUPkYSM1WZnk-WftZlJNtBxbe-U4gfl1k57JNJq-HVemoHWEDB~vTml6WfUmyTi-VWl-Qu0B2F9lEh3rYXZdLsTXhu5VaXg5ak54XNhCXaF3jbiFP0ilgIJm5RkvvzScCziJMae7rsVPtfs_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A" type="video/webm">
+
+</video>
+
+La percepción del riesgo y diversos abordajes de la gestión integral del riesgo. Coursera. [*Link*](https://www.coursera.org/lecture/gestion-riesgo/la-percepcion-del-riesgo-y-diversos-abordajes-de-la-gestion-integral-del-riesgo-8wR3Q).
+
+(riesgos-compuestos-en-cascada-y-sistemicos)=
+# Riesgos compuestos, en cascada, y sistémicos
+
+- Knowledge Action Network on Emergent Risks and Extreme Events. Risk Kan. [*Link*](https://www.risk-kan.org/). [Webinars](https://www.risk-kan.org/webinars/). [Working groups](https://www.risk-kan.org/workinggroups/).
+- Lecturas:
+  - Insurers Are Deserting Homeowners as Climate Shocks Worsen. NYT. 2024. [*Link*](https://www.nytimes.com/interactive/2024/12/18/climate/insurance-non-renewal-climate-crisis.html).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/cDcmNBtWguQ
+:width: 100%
+RiskKAN EWS for systemic risk webinar 1 - Communicating early warnings for systemic risk
+```
+
+```{iframe} https://www.youtube.com/embed/vSq7mV96U4s
+:width: 100%
+Lesson 1：Compound and cascading disaster risks. What are they?
+```
+
+```{iframe} https://www.youtube.com/embed/G3uzP7DOeSs
+:width: 100%
+Multi-(hazard) risks and cascading disasters in the context of climate
+```
+
+```{iframe} https://www.youtube.com/embed/5HG0CHm6M5o
+:width: 100%
+Systemic Disaster Risk Handbook
+```
+
+Compound, cascading and systemic risk
+::::
+
+(eventos-en-cascada)=
+## Eventos en cascada
+
+- Cascading hazards and compound disasters. NPJ Natural Hazards. 2025. [*Link*](https://www.nature.com/articles/s44304-025-00111-5)
+
+```{image} https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs44304-025-00111-5/MediaObjects/44304_2025_111_Fig1_HTML.png?as=webp
+:width: 300
+:align: center
+```
+
+(eventos-compuestos)=
+## Eventos compuestos
+
+- Guidelines for Studying Diverse Types of Compound Weather and Climate Events. 2021. [*Link*](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2021EF002340)
+- High impact compound events in Australia. [*Link*](https://climateextremes.org.au/high-impact-compound-events-in-australia/)
+- Significantly wetter or drier future conditions for one to two thirds of the world’s population. 2024. Nature Comm. [*Link*](https://www.nature.com/articles/s41467-023-44513-3)
+
+::::{grid} 2
+```{iframe} https://emanuele.bevacqua.eu/wp-content/uploads/2021/12/Bevacqua_AGU2021_video.mov
+:width: 100%
+[*Guidelines for studying diverse types of compound weather and climate events*](https://emanuele.bevacqua.eu/online-talks/)
+```
+
+Eventos compuestos
+::::
+
+(eventos-extremos)=
+## Eventos extremos
+
+- What is detection and attribution? ARC. [*Link*](https://climateextremes.org.au/what-is-detection-and-attribution/).
+- IPCC AR6. Weather and climate extreme events in changing climate. [*Link*](https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-11/)
+- TOP 10 THINGS TO KNOW ABOUT EXTREME EVENT ATTRIBUTION. Climate Central. [*Link*](https://www.climatecentre.org/wp-content/uploads/Top-10-Things-to-know-about-extreme-event-attribution.pdf)
+- Attribution of Extreme Events to Climate Change. Annual Review of Environment and Resourses. 2023. [*Link*](https://www.annualreviews.org/content/journals/10.1146/annurev-environ-112621-083538)
+- Climate-Informed Risk Assessment for Extreme Events. AGU 24. [*Link*](https://agu.confex.com/agu/agu24/meetingapp.cgi/Session/237701).
+- Alguna evidencia para Colombia. [*Link*](http://https//www.mdpi.com/2076-3417/14/5/1692). [*Link*](https://link.springer.com/article/10.1007/s41748-022-00337-7). [*Link*](https://www.sciencedirect.com/science/article/pii/S0022169423013471?via%3Dihub). [*Link*](https://link.springer.com/article/10.1007/s41748-022-00337-7). [*Link*](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1307549/full).
+
+(resiliencia)=
+# Resiliencia
+
+- Revisión sistemática sobre la capacidad de adaptación y resiliencia comunitaria ante desastres socionaturales en América Latina y el Caribe. 2023. REDER. [*Link*](https://doi.org/10.55467/reder.v7i2.132)
+- Enhancing social resilience to climate change impacts: progresses, constraints and opportunities. AGU 2025. [*Link*](https://meetingorganizer.copernicus.org/EGU25/session/53207).
+- Measuring resilience and recovery. 2016. IJDRR. [*Link*](https://www.sciencedirect.com/science/article/abs/pii/S2212420916300309)
+- A resilience glossary shaped by context: Reviewing resilience-related terms for critical infrastructures. 2023. IJDRR. [*Link*](https://www.sciencedirect.com/science/article/pii/S2212420923003734)
+- OXFAM. Resilience knowledge hub. The Future is a Choice Absorb, adapt, transform Resilience Capacities. [*Link*](https://oxfamilibrary.openrepository.com/bitstream/handle/10546/620178/gd-resilience-capacities-absorb-adapt-transform-250117-en.pdf)
+
+```{iframe} https://www.youtube.com/embed/7U3aWK-Q0Qk
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/xkc0Qui9V7M
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/cp-AhYEnb4w
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/M58wCBJ8mkQ
+:width: 100%
+```
+
+```{iframe} https://www.youtube.com/embed/ImG2hwRwqkQ
+:width: 100%
+Marco y Desarrollo reciente para la resiliencia ante desastres y la inteligencia de riesgos
+```
+
+```{iframe} https://www.youtube.com/embed/ImG2hwRwqkQ
+:width: 100%
+Marco y Desarrollo reciente para la resiliencia ante desastres y la inteligencia de riesgos
+```
+
+```{iframe} https://www.youtube.com/embed/uFTbgKSkTo4
+:width: 100%
+IFC's Building Resilience Index: The New Resilience Rating Scale
+```
+
+Videos sobre resiliencia
+
+(analisis-forense-de-desastres)=
+# Análisis forense de desastres
+
+- UNDRR. Disaster forensics: Learning from the past to build a resilient future. [*Link*](https://www.undrr.org/news/disaster-forensics-learning-past-build-resilient-future)
+- Disaster Forensics. Understanding Root Cause and Complex Causality. 2016. Springer. [*Link*](https://link.springer.com/book/10.1007/978-3-319-41849-0).
+- A systematic review of forensic approaches to disasters: Gaps and challenges. [*Link*](https://www.preventionweb.net/publication/systematic-review-forensic-approaches-disasters-gaps-and-challenges).
+- GAR Special Report 2024. Forensic Insights for Future Resilience: Learning from Past Disasters. [*Link*](https://www.undrr.org/gar/gar2024-special-report).
+
+::::{grid} 2
+```{iframe} https://www.youtube.com/embed/f3Mef5a6VAE
+:width: 100%
+Forensic Analysis
+```
+
+```{iframe} https://www.youtube.com/embed/QKRDeeAYeHk
+:width: 100%
+Forensic insights for future resilience
+```
+::::
+
+```{figure} https://www.undrr.org/sites/default/files/2024-09/Tree_Infographic.jpg
+:width: 350
+:align: left
+Root causes of risk. [UNDRR](https://www.undrr.org/gar/gar2024-special-report)
+```
+
+(disaster-forensics---undrr)=
+## Disaster Forensics - UNDRR
+
+Las siguientes preguntas describen un cuestionario simplificado para realizar un análisis forense de cualquier desastre. Las preguntas siguen los tres pasos clave de la metodología FORIN (Investigaciones Forenses de Desastres) (UNDRR. Disaster Forensics. [*Link*](https://www.undrr.org/disaster-forensics))
+
+::::::::{dropdown} **PASO 1 – COMPRENDER EL ADN DEL DESASTRE**
+
+Analizar los factores específicos de peligro, exposición y vulnerabilidad que hicieron de este desastre un desastre único y significativo. Esto implica un análisis descriptivo del peligro, la exposición, las condiciones inseguras y los patrones subsiguientes de daños, pérdidas e impacto.
+
+***¿Qué pasó? (Peligro)***
+
+- ¿Qué desencadenó el acontecimiento?
+
+- ¿El evento principal condujo a eventos secundarios relacionados? Por ejemplo, ¿causó el terremoto deslizamientos de tierra o roturas de presas que provocaron inundaciones?
+
+***¿Dónde se concentró el daño? (Exposición)***
+
+- ¿Cómo se expusieron los elementos sociales y ambientales?
+
+- ¿Cómo ha evolucionado la exposición a lo largo del tiempo y el espacio en relación con el desarrollo planificado o no planificado y las amenazas físicas?
+
+- ¿Las regulaciones de zonificación, los controles de uso del suelo y los códigos de infraestructura eran adecuados para los niveles de riesgo existentes en diferentes áreas?
+
+- ¿Los cambios en los niveles de exposición se debieron a decisiones sociales sobre la ubicación o a cambios en el entorno físico? ¿Cuál fue el papel de la deforestación, el diseño y la construcción urbana, o incluso el cambio climático?
+
+<!-- -->
+
+- ¿Cuál era la estructura social y económica de las comunidades expuestas?
+- ¿Cómo se distribuyeron las pérdidas y los daños entre diferentes áreas, grupos sociales y tipos de infraestructura?
+- ¿Qué factores influyeron en la expansión territorial? ¿Se ocuparon las zonas más seguras antes que las más vulnerables?
+- ¿Las leyes y normas ambientales abordaron las preocupaciones sobre peligros y vulnerabilidad?
+- ¿Existió una relación clara entre la exposición a peligros y los niveles de pobreza? ¿Cómo aumentaron los factores de riesgo crónicos (desempleo, mala salud, drogadicción o violencia personal y social) el riesgo y el impacto de los desastres?
+- ¿Existe una legislación adecuada a nivel nacional y local, incluidos códigos de construcción, aplicación y especificidad en cuestiones de gestión de riesgos?
+- ¿Existe un seguro contra pérdidas o responsabilidad civil? ¿Es obligatorio?
+- ¿Se integró la gestión del riesgo de desastres en otras áreas de políticas como la planificación urbana, la gestión ambiental y los seguros?
+- ¿Existen capacidades de investigación y educación centradas en la concientización sobre los riesgos y la cobertura de seguros?
+
+***¿Quién sufrió más y por qué? (vulnerabilidad)***
+
+- ¿Cómo contribuyeron el crecimiento y la distribución de la población en el pasado al desastre?
+
+- ¿Qué papel desempeñaron la degradación ambiental y el agotamiento de los servicios ecosistémicos?
+
+- ¿Cuáles fueron los impactos de la pobreza y la distribución del ingreso?
+
+***¿Qué fue resiliente?***
+
+¿Cuáles fueron los elementos institucionales y de gobernanza que contribuyeron a la resiliencia?
+
+**Resultado del Paso 1** = Identificación de las cadenas de ADN clave (puntos de inflexión únicos) que hicieron de este desastre algo único. La inclusión de relatos del desastre y conversaciones con las personas afectadas puede profundizar el análisis y proporcionar una visión realista de las acciones propuestas para la reducción del riesgo.
+
+::::::::
+
+::::::::{dropdown} **PASO 2 – TENDENCIAS FUTURAS**
+
+Analice más a fondo las áreas clave identificadas del ADN del desastre y prediga las posibles tendencias futuras hasta 2050. Por ejemplo, si la urbanización y los asentamientos informales fueron los principales contribuyentes a los daños causados ​​por las inundaciones, ¿cuáles son las tendencias actuales y futuras probables para la urbanización y los asentamientos informales?
+
+**Resultado del paso 2 =** Realizar un análisis de previsión futura para identificar qué áreas de riesgo actual es probable que aumenten en el futuro.
+
+::::::::
+
+::::::::{dropdown} **PASO 3 – APRENDIZAJE FORENSE**
+
+Facilitar un debate entre múltiples partes interesadas para revisar y refinar el análisis, creando conjuntamente políticas potenciales y acciones prácticas para reducir el riesgo asociado con cada cadena de ADN identificada, considerando los impactos del desastre y los escenarios futuros
+
+::::::::
+
+(lecturas-varias)=
+## Lecturas varias
+
+- The Hazards Posed by Mesoscale Lightning Megaflashes. [*Link*](https://doi.org/10.1175/EI-D-20-0016.1).
+- GMT Tutorial is an open source collection of \~65 tools for manipulating geographic and Cartesian data sets. [*Link*](https://www.iris.edu/hq/inclass/lesson/gmt_tutorial)
+- How smartphones are being used to monitor ageing bridges. [*Link*](https://www.weforum.org/agenda/2019/02/smartphone-sensors-keep-an-eye-on-crumbling-bridgesustralia).
+- THE COST OF DOING NOTHING. [*Link*](https://media.ifrc.org/ifrc/the-cost-of-doing-nothing/).
+- 97% de los POT no tiene estudios de amenazas y riesgo urbano. El Nuevo Siglo. [*Link*](https://www.elnuevosiglo.com.co/articulos/06-2020-97-delos-pot-no-tiene-estudios-de-amenazas-y-riesgo-urbano).
+- Los desastres no son naturales. El País. [*Link*](https://elpais.com/economia/2020-07-28/los-desastres-no-son-naturales.html).

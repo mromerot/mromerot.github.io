@@ -92,7 +92,8 @@ def locales(urls: list[str]) -> None:
         ok(f"{sum(u.startswith(URL_BASE) for u in set(urls))} páginas encontradas")
     propios = sorted(u for u in set(urls) if u.startswith("/"))
     for u in propios:
-        if not (RAIZ / (u[1:].split("#")[0] + ".md")).exists():
+        base = RAIZ / u[1:].split("#")[0]
+        if not (base.with_name(base.name + ".md").exists() or base.with_name(base.name + ".ipynb").exists()):
             mal(f"tarjeta a un artículo propio que no existe: {u}")
     if propios:
         ok(f"{len(propios)} páginas del portal con tarjeta (artículos propios y páginas migradas)")
@@ -150,7 +151,7 @@ def compilado() -> None:
             yield from archivos(e.get("children", []))
     toc = list(archivos(yaml.safe_load((RAIZ / "myst.yml").read_text(encoding="utf-8"))["project"]["toc"]))
     for f in toc:
-        ruta = html / ("index.html" if f == "index.md" else f"{f.removesuffix('.md')}/index.html")
+        ruta = html / ("index.html" if f == "index.md" else f"{re.sub(r'[.](md|ipynb)$', '', f)}/index.html")
         if not ruta.exists():
             mal(f"sin compilar: {f}")
             continue

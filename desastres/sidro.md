@@ -14,7 +14,7 @@ lang: es
 (que-es-sidro)=
 ## ¿Qué es SIDRo?
 
-SIDRo es un sistema de información reproducible que reúne datos abiertos, métodos y resultados para evaluar el riesgo de desastres y el riesgo climático de un territorio pequeño, manzana por manzana. Está publicado como un libro de [MyST](https://mromerot.github.io/web/datascience/myst.html) con cuadernos de Python que se ejecutan desde el propio libro. Su primera aplicación es el barrio **Los Rosales**, en el piedemonte de los Cerros Orientales de Bogotá (sectores catastrales Los Rosales y Bellavista, 81 ha).
+SIDRo es un sistema de información reproducible que reúne datos abiertos, métodos y resultados para evaluar el riesgo de desastres y el riesgo climático de un territorio pequeño, manzana por manzana. Está publicado como un libro de [MyST](/ciencia-datos/myst) con cuadernos de Python que se ejecutan desde el propio libro. Su primera aplicación es el barrio **Los Rosales**, en el piedemonte de los Cerros Orientales de Bogotá (sectores catastrales Los Rosales y Bellavista, 81 ha).
 
 La gestión del riesgo en Bogotá se apoya en zonificaciones oficiales hechas a escala de ciudad, como el POT y los estudios de IDIGER. Las decisiones de un barrio necesitan otra pregunta: qué manzanas y qué edificaciones están expuestas, a qué amenazas y con qué consecuencias. SIDRo estima la amenaza, la exposición y el riesgo de cinco amenazas en el clima actual y con escenarios de cambio climático (SSP2-4.5 y SSP5-8.5):
 
@@ -46,7 +46,7 @@ Todo lo específico del barrio vive en la configuración y no en el código, de 
 (recursos-relacionados-en-este-sitio)=
 ## Recursos relacionados en este sitio
 
-- [Hugging Face](https://mromerot.github.io/web/datascience/hugging-face.html): ejemplo en Colab para estimar el arbolado de Los Rosales con modelos del Hub y compararlo con el censo de arbolado usado por SIDRo.
+- [Hugging Face](/ciencia-datos/hugging-face): ejemplo en Colab para estimar el arbolado de Los Rosales con modelos del Hub y compararlo con el censo de arbolado usado por SIDRo.
 - [Riesgo de desastres en ciudades](/desastres/ciudades) y [Estrés térmico](https://mromerot.github.io/web/gcc/estres-termico.html).
 
 Autor: Mauricio Romero (Subdirección para el Conocimiento del Riesgo, UNGRD). Contenido bajo CC BY 4.0; código bajo MIT.

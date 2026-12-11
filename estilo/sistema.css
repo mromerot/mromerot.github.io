@@ -702,3 +702,8 @@ html.dark .ova-cab{color:#9cc3ff;border-color:#2e3850}
 .myst-card-body img{width:100%;height:160px;object-fit:cover;border-radius:6px;transition:transform .2s}
 .myst-card:hover .myst-card-body img{transform:scale(1.02)}
 .myst-card-body figure,.myst-card-body p{margin:.4rem 0}
+
+/* Bloques HTML de páginas migradas de MR-Web (iframe que ajusta su alto) y resúmenes visuales con título propio */
+.bloque-caja{margin:1rem 0}
+.rv-lugar.rv-con-titulo{font-size:0}
+.rv-lugar.rv-con-titulo>.rv-dd{font-size:1rem}

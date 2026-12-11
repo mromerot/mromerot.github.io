@@ -5,7 +5,7 @@ lang: es
 
 <!-- Migrado de MR-Web: grd/geologicas/riesgosismico.qmd → desastres/geologicas/riesgosismico.md (scripts/qmd_a_myst.py) -->
 
-`<iframe width="500" height="600" frameborder="0" allowfullscreen src="https://arcg.is/in0qT0"`{=html}
+<iframe width="500" height="600" frameborder="0" allowfullscreen src="https://arcg.is/in0qT0"
 
 </iframe>
 
