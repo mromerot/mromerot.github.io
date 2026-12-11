@@ -51,6 +51,11 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - **Se quedan en Quarto:** el curso de R, ahora libro propio (`../../libros-quarto-myst/curso-de-r`, mromerot/curso-de-r), y `acerca/index.qmd` de MR-Web.
 - `python3 scripts/ordenar_toc.py` reordena las páginas migradas de cada sección según el menú de MR-Web (los artículos propios quedan primero). Úsalo después de `--toc`, que agrega al final.
 - MyST pone en inglés el rótulo de los pies numerados («Figure 1:») sin opción para cambiarlo: `js/espanol.js` lo traduce; `numbering` de `myst.yml` cubre las referencias.
+- **MR-Web retirado (2026-12-11):** sus fuentes están en `../MR-Web/_archivo/`; su `docs/` solo redirige. `construir.py` ya no lee MR-Web:
+  - el menú, las fechas de las páginas y sus días del registro de cambios quedaron en `datos/mrweb-congelado.yml` (`scripts/congelar_mrweb.py`, corrido una vez; no volver a correrlo);
+  - una página migrada editada después del corte toma la fecha de su último commit en este repo;
+  - las páginas que pasaron a otro repo (el curso de R) van en `reubicadas` de `datos/secciones.yml`: repo local, archivo, dirección y etiqueta del pie;
+  - `scripts/redirecciones_web.py` también escribe allá `_reubicadas.yml`.
 - **Generadores, datos y fuentes ya no dependen de MR-Web** (desde 2026-12-11):
   - los datos y generadores de cada artículo están en `<sección>/data/<tema>/`; los constructores comunes, en `scripts/resumen_visual/` (`kn_rv.py`, `kn_cs.py` y `crc_base.py`, que es la base CSS/JS congelada; ver su README);
   - `python3 scripts/generar_html.py [filtro] [--comprobar] [--red]` corre los generadores registrados en `datos/generadores.yml` y adapta su HTML al portal: `_<slug>-resumen-visual.html` y `bloques-html/<id>.html`;

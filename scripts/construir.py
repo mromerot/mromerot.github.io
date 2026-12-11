@@ -31,6 +31,12 @@ ICONOS = CONF.get("iconos_tarjetas", {})
 # Páginas de MR-Web ya migradas al portal (scripts/qmd_a_myst.py): ruta en MR-Web → ruta en el portal
 _MIG = RAIZ / "datos/migradas.yml"
 MIGRADAS: dict[str, str] = (yaml.safe_load(_MIG.read_text(encoding="utf-8")) or {}) if _MIG.exists() else {}
+# MR-Web se retiró el 2026-12-11: su menú, las fechas de sus páginas y sus días del registro de cambios quedaron
+# congelados (scripts/congelar_mrweb.py). Una página migrada editada después del corte toma la fecha de su commit aquí.
+CONGELADO = yaml.safe_load((RAIZ / "datos/mrweb-congelado.yml").read_text(encoding="utf-8"))
+CORTE = "2026-12-11"
+# Páginas de MR-Web que pasaron a otro repo (no al portal): ruta en MR-Web → {repo, archivo, url, origen}
+REUBICADAS: dict[str, dict] = CONF.get("reubicadas", {})
 DIR_ICONOS = RAIZ / "estilo/iconos"
 GENERICOS: list[str] = []   # tarjetas que cayeron en el ícono por tipo o por defecto (aviso al final)
 USADOS: set[str] = set()    # íconos de tarjetas que van a estilo/sistema.css
@@ -52,7 +58,24 @@ def fecha_es(iso: str) -> str:
 # ---------------------------------------------------------------- MR-Web
 def archivo(ruta: str) -> Path:
     """El archivo vivo de una página de MR-Web: el del portal si ya se migró, si no el de MR-Web."""
-    return RAIZ / MIGRADAS[ruta] if ruta in MIGRADAS else MRWEB / ruta
+    if ruta in MIGRADAS:
+        return RAIZ / MIGRADAS[ruta]
+    if ruta in REUBICADAS:
+        r = REUBICADAS[ruta]
+        return (RAIZ / r["repo"] / r["archivo"]).resolve()
+    return MRWEB / ruta
+
+
+def fecha_pagina(ruta: str) -> str:
+    """Fecha de una página sin date-modified: la congelada de MR-Web, salvo que se haya editado después del corte."""
+    f = CONGELADO["fechas"].get(ruta) or ""
+    if ruta in MIGRADAS:
+        g = fecha_git(RAIZ, MIGRADAS[ruta])
+    elif ruta in REUBICADAS:
+        g = fecha_git((RAIZ / REUBICADAS[ruta]["repo"]).resolve(), REUBICADAS[ruta]["archivo"])
+    else:
+        g = None
+    return g if g and g > CORTE and g > f else f
 
 
 def front_matter(ruta: str) -> dict:
@@ -145,6 +168,15 @@ def url_mrweb(ruta: str) -> str:
     return URL_BASE + re.sub(r"\.(qmd|md|ipynb)$", ".html", ruta)
 
 
+def url_pagina(ruta: str) -> str:
+    """Dirección viva de una página que vino de MR-Web: en el portal, en otro repo o (si no se movió) en MR-Web."""
+    if ruta in MIGRADAS:
+        return "/" + re.sub(r"\.(md|ipynb)$", "", MIGRADAS[ruta])
+    if ruta in REUBICADAS:
+        return REUBICADAS[ruta]["url"]
+    return url_mrweb(ruta)
+
+
 def recortar(s: str, n: int = 150) -> str:
     s = " ".join(str(s or "").split())
     return s if len(s) <= n else s[: n - 1].rstrip(" ,;:") + "…"
@@ -206,7 +238,7 @@ def tarjeta_mrweb(ruta: str, texto: str, paginas: int = 0) -> dict:
     kn = fm.get("kn") if isinstance(fm.get("kn"), dict) else {}
     f = str(fm.get("date-modified") or fm.get("date") or "")
     if not FECHA_RE.match(f):
-        f = fecha_git(MRWEB, ruta) or ""
+        f = fecha_pagina(ruta)
     sub = fm.get("subtitle") or fm.get("description") or primera_oracion(ruta)
     if paginas:
         sub = (recortar(sub, 110) + " · " if sub else "") + f"{paginas} páginas"
@@ -219,8 +251,9 @@ def tarjeta_mrweb(ruta: str, texto: str, paginas: int = 0) -> dict:
         "tipo": tipo,
         "estado": ESTADOS.get(str(kn.get("estado", "")).lower()),
         "fecha": f,
-        "url": "/" + re.sub(r"\.(md|ipynb)$", "", MIGRADAS[ruta]) if ruta in MIGRADAS else url_mrweb(ruta),
-        "origen": "Migrada" if ruta in MIGRADAS else "MR-Web",  # «Migrada»: sin etiqueta en el pie
+        "url": url_pagina(ruta),
+        # «Migrada»: sin etiqueta en el pie; las reubicadas muestran su repo (p. ej., «Curso de R»)
+        "origen": "Migrada" if ruta in MIGRADAS else REUBICADAS[ruta]["origen"] if ruta in REUBICADAS else "MR-Web",
     }
 
 
@@ -470,6 +503,8 @@ def git_log(ruta: Path, n: int, con_archivos: bool = False) -> list[dict]:
 
 
 def titulo_pagina(ruta: str) -> str:
+    if ruta in CONGELADO["titulos"]:
+        return CONGELADO["titulos"][ruta]
     t = front_matter(ruta).get("title")
     return str(t) if t else Path(ruta).stem.replace("-", " ").capitalize()
 
@@ -482,15 +517,8 @@ def cambios(n_por_repo: int = 80) -> list[dict]:
     Los días de MR-Web sin páginas tocadas (solo scripts, datos o el sitio compilado) no se muestran.
     """
     dias: dict[tuple[str, str], dict] = {}
-    for c in git_log(MRWEB, n_por_repo, con_archivos=True):
-        d = dias.setdefault((c["fecha"], "MR-Web"), {"fecha": c["fecha"], "sitio": "MR-Web", "nuevas": [], "editadas": [], "n": 0})
-        d["n"] += 1
-        for r in c["nuevas"]:
-            if r not in d["nuevas"]:
-                d["nuevas"].append(r)
-        for r in c["editadas"]:
-            if r not in d["editadas"] and r not in d["nuevas"]:
-                d["editadas"].append(r)
+    for c in CONGELADO["cambios"]:   # MR-Web retirado: sus días quedaron congelados
+        dias[(c["fecha"], "MR-Web")] = {**c, "sitio": "MR-Web", "nuevas": list(c["nuevas"]), "editadas": list(c["editadas"])}
     for p in CONF["productos"]:
         if not p.get("repo"):
             continue
@@ -507,8 +535,7 @@ def cambios(n_por_repo: int = 80) -> list[dict]:
 
 
 def enlaces_paginas(rutas: list[str], maximo: int = 3) -> str:
-    url = lambda r: "/" + re.sub(r"\.(md|ipynb)$", "", MIGRADAS[r]) if r in MIGRADAS else url_mrweb(r)
-    partes = [f'<a href="{e(url(r))}">{e(titulo_pagina(r))}</a>' for r in rutas[:maximo]]
+    partes = [f'<a href="{e(url_pagina(r))}">{e(titulo_pagina(r))}</a>' for r in rutas[:maximo]]
     resto = len(rutas) - maximo
     return ", ".join(partes) + (f" y {resto} más" if resto > 0 else "")
 
@@ -617,8 +644,7 @@ def js_sidebar() -> str:
 
 
 def main() -> None:
-    quarto = yaml.safe_load((MRWEB / "_quarto.yml").read_text(encoding="utf-8"))
-    sidebar = quarto["website"]["sidebar"]["contents"]
+    sidebar = CONGELADO["sidebar"]   # menú de MR-Web congelado: ordena las tarjetas de cada sección
     cambiados, resumen, conteo = [], [], {}
     for sec in CONF["secciones"]:
         texto, n, f = pagina_seccion(sec, sidebar)

@@ -17,9 +17,8 @@ import qmd_a_myst as Q  # noqa: E402
 
 mig = Q.migradas()
 indices = {k: v for k, v in mig.items() if "/" not in v}          # índice de MR-Web → página de sección
-q = yaml.safe_load((Q.MRWEB / "_quarto.yml").read_text(encoding="utf-8"))
-side = q["website"]["sidebar"]
-items = side["contents"] if isinstance(side, dict) else side[0]["contents"]
+# menú de MR-Web congelado al retirarlo (scripts/congelar_mrweb.py)
+items = yaml.safe_load((Q.RAIZ / "datos/mrweb-congelado.yml").read_text(encoding="utf-8"))["sidebar"]
 arboles: dict[str, list] = {}
 vistos: set[str] = set()
 

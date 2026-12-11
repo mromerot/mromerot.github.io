@@ -1,7 +1,7 @@
 # Publica el «Sistema de conocimiento» en https://mromerot.github.io/
 #
 # Opción A: las tarjetas, el panal y los cambios se generan EN LOCAL con scripts/construir.py
-# (lee ../MR-Web y el historial git de los repos vecinos) y se guardan en el repo. Aquí solo se
+# (lee lo congelado de MR-Web y el historial git de los repos vecinos) y se guardan en el repo. Aquí solo se
 # compila MyST y se inyectan los scripts del sidebar y del filtro.
 # Antes de hacer push: scripts/compilar.sh && python3 scripts/verificar.py, y commit de lo generado.
 # Requiere en Settings → Pages: Source = «GitHub Actions».

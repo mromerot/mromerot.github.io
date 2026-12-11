@@ -171,6 +171,22 @@ excluir:
   - grd/sincelejo.qmd
   - grd/teoria.qmd
 
+# Páginas de MR-Web que pasaron a otro repo (no al portal): ruta en MR-Web → repo local, archivo en ese repo,
+# dirección publicada y etiqueta del pie de la tarjeta. construir.py toma de allí el texto y la fecha.
+reubicadas:
+  math-stats/R/index.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: index.qmd, url: "https://mromerot.github.io/curso-de-r/", origen: Curso de R}
+  math-stats/R/00-fundamentos.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 00-fundamentos.qmd, url: "https://mromerot.github.io/curso-de-r/00-fundamentos.html", origen: Curso de R}
+  math-stats/R/01-programacion.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 01-programacion.qmd, url: "https://mromerot.github.io/curso-de-r/01-programacion.html", origen: Curso de R}
+  math-stats/R/02-datos.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 02-datos.qmd, url: "https://mromerot.github.io/curso-de-r/02-datos.html", origen: Curso de R}
+  math-stats/R/03-visualizacion.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 03-visualizacion.qmd, url: "https://mromerot.github.io/curso-de-r/03-visualizacion.html", origen: Curso de R}
+  math-stats/R/04-estadistica-basica.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 04-estadistica-basica.qmd, url: "https://mromerot.github.io/curso-de-r/04-estadistica-basica.html", origen: Curso de R}
+  math-stats/R/05-modelos-lineales.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 05-modelos-lineales.qmd, url: "https://mromerot.github.io/curso-de-r/05-modelos-lineales.html", origen: Curso de R}
+  math-stats/R/06-modelos-mixtos.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 06-modelos-mixtos.qmd, url: "https://mromerot.github.io/curso-de-r/06-modelos-mixtos.html", origen: Curso de R}
+  math-stats/R/07-gam-series.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 07-gam-series.qmd, url: "https://mromerot.github.io/curso-de-r/07-gam-series.html", origen: Curso de R}
+  math-stats/R/08-redes.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 08-redes.qmd, url: "https://mromerot.github.io/curso-de-r/08-redes.html", origen: Curso de R}
+  math-stats/R/09-espacial.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 09-espacial.qmd, url: "https://mromerot.github.io/curso-de-r/09-espacial.html", origen: Curso de R}
+  math-stats/R/10-aplicaciones.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 10-aplicaciones.qmd, url: "https://mromerot.github.io/curso-de-r/10-aplicaciones.html", origen: Curso de R}
+
 # Subsecciones largas que van como una sola tarjeta (con su número de páginas) en vez de un grupo.
 resumir:
   - cyt/futures-toolkit/index.qmd
