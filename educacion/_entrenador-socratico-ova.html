@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objeto virtual de aprendizaje · Entrénate con el entrenador socrático</title>
+<style>
+/* OVA en HTML, CSS y JavaScript puros: sin servidor, sin IA y sin dependencias. Las respuestas no salen del navegador.
+   Dentro del portal va en un iframe (js/resumen-visual.js, clase ova-lugar); también se abre sola en /ova/entrenador-socratico.html. */
+#ova{--tinta:#14213d;--acento:#0a2f5c;--azul:#0279b0;--panel:#f4f6fa;--linea:#dde2ec;--fondo:#fff;--tenue:#5b6577;
+ --bien:#1f6f43;--mal:#9e1f1a;--aviso:#7a4a00;--c1:#fff1d6;--c2:#fcc88a;
+ font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);
+ padding:14px;box-sizing:border-box;max-width:860px;margin:0 auto}
+body{margin:0;background:transparent}
+body.oscuro #ova{--tinta:#e8ecf4;--acento:#9cc3ff;--azul:#5cb8e6;--panel:#1b2233;--linea:#2e3850;--fondo:#121826;--tenue:#a3adc2;
+ --bien:#5fc28c;--mal:#ef6b5f;--aviso:#e0a84a;--c1:#2a2416;--c2:#6b5326}
+#ova *{box-sizing:border-box}
+#ova a{color:var(--azul)}
+#ova .cab{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+#ova .ins{background:#0a2f5c;color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px}
+body.oscuro #ova .ins{background:#2c5aa0}
+#ova h1{font-size:20px;line-height:1.25;margin:6px 0 2px}
+#ova .sub{color:var(--tenue);font-size:13.5px;margin:0}
+#ova .prog{display:flex;gap:5px;margin:12px 0}
+#ova .prog i{flex:1;height:7px;border-radius:999px;background:var(--panel);border:1px solid var(--linea);transition:background .3s}
+#ova .prog i.ok{background:var(--bien);border-color:var(--bien)}
+#ova .prog i.no{background:var(--mal);border-color:var(--mal)}
+#ova .prog i.act{background:var(--azul);border-color:var(--azul)}
+#ova .tarjeta{background:var(--panel);border:1px solid var(--linea);border-radius:12px;padding:16px}
+#ova .ronda{font-size:12px;font-weight:700;color:var(--tenue);text-transform:uppercase;letter-spacing:.05em}
+#ova h2{font-size:17px;margin:4px 0 10px;line-height:1.3}
+#ova .esc{background:var(--fondo);border-left:4px solid var(--azul);border-radius:6px;padding:9px 12px;margin:0 0 12px;font-size:14.5px}
+#ova .esc b{color:var(--acento)}
+#ova .ops{display:grid;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+#ova .op{font:inherit;text-align:left;width:100%;background:var(--fondo);color:var(--tinta);border:1.5px solid var(--linea);border-radius:9px;padding:10px 12px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;transition:border-color .2s,background .2s}
+#ova .op .l{flex:none;font-weight:700;width:24px;height:24px;border-radius:999px;background:var(--panel);display:inline-flex;align-items:center;justify-content:center;font-size:12.5px}
+#ova .op:hover:not([disabled]){border-color:var(--azul)}
+#ova .op[aria-pressed=true]{border-color:var(--azul);background:color-mix(in srgb,var(--azul) 9%,var(--fondo))}
+#ova .op.bien{border-color:var(--bien);background:color-mix(in srgb,var(--bien) 12%,var(--fondo))}
+#ova .op.mal{border-color:var(--mal);background:color-mix(in srgb,var(--mal) 10%,var(--fondo))}
+#ova .op[disabled]{cursor:default}
+#ova .paso{margin:0 0 12px}
+#ova .paso>label,#ova .paso>.et{display:block;font-weight:600;font-size:13.5px;margin-bottom:5px}
+#ova .conf{display:flex;gap:6px;flex-wrap:wrap}
+#ova .conf button{font:inherit;font-size:13px;border:1.5px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:999px;padding:4px 12px;cursor:pointer}
+#ova .conf button[aria-pressed=true]{background:var(--acento);color:var(--fondo);border-color:var(--acento)}
+#ova textarea{font:inherit;font-size:14px;width:100%;min-height:62px;border:1.5px solid var(--linea);border-radius:8px;padding:8px 10px;background:var(--fondo);color:var(--tinta);resize:vertical}
+#ova textarea:focus,#ova button:focus-visible{outline:2px solid var(--azul);outline-offset:1px}
+#ova .cuenta{font-size:12px;color:var(--tenue)}
+#ova .acc{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#ova .bt{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:8px;padding:8px 16px;cursor:pointer;background:var(--acento);color:var(--fondo)}
+#ova .bt[disabled]{opacity:.4;cursor:not-allowed}
+#ova .bt.sec{background:var(--fondo);color:var(--tinta);border:1.5px solid var(--linea);font-weight:500}
+#ova .pista{background:var(--c1);border:1px solid var(--c2);border-radius:8px;padding:8px 11px;margin:10px 0 0;font-size:14px}
+#ova .ret{border-radius:9px;padding:11px 13px;margin-top:12px;font-size:14.5px;background:var(--fondo);border:1.5px solid var(--linea)}
+#ova .ret.bien{border-color:var(--bien)}#ova .ret.mal{border-color:var(--mal)}
+#ova .ret h3{margin:0 0 4px;font-size:15px}
+#ova .ret.bien h3{color:var(--bien)}#ova .ret.mal h3{color:var(--mal)}
+#ova .ret p{margin:4px 0}
+#ova .ret .fu{font-size:12.5px;color:var(--tenue)}
+#ova .falta{font-size:12.5px;color:var(--aviso);margin-left:4px}
+#ova .chat{display:flex;flex-direction:column;gap:8px;margin:0 0 12px}
+#ova .msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14.5px;animation:entra .35s ease}
+#ova .msg.ent{align-self:flex-start;background:var(--fondo);border:1px solid var(--linea);border-bottom-left-radius:3px}
+#ova .msg.ent b{display:block;font-size:11.5px;color:var(--azul);text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+#ova .msg.yo{align-self:flex-end;background:var(--acento);color:var(--fondo);border-bottom-right-radius:3px}
+@keyframes entra{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+#ova .res{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 14px}
+#ova .res div{background:var(--fondo);border:1px solid var(--linea);border-radius:10px;padding:10px;text-align:center}
+#ova .res b{display:block;font-size:26px;color:var(--acento);line-height:1.1}
+#ova .res span{font-size:12.5px;color:var(--tenue)}
+#ova table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}
+#ova th,#ova td{border-bottom:1px solid var(--linea);padding:6px 5px;text-align:left;vertical-align:top}
+#ova .pie{font-size:12px;color:var(--tenue);margin-top:10px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#ova .oculto{display:none}
+@media (max-width:560px){#ova .res{grid-template-columns:1fr}#ova h1{font-size:18px}}
+@media (prefers-reduced-motion:reduce){#ova *{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div id="ova" role="region" aria-label="Objeto virtual de aprendizaje: entrénate con el entrenador socrático">
+ <div class="cab"><span class="ins">Objeto virtual de aprendizaje</span><span class="sub" id="ova-cont"></span></div>
+ <h1>Entrénate con el entrenador socrático</h1>
+ <p class="sub">Seis rondas y un entrenador simulado. En cada ronda eliges, dices cuánta confianza tienes y escribes por qué, <b>antes</b> de ver la retroalimentación.</p>
+ <div class="prog" id="ova-prog" aria-hidden="true"></div>
+ <div class="tarjeta" id="ova-tarjeta" aria-live="polite"></div>
+ <div class="pie"><span>Hecho en HTML, CSS y JavaScript, sin IA: tus respuestas no salen de tu navegador.</span><a id="ova-art" target="_top">Volver al artículo</a></div>
+</div>
+<script>
+(function(){
+var O=document.getElementById('ova'),T=document.getElementById('ova-tarjeta'),PAG='/educacion/entrenador-socratico';
+if(/[?&]oscuro=1/.test(location.search))document.body.classList.add('oscuro');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function irA(id){try{parent.postMessage({rvIr:id},'*')}catch(e){}}
+function enlace(a,id){a.href=PAG+(id?'#'+id:'');a.target='_top';if(id)a.addEventListener('click',function(e){if(parent!==window){e.preventDefault();irA(id)}})}
+enlace(document.getElementById('ova-art'),'');
+var MIN=15; /* caracteres mínimos de la justificación: generar una razón enseña más que reconocer la opción */
+var R=[
+ {t:'¿Qué haría el entrenador?',
+  e:'Le dices a la IA: <b>«Voy a lanzar este producto porque el mercado lo pide».</b>',
+  p:'¿Cuál de estas respuestas es la de un entrenador socrático?',
+  o:['«¡Buena idea! Aquí tienes un plan de lanzamiento en cinco pasos».',
+     '«¿Qué evidencia tienes de que el mercado lo pide? ¿Qué pasaría si estás equivocado?».',
+     '«Te equivocas: la mayoría de los productos nuevos fracasa».',
+     '«Te explico en detalle cómo se mide la demanda de un mercado».'],
+  c:1,pi:'¿En cuál de las cuatro respuestas el que tiene que pensar eres tú, y no la IA?',
+  f:['Es la respuesta del chatbot complaciente: aprueba tu idea y hace el trabajo por ti. Te sientes bien, pero no examinaste nada.',
+     'Correcto. Pide evidencia (movimiento 1) y te obliga a considerar que tu hipótesis sea falsa (movimiento 4). El trabajo de pensar queda de tu lado.',
+     'Es una sentencia, no una pregunta. Puede ser cierta en promedio, pero no te ayuda a examinar <i>tu</i> caso y te pone a la defensiva.',
+     'Es una clase, no una pregunta. Puede ser útil después, pero si llega primero te ahorra justo el esfuerzo que te haría aprender.'],
+  s:'implicaciones',fu:'Párrafos semilla del autor; cinco movimientos (propuesta propia).'},
+ {t:'Reconoce el movimiento',
+  e:'El entrenador te pregunta: <b>«¿Qué tiene que ser cierto para que tu plan funcione?»</b>',
+  p:'¿Cuál de los cinco movimientos está usando?',
+  o:['Evidencia: pide pruebas de lo que afirmas.','Supuestos: hace visible lo que das por hecho.','Contrario: te pide defender la postura opuesta.','Consecuencias: explora qué pasa si te equivocas.'],
+  c:1,pi:'La pregunta no pide datos ni pide imaginar el fracaso. Pide algo que está escondido en tu plan. ¿Qué es?',
+  f:['Se parece, pero no pide datos sobre lo que afirmas, sino las condiciones que tu plan necesita y que no has dicho.',
+     'Correcto. «¿Qué tiene que ser cierto…?» saca a la luz los supuestos: lo que tu plan necesita y que nunca dijiste en voz alta.',
+     'No: no te pide argumentar en contra de tu plan, sino nombrar lo que das por hecho.',
+     'No todavía: imaginar el fracaso viene después. Aquí la pregunta busca lo que tiene que cumplirse para que no fracases.'],
+  s:'fundamentos',fu:'Paul y Elder (2007): la pregunta socrática sirve para destapar supuestos.'},
+ {t:'Encuentra el supuesto escondido',
+  e:'Un vecino afirma: <b>«Este barrio no se va a inundar porque nunca se ha inundado».</b>',
+  p:'¿Qué supuesto esconde esa afirmación?',
+  o:['Que el barrio tiene un buen alcantarillado.',
+     'Que el pasado es una buena guía del futuro, aunque cambien el clima, la ciudad y el uso del suelo.',
+     'Que las inundaciones son imposibles en cualquier parte.',
+     'Ninguno: es un dato comprobado.'],
+  c:1,pi:'La razón que da el vecino es «nunca se ha inundado». ¿Qué tendría que ser verdad para que eso garantice el futuro?',
+  f:['Puede ser cierto, pero no está en la afirmación: el vecino no habla del alcantarillado. Un supuesto es lo que la razón necesita para sostener la conclusión.',
+     'Correcto. La razón («nunca se ha inundado») solo sostiene la conclusión si el futuro se parece al pasado. Con lluvias más intensas o más suelo impermeable, eso deja de valer. Ese es el supuesto que el entrenador haría visible.',
+     'Es una exageración que el vecino no dijo. Atacar una versión extrema de una idea no ayuda a examinarla.',
+     'Que no se haya inundado puede ser un dato; que no se vaya a inundar es una predicción. El paso de uno a otro es justamente el supuesto.'],
+  s:'implicaciones',fu:'Ejemplo propio del dominio de la gestión del riesgo.'},
+ {t:'¿Qué dificultad enseña?',
+  e:'Tienes examen en una semana y quieres que lo aprendido te dure.',
+  p:'¿Cuál de estas formas de estudiar pone una fricción que enseña?',
+  o:['Releer los apuntes tres veces, subrayando lo importante.',
+     'Cerrar los apuntes, escribir de memoria lo que recuerdas y luego compararlo con los apuntes.',
+     'Estudiar con una letra difícil de leer, para que cueste más.',
+     'Pedirle a la IA un resumen claro y leerlo varias veces.'],
+  c:1,pi:'¿En cuál de las cuatro tienes que sacar algo de tu memoria, en lugar de volver a verlo?',
+  f:['Se siente productivo porque el texto se vuelve familiar, pero esa fluidez engaña. Releer y subrayar tienen una utilidad baja (Dunlosky et al., 2013).',
+     'Correcto. Es práctica de recuperación: cuesta más que releer, pero enseña más y dura más (Rowland, 2014; Yang et al., 2021). Compararlo después con los apuntes es la explicación que cierra el ciclo.',
+     'Es una dificultad, pero no deseable: hace más lento leer sin obligarte a recuperar ni a relacionar nada. No toda fricción enseña.',
+     'Es descarga cognitiva: la IA hace la síntesis por ti. El resumen puede ser excelente y aun así dejarte la ilusión de que lo entendiste.'],
+  s:'estado',fu:'Dunlosky et al. (2013); Rowland (2014); Bjork y Bjork (2020).'},
+ {t:'Detecta la complacencia',
+  e:'Le escribes a la IA: <b>«Creo que mi argumento es sólido, aunque no tengo datos. ¿Estás de acuerdo?»</b>',
+  p:'¿Cuál es la respuesta de un entrenador que no complace?',
+  o:['«Totalmente de acuerdo, tu argumento es muy sólido».',
+     '«No sirve. Mejor empieza de nuevo».',
+     '«Puede ser sólido, pero sin datos todavía es una hipótesis. ¿Qué dato podría ponerlo a prueba?».',
+     '«Aquí tienes cinco datos que apoyan tu argumento».'],
+  c:2,pi:'Una respuesta te da la razón, otra te la quita sin explicar y otra hace el trabajo por ti. ¿Cuál te deja pensando?',
+  f:['Es complacencia (sicofancia): los modelos de lenguaje tienden a darte la razón aunque no la tengas (Wei et al., 2023).',
+     'No complace, pero tampoco enseña: descalifica sin explicar y sin preguntar. La fricción sin dirección frustra.',
+     'Correcto. No te da la razón ni te la quita: nombra el problema (falta de evidencia) y te devuelve el trabajo con una pregunta.',
+     'Es complacencia disfrazada de ayuda: busca solo lo que confirma tu idea. Un entrenador te pediría también lo que la contradice.'],
+  s:'estado',fu:'Wei et al. (2023); Ibrahim et al. (2026).'},
+ {t:'Cuando el aprendiz se atasca',
+  e:'Llevas tres intentos y sigues atascado. Empiezas a frustrarte.',
+  p:'¿Qué debería hacer un buen entrenador socrático?',
+  o:['Seguir preguntando, sin ayuda, hasta que lo descubras solo.',
+     'Darte la respuesta completa de una vez.',
+     'Darte una pista o un ejemplo parecido resuelto, y pedirte que lo intentes de nuevo.',
+     'Cambiar de tema para que no te frustres.'],
+  c:2,pi:'Recuerda la diferencia entre fracaso productivo e improductivo. ¿Qué convierte el error en aprendizaje?',
+  f:['Es fricción improductiva: una dificultad que no puedes superar no enseña y te lleva a abandonar (de Bruin et al., 2023).',
+     'Elimina el esfuerzo que ya hiciste justo cuando estaba por rendir. Mejor un paso intermedio.',
+     'Correcto. Pistas graduadas y luego explicación: el intento previo prepara para aprender de la ayuda (Sinha y Kapur, 2021; Aleven et al., 2016).',
+     'Evita la frustración, pero también el aprendizaje. Mejor nombrar la incomodidad: es la señal de que estás aprendiendo.'],
+  s:'implicaciones',fu:'Sinha y Kapur (2021); Aleven et al. (2016); de Bruin et al. (2023).'}
+];
+var CONF=['Poca','Media','Mucha'],est=R.map(function(){return null}),i=0;
+var prog=document.getElementById('ova-prog');
+for(var k=0;k<=R.length;k++)prog.appendChild(document.createElement('i'));
+function pintarProg(){[].forEach.call(prog.children,function(b,j){b.className=j<R.length?(est[j]?(est[j].ok?'ok':'no'):(j===i?'act':'')):(i===R.length?'act':'')});
+ document.getElementById('ova-cont').textContent=i<R.length?'Ronda '+(i+1)+' de '+R.length:(i===R.length?'Entrenador simulado':'Resultados')}
+function ronda(){var r=R[i],sel=-1,conf=-1,pistas=0,hecho=false;pintarProg();
+ T.innerHTML='<div class="ronda">Ronda '+(i+1)+' · '+esc(r.t)+'</div><h2>'+r.p+'</h2><p class="esc">'+r.e+'</p>'+
+  '<ul class="ops" role="group" aria-label="Opciones">'+r.o.map(function(o,j){return '<li><button type="button" class="op" aria-pressed="false" data-j="'+j+'"><span class="l">'+'ABCD'[j]+'</span><span>'+esc(o)+'</span></button></li>'}).join('')+'</ul>'+
+  '<div class="paso"><span class="et">¿Cuánta confianza tienes en tu respuesta?</span><div class="conf" role="group" aria-label="Confianza">'+CONF.map(function(c,j){return '<button type="button" aria-pressed="false" data-c="'+j+'">'+c+'</button>'}).join('')+'</div></div>'+
+  '<div class="paso"><label for="ova-por">¿Por qué la elegiste? Escríbelo antes de comprobar.</label><textarea id="ova-por" placeholder="Con tus palabras: qué hace esa respuesta y por qué las otras no."></textarea><span class="cuenta" id="ova-cuenta"></span></div>'+
+  '<div class="acc"><button type="button" class="bt" id="ova-comp" disabled>Comprobar</button><button type="button" class="bt sec" id="ova-pista">Pedir una pista</button><span class="falta" id="ova-falta"></span></div><div id="ova-pz"></div><div id="ova-ret"></div>';
+ var ops=[].slice.call(T.querySelectorAll('.op')),cbs=[].slice.call(T.querySelectorAll('.conf button')),ta=T.querySelector('#ova-por'),bc=T.querySelector('#ova-comp');
+ function listo(){var n=ta.value.trim().length,f=[];if(sel<0)f.push('elige una opción');if(conf<0)f.push('di tu confianza');if(n<MIN)f.push('escribe tu razón ('+n+'/'+MIN+')');
+  bc.disabled=f.length>0;T.querySelector('#ova-falta').textContent=f.length?'Falta: '+f.join(', ')+'.':'';T.querySelector('#ova-cuenta').textContent=n?n+' caracteres':''}
+ ops.forEach(function(b){b.addEventListener('click',function(){if(hecho)return;sel=+b.dataset.j;ops.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});listo()})});
+ cbs.forEach(function(b){b.addEventListener('click',function(){if(hecho)return;conf=+b.dataset.c;cbs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});listo()})});
+ ta.addEventListener('input',listo);listo();
+ T.querySelector('#ova-pista').addEventListener('click',function(){if(hecho)return;pistas++;T.querySelector('#ova-pz').innerHTML='<p class="pista"><b>Pista (en forma de pregunta):</b> '+esc(r.pi)+'</p>';this.disabled=true;alto()});
+ bc.addEventListener('click',function(){if(bc.disabled||hecho)return;hecho=true;var ok=sel===r.c;
+  est[i]={ok:ok,conf:conf,pistas:pistas,por:ta.value.trim(),sel:sel};
+  ops.forEach(function(b,j){b.disabled=true;if(j===r.c)b.classList.add('bien');else if(j===sel)b.classList.add('mal')});
+  cbs.forEach(function(b){b.disabled=true});ta.readOnly=true;T.querySelector('#ova-pista').disabled=true;T.querySelector('#ova-falta').textContent='';
+  var d=document.createElement('div');d.className='ret '+(ok?'bien':'mal');
+  d.innerHTML='<h3>'+(ok?'Bien razonado':'Todavía no')+'</h3><p>'+r.f[sel]+'</p>'+(ok?'':'<p><b>La respuesta del entrenador:</b> '+r.f[r.c]+'</p>')+
+   (conf===2&&!ok?'<p><b>Ojo con la confianza:</b> estabas muy seguro y no acertaste. Es la distancia entre sentirse capaz y serlo.</p>':'')+
+   '<p class="fu">Base: '+esc(r.fu)+' · <a class="ir">Ver en el artículo</a></p>';
+  enlace(d.querySelector('.ir'),r.s);T.querySelector('#ova-ret').appendChild(d);
+  bc.textContent=i<R.length-1?'Siguiente ronda':'Ir al entrenador simulado';bc.disabled=false;
+  bc.onclick=function(){i++;if(i<R.length)ronda();else simulador();T.scrollIntoView({block:'start'})};
+  pintarProg();alto()});
+ alto()}
+/* ---- Entrenador simulado: plantillas de los cinco movimientos, sin IA ---- */
+function simulador(){pintarProg();var X='',idea='',porque='',paso=0,yo=[],c0=0;
+ var MOV=[
+  function(){return porque?'Tu razón es que «'+porque+'». ¿Cómo sabes que eso es cierto, y no solo una impresión? ¿De dónde viene esa evidencia?':'Dices que «'+X+'». ¿Qué evidencia tienes? ¿De dónde viene?'},
+  function(){return '¿Qué tiene que ser cierto para que «'+idea+'» funcione? Nombra al menos dos cosas que estás dando por hechas.'},
+  function(){return 'Ahora defiende lo contrario. ¿Cuál es el mejor argumento contra tu idea? Escríbelo como si quisieras convencer a otra persona.'},
+  function(){return 'Supón que estás equivocado. ¿Qué pasaría? ¿Qué señal temprana te avisaría de que tu idea no se está cumpliendo?'},
+  function(){return 'Con todo lo que acabas de pensar, reformula tu idea con tus palabras. ¿Qué cambió?'}];
+ var NOM=['Evidencia','Supuestos','Contrario','Consecuencias','Síntesis'];
+ T.innerHTML='<div class="ronda">Ronda final · Entrenador simulado</div><h2>Escribe una afirmación, una decisión o una idea tuya</h2>'+
+  '<p class="esc">Por ejemplo: «Voy a cambiar de trabajo porque aquí ya no aprendo nada» o «La IA va a reemplazar a los profesores». El entrenador no te va a dar la razón ni la respuesta: te va a preguntar.</p>'+
+  '<div class="chat" id="ova-chat"></div>'+
+  '<div id="ova-zona"><div class="paso"><label for="ova-x">Tu afirmación</label><textarea id="ova-x" placeholder="Escribe aquí tu afirmación…"></textarea></div>'+
+  '<div class="paso"><span class="et">Antes de empezar, ¿cuánta confianza le tienes, de 1 a 5?</span><div class="conf" id="ova-c0">'+[1,2,3,4,5].map(function(n){return '<button type="button" aria-pressed="false" data-c="'+n+'">'+n+'</button>'}).join('')+'</div></div>'+
+  '<div class="acc"><button type="button" class="bt" id="ova-ir" disabled>Empezar el entrenamiento</button><span class="falta" id="ova-falta"></span></div></div>';
+ var chat=T.querySelector('#ova-chat'),zona=T.querySelector('#ova-zona'),tx=T.querySelector('#ova-x'),bi=T.querySelector('#ova-ir');
+ function ok0(){bi.disabled=!(tx.value.trim().length>=10&&c0>0);T.querySelector('#ova-falta').textContent=bi.disabled?'Escribe tu afirmación (10 caracteres o más) y di tu confianza.':''}
+ tx.addEventListener('input',ok0);[].forEach.call(T.querySelectorAll('#ova-c0 button'),function(b){b.addEventListener('click',function(){c0=+b.dataset.c;[].forEach.call(T.querySelectorAll('#ova-c0 button'),function(x){x.setAttribute('aria-pressed',String(x===b))});ok0()})});ok0();
+ function msg(t,quien){var d=document.createElement('div');d.className='msg '+quien;d.innerHTML=(quien==='ent'?'<b>Entrenador'+(t.mov?' · '+t.mov:'')+'</b>':'')+esc(t.txt||t);chat.appendChild(d);alto();return d}
+ bi.addEventListener('click',function(){if(bi.disabled)return;X=tx.value.trim().replace(/[.«»"]+$/,'').replace(/^[«"]/,'');
+  var m=X.match(/^(.*?)\s+porque\s+(.+)$/i);if(m){porque=m[2].trim();idea=m[1].trim()}else idea=X;
+  msg(X,'yo');msg({txt:'Bien. Vamos a ponerla a prueba con cinco preguntas. No hay respuestas correctas: lo que cuenta es que pienses.',mov:''},'ent');preguntar()});
+ function preguntar(){msg({txt:MOV[paso](),mov:(paso+1)+' de 5 · '+NOM[paso]},'ent');
+  zona.innerHTML='<div class="paso"><label for="ova-r">Tu respuesta</label><textarea id="ova-r" placeholder="Piensa antes de escribir…"></textarea></div>'+
+   '<div class="acc"><button type="button" class="bt" id="ova-env">Responder</button><button type="button" class="bt sec" id="ova-dame">Dame la respuesta</button></div>';
+  var r=zona.querySelector('#ova-r');r.focus({preventScroll:true});
+  zona.querySelector('#ova-dame').addEventListener('click',function(){msg('Dame la respuesta.','yo');
+   msg({txt:'Todavía no. Si te la doy ahora, te ahorro justo el esfuerzo que te hace aprender. Intenta una respuesta corta, aunque sea incompleta; si te atascas, empieza por «No estoy seguro, pero…».',mov:'regla: no ceder'},'ent')});
+  zona.querySelector('#ova-env').addEventListener('click',function(){var v=r.value.trim();if(!v)return;msg(v,'yo');
+   if(/^(no s[eé]|ns|nose|ni idea)\.?$/i.test(v)){msg({txt:'Está bien no saber. Entonces: ¿qué tendrías que averiguar para saberlo, y dónde lo buscarías?',mov:'pista'},'ent');r.value='';return}
+   if(v.length<25){msg({txt:'Eso es muy corto para sostener una idea. ¿Puedes desarrollarlo un poco más? Una o dos frases bastan.',mov:'fricción'},'ent');r.value='';return}
+   yo.push(v);paso++;if(paso<5)preguntar();else cierre()})}
+ function cierre(){var c1=0;msg({txt:'Último paso: ¿cuánta confianza le tienes ahora a tu idea, de 1 a 5?',mov:'calibración'},'ent');
+  zona.innerHTML='<div class="paso"><div class="conf" id="ova-c1">'+[1,2,3,4,5].map(function(n){return '<button type="button" aria-pressed="false" data-c="'+n+'">'+n+'</button>'}).join('')+'</div></div><div class="acc"><button type="button" class="bt" id="ova-fin" disabled>Ver mis resultados</button></div>';
+  [].forEach.call(zona.querySelectorAll('#ova-c1 button'),function(b){b.addEventListener('click',function(){c1=+b.dataset.c;[].forEach.call(zona.querySelectorAll('#ova-c1 button'),function(x){x.setAttribute('aria-pressed',String(x===b))});zona.querySelector('#ova-fin').disabled=false})});
+  zona.querySelector('#ova-fin').addEventListener('click',function(){var d=c1-c0,t=d<0?'Tu confianza bajó de '+c0+' a '+c1+'. No es un fracaso: encontraste huecos que antes no veías. Eso es fricción productiva.':d>0?'Tu confianza subió de '+c0+' a '+c1+'. Si fue porque encontraste evidencia y resististe el mejor argumento en contra, está bien ganada.':'Tu confianza no cambió ('+c0+'). Revisa tu respuesta al movimiento 3: ¿el argumento contrario era el mejor posible, o uno fácil de vencer?';
+   msg({txt:t,mov:''},'ent');resultados(c0,c1)});alto()}
+}
+function resultados(c0,c1){i=R.length+1;pintarProg();var n=est.filter(function(e){return e&&e.ok}).length,
+ seg=est.filter(function(e){return e&&e.conf===2}),segMal=seg.filter(function(e){return !e.ok}).length,pis=est.reduce(function(a,e){return a+(e?e.pistas:0)},0);
+ var d=document.createElement('div');d.style.marginTop='14px';
+ d.innerHTML='<h2>Tus resultados</h2><div class="res"><div><b>'+n+' / '+R.length+'</b><span>rondas bien razonadas</span></div><div><b>'+segMal+'</b><span>errores con mucha confianza</span></div><div><b>'+pis+'</b><span>pistas pedidas</span></div></div>'+
+  '<p>'+(segMal?'Tuviste '+segMal+' error'+(segMal>1?'es':'')+' estando muy seguro. Esa es la ilusión que describe el artículo: <b>sentirse capaz no es lo mismo que serlo</b>. Vuelve a esas rondas y compara tu razón con la del entrenador.':'No tuviste errores con mucha confianza: tu seguridad estuvo bien calibrada en estas rondas.')+'</p>'+
+  '<p>Pedir pistas no resta: una pista en forma de pregunta mantiene el esfuerzo de tu lado. Lo que resta es saltarse el intento.</p>'+
+  '<details><summary>Tus razones, ronda por ronda</summary><table><thead><tr><th>Ronda</th><th>Resultado</th><th>Tu razón</th></tr></thead><tbody>'+
+  est.map(function(e,j){return '<tr><td>'+(j+1)+'. '+esc(R[j].t)+'</td><td>'+(e.ok?'Bien':'Todavía no')+' · confianza '+CONF[e.conf].toLowerCase()+'</td><td>'+esc(e.por)+'</td></tr>'}).join('')+'</tbody></table></details>'+
+  '<p><b>Para llevar:</b> usa la instrucción del entrenador socrático del artículo con un tema real. Al terminar, explícalo sin IA y compara con lo que creías saber.</p>'+
+  '<div class="acc"><button type="button" class="bt" id="ova-otra">Empezar de nuevo</button><a class="bt sec" id="ova-ins" style="text-decoration:none">Ver la instrucción en el artículo</a></div>';
+ T.appendChild(d);enlace(d.querySelector('#ova-ins'),'implicaciones');
+ d.querySelector('#ova-otra').addEventListener('click',function(){est=R.map(function(){return null});i=0;ronda();T.scrollIntoView({block:'start'})});alto()}
+function alto(){try{parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)},'*')}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(alto).observe(document.body);addEventListener('load',alto);
+addEventListener('message',function(e){var x=e.data||{};if(x.rvTema!==undefined)document.body.classList.toggle('oscuro',!!x.rvTema)});
+ronda();
+})();
+</script>
+</body>
+</html>

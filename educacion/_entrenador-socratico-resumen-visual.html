@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen visual · El entrenador socrático: aprende con fricción cognitiva</title>
+<style>
+#rv{--tinta:#14213d;--acento:#0a2f5c;--azul:#0279b0;--panel:#f4f6fa;--linea:#dde2ec;--fondo:#fff;--tenue:#5b6577;
+ --c1:#fff1d6;--c2:#fcc88a;--c3:#f39a4c;--c4:#d8572a;--c5:#9e1f1a;
+ --doc:#1f6f43;--rep:#0279b0;--inf:#7a4a00;--pro:#6b3fa0;--par:#9e1f1a;
+ font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);
+ padding:14px;box-sizing:border-box;max-width:1100px;margin:0 auto}
+body{margin:0;background:transparent}
+body.oscuro #rv{--tinta:#e8ecf4;--acento:#9cc3ff;--azul:#5cb8e6;--panel:#1b2233;--linea:#2e3850;--fondo:#121826;--tenue:#a3adc2;
+ --doc:#5fc28c;--inf:#e0a84a;--pro:#b48ae6;--par:#ef6b5f}
+#rv *{box-sizing:border-box}
+#rv a{color:var(--azul)}
+#rv .rv-cab{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+#rv .rv-ins{align-self:flex-start;background:#0a2f5c;color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px}
+body.oscuro #rv .rv-ins{background:#2c5aa0}
+#rv h1{font-size:21px;line-height:1.25;margin:0;font-weight:700}
+#rv .rv-f1{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:12px}
+#rv .rv-pnl{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px}
+#rv .rv-pnl h2{font-size:13px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.05em;color:var(--tenue)}
+#rv .rv-bucles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+#rv .rv-bucles button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:999px;padding:3px 10px;cursor:pointer}
+#rv .rv-bucles button[aria-pressed=true]{background:var(--acento);color:var(--fondo);border-color:var(--acento)}
+#rv .rv-bucle-txt{font-size:12.5px;color:var(--tenue);min-height:36px;margin:2px 0 0}
+#rv svg text{fill:var(--tinta);font-family:inherit}
+#rv .nodo rect{fill:var(--fondo);stroke:var(--linea);stroke-width:1.4;transition:stroke .3s,opacity .3s}
+#rv .nodo{cursor:help;transition:opacity .3s}
+#rv .nodo.on rect{stroke:var(--azul);stroke-width:2.2}
+#rv .arco{fill:none;stroke:var(--tenue);stroke-width:1.6;transition:stroke .3s,opacity .3s,stroke-width .3s}
+#rv .arco.on{stroke:var(--azul);stroke-width:2.4}
+#rv .signo{font-size:13px;font-weight:700;transition:opacity .3s}
+#rv .dim{opacity:.18}
+#rv .etq-bucle{font-size:13px;font-weight:700;fill:var(--c4)!important;transition:opacity .3s}
+#rv .rv-mapa ol{margin:0;padding:0;list-style:none;counter-reset:s}
+#rv .rv-mapa li{counter-increment:s}
+#rv .rv-mapa a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .rv-mapa a::before{content:counter(s);font-size:11px;font-weight:700;color:var(--fondo);background:var(--acento);border-radius:999px;min-width:19px;height:19px;display:inline-flex;align-items:center;justify-content:center}
+#rv .rv-mapa a:hover,#rv .rv-mapa a:focus{background:var(--fondo)}
+#rv .rv-mapa a.caja-on{background:var(--fondo);outline:1.5px solid var(--azul)}
+#rv .rv-cajas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+#rv .caja{position:relative;background:var(--fondo);border:1.5px solid var(--linea);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:border-color .3s,box-shadow .3s}
+#rv .caja.on{border-color:var(--azul);box-shadow:0 0 0 3px color-mix(in srgb,var(--azul) 18%,transparent)}
+#rv .caja.parcial{border-style:dashed;border-color:var(--par)}
+#rv .caja.parcial.on{border-color:var(--azul)}
+#rv .caja h3{margin:0;font-size:13px;color:var(--tenue);font-weight:600}
+#rv .caja .grande{font-size:24px;font-weight:700;line-height:1.15;color:var(--acento)}
+#rv .caja .grande.pal{font-size:19px}
+#rv .caja p{margin:0;font-size:13.5px}
+#rv .mini{height:118px;display:flex;align-items:center;justify-content:center}
+#rv .mini svg{width:100%;height:118px}
+#rv .pie-caja{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--tenue);flex-wrap:wrap}
+#rv .est{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff}
+#rv .est.doc{background:var(--doc)}#rv .est.inf{background:var(--inf)}#rv .est.pro{background:var(--pro)}#rv .est.par{background:var(--par)}
+body.oscuro #rv .est{color:#121826}
+#rv .ir{font-size:12px}
+#rv .rv-accion{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px;margin-bottom:10px}
+#rv .rv-accion h2{font-size:15px;margin:0 0 8px}
+#rv .recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+#rv .recursos a{display:block;background:var(--fondo);border:1px solid var(--linea);border-radius:8px;padding:8px 10px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .recursos a b{display:block;color:var(--azul);font-size:12px;margin-bottom:2px}
+#rv .ruta{display:flex;flex-wrap:wrap;gap:6px}
+#rv .chip{font-size:12px;border-radius:999px;padding:3px 10px;background:var(--c1);color:#14213d;border:1px solid var(--c2)}
+#rv .rv-pie{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--tenue)}
+#rv .rv-pie button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:6px;padding:4px 10px;cursor:pointer}
+#rv .tip{position:fixed;z-index:9;max-width:260px;background:var(--tinta);color:var(--fondo);font-size:12.5px;padding:7px 9px;border-radius:7px;pointer-events:none;opacity:0;transition:opacity .15s}
+#rv .barra{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+#rv .anillo{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)}
+#rv .aparece{opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+#rv .aparece.ya{opacity:1;transform:none}
+#rv .brazo{transform-origin:150px 40px;transition:transform 1.2s cubic-bezier(.3,1.4,.5,1)}
+#rv .tl{position:relative;padding:4px 0 0}
+#rv .tl-ej{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#rv .tl-et{font:inherit;text-align:left;background:var(--fondo);border:1.5px solid var(--linea);border-radius:9px;padding:9px 10px;cursor:pointer;color:var(--tinta);transition:border-color .3s,transform .3s,opacity .4s}
+#rv .tl-et .a{display:block;font-size:11.5px;font-weight:700;color:var(--c4)}
+#rv .tl-et .n{display:block;font-size:13px;font-weight:600;line-height:1.25;margin-top:2px}
+#rv .tl-et[aria-pressed=true]{border-color:var(--azul);transform:translateY(-2px)}
+#rv .tl-barra{height:8px;border-radius:999px;background:var(--panel);margin:10px 0 6px;position:relative;overflow:hidden}
+#rv .tl-barra i{position:absolute;top:0;bottom:0;border-radius:999px;transition:left .6s,width .6s}
+#rv .tl-det{background:var(--fondo);border:1px solid var(--linea);border-radius:9px;padding:10px 12px;font-size:13.5px;min-height:104px}
+#rv .tl-det b{color:var(--acento)}
+#rv .tl-det .ej{display:block;margin-top:6px;font-size:12.5px;color:var(--tenue)}
+@media (max-width:620px){
+ #rv .tl-ej{grid-template-columns:1fr 1fr}
+ #rv .rv-f1,#rv .rv-cajas,#rv .recursos{grid-template-columns:1fr}
+ #rv h1{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){#rv *{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="rv" role="region" aria-label="Resumen visual del artículo El entrenador socrático: aprende con fricción cognitiva">
+ <div class="rv-cab">
+  <span class="rv-ins">KN-REV · Resumen visual</span>
+  <h1>La fricción que enseña: la IA puede quitarla o producirla, según su diseño</h1>
+ </div>
+ <div class="rv-f1">
+  <div class="rv-pnl">
+   <h2>«Voy a lanzar este producto porque el mercado lo pide»: tres respuestas</h2>
+   <div class="tl" id="rv-tl"><div class="tl-ej" role="group" aria-label="Tipos de apoyo"></div><div class="tl-barra" aria-hidden="true"><i></i></div><div class="tl-det" id="rv-det" aria-live="polite"></div></div>
+  </div>
+  <nav class="rv-pnl rv-mapa" aria-label="Mapa del artículo"><h2>Mapa del artículo</h2><ol id="rv-mapa"></ol></nav>
+ </div>
+ <div class="rv-cajas" id="rv-cajas"></div>
+ <div class="rv-accion">
+  <h2>Por dónde empezar</h2>
+  <div class="recursos">
+   <a href="https://doi.org/10.1073/pnas.2422633122" target="_blank" rel="noopener"><b>La IA como muleta</b>Bastani et al. (2025)</a>
+   <a href="https://doi.org/10.3102/00346543211019105" target="_blank" rel="noopener"><b>Intentar antes de la explicación</b>Sinha y Kapur (2021)</a>
+   <a href="https://doi.org/10.1007/s10648-023-09766-w" target="_blank" rel="noopener"><b>Persistir en la dificultad</b>de Bruin et al. (2023)</a>
+  </div>
+  <div class="ruta" aria-label="Ruta de aprendizaje"><span class="chip">1 Empieza aquí · 30 min</span><span class="chip">2 Fundamentos · 3 h</span><span class="chip">3 Estado del arte · 3 h</span><span class="chip">4 Contraste · 2 h</span><span class="chip">5 Aplica · 1 semana</span><span class="chip">6 Consulta</span></div>
+ </div>
+ <div class="rv-pie"><span>Borrador · Fuentes verificadas el 2026-12-10 · 39 fuentes (OpenAlex) · El ejercicio interactivo está en «Recursos y ruta de aprendizaje»</span><button type="button" id="rv-pausa">Pausar recorrido</button></div>
+ <div class="tip" id="rv-tip" role="tooltip"></div>
+</div>
+<script>
+(function(){
+var R=document.getElementById('rv'),$=function(s){return R.querySelector(s)},NS='http://www.w3.org/2000/svg';
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,PAG='/educacion/entrenador-socratico';
+if(/[?&]oscuro=1/.test(location.search))document.body.classList.add('oscuro');
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function irA(id){try{parent.postMessage({rvIr:id},'*')}catch(e){}}
+function enlace(a,id){a.href=PAG+'#'+id;a.target='_top';a.addEventListener('click',function(e){if(parent!==window){e.preventDefault();irA(id)}})}
+var SECC=[['introduccion','Introducción'],['fundamentos','Fundamentos conceptuales'],['estado','Estado del conocimiento'],['perspectivas','Perspectivas en contraste'],['comparativo','Análisis comparativo'],['sintesis','Síntesis crítica'],['implicaciones','Implicaciones y uso'],['recursos','Recursos y ruta de aprendizaje'],['conclusiones','Conclusiones'],['referencias','Referencias']];
+var ol=$('#rv-mapa');SECC.forEach(function(s){var li=document.createElement('li'),a=document.createElement('a');a.textContent=s[1];a.dataset.id=s[0];enlace(a,s[0]);li.appendChild(a);ol.appendChild(li)});
+/* ---- Tres respuestas a la misma frase; la barra mide la fricción ---- */
+var ET=[{a:'Fricción baja',n:'Chat sin barreras',f:15,c:'var(--c4)',d:'<b>«¡Buena idea! Aquí tienes un plan de lanzamiento en cinco pasos».</b> Aprueba la idea y hace el trabajo.',e:'Notas +48 % con la herramienta y 17 % menos sin ella (Bastani et al., 2025). Documentado.'},
+ {a:'Fricción media',n:'Tutor con barreras',f:55,c:'var(--azul)',d:'<b>«Antes del plan: ¿qué datos tienes de esa demanda? Si te atascas, te doy una pista».</b> Guía sin revelar la solución.',e:'Notas +127 % con la herramienta; el daño sin ella se mitigó en buena parte (Bastani et al., 2025). Documentado.'},
+ {a:'Fricción alta',n:'Entrenador socrático',f:85,c:'var(--doc)',d:'<b>«¿Qué evidencia tienes de que lo pide? ¿Qué estás ignorando? ¿Qué pasaría si tu hipótesis es falsa?».</b> No deja avanzar hasta que el argumento resista, y explica al final.',e:'Evidencia directa aún débil: estudios pequeños y preprints. Los modelos sueltan la respuesta si se les presiona.'}];
+var ej=$('#rv-tl .tl-ej'),barra=$('#rv-tl .tl-barra i'),bts=[];ej.style.gridTemplateColumns='repeat(3,1fr)';
+ET.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.className='tl-et';b.setAttribute('aria-pressed','false');
+ b.innerHTML='<span class="a">'+x.a+'</span><span class="n">'+x.n+'</span>';b.addEventListener('click',function(){manual=true;etapa(k)});ej.appendChild(b);bts.push(b)});
+function etapa(k){var x=ET[k];bts.forEach(function(b,j){b.setAttribute('aria-pressed',String(j===k))});
+ barra.style.left='0';barra.style.width=x.f+'%';barra.style.background=x.c;
+ $('#rv-det').innerHTML=x.d+'<span class="ej">'+x.e+'</span>'}
+/* ---- Cajas ---- */
+var CAJAS=[
+ {t:'1 · Qué es',g:'Fricción',pal:1,f:'El esfuerzo de recuperar, generar y explicarse es el que enseña.',s:'fundamentos',fu:'Fundamentos conceptuales',e:'doc',el:'Documentado',m:miniTres},
+ {t:'2 · El esfuerzo enseña',g:'g = 0,499',f:'Efecto de evaluarse con frecuencia, en 222 estudios de aula.',s:'estado',fu:'Yang et al. (2021); Sinha y Kapur (2021)',e:'doc',el:'Documentado',m:miniEfectos},
+ {t:'3 · La IA como muleta',g:'−17 %',f:'En las notas sin la herramienta, tras practicar con un chat sin barreras.',s:'estado',fu:'Bastani et al. (2025)',e:'doc',el:'Documentado',m:miniMuleta},
+ {t:'4 · En disputa',g:'95,8 %',f:'De las respuestas «socráticas» de seis modelos revela la respuesta.',s:'estado',fu:'Ferreira y Benevides (2026), preprint',e:'par',el:'Parcial',m:miniFuga,par:1},
+ {t:'5 · Comparación',g:'5 formas',f:'A más fricción, más aprende quien persiste y más pierde quien abandona.',s:'comparativo',fu:'Análisis comparativo',e:'inf',el:'Inferido',m:miniFormas},
+ {t:'6 · Cómo usarlo',g:'5 movimientos',f:'Evidencia, supuestos, contrario, consecuencias y síntesis; explicar al final.',s:'implicaciones',fu:'Propuesta a partir de Paul y Elder (2007)',e:'pro',el:'Propuesta propia',m:miniMov}];
+var cont=$('#rv-cajas'),anim=[];
+CAJAS.forEach(function(c){var d=document.createElement('article');d.className='caja'+(c.par?' parcial':'');d.dataset.s=c.s;
+ d.innerHTML='<h3>'+c.t+'</h3><div class="grande'+(c.pal?' pal':'')+'">'+c.g+'</div><p>'+c.f+'</p><div class="mini"></div><div class="pie-caja"><span>'+c.fu+' · <a class="ir">Ir a la sección</a></span><span class="est '+c.e+'">'+c.el+'</span></div>';
+ enlace(d.querySelector('.ir'),c.s);cont.appendChild(d);anim.push(c.m(d.querySelector('.mini')))});
+function svgMini(box,lbl){return el('svg',{viewBox:'0 0 300 118',role:'img','aria-label':lbl},box)}
+function txt(s,x,y,t,o){var e=el('text',Object.assign({x:x,y:y,'font-size':11.5},o||{}),s);e.textContent=t;return e}
+function aparecer(g){return function(){g.forEach(function(x,i){x.classList.remove('ya');setTimeout(function(){x.classList.add('ya')},quieto?0:150+i*250)})}}
+function barras(s,datos,x0,ancho,max,fmt){var bs=[];datos.forEach(function(b,i){var y=10+i*32;txt(s,6,y+16,b[0]);
+  el('rect',{x:x0,y:y,width:ancho,height:22,rx:5,fill:'var(--panel)'},s);var r=el('rect',{x:x0,y:y,width:0,height:22,rx:5,fill:b[2],'class':'barra'},s);
+  txt(s,x0+ancho+6,y+16,fmt(b[1]),{'font-weight':700});bs.push([r,ancho*Math.abs(b[1])/max])});
+ return function(){bs.forEach(function(b){b[0].setAttribute('width',0);b[0].getBoundingClientRect();setTimeout(function(){b[0].setAttribute('width',b[1])},quieto?0:60)})}}
+function miniTres(box){var s=svgMini(box,'Tres formas de fricción que enseñan: recuperar, generar y explicarse.'),g=[];
+ [['Recuperar','sin mirar'],['Generar','la respuesta'],['Explicarse','el porqué']].forEach(function(b,i){var x=6+i*99,gg=el('g',{'class':'aparece'},s);
+  el('rect',{x:x,y:16,width:90,height:62,rx:10,fill:'var(--panel)',stroke:'var(--doc)','stroke-width':1.6},gg);
+  txt(gg,x+45,43,b[0],{'text-anchor':'middle','font-size':13.5,'font-weight':700});var u=txt(gg,x+45,62,b[1],{'text-anchor':'middle','font-size':11});u.style.fill='var(--tenue)';g.push(gg)});
+ var l=txt(s,150,104,'Pero no todo lo que cuesta enseña',{'text-anchor':'middle','font-size':10.5});l.style.fill='var(--tenue)';
+ return aparecer(g)}
+function miniEfectos(box){var s=svgMini(box,'Tamaños de efecto: evaluarse en el aula g 0,499; problema antes de la explicación g 0,36.');
+ return barras(s,[['Evaluarse',0.499,'var(--doc)'],['Problema antes',0.36,'var(--doc)']],108,140,0.5,function(v){return 'g '+String(v).replace('.',',')})}
+function miniMuleta(box){var s=svgMini(box,'Cambio en las notas: con chat sin barreras +48 %, con tutor +127 %, chat sin barreras después de retirarlo −17 %.');
+ var f=barras(s,[['Con chat',48,'var(--tenue)'],['Con tutor',127,'var(--azul)'],['Chat, sin él',-17,'var(--c4)']],100,140,127,function(v){return (v>0?'+':'−')+Math.abs(v)+' %'});return f}
+function miniFuga(box){var s=svgMini(box,'Respuestas socráticas que revelan la respuesta: 95,8 % solo con el rol; 72,9 % con una frase de pedagogía.');
+ return barras(s,[['Solo rol',95.8,'var(--par)'],['+ pedagogía',72.9,'var(--par)']],100,140,100,function(v){return String(v).replace('.',',')+' %'})}
+function miniFormas(box){var s=svgMini(box,'Cinco formas de apoyo ordenadas por fricción.'),p=[];
+ var F=[['Chat',0.5,'var(--c4)'],['Con barreras',2,'var(--azul)'],['ITS',2.4,'var(--azul)'],['Humano',3,'var(--tenue)'],['Socrático',4,'var(--doc)']];
+ el('line',{x1:20,y1:70,x2:290,y2:70,stroke:'var(--linea)','stroke-width':2},s);
+ var ax=txt(s,290,104,'más fricción →',{'text-anchor':'end','font-size':10.5});ax.style.fill='var(--tenue)';
+ F.forEach(function(f,i){var x=30+f[1]*62;var c=el('circle',{cx:x,cy:70,r:0,fill:f[2]},s);txt(s,x,i%2?92:54,f[0],{'text-anchor':'middle','font-size':10.5});p.push(c)});
+ return function(){p.forEach(function(c,i){c.setAttribute('r',0);setTimeout(function(){c.setAttribute('r',7)},quieto?0:i*140)})}}
+function miniMov(box){var s=svgMini(box,'Cinco movimientos: evidencia, supuestos, contrario, consecuencias y síntesis.'),g=[];
+ ['Evidencia','Supuestos','Contrario','Consecuencias','Síntesis'].forEach(function(n,i){var x=6+(i%3)*98,y=12+Math.floor(i/3)*44,gg=el('g',{'class':'aparece'},s);
+  el('rect',{x:x,y:y,width:90,height:32,rx:8,fill:'var(--panel)',stroke:i===4?'var(--pro)':'var(--c3)','stroke-width':i===4?2:1.2},gg);
+  txt(gg,x+45,y+20,(i+1)+' '+n,{'text-anchor':'middle','font-size':n.length>10?10.5:11.5});g.push(gg)});
+ return aparecer(g)}
+/* ---- Recorrido ---- */
+var cajas=[].slice.call(R.querySelectorAll('.caja')),idx=-1,timer=null,pausado=quieto,manual=false;
+function resaltar(i){cajas.forEach(function(c,j){c.classList.toggle('on',j===i)});
+ R.querySelectorAll('.rv-mapa a').forEach(function(a){a.classList.toggle('caja-on',i>=0&&a.dataset.id===cajas[i].dataset.s)});
+ if(i>=0)anim[i]();if(!manual)etapa(i%ET.length)}
+function paso(){idx=(idx+1)%cajas.length;resaltar(idx)}
+function iniciar(){parar();idx=-1;manual=false;etapa(2);anim.forEach(function(f){f()});if(!pausado){paso();timer=setInterval(paso,3000)}}
+function parar(){if(timer)clearInterval(timer);timer=null}
+$('#rv-pausa').addEventListener('click',function(){pausado=!pausado;this.textContent=pausado?'Reanudar recorrido':'Pausar recorrido';if(pausado)parar();else{paso();timer=setInterval(paso,3000)}});
+if(quieto)$('#rv-pausa').hidden=true;
+cajas.forEach(function(c,i){c.addEventListener('mouseenter',function(){anim[i]()})});
+function alto(){try{parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)},'*')}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(alto).observe(document.body);addEventListener('load',alto);
+addEventListener('message',function(e){var d=e.data||{};if(d.rvTema!==undefined)document.body.classList.toggle('oscuro',!!d.rvTema);if(d.rvReiniciar)iniciar();if(d.rvParar)parar()});
+iniciar();alto();
+})();
+</script>
+</body>
+</html>

@@ -532,7 +532,9 @@ def css() -> str:
     fijos = {'a.myst-toc-item[href="/"]': "house", 'a[href$="/acerca"]': "info", 'a[href$="/cambios"]': "history",
              # sección IA: grupo del toc sin página propia (MyST lo dibuja como <div title="IA">) y sus artículos
              'div[title="IA"]': "brain-circuit", 'a[href$="/pensamiento-sistemico-aumentado"]': "network",
-             'a[href$="/articulo-agentico"]': "bot"}
+             'a[href$="/articulo-agentico"]': "bot",
+             # artículos propios de otras secciones (hijos de la página de sección en el toc)
+             'a[href$="/entrenador-socratico"]': "messages-square"}
     for a, icono in fijos.items():
         uri = uri_svg(RAIZ / "estilo/iconos" / f"{icono}.svg")
         reglas.append(f'.myst-primary-sidebar {a}::before {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')

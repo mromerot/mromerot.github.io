@@ -32,6 +32,12 @@ for rv in sorted(raiz.glob("*/_*-resumen-visual.html")):
     shutil.copy(rv, html / "rv" / (rv.name[1:].removesuffix("-resumen-visual.html") + ".html"))
     print(f"resumen visual copiado: rv/{rv.name[1:].removesuffix('-resumen-visual.html')}.html")
 
+# Objetos virtuales de aprendizaje (HTML puro): <sección>/_<slug>-ova.html → _build/html/ova/<slug>.html
+(html / "ova").mkdir(exist_ok=True)
+for ova in sorted(raiz.glob("*/_*-ova.html")):
+    shutil.copy(ova, html / "ova" / (ova.name[1:].removesuffix("-ova.html") + ".html"))
+    print(f"objeto virtual de aprendizaje copiado: ova/{ova.name[1:].removesuffix('-ova.html')}.html")
+
 # Pódcast de artículos propios (scripts/podcast.py): <sección>/audio/<slug>.mp3 → _build/html/audio/<slug>.mp3
 (html / "audio").mkdir(exist_ok=True)
 for mp3 in sorted(raiz.glob("*/audio/*.mp3")):

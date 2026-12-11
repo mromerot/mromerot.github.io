@@ -32,14 +32,22 @@ function montarPod(div){ if(div.dataset.podListo)return;div.dataset.podListo='1'
   var p=document.createElement('p');p.className='pod-nota';
   p.innerHTML='Conversación con voces sintéticas (Gemini) a partir del texto del artículo; puede simplificar o omitir matices. El artículo es la fuente. <a download href="'+src+'">Descargar MP3</a>';
   c.appendChild(p);div.appendChild(c);}
-function buscar(){document.querySelectorAll('.rv-lugar').forEach(montar);document.querySelectorAll('.pod-lugar').forEach(montarPod)}
+/* Objeto virtual de aprendizaje: <div class="ova-lugar ova-src-<slug>"> → iframe visible a /ova/<slug>.html
+   (copiado por inyectar_js.py desde <sección>/_<slug>-ova.html). Usa los mismos mensajes que el resumen visual. */
+function montarOva(div){ if(div.dataset.ovaListo)return;div.dataset.ovaListo='1';
+  var m=(div.className||'').match(/\bova-src-([a-z0-9-]+)/);if(!m)return;var src='/ova/'+m[1]+'.html';
+  var c=document.createElement('div');c.className='ova-caja';
+  c.innerHTML='<div class="ova-cab"><span>Objeto virtual de aprendizaje</span><a href="'+src+'" target="_blank" rel="noopener">Abrir en una pestaña aparte</a></div>';
+  var f=document.createElement('iframe');f.title='Objeto virtual de aprendizaje';f.loading='lazy';
+  f.src=src+(oscuro()?'?oscuro=1':'');f.style.cssText='width:100%;height:760px;border:0;display:block';c.appendChild(f);div.appendChild(c);}
+function buscar(){document.querySelectorAll('.rv-lugar').forEach(montar);document.querySelectorAll('.pod-lugar').forEach(montarPod);document.querySelectorAll('.ova-lugar').forEach(montarOva)}
 addEventListener('message',function(e){var x=e.data||{};
-  document.querySelectorAll('.rv-dd iframe').forEach(function(f){if(f.contentWindow!==e.source)return;
+  document.querySelectorAll('.rv-dd iframe, .ova-caja iframe').forEach(function(f){if(f.contentWindow!==e.source)return;
     if(x.rvAlto)f.style.height=(x.rvAlto+4)+'px';
     if(x.rvIr){var t=document.getElementById(x.rvIr);if(t){t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(history.state,'','#'+x.rvIr)}}})});
 /* Se monta después de que React hidrata la página: tocar el DOM antes provoca el error #418 de React. */
 function arrancar(){buscar();new MutationObserver(function(){buscar()}).observe(document.documentElement,{childList:true,subtree:true})}
-new MutationObserver(function(){document.querySelectorAll('.rv-dd iframe').forEach(function(f){f.contentWindow&&f.contentWindow.postMessage({rvTema:oscuro()},'*')})}).observe(root,{attributes:true,attributeFilter:['class']});
+new MutationObserver(function(){document.querySelectorAll('.rv-dd iframe, .ova-caja iframe').forEach(function(f){f.contentWindow&&f.contentWindow.postMessage({rvTema:oscuro()},'*')})}).observe(root,{attributes:true,attributeFilter:['class']});
 function tarde(){setTimeout(arrancar,400)}
 if(document.readyState==='complete')tarde();else addEventListener('load',tarde);
 })();

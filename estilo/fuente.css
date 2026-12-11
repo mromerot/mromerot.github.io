@@ -500,3 +500,10 @@ article table{display:block;max-width:100%;overflow-x:auto}
 html.dark .pod-caja{background:#162033;border-color:#2b3950}
 html.dark .pod-t{color:#cfe0ff}
 html.dark .pod-dur,html.dark .pod-nota{color:#9aa7bd}
+
+/* Objeto virtual de aprendizaje (HTML puro en iframe): <div class="ova-lugar ova-src-<slug>"> → js/resumen-visual.js */
+.ova-caja{border:1.5px solid #0279b0;border-radius:12px;margin:1rem 0 1.5rem;background:#f7f9fc;overflow:hidden}
+.ova-cab{display:flex;justify-content:space-between;align-items:center;gap:.75rem;flex-wrap:wrap;padding:.6rem 1rem;border-bottom:1px solid #dde2ec;font-weight:600;color:#0a2f5c}
+.ova-cab a{font-size:.85rem;font-weight:500}
+html.dark .ova-caja{background:#121826;border-color:#5cb8e6}
+html.dark .ova-cab{color:#9cc3ff;border-color:#2e3850}

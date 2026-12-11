@@ -31,6 +31,12 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - mystmd está fijado en 1.15.0, igual en local que en el workflow. El workflow usa Node 24 y acciones con Node 24 (checkout, setup-node y setup-python v7; upload-pages-artifact y deploy-pages v5). Los scripts inyectados (`sidebar-animado.js`, `filtro-tags.js`, `espanol.js`) dependen de clases y textos internos del tema: al subir de versión, revisar el sidebar y el filtro.
 - Pages está configurado con fuente «GitHub Actions» (`build_type: workflow`).
 
+## Artículos propios y objetos virtuales de aprendizaje
+
+- Los artículos propios del portal van en una carpeta por sección: `ia/<slug>.md` (grupo «IA» del toc, sin página propia) o `educacion/<slug>.md` (hijo de `educacion.md` en el toc, con `children:`). La dirección sigue la carpeta: `/educacion/<slug>`. El ícono del menú se añade en `fijos` de `construir.py`.
+- Resumen visual: `<sección>/_<slug>-resumen-visual.html` → `/rv/<slug>.html`, en el artículo `<div class="rv-lugar rv-src-<slug>"></div>`.
+- Objeto virtual de aprendizaje (HTML, CSS y JS puros, sin servidor): `<sección>/_<slug>-ova.html` → `/ova/<slug>.html` (lo copia `inyectar_js.py`), en el artículo `<div class="ova-lugar ova-src-<slug>"></div>`. `js/resumen-visual.js` lo monta como iframe visible; el OVA ajusta su alto y pide ir a una sección con los mismos mensajes que el resumen visual (`rvAlto`, `rvIr`, `rvTema`).
+
 ## Pódcast de un artículo propio
 
 `scripts/podcast.py` (API de Gemini; clave en `~/.config/gemini/api_key`; requiere ffmpeg):
