@@ -58,9 +58,16 @@ def archivo(ruta: str) -> Path:
 def front_matter(ruta: str) -> dict:
     """Front matter YAML de un .qmd/.md de MR-Web (o de su versión en el portal si ya se migró); {} si no hay."""
     p = archivo(ruta)
-    if not p.exists() or p.suffix == ".ipynb":
+    if not p.exists():
         return {}
     texto = p.read_text(encoding="utf-8", errors="replace")
+    if p.suffix == ".ipynb":  # notebook: el front matter va al inicio de su primera celda Markdown
+        try:
+            import json
+            celda = next(c for c in json.loads(texto)["cells"] if c["cell_type"] == "markdown")
+            texto = "".join(celda["source"]) if isinstance(celda["source"], list) else celda["source"]
+        except (ValueError, StopIteration, KeyError):
+            return {}
     m = re.match(r"^---\s*\n(.*?)\n---\s*\n", texto, re.S)
     if not m:
         return {}

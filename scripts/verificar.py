@@ -166,6 +166,16 @@ def compilado() -> None:
         ok(f"{len(toc)} páginas compiladas con sus scripts")
 
 
+def html_mrweb() -> None:
+    """Resúmenes visuales y bloques que las páginas migradas toman de MR-Web: ¿cambiaron allá?"""
+    print("6. HTML de páginas migradas (resúmenes visuales y bloques de MR-Web)")
+    r = subprocess.run([sys.executable, str(RAIZ / "scripts/html_mrweb.py"), "--comprobar"], capture_output=True, text=True)
+    if r.returncode == 0:
+        ok("al día con MR-Web")
+    else:
+        mal("desactualizados respecto a MR-Web (corre scripts/html_mrweb.py y compila):\n" + r.stdout.strip())
+
+
 def main() -> None:
     estable()
     urls = secciones()
@@ -175,6 +185,7 @@ def main() -> None:
     else:
         red(urls)
     compilado()
+    html_mrweb()
     print()
     if fallos:
         print(f"FALLÓ: {len(fallos)} problema(s)")

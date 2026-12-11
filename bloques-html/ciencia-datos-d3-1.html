@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-datos-d3-1</title><meta name="generator" content="qmd_a_myst.py: adaptado de MR-Web (alto, tema e ir a la sección)"><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style><style>#ojs>div{margin:0 0 .8rem}#ojs form{margin:.15rem 0}#ojs svg{max-width:100%;height:auto}.observablehq--error{color:#b00020;font-family:monospace;font-size:13px}</style></head><body>
+<div id="ojs"></div>
+<script type="module">
+import {Runtime, Library, Inspector} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@5/+esm";
+import {parseModule} from "https://cdn.jsdelivr.net/npm/@observablehq/parser@5/+esm";
+const BLOQUES = [{"src": "data = [\n  [\"Chocó\", 42],\n  [\"Valle del Cauca\", 16],\n  [\"Risaralda\", 6],\n  [\"Antioquia\", 3]\n]\n\nhtml`<style>\n.bar-chart{display:flex;flex-direction:column;gap:8px;font-family:sans-serif;font-size:14px}\n.bar-row{display:grid;grid-template-columns:140px 1fr 70px;align-items:center;gap:10px}\n.bar-row .name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\n.bar-row .track{background:#eef1f5;border-radius:6px;height:14px;overflow:hidden}\n.bar-row .fill{height:100%;border-radius:6px}\n.bar-row .val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}\n<\/style>\n<div class=\"bar-chart\">\n${(() => {\n  const max = Math.max(...data.map(r => r[1])) || 1;\n  return data.map(r => {\n    const w = (r[1] / max * 100).toFixed(1);\n    return html`<div class=\"bar-row\">\n      <span class=\"name\" title=\"${r[0]}\">${r[0]}<\/span>\n      <div class=\"track\"><div class=\"fill\" style=\"width:${w}%;background:linear-gradient(90deg,#e0413f,#D8232A)\"><\/div><\/div>\n      <span class=\"val\">${r[1].toLocaleString(\"es-CO\")}<\/span>\n    <\/div>`;\n  });\n})()}\n<\/div>`", "grupo": 1}], GRUPO = 1;
+const raiz = document.getElementById('ojs'), mod = new Runtime(new Library()).module();
+const nom = r => r.type === 'ViewExpression' ? 'viewof ' + r.id.name : r.type === 'MutableExpression' ? 'mutable ' + r.id.name : r.name;
+for (const b of BLOQUES) {
+  for (const cell of parseModule(b.src).cells) {
+    const refs = [...new Set(cell.references.map(nom))];
+    let body = b.src.slice(cell.body.start, cell.body.end);
+    for (const r of cell.references.filter(r => r.type !== 'Identifier').sort((x, y) => y.start - x.start))
+      body = body.slice(0, r.start - cell.body.start) + '$' + nom(r).replace(' ', '$') + body.slice(r.end - cell.body.start);
+    const params = refs.map(n => n.includes(' ') ? '$' + n.replace(' ', '$') : n);
+    const kw = (cell.async ? 'async ' : '') + 'function' + (cell.generator ? '*' : '');
+    const fn = new Function('return ' + kw + '(' + params.join(',') + ')' +
+      (cell.body.type === 'BlockStatement' ? body : '{return (' + body + '\n)}'))();
+    const nombre = cell.id ? nom(cell.id) : null, vista = cell.id && cell.id.type === 'ViewExpression';
+    const visible = b.grupo === GRUPO && (!nombre || vista);
+    const v = mod.variable(visible ? new Inspector(raiz.appendChild(document.createElement('div'))) : undefined);
+    nombre ? v.define(nombre, refs, fn) : v.define(refs, fn);
+    if (vista) mod.variable().define(cell.id.id.name, ['Generators', nombre], (G, x) => G.input(x));
+  }
+}
+</script>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

@@ -7,6 +7,11 @@ project:
   description: Sistema personal de aprendizaje, pruebas, investigación, revisión y documentación técnica de Mauricio Romero Torres.
   github: https://github.com/mromerot
   edit_url: null   # sin el lápiz «editar en GitHub»
+  numbering:        # rótulos en español (MyST pone «Figure» y «Table»)
+    figure:
+      template: Figura %s
+    table:
+      template: Tabla %s
   toc:
     - file: index.md
     - file: acerca.md
@@ -80,6 +85,7 @@ project:
         - file: desastres/glosario.md
     - file: cambio-climatico.md
       children:
+        - file: cambio-climatico/estres-termico.md
         - file: cambio-climatico/gestion-cambio-climatico.md
     - file: gestion-proyectos.md
       children:
@@ -108,6 +114,7 @@ project:
         - file: ciencia-tecnologia/bases-datos-ia.md
         - file: ciencia-tecnologia/cienciareproduc.md
         - file: ciencia-tecnologia/transdisciplina.md
+        - file: ciencia-tecnologia/github-innovacion-grd.ipynb
         - file: ciencia-tecnologia/desarrollo-tecnologico.md
         - file: ciencia-tecnologia/escrituraypublicacionacademica.md
           children:
@@ -156,9 +163,11 @@ project:
         - file: ciencia-datos/base-datos-rag.md
         - file: ciencia-datos/bases-de-datos.md
         - file: ciencia-datos/claude.md
+        - file: ciencia-datos/d3.md
         - file: ciencia-datos/github.md
         - file: ciencia-datos/google-colab.md
         - file: ciencia-datos/graficas-html.md
+        - file: ciencia-datos/graficas-python-r.ipynb
         - file: ciencia-datos/grafos-conocimiento-claude.md
         - file: ciencia-datos/herramientas.md
         - file: ciencia-datos/hugging-face.md

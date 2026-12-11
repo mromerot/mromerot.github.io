@@ -36,10 +36,13 @@ var T={
   'to close':'para cerrar'
 };
 var RE=/^Link to this (\w+)$/,GH=/^GitHub Repository: (.+)$/;
+/* Rótulo del pie de figuras y tablas numeradas: MyST lo fija en inglés («Figure\u00a01:») y numbering no lo cambia. */
+var NUM=/^(Figure|Table)\u00a0(\S+:)$/;
 function tr(s){if(!s)return null;var k=s.trim();if(!k)return null;
   if(Object.prototype.hasOwnProperty.call(T,k))return s.replace(k,T[k]);
   var m=k.match(RE);if(m)return s.replace(k,'Enlace a esta '+(m[1].toLowerCase()==='section'?'sección':m[1].toLowerCase()));
   var g=k.match(GH);if(g)return s.replace(k,'Repositorio en GitHub: '+g[1]);
+  var f=k.match(NUM);if(f)return s.replace(k,(f[1]==='Figure'?'Figura':'Tabla')+'\u00a0'+f[2]);
   return null;}
 var ATR=['title','aria-label','placeholder','alt'];
 function nodo(n){

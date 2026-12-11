@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ciencia-datos-graficas-python-r-2</title><meta name="generator" content="qmd_a_myst.py: adaptado de MR-Web (alto, tema e ir a la sección)"><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:#fff;border-radius:6px}</style></head><body>
+<link href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/pmtiles@3.0.3/dist/pmtiles.js"></script>
+
+<div id="map" style="width:100%; height:600px; border: 1px solid #ccc; border-radius: 4px; margin: 20px 0; background-color: #f5f5f5;"></div>
+
+<script>
+  // Esperar a que las librerías se carguen
+  window.addEventListener('load', function() {
+    (function() {
+      try {
+        // Verificar que las librerías estén disponibles
+        if (typeof maplibregl === 'undefined') {
+          throw new Error('MapLibre GL no está cargado');
+        }
+        if (typeof pmtiles === 'undefined') {
+          throw new Error('PMTiles no está cargado');
+        }
+
+        // Inicializar el protocolo PMTiles
+        const protocol = new pmtiles.Protocol();
+        maplibregl.addProtocol("pmtiles", protocol.tile);
+
+      // Crear el mapa
+      const map = new maplibregl.Map({
+        container: 'map',
+        style: {
+          version: 8,
+          sources: {
+            protomaps: {
+              type: "vector",
+              url: "pmtiles://https://r2-public.protomaps.com/protomaps-sample-datasets/protomaps-basemap-opensource-20230408.pmtiles",
+              attribution: '© <a href="https://protomaps.com">Protomaps</a> © <a href="https://openstreetmap.org">OpenStreetMap</a>'
+            }
+          },
+          layers: [
+            {
+              id: "background",
+              type: "background",
+              paint: {"background-color": "#f8f8f8"}
+            },
+            {
+              id: "water",
+              source: "protomaps",
+              "source-layer": "water",
+              type: "fill",
+              paint: {"fill-color": "#80d0ff"}
+            },
+            {
+              id: "roads",
+              source: "protomaps",
+              "source-layer": "roads",
+              type: "line",
+              paint: {
+                "line-color": "#888",
+                "line-width": [
+                  "interpolate",
+                  ["exponential", 1.5],
+                  ["zoom"],
+                  5, 0.5,
+                  10, 1.5,
+                  15, 3
+                ]
+              }
+            },
+            {
+              id: "buildings",
+              source: "protomaps",
+              "source-layer": "buildings",
+              type: "fill",
+              paint: {
+                "fill-color": "#ddd",
+                "fill-opacity": 0.5
+              },
+              minzoom: 13
+            },
+            {
+              id: "places",
+              source: "protomaps",
+              "source-layer": "places",
+              type: "symbol",
+              layout: {
+                "text-field": ["get", "name"],
+                "text-size": [
+                  "interpolate",
+                  ["linear"],
+                  ["zoom"],
+                  5, 10,
+                  10, 14
+                ],
+                "text-anchor": "center"
+              },
+              paint: {
+                "text-color": "#333",
+                "text-halo-color": "#fff",
+                "text-halo-width": 2
+              }
+            }
+          ]
+        },
+        center: [-74.0721, 4.7110], // Bogotá
+        zoom: 10,
+        maxZoom: 18,
+        minZoom: 2
+      });
+
+      // Agregar controles de navegación
+      map.addControl(new maplibregl.NavigationControl(), 'top-right');
+
+      // Agregar escala
+      map.addControl(new maplibregl.ScaleControl(), 'bottom-left');
+
+      // Mensaje de carga exitosa
+      map.on('load', function() {
+        console.log('Mapa PMTiles cargado exitosamente');
+      });
+
+      } catch (error) {
+        console.error("Error al cargar el mapa:", error);
+        const mapDiv = document.getElementById('map');
+        if (mapDiv) {
+          mapDiv.innerHTML = '<div style="padding:20px; color:red; text-align:center;"><strong>Error al cargar el mapa:</strong><br>' + error.message + '</div>';
+        }
+      }
+    })();
+  });
+</script>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

@@ -25,6 +25,7 @@ Sale con código 2 si quedó algo marcado MIGRAR (la página necesita trabajo a 
 """
 from __future__ import annotations
 
+import json
 import os
 import re
 import shutil
@@ -82,6 +83,7 @@ def documento(cuerpo: str, titulo: str, css: str = "", cabecera: str = "") -> st
         "body{background:#fff;border-radius:6px}"
     return (f'<!DOCTYPE html>\n<html lang="es"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{titulo}</title>'
+            '<meta name="generator" content="qmd_a_myst.py: adaptado de MR-Web (alto, tema e ir a la sección)">'
             f'<base target="_top">{SOLO_ANCHO}<style>{BASE_CSS}{fondo}</style>'
             + (f"<style>{css}</style>" if css.strip() else "") + cabecera +
             f"</head><body>\n{cuerpo}\n{CONTRATO}</body></html>\n")
@@ -125,6 +127,55 @@ def bloque_html(h: str, origen: Path, destino: Path, mig, css: str, cabecera: st
     ident = re.sub(r"\.md$", "", destino.relative_to(RAIZ).as_posix()).replace("/", "-").lower() + f"-{n}"
     GENERADOS[BLOQUES / f"{ident}.html"] = documento(html_recursos(h, origen, destino, mig), ident, css, cabecera)
     return [f'<div class="bloque-html bloque-src-{ident}"></div>']
+
+
+# OJS (Observable JS de Quarto): el motor y el analizador de Observable corren en un bloque HTML. Cada bloque
+# define todas las celdas de la página (unas usan valores de otras) y muestra solo las de su grupo; las celdas
+# con nombre que no son vistas (datos intermedios) no se muestran.
+OJS_JS = """<div id="ojs"></div>
+<script type="module">
+import {Runtime, Library, Inspector} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@5/+esm";
+import {parseModule} from "https://cdn.jsdelivr.net/npm/@observablehq/parser@5/+esm";
+const BLOQUES = __BLOQUES__, GRUPO = __GRUPO__;
+const raiz = document.getElementById('ojs'), mod = new Runtime(new Library()).module();
+const nom = r => r.type === 'ViewExpression' ? 'viewof ' + r.id.name : r.type === 'MutableExpression' ? 'mutable ' + r.id.name : r.name;
+for (const b of BLOQUES) {
+  for (const cell of parseModule(b.src).cells) {
+    const refs = [...new Set(cell.references.map(nom))];
+    let body = b.src.slice(cell.body.start, cell.body.end);
+    for (const r of cell.references.filter(r => r.type !== 'Identifier').sort((x, y) => y.start - x.start))
+      body = body.slice(0, r.start - cell.body.start) + '$' + nom(r).replace(' ', '$') + body.slice(r.end - cell.body.start);
+    const params = refs.map(n => n.includes(' ') ? '$' + n.replace(' ', '$') : n);
+    const kw = (cell.async ? 'async ' : '') + 'function' + (cell.generator ? '*' : '');
+    const fn = new Function('return ' + kw + '(' + params.join(',') + ')' +
+      (cell.body.type === 'BlockStatement' ? body : '{return (' + body + '\\n)}'))();
+    const nombre = cell.id ? nom(cell.id) : null, vista = cell.id && cell.id.type === 'ViewExpression';
+    const visible = b.grupo === GRUPO && (!nombre || vista);
+    const v = mod.variable(visible ? new Inspector(raiz.appendChild(document.createElement('div'))) : undefined);
+    nombre ? v.define(nombre, refs, fn) : v.define(refs, fn);
+    if (vista) mod.variable().define(cell.id.id.name, ['Generators', nombre], (G, x) => G.input(x));
+  }
+}
+</script>"""
+OJS_CSS = ("#ojs>div{margin:0 0 .8rem}#ojs form{margin:.15rem 0}#ojs svg{max-width:100%;height:auto}"
+           ".observablehq--error{color:#b00020;font-family:monospace;font-size:13px}")
+
+
+def bloques_ojs(lineas: list[str]) -> dict[int, tuple[int, int]]:
+    """{línea de inicio: (fin, grupo)} de los bloques ```{ojs}; grupo = bloques seguidos (solo líneas vacías entre ellos)."""
+    out, grupo, ult_fin, i = {}, 0, None, 0
+    while i < len(lineas):
+        m = re.match(r"^(`{3,})\s*\{ojs\b[^}]*\}", lineas[i])
+        if m:
+            fin = i + 1
+            while fin < len(lineas) and not lineas[fin].startswith(m.group(1)):
+                fin += 1
+            if ult_fin is None or any(x.strip() for x in lineas[ult_fin + 1:i]):
+                grupo += 1
+            out[i] = (fin, grupo)
+            ult_fin, i = fin, fin
+        i += 1
+    return out
 
 
 def resumen_visual(h: str, origen: Path, destino: Path) -> list[str]:
@@ -504,7 +555,25 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     salida_pre: list[str] = []
     i = 0
     nb = 0
+    ojs = bloques_ojs(lineas_in)
+    fuentes_ojs = [{"src": "\n".join(lineas_in[a + 1:f]), "grupo": g} for a, (f, g) in sorted(ojs.items())]
+    hechos_ojs: set[int] = set()
     while i < len(lineas_in):
+        if i in ojs:  # Observable JS → bloque con el motor de Observable (uno por grupo de bloques seguidos)
+            fin, g = ojs[i]
+            src = "\n".join(lineas_in[i + 1:fin])
+            if not re.search(r"^//\|\s*echo:\s*false", src, re.M):
+                salida_pre += ["", "```javascript"] + [x for x in src.splitlines() if not x.startswith("//|")] + ["```", ""]
+            ultimo = max(a for a, (_, gg) in ojs.items() if gg == g)
+            if i == ultimo and g not in hechos_ojs:
+                hechos_ojs.add(g)
+                nb += 1
+                ident = re.sub(r"\.md$", "", destino.relative_to(RAIZ).as_posix()).replace("/", "-").lower() + f"-{nb}"
+                js = OJS_JS.replace("__BLOQUES__", json.dumps(fuentes_ojs, ensure_ascii=False).replace("</", "<\\/")).replace("__GRUPO__", str(g))
+                GENERADOS[BLOQUES / f"{ident}.html"] = documento(js, ident, OJS_CSS)
+                salida_pre.append(f'<div class="bloque-html bloque-src-{ident}"></div>')
+            i = fin + 1
+            continue
         l = lineas_in[i]
         mg = re.match(r"^(\s*)(`{3,}|~{3,})(?!\s*\{(?:=html|r|python|ojs|julia|bash)\b)", l)
         if mg:  # bloque de código normal (p. ej. ejemplos de Quarto): se copia sin tocar
