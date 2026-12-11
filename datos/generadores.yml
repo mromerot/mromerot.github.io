@@ -57,6 +57,10 @@
   args: ["{base}", "{tmp}/plataformas.html"]
   salidas: {plataformas.html: ciencia-datos/_plataformas-resumen-visual.html}
 
+- generador: educacion/data/ova/resumen_visual/construir_ova.py
+  args: ["{base}", "{tmp}/ova.html"]
+  salidas: {ova.html: educacion/_ova-resumen-visual.html}
+
 - generador: desastres/data/procesos-grd-ctei/matriz_procesos.py
   red: true
   entorno: {SALIDA_FRAGMENTO: "{tmp}"}

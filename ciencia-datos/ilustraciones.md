@@ -13,7 +13,7 @@ lang: es
 
 Fig. 14 — Set de cafetera por goteo (pour-over)
 
-<iframe src="fig14-pourover.html" width="100%" height="650px" style="border: 1px solid #ccc; border-radius: 8px;">
+<iframe src="/bloque/recursos/datascience/ilustraciones/fig14-pourover.html" width="100%" height="650px" style="border: 1px solid #ccc; border-radius: 8px;">
 
 </iframe>
 
@@ -62,7 +62,7 @@ Conviene separar dos cosas:
 
 La ilustración sigue los ejemplos anteriores: corte con carcasa transparente, estructura en grises, color solo para el aire húmedo (azul), el calor (rojo y amarillo), el vapor (verde azulado) y el agua; cinco pasos con una frase cada uno, y datos en pantalla.
 
-<iframe src="fig-agua-del-aire.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px;" title="Cosechador de agua atmosférica con MOF, ilustración interactiva">
+<iframe src="/bloque/recursos/datascience/ilustraciones/fig-agua-del-aire.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px;" title="Cosechador de agua atmosférica con MOF, ilustración interactiva">
 
 </iframe>
 
@@ -138,7 +138,7 @@ Esta sección aplica el *prompt* anterior a [ElectroPup](https://github.com/reub
 
 La ilustración sigue las reglas de la sección anterior: estructura en grises y color solo para lo que no se ve. El azul es para los datos (mando y bus CAN), el ámbar para la energía de la batería, el verde para la trayectoria y los ángulos, y el rojo para la fuerza del suelo. La animación calcula en vivo la misma marcha del código, con sus parámetros, y resuelve la cinemática inversa de cada pata. Los ángulos de la telemetría salen de ese cálculo.
 
-<iframe src="fig-electropup.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px;" title="Robot cuadrúpedo ElectroPup, ilustración interactiva">
+<iframe src="/bloque/recursos/datascience/ilustraciones/fig-electropup.html" width="100%" height="700px" style="border: 1px solid #ccc; border-radius: 8px;" title="Robot cuadrúpedo ElectroPup, ilustración interactiva">
 
 </iframe>
 
