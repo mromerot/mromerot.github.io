@@ -102,7 +102,7 @@ Plataforma AIS Saga
 Amenaza sísmica
 ::::
 
-```{image} https://github.com/gem/risk-profiles/raw/master/South_America/Colombia/seismic_risk_profile_Colombia.png
+```{image} images/seismic_risk_profile_Colombia.png
 :width: 500
 :align: center
 ```

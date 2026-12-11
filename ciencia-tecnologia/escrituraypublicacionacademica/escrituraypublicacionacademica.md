@@ -86,7 +86,7 @@ El párrafo es la unidad donde una idea se desarrolla por completo, y esta secci
 - Exploring Writing: Sentences and Paragraphs. 2005. [*Link*](https://books.google.com.co/books?id=i0QuPwAACAAJ&).
 - Effective Academic Writing 1: The Paragraph. Alice Savage, Masoud Shafiei. [*Link*](https://books.google.com.co/books?id=Z15_QwAACAAJ&).
 - The Writer’s Diet. [*Link*](http://writersdiet.com/).
-- Trees, maps, and theorems. [*Link*](http://www.principiae.be/X0300.php).
+- Trees, maps, and theorems. [*Link*](https://web.archive.org/web/20220526135900/https://principiae.be/X0300.php).
 - Web de Publicaciones Chicago Press. [*Link*](http://www.press.uchicago.edu/ucp/books/series/CGWEP.html).
 - Tipos de párrafo. The University of Manchester. [*Link*](https://www.phrasebank.manchester.ac.uk/).
 
@@ -163,7 +163,7 @@ Cada disciplina y editorial impone sus propias reglas de forma, y esta lista re�
   - Séptima (inglés) y cuarta edición (español). [*Link*](https://apastyle.apa.org/).
   - APA Style CENTRAL for Students. [*Link*](http://www.apastyle.org/products/asc-for-students.aspx).
 - Scientific Style and Format: The CSE Manual for Authors, Editors, and Publishers. [*Link*](https://books.google.com.co/books?id=aCsjngEACAAJ).
-- The Chicago Manual of Style. [*Link*](https://www.chicagomanualofstyle.org/16/contents.html).
+- The Chicago Manual of Style. [*Link*](https://www.chicagomanualofstyle.org/home.html).
   - Chicago Style Workout 62: Dashes. [*Link*](https://cmosshoptalk.com/2022/02/22/chicago-style-workout-62-dashes).
   - When to Capitalize after a Colon. [*Link*](https://cmosshoptalk.com/2022/02/15/when-to-capitalize-after-a-colon/).
 - Manual del estilo del Servicio Geológico Colombiano. [*Link*](https://libros.sgc.gov.co/index.php/editorial/catalog/book/74).
@@ -192,9 +192,9 @@ Publicar un libro o un artículo involucra a un editor cuyo trabajo casi nunca e
   - Overview of the Software Citation Guidance for Authors and Journals by the FORCE11 Software Citation Implementation Working Group
   - Rubric for Models and Model Data — Best Practices for Preservation and Replicability
 
-- Editor Roles and Responsibilities. Council of Science Editors. [*Link*](https://www.councilscienceeditors.org/resource-library/editorial-policies/white-paper-on-publication-ethics/2-1-editor-roles-and-responsibilities/).
-- Manual de edición académica. Jorge Beltrán. Editorial Universidad Nacional de Colombia. [*Link*](https://www.uneditorial.com/manual-de-edicion-academica-sistemas-de-informacion.html). [*Link*](https://editorial.unal.edu.co/fileadmin/recursos/editorial/guias/guia-basica-procesos-editoriales.pdf).
-- Guía básica de procesos editoriales. Editorial Universidad Nacional de Colombia. [*Link*](https://editorial.unal.edu.co/fileadmin/recursos/editorial/guias/guia-basica-procesos-editoriales.pdf).
+- Editor Roles and Responsibilities. Council of Science Editors. [*Link*](https://www.councilscienceeditors.org/2-1-editor-roles-and-responsibilities).
+- Manual de edición académica. Jorge Beltrán. Editorial Universidad Nacional de Colombia. [*Link*](https://www.uneditorial.com/manual-de-edicion-academica-sistemas-de-informacion.html). [*Link*](https://web.archive.org/web/20220303013212/https://editorial.unal.edu.co/fileadmin/recursos/editorial/guias/guia-basica-procesos-editoriales.pdf).
+- Guía básica de procesos editoriales. Editorial Universidad Nacional de Colombia. [*Link*](https://web.archive.org/web/20220303013212/https://editorial.unal.edu.co/fileadmin/recursos/editorial/guias/guia-basica-procesos-editoriales.pdf).
 - How Books and Journals Are Produced. [*Link*](https://www.chicagomanualofstyle.org/help-tools/production-technologies.html).
 
 (nuevas-formas-de-publicacion-de-libros)=
@@ -223,19 +223,19 @@ Esta es la lista más heterogénea de la sección: agrupa software —y cada vez
 - **Gramática y estilo**
   - Grammarly. [*Link*](https://app.grammarly.com/)*.*
   - Writefull. [*Link*](https://writefull.com/).
-  - The WritersDiet Test. [*Link*](http://writersdiet.com/?page_id=4).
+  - The WritersDiet Test. [*Link*](https://writersdiet.com/test-react/).
   - Writing Clarity Calculator. [*Link*](http://writingclaritycalculator.com/).
   - IA Writter. [*Link*](https://ia.net/es/writer).
-  - Selecting vocabulary: Academic word list. [*Link*](http://www.uefap.com/vocab/select/awl.htm?utm_content=buffera660d&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer).
+  - Selecting vocabulary: Academic word list. [*Link*](https://www.eapfoundation.com/vocab/academic/awllists/).
 - **Vocabulary**.
   - Scite.ai tracks positive and negative citations. [*Link*](https://scite.ai/). [*Link*](https://www.nature.com/articles/d41586-020-01324-6).
   - Robo-writers: the rise and risks of language-generating AI. Nature, 2021. [*Link*](https://www.nature.com/articles/d41586-021-00530-0#ref-CR2).
   - Poor English skills? New AIs help researchers to write better. Nature. 2022. [*Link*](https://www.nature.com/articles/d41586-022-02767-9).
 - **Plagio**
-  - 10 Types of Plagiarism in Research. [*Link*](https://www.wiley.com/network/researchers/submission-and-navigating-peer-review/10-types-of-plagiarism-in-research?hootPostID=3095d30299084add258f76762d80796a).
+  - 10 Types of Plagiarism in Research. [*Link*](https://web.archive.org/web/20220112125121/https://www.wiley.com/network/researchers/submission-and-navigating-peer-review/10-types-of-plagiarism-in-research).
   - Plagiarism detectors are a crutch, and a problem. Nature. [*Link*](https://www.nature.com/articles/d41586-019-00893-5).\*\*
   - Cómo la tesis de Jennifer Arias puede afectar la cultura científica del País. [*Link*](https://www.lasillavacia.com/historias/historias-silla-llena/como-la-tesis-de-jennifer-arias-puede-afectar-la-cultura-cientifica-del-pais/?fbclid=IwAR0TjPCkw764NAHiWRNirrYd1y3oKTWHNHyTNzZilokzGbJ23PxHLMPp82U).
-  - Plagio ¿qué es y cómo actúa la legislación colombiana frente a este? UNAL 2020. [*Link*](http://www.unperiodico.unal.edu.co/pages/detail/plagio-que-es-y-como-actua-la-legislacion-colombiana-frente-a-este/).
+  - Plagio ¿qué es y cómo actúa la legislación colombiana frente a este? UNAL 2020. [*Link*](https://periodico.unal.edu.co/articulos/plagio-que-es-y-como-actua-la-legislacion-colombiana-frente-a-este).
   - Así son los talleres clandestinos que producen miles de investigaciones científicas falsas. [*Link*](https://www.elconfidencial.com/tecnologia/ciencia/2022-12-26/talleres-clandestinos-investigaciones-falsas_3546695/).
 - **Español**
   - PlagScan. [*Link*](https://www.plagscan.com/es/).\*\*\*
@@ -248,7 +248,7 @@ Esta es la lista más heterogénea de la sección: agrupa software —y cada vez
 - **Para resumir artículos** (esto debe actualizarse)
   - Auto articles: an experiment in AI-generated content. Nature. [*Link*](https://www.natureindex.com/news-blog/auto-articles-an-experiment-in-ai-generated-content).
   - Paper Digest. [*Link*](https://www.paper-digest.com/).
-  - SCITLDR. [*Link*](https://scitldr.apps.allenai.org/).
+  - SCITLDR. [*Link*](https://github.com/allenai/scitldr).
   - tl;dr: this AI sums up research papers in a sentence. Nature. [*Link*](https://www.nature.com/articles/d41586-020-03277-2).
   - Summarization. Huggingface. [*Link*](https://huggingface.co/tasks/summarization).
 - **Para parafresear texto** (esto debe actualizarse)
@@ -289,8 +289,8 @@ Esta es la lista más heterogénea de la sección: agrupa software —y cada vez
 
 - **Ejercicios de redacción**
   - Teach With These 13 Times Columns. NYT. 2023. [*Link*](https://www.nytimes.com/2023/01/04/learning/lesson-plans/teach-with-these-13-times-columns.html).
-  - Del diálogo de saberes a la negociación cultural.Recuperar, deconstruir, resignificar y recrear saberes. 2015. Revista Red Pensar. [*Link*](https://ojs.redpensar.ulasalle.ac.cr/index.php/redpensar/article/view/77).
-  - El poder de la Cartografía Social en las prácticas contrahegemónicas o La Cartografía Social como estrategia para diagnosticar nuestro territorio. 2006. [*Link*](http://beu.extension.unicen.edu.ar/xmlui/handle/123456789/365).
+  - Del diálogo de saberes a la negociación cultural.Recuperar, deconstruir, resignificar y recrear saberes. 2015. Revista Red Pensar. [*Link*](https://web.archive.org/web/20240110085311/https://ojs.redpensar.ulasalle.ac.cr/index.php/redpensar/article/view/77).
+  - El poder de la Cartografía Social en las prácticas contrahegemónicas o La Cartografía Social como estrategia para diagnosticar nuestro territorio. 2006. [*Link*](https://web.archive.org/web/20250430071406/https://beu.extension.unicen.edu.ar/xmlui/handle/123456789/365).
 
 (donde-esta-la-informacion-cientifica)=
 # Dónde está la información científica
@@ -304,12 +304,12 @@ Para saber cuáles de estas bases tienen búsqueda con inteligencia artificial, 
 - Scopus. \*[Link](https://www.scopus.com/).\*\*[Link-PUJ](https://javeriana.libguides.com/az.php)\*
   - Videos de entrenamiento. [*Link*](https://www.youtube.com/playlist?list=PLybnJ-_lBeFYde-V1TR9-s-6Ef1NhZIC9).
 - Web of Science. [*Link*](http://apps.webofknowledge.com/)*.*
-  - Entrenamiento. [*Link*](http://clarivate.libguides.com/webofscienceplatform).
+  - Entrenamiento. [*Link*](https://web.archive.org/web/20240127000805/https://clarivate.libguides.com/webofscienceplatform).
   - Videos. [*Link*](https://www.youtube.com/user/WoSTraining).
 - ASTM. [*Link*](https://www.astm.org/)*.*
 - ***Abiertos***
   - Dimensions. [*Link*](https://www.dimensions.ai/).
-    - Videos entrenamiento.[*Link*](https://dimensions.freshdesk.com/support/solutions/articles/23000018802-how-to-search-in-dimensions). [*Link*](https://www.youtube.com/channel/UCUweBvolfJTXEAxDCc5lntQ).
+    - Videos entrenamiento.[*Link*](https://web.archive.org/web/20251214051950/https://dimensions.freshdesk.com/support/solutions/articles/23000018802-how-to-search-in-dimensions). [*Link*](https://www.youtube.com/channel/UCUweBvolfJTXEAxDCc5lntQ).
     - Producción para Covid. [*Link*](https://l.facebook.com/l.php?u=https%3A%2F%2Ft.co%2F1HfeaRv4wx%3Famp%3D1%26fbclid%3DIwAR3my8MP12w-gI7VwS_pORTQQgbxZ-wMXiDZ1I48-N2PuD9DtTGIN-G61vk&h=AT2h_360FADm3nMf-yWLT185f4tn4MOOEluce2px8IHDvKVbd7FhV2L5PAlbfs7KRkLeLc_Tdv_yiUtAJoojgKOJNCylKH6lE9Gn8fd6XIq4YbRg7aOuGLYrorlPDocOndGHAsj7Yc2rLY8O4Qykf-8&__tn__=-UK-R&c%5B0%5D=AT0IlQMCWSnRTK5SUm-Pt0J-3TaHxn0qMA8aR2TyiT0TgSnuAYMo1_OyDV4fXtORPhY7lT-aE5zmsRBEeJI4OLH02Lv9FHv_r8rtAIVYYx009wRwJu-VLbib8EiiixQimB4JPv4T7enAigr3ki9RhTz9Y2bqHc8e71aTVW41gccbpUc).
     - Dimensions API Lab. [*Link*](https://api-lab.dimensions.ai/).
   - Open Alex. [Link](https://openalex.org/)
@@ -375,14 +375,14 @@ La bibliometría estudia cómo se mide la producción científica —citas, fact
   - Scientific literature: Information overload. Nature. 2016. [*Link*](http://www.nature.com/naturejobs/science/articles/10.1038/nj7612-457a?WT.mc_id=TWT_NatureNews)
   - Science and inequality. Nature. 2016. [*Link*](http://www.nature.com/news/science-s-1-how-income-inequality-is-getting-worse-in-research-1.20651?WT.mc_id=FBK_NA_1609_FHNEWSFSCIENCES1PERCENT_PORTFOLIO). [*Link*](http://www.nature.com/news/socio-economic-inequality-in-science-is-on-the-rise-1.20654?WT.ec_id=NATURE-20160922&spMailingID=52357585&spUserID=MjA1NjE1MDUwMQS2&spJobID=1003755044&spReportId=MTAwMzc1NTA0NAS2). [*Link*](http://www.nature.com/news/science-and-inequality-1.20652?WT.ec_id=NATURE-20160922&spMailingID=52357585&spUserID=MjA1NjE1MDUwMQS2&spJobID=1003755044&spReportId=MTAwMzc1NTA0NAS2).
   - The holy grail of science policy: Exploring and combining bibliometric tools in search of scientific excellence. Scientometrics. 2003. [*Link*](http://www.cwts.nl/tvr/documents/avr-holygrail.pdf).
-  - The matthew effect in science: The reward and communication systems of science are considered. Science. Merton R. 1968. [*Link*](http://www.garfield.library.upenn.edu/merton/matthew1.pdf)
+  - The matthew effect in science: The reward and communication systems of science are considered. Science. Merton R. 1968. [*Link*](https://garfield.library.upenn.edu/merton/matthew1.pdf)
   - Time to remodel the journal impact factor. Nature. 2016. [*Link*](http://www.nature.com/news/time-to-remodel-the-journal-impact-factor-1.20332?WT.mc_id=TWT_NatureNews).
   - The quiet rise of the NIH’s hot new metric. Nature. 2016. [*Link*](http://www.nature.com/news/the-quiet-rise-of-the-nih-s-hot-new-metric-1.20957).
   - Torres-Salinas, D. web page. [*Link.*](https://sites.google.com/go.ugr.es/torressalinas/talks?authuser=0)
   - How to Use the Science Citation Index. 1967. Video. [*Link*](https://www.youtube.com/watch?v=abNZ66ZLbjU), [*Link*](https://www.youtube.com/watch?v=qowEMw8TZds).
   - How will you judge me if not by impact factor? Nature 2018. [*Link*](https://www.nature.com/articles/d41586-018-05467-5?fbclid=IwAR2_v449dj0Ts8lpdQ5vA1JtmpeD10AaKdFH7Zf5XN2hzZLZDISvABuFPBo).
   - What do citation counts measure? A review of studies on citing behaviour. Journal of Documentation. 2008. [*Link*](http://pubman.mpdl.mpg.de/pubman/item/escidoc:1758962/component/escidoc:1758961/BornmannLutzCitingBehavior.pdf).
-  - Zipf, Power-laws, and Pareto - a ranking tutorial. [*Link*](http://www.hpl.hp.com/research/idl/papers/ranking/ranking.html)*. [Link](http://power%20laws%2C%20pareto%20distributions%20and%20zipf%27s%20law/). [Link](http://tuvalu.santafe.edu/~aaronc/powerlaws/data.htm).*
+  - Zipf, Power-laws, and Pareto - a ranking tutorial. [*Link*](https://web.archive.org/web/20230401225722/https://www.hpl.hp.com/research/idl/papers/ranking/ranking.html)*. [Link](https://arxiv.org/abs/cond-mat/0412004). [Link](https://aaronclauset.github.io/powerlaws/data.htm).*
 
 Science of Science Summer School. [*Link*](https://s4.scienceofscience.org/).
 
@@ -395,9 +395,9 @@ Retos de la medición de la CTeI
 - Citedrive (for Overleaf, LaTeX, and R Markdown users). [*Link*](https://citedrive.com/).
 - Zotero. [*Link*](https://www.zotero.org/). Zotero Scihub. [*Link*](https://github.com/ethanwillis/zotero-scihub). Acceso Webdav: [Nextcloud](https://docs.nextcloud.com/server/latest/user_manual/es/files/access_webdav.html), [Koofr](https://koofr.eu/blog/posts/koofr-with-zotero-via-webdav)
 - Para Google Docs: Paperpile. [*Link*](https://paperpile.com/). Using Zotero with Google Docs. [*Link*](https://www.zotero.org/support/google_docs).
-- Adding references to EndNote from a Word document. [*Link*](https://guides.library.uwa.edu.au/c.php?g=595333&p=4118568).
+- Adding references to EndNote from a Word document. [*Link*](https://web.archive.org/web/20200316163859/http://guides.library.uwa.edu.au/c.php?g=595333&p=4118568).
 - Crossref. Get persistent links for your reference list or bibliography. [*Link*](https://doi.crossref.org/simpleTextQuery).\*\*
-- Find journal Title abbreviations. [*Link*](http://library.stanford.edu/guides/find-journal-abbreviations)*.* Caltech Library. [*Link*](https://www.library.caltech.edu/journal-title-abbreviations).
+- Find journal Title abbreviations. [*Link*](https://web.archive.org/web/20200103190142/https://library.stanford.edu/guides/find-journal-abbreviations)*.* Caltech Library. [*Link*](https://www.library.caltech.edu/journal-title-abbreviations).
 
 ```{iframe} https://www.youtube.com/embed/BdOrncz0NYQ
 :width: 100%
@@ -412,7 +412,7 @@ Retos de la medición de la CTeI
   - Open Access Button. [*Link*](https://openaccessbutton.org/)
 - **Cómo leer un paper**
   - How to (seriously) read a scientific paper. [*Link*](https://www.sciencemag.org/careers/2016/03/how-seriously-read-scientific-paper).
-  - How to read a paper. [*Link*](https://drive.google.com/file/d/1AvaXdTNU1LPd1ShdUfV2fsxQtZzW2aFT/view).
+  - How to read a paper. [*Link*](https://web.archive.org/web/20210909141229/https://drive.google.com/file/d/1AvaXdTNU1LPd1ShdUfV2fsxQtZzW2aFT/view).
   - Resumir un paper. Owl Purdue. Synthesizing Sources. [*Link*](https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html)
 - **Lecturas:**
   - Defrosting the Digital Library: Bibliographic Tools for the Next Generation Web. PLoS Comput Biol. 2008. [*Link*](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000204)
@@ -486,14 +486,14 @@ Escribir en un segundo idioma —casi siempre inglés— sigue siendo una barrer
   - Purdue Online Writting Lab. [*Link*](https://owl.purdue.edu/owl/research_and_citation/conducting_research/research_overview/synthesizing_sources.html).
 - **MOOC'S**
   - **Inglés**
-    - Principles of Written English. edX. [*Link*](https://courses.edx.org/courses/BerkeleyX/ColWri2.1x/3T2013/courseware/c7ca27002260401c826f66e17daff0d1/2ec8c927a35845988547d330e0631618/). Writing in the sciences. Stanford, hoy en Coursera. [*Link*](https://www.coursera.org/learn/sciwrite).Learn English, British Council. [*Link*](https://learnenglish.britishcouncil.org/).Master Classes Nature. [*Link*](https://masterclasses.nature.com/).Getting published in peer review by Professor Joshua Cinner. CGIAR. [*Link*](https://fish.cgiar.org/news-and-updates/multimedia/getting-published-peer-review-professor-joshua-cinner).Purdue OWL. [*Link*](https://owl.english.purdue.edu/).How to Write and Publish a Scientific Paper. Coursera. [*Link*](https://www.coursera.org/learn/how-to-write-a-scientific-paper) Toefl. edX. [*Link*](https://www.edx.org/course/toeflr-test-preparation-insiders-guide-etsx-toeflx).
+    - Principles of Written English. edX. [*Link*](https://courses.edx.org/courses/BerkeleyX/ColWri2.1x/3T2013/courseware/c7ca27002260401c826f66e17daff0d1/2ec8c927a35845988547d330e0631618/). Writing in the sciences. Stanford, hoy en Coursera. [*Link*](https://www.coursera.org/learn/sciwrite).Learn English, British Council. [*Link*](https://learnenglish.britishcouncil.org/).Master Classes Nature. [*Link*](https://www.nature.com/masterclasses/).Getting published in peer review by Professor Joshua Cinner. CGIAR. [*Link*](https://web.archive.org/web/20210112195147/https://fish.cgiar.org/news-and-updates/multimedia/getting-published-peer-review-professor-joshua-cinner).Purdue OWL. [*Link*](https://owl.english.purdue.edu/).How to Write and Publish a Scientific Paper. Coursera. [*Link*](https://www.coursera.org/learn/how-to-write-a-scientific-paper) Toefl. edX. [*Link*](https://www.edx.org/course/toeflr-test-preparation-insiders-guide-etsx-toeflx).
   - **Español**
     - Fundamentos de la escritura. [Link](https://www.coursera.org/learn/escritura-esp).
     - Fundamentos de la escritura académica. [*Link*](https://www.coursera.org/learn/escritura-academica-esp)*.*
     - Redacción de documentos empresariales de gran impacto. [*Link*](https://www.coursera.org/learn/escritura-en-negocios).
-    - LEO. Universidad de los Andes. [*Link*](http://leo.uniandes.edu.co/index.php/escritura-sec-menu).
+    - LEO. Universidad de los Andes. [*Link*](https://leo.uniandes.edu.co/).
     - Sexta edición del curso en línea «Corrección ortográfica: la puntuación». RAE. [*Link*](http://www.rae.es/noticias/sexta-edicion-del-curso-en-linea-correccion-ortografica-la-puntuacion).
-    - Curso Breve de Escritura Jurídica. Universidad de los Ándes. [*Link*](https://justicia.uniandes.edu.co/index.php/eventos/8-blog/16-escriturajuridica).
+    - Curso Breve de Escritura Jurídica. Universidad de los Ándes. [*Link*](https://web.archive.org/web/20210311195227/https://justicia.uniandes.edu.co/index.php/eventos/8-blog/16-escriturajuridica).
     - Manual de escritura juridica. [*Link*](https://www.derechopenalenlared.com/libros/manual-de-escritura-juridica.pdf)
 
 (titulo)=
@@ -520,7 +520,7 @@ Decidir quién firma un artículo, y en qué orden, genera más conflictos de lo
 - Orcid. [Link](https://orcid.org/).
 - ResearcherID. [*Link*](https://www.researcherid.com/).
 - Google Académico. [*Link*](https://scholar.google.com/).
-- Guía para crear perfiles de autor. [*Link*](https://guiastematicas.bibliotecas.uc.cl/IP_academica/buenaspracticas/orcid).
+- Guía para crear perfiles de autor. [*Link*](https://web.archive.org/web/20200202010223/http://guiastematicas.bibliotecas.uc.cl:80/IP_academica/buenaspracticas/orcid).
 - Authorship issue explained. Indian J Plast Surg. 2010. [*Link*](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3010799/#).
 - The chaperone effect in scientific publishing. PNAS 2018. [*Link*](https://www.pnas.org/content/115/50/12603).
 - One mentor isn’t enough. Here’s how I built a network of mentors. [*Link*](https://www.sciencemag.org/careers/2021/03/one-mentor-isnt-enough-heres-how-i-built-network-mentors).
@@ -560,7 +560,7 @@ Una buena introducción no solo describe un tema: plantea un problema, lo justif
   - **R** elevant or **R** ealistic (realista) = ¿es útil?)
   - **T** ime-bound (limitado en el tiempo) = cronograma y presupuesto
 - **Uso de verbos en objetivos**
-  - Taxonomía de Bloom. [*Link*](https://www3.gobiernodecanarias.org/medusa/edublog/cprofestenerifesur/2015/12/03/la-taxonomia-de-bloom-una-herramienta-imprescindible-para-ensenar-y-aprender/).
+  - Taxonomía de Bloom. [*Link*](https://web.archive.org/web/20240114141052/https://www3.gobiernodecanarias.org/medusa/edublog/cprofestenerifesur/2015/12/03/la-taxonomia-de-bloom-una-herramienta-imprescindible-para-ensenar-y-aprender/).
 
 (metodos)=
 # Métodos
@@ -569,7 +569,7 @@ La sección de métodos debe permitir que otra persona repita el estudio, y buen
 
 - **Diseño experimental**
 - A manifesto for reproducible science. 2017. Nature Human Behaviour. [*Link*](http://www.nature.com/articles/s41562-016-0021).
-- Causal Inference: The Mixtape. [*Link*](https://mixtape.scunning.com/introduction.html).
+- Causal Inference: The Mixtape. [*Link*](https://mixtape.scunning.com/01-introduction).
 - Collection. Scientific Rigour and Reproducibility. [*Link.*](https://www.nature.com/collections/byblhcfwhw)
 - Verification, Validation, and Confirmation of Numerical Models in the Earth Sciences. Science. 1994. [*Link*](https://www.science.org/doi/10.1126/science.263.5147.641).
 - El agite. El gato y la caja. 2019. [*Link*](https://elgatoylacaja.com.ar/el-agite/).
@@ -597,13 +597,13 @@ Los principios FAIR —que los datos sean localizables (*findable*), accesibles,
   - A call for clean code to effectively communicate science. [*Link*](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13961)
   - Everyone needs a data-management plan. Nature. [*Link*](https://www.nature.com/articles/d41586-018-03065-z).
   - Depositing and reporting of reagents: Accelerating open and reproducible science. [*Link*](https://blogs.plos.org/plos/2019/05/depositing-and-reporting-of-reagents-accelerating-open-and-reproducible-science/).
-  - Special Topics In Data Science: Reproducibility for Data Science\*\*\*. [*Link*](https://canvas.uw.edu/courses/1354201).
+  - Special Topics In Data Science: Reproducibility for Data Science\*\*\*. [*Link*](https://web.archive.org/web/20240724064623/https://canvas.uw.edu/courses/1354201).
   - Data Management Services. Stanford. [*Link*](https://library.stanford.edu/research/data-management-services)
-    - Best practices for file formats. [*Link*](https://library.stanford.edu/research/data-management-services/data-best-practices/best-practices-file-formats)
+    - Best practices for file formats. [*Link*](https://guides.library.stanford.edu/data-best-practices)
   - Better Science through Better Data 2019 (#SciData19). [*Link*](https://figshare.com/collections/Better_Science_through_Better_Data_2019_SciData19_/4740722).
   - Critiqued coronavirus simulation gets thumbs up from code-checking efforts. Nature. [*Link*](https://www.nature.com/articles/d41586-020-01685-y).
   - Open science. Webinar Elsevier. [*Link*](https://www.brighttalk.com/service/player/en-US/theme/default/channel/15611/webcast/414950/play?showChannelList=true).
-  - UNESCO Open Science. [*Link*](https://www.unesco.org/en/natural-sciences/open-science).
+  - UNESCO Open Science. [*Link*](https://www.unesco.org/en/open-science).
   - Data management and best practice for plant science. Nature. [*Link*](https://www.nature.com/articles/nplants201786).
   - The Overlap Between FAIR for Research Software and Open Science. 2022. [*Link*](https://zenodo.org/record/6340732#.YlxRyJPMLx6)
   - Open science, done wrong, will compound inequities. Nature 2022. [*Link*](https://www.nature.com/articles/d41586-022-00724-0).
@@ -650,7 +650,7 @@ Los principios FAIR —que los datos sean localizables (*findable*), accesibles,
 
 Una figura bien hecha comunica más rápido que un párrafo, pero también es más fácil de hacer mal: las "Ten Simple Rules for Better Figures" (PLoS) y la guía de gráficos de *Annual Reviews* coinciden en principios básicos —jerarquía visual clara, ejes bien etiquetados, colores con propósito— que se repiten en casi toda la bibliografía reunida aquí. *Beyond Bar and Line Graphs* (PLoS Biology) va más allá y cuestiona por qué se siguen usando gráficos de barras para mostrar datos que en realidad son distribuciones, un problema que las galerías de ejemplos en R (From Data to Viz, R Graph Gallery) ayudan a resolver mostrando alternativas ya codificadas. La sección reúne, además, recursos para tablas, mapas, ilustración científica e infografías, y un banco de herramientas (Biorender, Mind the Graph, bancos de íconos e imágenes abiertas) para producir ese material sin depender de un ilustrador profesional.
 
-```{image} https://static01.nyt.com/images/2019/04/11/science/11xp-blackhole-promo/a1cd57e2943a4dd491463ad5df755a52-superJumbo.png?quality=75&auto=webp
+```{image} images/agujero-negro-nyt.jpg
 :width: 300
 ```
 
@@ -662,7 +662,7 @@ Una figura bien hecha comunica más rápido que un párrafo, pero también es m�
 - Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm. PLoS. [*Link*](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128).
 - How can we make better graphs? An initiative to increase. Pharmaceutical Statistics. [*Link*](https://onlinelibrary.wiley.com/doi/full/10.1002/pst.1912).
 - Journal of Biogeography. Figures: the Art of Science. [*Link*](https://journalofbiogeographynews.org/2020/07/15/figures-the-art-of-science/).
-- Annual Reviews Graphics Guide. [*Link*](https://www.annualreviews.org/pb-assets/Authors%20Assets/AR-Graphics-Guide-1553624162667.pdf).
+- Annual Reviews Graphics Guide. [*Link*](https://web.archive.org/web/20220121061809/http://www.annualreviews.org/pb-assets/Authors%20Assets/AR-Graphics-Guide-1553624162667.pdf).
 - A protocol for conducting and presenting results of regression-type analyses. 2017. Methods in ecology and evolution. [*Link*](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12577/abstract?wol1URL=/doi/10.1111/2041-210X.12577/abstract&regionCode=CO&identityKey=73d4045a-5635-4e82-b17f-04bbb0b75423).
 - Science–graphic art partnerships to increase research impact. Communications Biology, 2019. [*Link*](https://www.nature.com/articles/s42003-019-0516-1).
 - Algunos sitios de ejemplo para gráficas en R
@@ -791,7 +791,7 @@ Encontrar revisores adecuados es, cada vez más, trabajo del propio autor: mucha
 
 La revisión por pares sigue siendo el mecanismo principal de control de calidad de la ciencia, pero también uno de los más cuestionados: COPE documenta casos de manipulación sistemática del proceso, y *Nature* ha publicado repetidamente sobre cómo mejorar tanto la calidad de las revisiones como la forma de responder a ellas sin quedar a la defensiva. La discusión más reciente incorpora el papel de la inteligencia artificial en este proceso —el video de COPE sobre IA y revisión por pares lo aborda directamente— como una herramienta de apoyo que no reemplaza el juicio experto del revisor humano.
 
-- Nature master classes. Focus on Peer Review. [*Link*](https://masterclasses.nature.com/focus-on-peer-review-online-course/16605550)
+- Nature master classes. Focus on Peer Review. [*Link*](https://www.nature.com/masterclasses/focus-peer-review/52042152)
 - Editing of reviewer comments: Forum discussion topic March 2020. [*Link*](https://publicationethics.org/editing-reviewer-comments-forum-discussion-topic-march-2020).
 - Cases in publication ethics. [*Link*](https://publicationethics.org/cases).
 - How small changes to a paper can help to smooth the review process. Nature. [*Link*](https://www.nature.com/articles/d41586-019-01431-z).
@@ -914,7 +914,7 @@ La ética editorial cubre desde la manipulación de datos hasta el "shopping" de
 Buena parte de estas lecturas cuestiona la cultura de "publicar o perecer": la evidencia de que los artículos más narrativos se citan más (ScieDevNet), la crítica al factor de impacto como medida de calidad (*Nature Biomedical Engineering*), y las notas sobre por qué la presión por publicar termina bajando la calidad de lo publicado, incluso cuando exigir más horas de trabajo no mejora los resultados (*Times Higher Education*, *Science*). Procrastinar, según la nota de *NYTimes* incluida aquí, tampoco es un problema de pereza sino de gestión emocional frente a esa misma presión.
 
 - **Lecturas redacción científica**
-  - Artículos científicos: mientras más narrativos, más citados. ScieDevNet. [*Link*](http://m.scidev.net/america-latina/comunicacion/noticias/articulos-cientificos-mientras-mas-narrativos-mas-citados.html) Challenge the impact factor. Nature Biomedical Engineering. 2017. [*Link*](https://www.nature.com/articles/s41551-017-0103).English Communication for Scientists. Unit 2: Writing Scientific Papers Scitable. [*Link*](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/118519636#bookContentViewAreaDivID).Novelist Cormac McCarthy’s tips on how to write a great science paper. Nature 2018. [*Link*](https://www.nature.com/articles/d41586-019-02918-5).The British Ecological Society Short Guide to Scientific Writing. [*Link*](http://besjournals.onlinelibrary.wiley.com/hub/journal/10.1111/(ISSN)1365-2664/journal-resources/guide-to-scientific-writing.html?platform=hootsuite).Tips. [*Link*](https://dynamicecology.wordpress.com/2018/08/27/put-your-take-home-message-at-the-top-of-your-slides/amp/?__twitter_impression=true). [*Link*](http://journals.sagepub.com/doi/full/10.1177/1075547018781917). [*Link*](https://dynamicecology.wordpress.com/2018/03/05/when-writing-tell-us-your-biological-results/).Science Writing: Some Tips for Beginners. Science. 2005. [*Link*](http://www.sciencemag.org/careers/2005/05/science-writing-some-tips-beginners)*.*Scientific writing: A very short cheat sheet. Nature 2016. [*Link*](http://blogs.nature.com/naturejobs/2016/10/28/scientific-writing-a-very-short-cheat-sheet/).
+  - Artículos científicos: mientras más narrativos, más citados. ScieDevNet. [*Link*](https://www.scidev.net/america-latina/news/articulos-cientificos-mientras-mas-narrativos-mas-citados/) Challenge the impact factor. Nature Biomedical Engineering. 2017. [*Link*](https://www.nature.com/articles/s41551-017-0103).English Communication for Scientists. Unit 2: Writing Scientific Papers Scitable. [*Link*](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/118519636#bookContentViewAreaDivID).Novelist Cormac McCarthy’s tips on how to write a great science paper. Nature 2018. [*Link*](https://www.nature.com/articles/d41586-019-02918-5).The British Ecological Society Short Guide to Scientific Writing. [*Link*](http://besjournals.onlinelibrary.wiley.com/hub/journal/10.1111/(ISSN)1365-2664/journal-resources/guide-to-scientific-writing.html?platform=hootsuite).Tips. [*Link*](https://dynamicecology.wordpress.com/2018/08/27/put-your-take-home-message-at-the-top-of-your-slides/amp/?__twitter_impression=true). [*Link*](http://journals.sagepub.com/doi/full/10.1177/1075547018781917). [*Link*](https://dynamicecology.wordpress.com/2018/03/05/when-writing-tell-us-your-biological-results/).Science Writing: Some Tips for Beginners. Science. 2005. [*Link*](http://www.sciencemag.org/careers/2005/05/science-writing-some-tips-beginners)*.*Scientific writing: A very short cheat sheet. Nature 2016. [*Link*](http://blogs.nature.com/naturejobs/2016/10/28/scientific-writing-a-very-short-cheat-sheet/).
   - Starting a Career in Science Writing. Science. 2005. [*Link*](http://www.sciencemag.org/careers/2005/05/starting-career-science-writing).
   - The 1-hour workday. Science. 2016. [*Link*](http://science.sciencemag.org/content/353/6300/718).
   - The pressure to publish pushes down quality. [*Link*](http://www.nature.com/news/the-pressure-to-publish-pushes-down-quality-1.19887?WT.ec_id=NATURE-20160512&spMailingID=51353744&spUserID=MjA1NjE1MDUwMQS2&spJobID=921389953&spReportId=OTIxMzg5OTUzS0)*.*
@@ -930,11 +930,11 @@ La relación entre ciencia y política pública colombiana aparece aquí desde v
 
 - **Política científica**
   - The developing world needs more than numbers. Nature 2017. [*Link*](http://www.nature.com/news/the-developing-world-needs-more-than-numbers-1.21395?WT.ec_id=NATURE-20170202&spMailingID=53329754&spUserID=MjA1NjE1MDUwMQS2&spJobID=1100183226&spReportId=MTEwMDE4MzIyNgS2).
-  - Publindex. Unal Radio. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/un-analisis/article/publindex.html).
+  - Publindex. Unal Radio.
 - **Revistas científicas colombianas**
-  - UN-Radio. Publindex. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/un-analisis/article/publindex.html)*. [Link](http://unradio.unal.edu.co/nc/detalle/cat/hipotesis/article/publindex-1.html).*
+  - UN-Radio. Publindex. [*Link*](https://web.archive.org/web/20161208124455/http://unradio.unal.edu.co/nc/detalle/cat/hipotesis/article/publindex-1.html).
   - Contribución a la evaluación del modelo Publindex de Colciencias. [*Link*](https://www.youtube.com/watch?v=pNyyvdtM6ag).
-  - Artículos revistas revista ASUC. 2019. [*Link*](http://aseuc.org.co/unilibros/uflip/Unilibros-de-Colombia-26-2019/page_18.html).
+  - Artículos revistas revista ASUC. 2019.
 
 (tendencias-en-publicacion-academica)=
 ## Tendencias en publicación académica
@@ -976,7 +976,7 @@ El resto de esta miscelánea cubre formatos y logística que rodean la publicaci
     - Ejemplo de agenda en Calendario Gmail. [*Link*](https://calendar.google.com/calendar/u/0/embed?height=650&wkst=1&bgcolor=%23ffffff&ctz=America/Bogota&mode=AGENDA&&dates=20220627/20220629&showTitle=0&showNav=0&showDate=0&showPrint=1&showTabs=1&showCalendars=1&showTz=1&src=Y19wdmY2Y3FibjRlcWw0ZHMyMG1tbWpkbmZpNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23A79B8E). [*Como*](https://help.edublogs.org/embed-google-calendar-page/).
 - **Cómo construir un MOOC.**
   - Eduvolución. [*Link*](https://eduvolucion.com/index.html).
-  - Making a MOOC. [*Link*](https://harvardx.harvard.edu/blog/making-mooc).
+  - Making a MOOC. [*Link*](https://web.archive.org/web/20200211211623/https://harvardx.harvard.edu/blog/making-mooc).
   - The MOOC pivot. Science. [*Link*](http://science.sciencemag.org/content/363/6423/130.summary).
 - **Películas temas científicos**
   - Particle fever. [*Link*](https://www.youtube.com/watch?v=Rikc7foqvRI).
@@ -1033,8 +1033,8 @@ Esta es una miscelánea de lecturas que no encajan en el ciclo de escritura y pu
 ```
 
 - Cass Sunstein, el arquitecto de las decisiones. El Pais. 2017. [*Link*](http://elpaissemanal.elpais.com/confidencias/cass-sunstein/)*. [Link](https://scholar.google.com/citations?user=ddq2_gkAAAAJ&hl=es&oi=sra)*.
-- How Chronic Fatigue Syndrome Affects Your Metabolism. Psmag. [*Link*](https://psmag.com/how-chronic-fatigue-syndrome-affects-your-metabolism-f4682f9d1b67#.nkcbhflls).
-- Reducing cognitive load. [*Link*](https://drk-lo.github.io/lotterhoslabprotocols/ReducingCognitiveLoad/)
+- How Chronic Fatigue Syndrome Affects Your Metabolism. Psmag.
+- Reducing cognitive load. [*Link*](https://web.archive.org/web/20201010193546/https://drk-lo.github.io/lotterhoslabprotocols/ReducingCognitiveLoad/)
 - The state of the nation starts in your street. The Conversation. 2017. [*Link*](https://theconversation.com/hugh-mackay-the-state-of-the-nation-starts-in-your-street-72264?utm_medium=email&utm_campaign=Latest%20from%20The%20Conversation%20for%20February%202%202017%20-%206661&utm_content=Latest%20from%20The%20Conversation%20for%20February%202%202017%20-%206661+CID_12897e0ff5d26b0f332db2b898153bd5&utm_source=campaign_monitor&utm_term=Hugh%20Mackay%20the%20state%20of%20the%20nation%20starts%20in%20your%20street).
 - Taking distrust of science seriously. EMBO Reports. 2017. [*Link*](http://embor.embopress.org/content/early/2017/05/30/embr.201744294.full).
 - Workplace habits: Full-time is full enough. Some scientists are fighting a toxic belief that a 50-hour working week is 'slacking off'. [*Link*](http://www.nature.com/nature/journal/v546/n7656/full/nj7656-175a.html?WT.mc_id=TWT_NatureNews&sf84131996=1).
@@ -1073,27 +1073,27 @@ Que haya pocos científicos en cargos de decisión política tiene consecuencias
 - Cuatro motivos por los que hacen falta más científicos en política. [*Link*](http://www.huffingtonpost.es/manuel-souto/cuatro-motivos-por-los-qu_b_11718424.html).
 - Expect knowledge. [*Link.*](http://www.nature.com/news/expect-knowledge-1.19771?WT.ec_id=NATURE-20160421&spMailingID=51196306&spUserID=MjA1NjE1MDUwMQS2&spJobID=902556060&spReportId=OTAyNTU2MDYwS0)
 - If you want to win the game, you must join in. [*Link.*](http://www.nature.com/news/if-you-want-to-win-the-game-you-must-join-in-1.9580)
-- Ninguna comunidad ancestral y milenaria conoce más sobre cáncer que la medicina moderna. Periódico UNAL. [*Link*](https://unperiodico.unal.edu.co/pages/detail/ninguna-comunidad-ancestral-y-milenaria-conoce-mas-sobre-cancer-que-la-medicina-moderna/).
+- Ninguna comunidad ancestral y milenaria conoce más sobre cáncer que la medicina moderna. Periódico UNAL. [*Link*](https://periodico.unal.edu.co/articulos/ninguna-comunidad-ancestral-y-milenaria-conoce-mas-sobre-cancer-que-la-medicina-moderna).
 
 (ciencia-en-colombia)=
 ## Ciencia en Colombia
 
 Scienti —heredado de Colciencias y hoy administrado por MinCiencias— es la plataforma oficial donde se registran grupos, investigadores y productos de CTeI en Colombia, y es la fuente primaria detrás de casi cualquier indicador nacional de ciencia. El Observatorio Colombiano de Ciencia y Tecnología (OCyT) traduce esos datos en indicadores comparables año a año, mientras que el Sistema General de Regalías (SGR) del DNP es, desde 2012, uno de los mecanismos de financiación de CTeI más importantes del país al canalizar recursos de regalías hacia proyectos regionales de ciencia, tecnología e innovación.
 
-- Scienti - Colciencias. [*Link*](http://www.colciencias.gov.co/scienti)
-- Observatorio colombiano de ciencia y tecnología. [*Link*](http://ocyt.org.co/es-es/)
-  - Informe Anual de Indicadores de Ciencia y Tecnología 2018. [*Link*](http://www.ocyt.org.co/proyectos-y-productos/informe-anual-de-indicadores-de-ciencia-y-tecnologia-2018/).
-- DNP, SGR. Ciencia, Tecnología e Innovación. [Link](https://www.sgr.gov.co/Inversi%C3%B3n/CienciaTecnolog%C3%ADaeInnovaci%C3%B3n.aspx).
+- Scienti - Colciencias. [*Link*](https://minciencias.gov.co/scienti)
+- Observatorio colombiano de ciencia y tecnología. [*Link*](https://ocyt.org.co/)
+  - Informe Anual de Indicadores de Ciencia y Tecnología 2018. [*Link*](https://web.archive.org/web/20221207182203/http://www.ocyt.org.co/proyectos-y-productos/informe-anual-de-indicadores-de-ciencia-y-tecnologia-2018/).
+- DNP, SGR. Ciencia, Tecnología e Innovación. [Link](https://web.archive.org/web/20240730192812/https://www.sgr.gov.co/Inversi%C3%B3n/CienciaTecnolog%C3%ADaeInnovaci%C3%B3n.aspx).
 
 (podcast-en-ciencia)=
 ## Podcast en ciencia
 
 Varias universidades colombianas mantienen espacios sonoros regulares de divulgación científica: UN Radio, de la Universidad Nacional, produce *Hablemos de física* e *Hipótesis*, mientras que la Javeriana y la Universidad Nacional (con Metacampus) tienen sus propios espacios de investigación de impacto. Son un formato liviano para mantenerse al día con la ciencia que se produce en el país sin depender exclusivamente de artículos técnicos.
 
-- Hablemos de física. UNradio. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/hablemos-de-fisica.html).
-- Hipótesis. UNradio. [*Link*](http://unradio.unal.edu.co/nc/detalle/cat/hipotesis/article/extension-facultad-de-ciencias.html).
-- Investigación de impacto. U Javeriana. [*Link*](http://www.javeriana.edu.co/javerianaestereo/podcast/index.php?cat=InvestigacindeImpacto).
-- Metacampus. Universidad Nacional. [*Link*](http://metacampus.unal.edu.co/index.php?id=118&no_cache=1).
+- Hablemos de física. UNradio. [*Link*](https://web.archive.org/web/20210301042036/http://unradio.unal.edu.co/nc/detalle/cat/hablemos-de-fisica.html).
+- Hipótesis. UNradio.
+- Investigación de impacto. U Javeriana. [*Link*](https://web.archive.org/web/20210724075440/https://www.javeriana.edu.co/javerianaestereo/podcast/index.php?cat=InvestigacindeImpacto).
+- Metacampus. Universidad Nacional. [*Link*](https://web.archive.org/web/20220816100412/http://metacampus.unal.edu.co/index.php?id=118&no_cache=1).
 
 (como-funciona-la-ciencia-el-metodo-cientifico)=
 ## Cómo funciona la ciencia, el método científico
