@@ -1,0 +1,92 @@
+# Generadores del HTML de los artículos del portal: resúmenes visuales, cheat sheets y bloques.
+# Antes salían de MR-Web; desde el 2026-12-11 viven junto a sus datos en <sección>/data/<tema>/.
+# Los corre scripts/generar_html.py: cada generador escribe su fragmento en una carpeta temporal ({tmp}) y el
+# script lo adapta al portal (contrato de alto, tema e «ir a la sección»).
+#   {base} = scripts/resumen_visual/crc_base.py (CSS y JS comunes de los tableros)
+#   antes:  comandos previos (p. ej., extraer datos del artículo)
+#   salidas: fragmento → archivo del portal. Destino _<slug>-resumen-visual.html → resumen visual;
+#            bloques-html/<id>.html → bloque (el id ya está en el .md: no cambiarlo).
+#   red: true → consulta servicios en línea y reescribe datos fechados; solo corre con --red.
+#   pdf: archivos que el generador escribe directamente en el portal (versión imprimible).
+# Los generadores corren con su propia carpeta como directorio de trabajo.
+
+- generador: gestion-proyectos/data/dofa/resumen_visual/construir_dofa.py
+  args: ["{base}", "{tmp}/dofa.html"]
+  salidas: {dofa.html: gestion-proyectos/_dofa-resumen-visual.html}
+
+- generador: ciencia-tecnologia/data/github-grd/resumen_visual/construir_github.py
+  args: ["{base}", "{tmp}/github.html"]
+  salidas: {github.html: ciencia-tecnologia/_github-resumen-visual.html}
+
+- generador: ciencia-tecnologia/data/escritura/resumen_visual/construir_escritura.py
+  args: ["{base}", "{tmp}/escritura.html"]
+  salidas: {escritura.html: ciencia-tecnologia/escrituraypublicacionacademica/_escritura-resumen-visual.html}
+
+- generador: ciencia-tecnologia/data/typst/resumen_visual/construir_typst.py
+  args: ["{base}", "{tmp}/typst.html"]
+  salidas: {typst.html: ciencia-tecnologia/escrituraypublicacionacademica/_typst-resumen-visual.html}
+
+- generador: ciencia-tecnologia/data/typst/cheatsheet/construir_cheatsheet.py
+  args: ["{tmp}/typst-cs.html"]
+  salidas: {typst-cs.html: bloques-html/ciencia-tecnologia-escrituraypublicacionacademica-typst-2.html}
+  pdf: [ciencia-tecnologia/escrituraypublicacionacademica/typst-cheatsheet.pdf]
+
+- generador: ciencia-tecnologia/data/prospectiva/resumen_visual/construir_prospectiva.py
+  antes: [["ciencia-tecnologia/data/prospectiva/resumen_visual/datos.py", "{raiz}/ciencia-tecnologia/prospectiva-ctei.md"]]
+  args: ["{base}", "{tmp}/prospectiva.html"]
+  salidas: {prospectiva.html: ciencia-tecnologia/_prospectiva-resumen-visual.html}
+
+- generador: ciencia-tecnologia/data/prospectiva/linea_tiempo/construir_linea_tiempo.py
+  args: ["{tmp}/linea.html"]
+  salidas: {linea.html: bloques-html/ciencia-tecnologia-prospectiva-ctei-2.html}
+
+- generador: ciencia-datos/data/rag/resumen_visual/construir_rag.py
+  args: ["{base}", "{tmp}/rag.html"]
+  salidas: {rag.html: ciencia-datos/_base-datos-rag-resumen-visual.html}
+
+- generador: ciencia-datos/data/rag/cheatsheet/construir_cheatsheet.py
+  args: ["{tmp}/rag-cs.html"]
+  salidas: {rag-cs.html: bloques-html/ciencia-datos-base-datos-rag-2.html}
+  pdf: [ciencia-datos/base-datos-rag-cheatsheet.pdf]
+
+- generador: ciencia-datos/data/cienciadedatos/resumen_visual/construir_cienciadedatos.py
+  args: ["{base}", "{tmp}/cd.html"]
+  salidas: {cd.html: ciencia-datos/_cienciadedatos-resumen-visual.html}
+
+- generador: ciencia-datos/data/plataformas/resumen_visual/construir_plataformas.py
+  args: ["{base}", "{tmp}/plataformas.html"]
+  salidas: {plataformas.html: ciencia-datos/_plataformas-resumen-visual.html}
+
+- generador: desastres/data/procesos-grd-ctei/matriz_procesos.py
+  red: true
+  entorno: {SALIDA_FRAGMENTO: "{tmp}"}
+  args: []
+  salidas: {_procesos-grd-ctei-matriz.html: bloques-html/desastres-cienciaytecnologia-procesos-grd-ctei-1.html}
+
+- generador: desastres/data/pnd/resumen_visual/construir_pnd_rv.py
+  args: ["{base}", "{tmp}"]
+  salidas:
+    _pnd-rv-general.html: desastres/politica-publica/_pnd-rv-general-resumen-visual.html
+    _pnd-rv-eje-1.html: desastres/politica-publica/_pnd-rv-eje-1-resumen-visual.html
+    _pnd-rv-eje-2.html: desastres/politica-publica/_pnd-rv-eje-2-resumen-visual.html
+    _pnd-rv-eje-3.html: desastres/politica-publica/_pnd-rv-eje-3-resumen-visual.html
+    _pnd-rv-eje-4.html: desastres/politica-publica/_pnd-rv-eje-4-resumen-visual.html
+    _pnd-rv-eje-5.html: desastres/politica-publica/_pnd-rv-eje-5-resumen-visual.html
+    _pnd-rv-eje-6.html: desastres/politica-publica/_pnd-rv-eje-6-resumen-visual.html
+    _pnd-rv-eje-7.html: desastres/politica-publica/_pnd-rv-eje-7-resumen-visual.html
+
+- generador: desastres/data/ordenamiento-territorial/resumen_visual/construir_ordenamiento_territorial.py
+  args: ["{base}", "{tmp}/ot.html"]
+  salidas: {ot.html: desastres/reduccion/_ordenamiento-territorial-resumen-visual.html}
+
+- generador: desastres/data/pmgrd/resumen_visual/construir_pmgrd.py
+  args: ["{base}", "{tmp}/pmgrd.html"]
+  salidas: {pmgrd.html: desastres/reduccion/_pmgrd-resumen-visual.html}
+
+- generador: desastres/data/sbn/resumen_visual/construir_sbn.py
+  args: ["{base}", "{tmp}/sbn.html"]
+  salidas: {sbn.html: desastres/reduccion/_soluciones-basadas-naturaleza-resumen-visual.html}
+
+- generador: desastres/data/sistemas-informacion/resumen_visual/construir_sistemas_informacion.py
+  args: ["{base}", "{tmp}/si.html"]
+  salidas: {si.html: desastres/_sistemas-informacion-resumen-visual.html}

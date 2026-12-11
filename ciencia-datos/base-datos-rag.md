@@ -180,7 +180,7 @@ Probado el 30 de noviembre de 2026 en macOS con estas versiones:
 - para la capa vectorial, [fastembed](https://github.com/qdrant/fastembed) 0.9.1 y numpy 2.5.5;
 - para la generación, el SDK `anthropic` 2.15.0.
 
-Los cinco programas y las preguntas de prueba están en [`datascience/data/rag/tutorial/`](https://github.com/mromerot/web/tree/main/datascience/data/rag/tutorial). Para ejecutarlos:
+Los cinco programas y las preguntas de prueba están en [`datascience/data/rag/tutorial/`](https://github.com/mromerot/mromerot.github.io/tree/main/ciencia-datos/data/rag/tutorial). Para ejecutarlos:
 
 ```bash
 # poppler: brew install poppler (macOS) · apt install poppler-utils (Debian/Ubuntu)
@@ -594,7 +594,7 @@ Cada consulta SQL con resultado se ejecutó con SQLite sobre la tabla de ejemplo
 
 <div class="bloque-html bloque-src-ciencia-datos-base-datos-rag-2"></div>
 
-[Descargar la versión imprimible (PDF, A4 apaisado)](base-datos-rag-cheatsheet.pdf){.btn .btn-outline-primary download="base-datos-rag-cheatsheet.pdf"}  [Ver el generador](https://github.com/mromerot/web/blob/main/datascience/data/rag/cheatsheet/construir_cheatsheet.py).
+[Descargar la versión imprimible (PDF, A4 apaisado)](base-datos-rag-cheatsheet.pdf){.btn .btn-outline-primary download="base-datos-rag-cheatsheet.pdf"}  [Ver el generador](https://github.com/mromerot/mromerot.github.io/blob/main/ciencia-datos/data/rag/cheatsheet/construir_cheatsheet.py).
 :::
 
 :::{note} Registro de actualización

@@ -44,7 +44,7 @@ python rag_buscar.py rag.db &quot;consulta es + en&quot; --k 5
 python rag_vectorial.py rag.db               # embeddings
 python rag_vectorial.py rag.db &quot;pregunta&quot; --modo hibrido
 python rag_evaluar.py rag.db preguntas.csv --modo lexico
-python rag_preguntar.py rag.db &quot;pregunta&quot; --consulta &quot;palabras clave&quot;</code></pre><p class="nt">Código en datascience/data/rag/tutorial/ del repositorio. rag_preguntar.py no se ejecutó (sin crédito en la API).</p></section><section class="bq" style="--c:#0a2f5c"><h5>3 · Esquema SQLite + FTS5</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>CREATE TABLE documentos (id INTEGER PRIMARY KEY,
+python rag_preguntar.py rag.db &quot;pregunta&quot; --consulta &quot;palabras clave&quot;</code></pre><p class="nt">Código en ciencia-datos/data/rag/tutorial/ del repositorio. rag_preguntar.py no se ejecutó (sin crédito en la API).</p></section><section class="bq" style="--c:#0a2f5c"><h5>3 · Esquema SQLite + FTS5</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>CREATE TABLE documentos (id INTEGER PRIMARY KEY,
   archivo TEXT, sha256 TEXT UNIQUE,
   paginas INTEGER, paginas_sin_texto INTEGER);
 CREATE TABLE fragmentos (id INTEGER PRIMARY KEY,

@@ -132,7 +132,7 @@ El paso 6 no va al final por casualidad en la tabla: en la práctica empieza con
 
 El primer proyecto recorre el ciclo completo con datos abiertos de gestión del riesgo: el conjunto **Emergencias UNGRD** de [datos.gov.co](https://www.datos.gov.co/d/wwkg-r6te) (identificador `wwkg-r6te`, licencia CC BY-SA 4.0), con las emergencias reportadas a la UNGRD entre 2019 y 2022.
 
-**Probado** el 30 de noviembre de 2026 en macOS con Python 3.13.9, pandas 2.3.3 y matplotlib 3.10.6, y con R 4.5.2, readr 2.2.0, dplyr 1.2.1, tidyr 1.3.2 y ggplot2 4.0.1. Los archivos están en [`datascience/data/cienciadedatos/tutorial/`](https://github.com/mromerot/web/tree/main/datascience/data/cienciadedatos/tutorial).
+**Probado** el 30 de noviembre de 2026 en macOS con Python 3.13.9, pandas 2.3.3 y matplotlib 3.10.6, y con R 4.5.2, readr 2.2.0, dplyr 1.2.1, tidyr 1.3.2 y ggplot2 4.0.1. Los archivos están en [`datascience/data/cienciadedatos/tutorial/`](https://github.com/mromerot/mromerot.github.io/tree/main/ciencia-datos/data/cienciadedatos/tutorial).
 
 (organizar-el-proyecto)=
 ### 1. Organizar el proyecto

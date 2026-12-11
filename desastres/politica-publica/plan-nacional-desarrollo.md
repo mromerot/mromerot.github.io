@@ -76,6 +76,7 @@ Tres precisiones sobre lo que el documento **no** es:
 
 Cada eje tiene su propio resumen visual, con una caja por tema. Debajo de cada resumen se lista cada tema con su objetivo, sus estrategias y sus páginas, y las iniciativas con nombre propio que se detectaron.
 
+<!-- auto:pnd-ejes -->
 (eje-1)=
 ### 1. Milagro de las regiones
 
@@ -501,12 +502,14 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 | 7.4.1 Territorios seguros y resilientes | 480-485 | Cerrar brechas de conocimiento del riesgo para ordenar el territorio; Predicción y Monitoreo de los Fenómenos ENOS; Sistema de inteligencia climática y de observación de coberturas; Sistema Nacional de Información para la Gestión del Riesgo de Desastres; Portafolio de proyectos de adaptación al cambio climático y gestión del riesgo de desastres; Portafolio nacional de proyectos contra la erosión costera; Reconversión productiva de los sistemas agrícolas y ganaderos; Estrategia Nacional de Pérdidas y Daños; Estrategia Nacional de Anticipación y Gestión del Riesgo climático asociado al ENOS; Plan Nacional de Manejo Integral del Fuego (MIF); Fortalecimiento de los Cuerpos de Bomberos voluntarios, oficiales y aeronáuticos |
 | 7.4.2 Infraestructura Resiliente | 485-488 | Infraestructura Estatal Resiliente; Resiliencia en la recuperación, modernización adaptativa y fortalecimiento de la infraestructura eléctrica; Conectividad digital y comunicaciones resilientes para la recuperación y transformación territorial; Sistemas de agua potable y saneamiento básico con resiliencia climática |
 | 7.4.3 Destrabar los rezagos de la recuperación de desastres | 488-489 | Seguimiento a procesos de recuperación posdesastre |
+<!-- /auto:pnd-ejes -->
 
 (desastres-en-el-pnd)=
 ## Desastres en el PND
 
 **Los desastres son un eje completo del plan y casi nada más.** De las 280 menciones de términos de desastres, el 81 % (227) está en el eje 7. Fuera de él aparecen en 10 de las 112 estrategias de los otros seis ejes y en el diagnóstico de 3 temas. El criterio de conteo es estricto: «desastre», UNGRD, SNGRD, FNGRD, «gestión del riesgo de desastres», damnificados, sismo o terremoto, El Niño, La Niña o ENOS, inundación, movimiento en masa, incendio forestal, erosión costera, avenida torrencial y amenaza natural. «Resiliencia», «alerta temprana» y «gestión del riesgo» a secas quedaron fuera, porque el documento también los usa para seguridad digital, supervisión financiera, salud o comercio exterior.
 
+<!-- auto:pnd-tabla-desastres -->
 | Eje | Menciones | % del total | Estrategias con al menos una |
 |---|---|---|---|
 | 1. Milagro de las regiones | 12 | 4 % | 1 de 6 |
@@ -520,6 +523,7 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 | **Total** | **280** | 100 % | **21 de 123** |
 
 : Menciones de términos de desastres por eje (criterio estricto). La bibliografía de cada eje no se cuenta.
+<!-- /auto:pnd-tabla-desastres -->
 
 (en-que-niveles-aparece)=
 ### En qué niveles aparece
@@ -571,6 +575,7 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 
 **La ciencia, la tecnología y la innovación están repartidas por todo el plan, pero se concentran en dos lugares.** Las menciones cuentan «ciencia», CTeI, I+D, Minciencias, «investigación» e «innovación». La innovación empresarial y la pública también suman, así que el conteo es amplio. En total son 540, y 65 de las 123 estrategias tienen al menos una.
 
+<!-- auto:pnd-tabla-ctei -->
 | Eje | Menciones | % del total | Estrategias con al menos una |
 |---|---|---|---|
 | 1. Milagro de las regiones | 20 | 4 % | 3 de 6 |
@@ -584,6 +589,7 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 | **Total** | **540** | 100 % | **65 de 123** |
 
 : Menciones de ciencia, CTeI, I+D, Minciencias, investigación e innovación por eje. La bibliografía no se cuenta.
+<!-- /auto:pnd-tabla-ctei -->
 
 (en-que-niveles-aparece-1)=
 ### En qué niveles aparece

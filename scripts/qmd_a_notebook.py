@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Migra una página de MR-Web con código ejecutable (Python o R) a un notebook del portal con sus salidas guardadas.
+"""Convierte una página Quarto con código ejecutable (Python o R) en un notebook del portal con sus salidas guardadas.
 
 El portal no ejecuta código: MyST muestra las salidas guardadas en el .ipynb (Plotly interactivo incluido).
 Pasos:
   1. scripts/qmd_a_myst.py convierte la página como siempre (texto, anclas, resúmenes visuales, bloques HTML…);
-  2. `jupyter nbconvert --execute` ejecuta los bloques del .qmd en la carpeta de la página en MR-Web
+  2. `jupyter nbconvert --execute` ejecuta los bloques del .qmd en su carpeta de fuentes/
      (kernel python3, o ir si los bloques son {r}); una celda final calcula las expresiones en línea `{python} …`;
   3. se arma <destino>.ipynb: celdas Markdown con el texto convertido y celdas de código con sus salidas.
      echo: false → la celda oculta su código (remove-input); code-fold → código plegado (hide-input);
      una celda sin salida y con echo: false se quita (remove-cell).
 
-Uso: python3 scripts/qmd_a_notebook.py <ruta MR-Web .qmd> <ruta portal .ipynb> [--toc] [--padre archivo.md] [--forzar]
-Volver a correrlo actualiza datos y figuras (la página del portal no se edita a mano: su fuente sigue en MR-Web).
+Uso: python3 scripts/qmd_a_notebook.py <ruta en fuentes/ .qmd> <ruta portal .ipynb> [--toc] [--padre archivo.md] [--forzar]
+La fuente está en fuentes/ (estructura de MR-Web, de donde vino; ver fuentes/README.md). Volver a correrlo
+actualiza datos y figuras; el notebook no se edita a mano.
 """
 from __future__ import annotations
 
@@ -72,6 +73,8 @@ def opciones(codigo: str) -> dict[str, str]:
 
 
 def main():
+    # Fuentes de estas páginas: fuentes/ del portal (misma estructura de MR-Web; ver fuentes/README.md)
+    Q.MRWEB = Q.RAIZ / "fuentes"
     args = [a for i, a in enumerate(sys.argv[1:], 1) if not a.startswith("--") and sys.argv[i - 1] != "--padre"]
     if len(args) != 2 or not args[1].endswith(".ipynb"):
         sys.exit(__doc__)

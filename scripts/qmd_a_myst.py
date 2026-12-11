@@ -181,13 +181,20 @@ def bloques_ojs(lineas: list[str]) -> dict[int, tuple[int, int]]:
 def resumen_visual(h: str, origen: Path, destino: Path) -> list[str]:
     """Resumen visual de MR-Web (fragmento <details class="rv-dd">) → documento con el contrato del portal,
     junto a la página como _<slug>-resumen-visual.html (inyectar_js.py lo copia a /rv/<slug>.html)."""
+    titulo, doc = rv_documento(h)
+    slug = resumen_visual.slug
+    GENERADOS[destino.parent / f"_{slug}-resumen-visual.html"] = doc
+    return [f'<div class="rv-lugar rv-src-{slug}">{titulo}</div>']
+
+
+def rv_documento(h: str) -> tuple[str, str]:
+    """Fragmento de resumen visual (<details class="rv-dd"> de kn_rv.py) → (título del desplegable, documento del portal).
+    Lo usan este conversor y scripts/generar_html.py."""
     t = re.search(r'class="rv-dd-header-title">(.*?)</span>', h, re.S)
     titulo = re.sub(r"<[^>]+>", "", t.group(1)).strip() if t else "Resumen visual interactivo del artículo"
     cuerpo = re.sub(r"^\s*<details[^>]*>\s*<summary>.*?</summary>", "", h, count=1, flags=re.S)
     cuerpo = re.sub(r"</details>\s*$", "", cuerpo.rstrip())
-    slug = resumen_visual.slug
-    GENERADOS[destino.parent / f"_{slug}-resumen-visual.html"] = documento(cuerpo, titulo)
-    return [f'<div class="rv-lugar rv-src-{slug}">{titulo}</div>']
+    return titulo, documento(cuerpo, titulo)
 
 
 resumen_visual.slug = ""

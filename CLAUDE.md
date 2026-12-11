@@ -46,15 +46,25 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - **Resúmenes visuales de MR-Web:** el conversor quita su `<details>` y les agrega el contrato del portal (alto, tema, «ir a la sección»): `_<slug>-resumen-visual.html` junto a la página. Si el texto del `rv-lugar` no está vacío, es el título del desplegable (Plan Nacional de Desarrollo tiene 8). En los iframes, los manejadores de `resize` solo corren cuando cambia el ancho, porque si no el contenido que se redibuja con el alto crece sin fin.
 - También convierte `<details><summary>` en `{dropdown}` (MyST no lee el Markdown dentro de HTML), Tableau Public en iframe directo y `.bib` con citas `[@clave]`. Los notebooks (`.ipynb`, con salidas guardadas) se copian tal cual y MyST los muestra sin ejecutarlos.
 - **Páginas con código** (el portal no ejecuta nada):
-  - Python o R → `python3 scripts/qmd_a_notebook.py <ruta MR-Web> <ruta portal .ipynb> --toc [--padre …]`: convierte la página, ejecuta sus bloques con Jupyter junto a sus datos en MR-Web (kernel `python3` o `ir`), resuelve las expresiones en línea `` `{python} …` `` y guarda un notebook con las salidas (Plotly queda interactivo). `echo: false` → `remove-input`. Las tablas en Markdown de las salidas se pasan a HTML (MyST las mostraría como texto).
+  - Python o R → `python3 scripts/qmd_a_notebook.py <ruta en fuentes/> <ruta portal .ipynb> --toc [--padre …]`: convierte la fuente Quarto de `fuentes/`, ejecuta sus bloques con Jupyter junto a sus datos (kernel `python3` o `ir`), resuelve las expresiones en línea `` `{python} …` `` y guarda un notebook con las salidas (Plotly queda interactivo). `echo: false` → `remove-input`. Las tablas en Markdown de las salidas se pasan a HTML (MyST las mostraría como texto).
   - OJS → `qmd_a_myst.py` los pasa a bloques HTML que corren el motor de Observable (runtime 5 y parser 5 desde jsDelivr); cada grupo de bloques seguidos es un iframe con todas las celdas de la página y muestra solo las suyas (no las de datos intermedios).
-- **Se quedan en Quarto:** el curso de R (`math-stats/R/`, enseña a ejecutar R y sus módulos dependen de la ejecución) y `acerca/index.qmd`. Sus tarjetas enlazan a `/web/`.
+- **Se quedan en Quarto:** el curso de R, ahora libro propio (`../../libros-quarto-myst/curso-de-r`, mromerot/curso-de-r), y `acerca/index.qmd` de MR-Web.
 - `python3 scripts/ordenar_toc.py` reordena las páginas migradas de cada sección según el menú de MR-Web (los artículos propios quedan primero). Úsalo después de `--toc`, que agrega al final.
 - MyST pone en inglés el rótulo de los pies numerados («Figure 1:») sin opción para cambiarlo: `js/espanol.js` lo traduce; `numbering` de `myst.yml` cubre las referencias.
-- **HTML que sigue saliendo de MR-Web:** los generadores de resúmenes visuales y cheat sheets siguen allá. Tras regenerar uno, `python3 scripts/html_mrweb.py` pone al día su copia adaptada (sin tocar el `.md`); `--comprobar` solo informa, y `verificar.py` falla si algo quedó desactualizado.
-- **Páginas con fuente en MR-Web** (no editarlas aquí; se editan allá y se reconvierten con `--forzar`):
-  - un generador escribe el artículo o lee sus tablas: `desastres/politica-publica/plan-nacional-desarrollo.md`, `ciencia-datos/cienciadedatos.md`, `ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica.md` y `ciencia-tecnologia/prospectiva-ctei.md` → `qmd_a_myst.py`;
-  - los notebooks hechos con `qmd_a_notebook.py` (`ciencia-tecnologia/github-innovacion-grd.ipynb`, `ciencia-datos/graficas-python-r.ipynb`): para actualizar datos o figuras, se vuelve a correr ese script.
+- **Generadores, datos y fuentes ya no dependen de MR-Web** (desde 2026-12-11):
+  - los datos y generadores de cada artículo están en `<sección>/data/<tema>/`; los constructores comunes, en `scripts/resumen_visual/` (`kn_rv.py`, `kn_cs.py` y `crc_base.py`, que es la base CSS/JS congelada; ver su README);
+  - `python3 scripts/generar_html.py [filtro] [--comprobar] [--red]` corre los generadores registrados en `datos/generadores.yml` y adapta su HTML al portal: `_<slug>-resumen-visual.html` y `bloques-html/<id>.html`;
+  - la matriz de Procesos GRD-CTeI consulta la red y reescribe datos fechados: solo corre con `--red`;
+  - los cheat sheets reescriben su PDF junto a la página.
+- **Plan Nacional de Desarrollo:** el `.md` es la fuente. `desastres/data/pnd/construir_articulo_pnd.py` reescribe solo lo que está entre `<!-- auto:pnd-… -->` y `<!-- /auto:… -->` (ejes y tablas de menciones), desde `pnd_estructura.json`.
+- **Escritura y Prospectiva:** sus resúmenes visuales leen el `.md` del portal. Tras editar la página, corre `generar_html.py`.
+- **Aprender ciencia de datos:** su `construir_articulo.py` es histórico y no se vuelve a correr.
+- **Notebooks con salidas** (`ciencia-tecnologia/github-innovacion-grd.ipynb`, `ciencia-datos/graficas-python-r.ipynb`):
+  - la fuente es `fuentes/<ruta de MR-Web>.qmd` (ver `fuentes/README.md`; `fuentes/cyt/data` es un enlace simbólico a `ciencia-tecnologia/data`);
+  - se regeneran con `qmd_a_notebook.py … --forzar`;
+  - el notebook no se edita a mano.
+- `verificar.py` (sección 6) falla si algún HTML generado o el PND no coincide con su generador. `html_mrweb.py` quedó en `_archivo/scripts/`.
+- **Enlaces a código y Colab:** apuntan a este repo (`github.com/mromerot/mromerot.github.io/…`); el cuaderno de Colab de Hugging Face está en `ciencia-datos/_colab/`.
 - `python3 scripts/redirecciones_web.py` copia `datos/migradas.yml` a `../MR-Web/_migradas.yml` y reescribe allí `docs/<página>.html` como redirección al portal. Después, commit y push en los dos repos.
 
 ## Pódcast de un artículo propio

@@ -426,7 +426,7 @@ Lo esencial de Typst para tener al lado mientras se escribe: la línea de comand
 
 <div class="bloque-html bloque-src-ciencia-tecnologia-escrituraypublicacionacademica-typst-2"></div>
 
-[Descargar la versión imprimible (PDF, A4 apaisado)](typst-cheatsheet.pdf){.btn .btn-outline-primary download="typst-cheatsheet.pdf"}  [Ver el generador](https://github.com/mromerot/web/blob/main/cyt/data/typst/cheatsheet/construir_cheatsheet.py).
+[Descargar la versión imprimible (PDF, A4 apaisado)](typst-cheatsheet.pdf){.btn .btn-outline-primary download="typst-cheatsheet.pdf"}  [Ver el generador](https://github.com/mromerot/mromerot.github.io/blob/main/ciencia-tecnologia/data/typst/cheatsheet/construir_cheatsheet.py).
 :::
 
 :::{note} Registro de actualización

@@ -166,14 +166,17 @@ def compilado() -> None:
         ok(f"{len(toc)} páginas compiladas con sus scripts")
 
 
-def html_mrweb() -> None:
-    """Resúmenes visuales y bloques que las páginas migradas toman de MR-Web: ¿cambiaron allá?"""
-    print("6. HTML de páginas migradas (resúmenes visuales y bloques de MR-Web)")
-    r = subprocess.run([sys.executable, str(RAIZ / "scripts/html_mrweb.py"), "--comprobar"], capture_output=True, text=True)
-    if r.returncode == 0:
-        ok("al día con MR-Web")
-    else:
-        mal("desactualizados respecto a MR-Web (corre scripts/html_mrweb.py y compila):\n" + r.stdout.strip())
+def generadores() -> None:
+    """Resúmenes visuales, cheat sheets, bloques y partes generadas del PND: ¿coinciden con lo que producen
+    sus generadores (datos/generadores.yml)?"""
+    print("6. HTML y partes generadas de los artículos")
+    for cmd, arreglo in ([["scripts/generar_html.py", "--comprobar"], "python3 scripts/generar_html.py"],
+                         [["desastres/data/pnd/construir_articulo_pnd.py", "--comprobar"], "python3 desastres/data/pnd/construir_articulo_pnd.py"]):
+        r = subprocess.run([sys.executable, str(RAIZ / cmd[0]), *cmd[1:]], capture_output=True, text=True)
+        if r.returncode == 0:
+            ok(f"al día: {cmd[0]}")
+        else:
+            mal(f"desactualizado (corre {arreglo} y compila):\n" + (r.stdout + r.stderr).strip())
 
 
 def main() -> None:
@@ -185,7 +188,7 @@ def main() -> None:
     else:
         red(urls)
     compilado()
-    html_mrweb()
+    generadores()
     print()
     if fallos:
         print(f"FALLÓ: {len(fallos)} problema(s)")
