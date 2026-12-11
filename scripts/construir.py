@@ -216,6 +216,26 @@ def tarjeta_producto(pid: str) -> dict:
             "estado": None, "fecha": f or "", "url": p["url"], "origen": "Producto"}
 
 
+def articulos_propios(sid: str) -> list[dict]:
+    """Tarjetas de los artículos propios del portal: <id de sección>/<slug>.md (no los _*.md ni las subcarpetas)."""
+    out = []
+    for f in sorted((RAIZ / sid).glob("*.md")) if (RAIZ / sid).is_dir() else []:
+        if f.name.startswith("_"):
+            continue
+        m = re.match(r"^---\s*\n(.*?)\n---\s*\n", f.read_text(encoding="utf-8"), re.S)
+        fm = (yaml.safe_load(m.group(1)) or {}) if m else {}
+        kn = fm.get("kn") if isinstance(fm.get("kn"), dict) else {}
+        rel = f.relative_to(RAIZ).as_posix()
+        tipo = f"KN-{str(kn['tipo']).upper()}" if kn.get("tipo") else "Página"
+        fecha = str(fm.get("date-modified") or fm.get("date") or "")
+        out.append({"href": f"propio:{rel}", "titulo": fm.get("title") or f.stem, "sub": recortar(fm.get("subtitle"), 150),
+                    "tipo": tipo, "icono": icono_tarjeta(fm.get("title") or f.stem, rel, tipo, fm.get("icono")),
+                    "estado": ESTADOS.get(str(kn.get("estado", "")).lower()), "fecha": fecha if FECHA_RE.match(fecha) else "",
+                    "url": "/" + rel.removesuffix(".md"), "origen": "Portal"})
+    # lo más reciente primero
+    return sorted(out, key=lambda c: c["fecha"], reverse=True)
+
+
 def normalizar(item) -> dict:
     if isinstance(item, str):
         return {"href": item, "text": None, "contents": []}
@@ -254,6 +274,9 @@ def aplanar(n: dict) -> list[dict]:
 def grupos_de_seccion(sec: dict, sidebar) -> tuple[list[tuple[str, list[dict]]], list[str]]:
     grupos: list[tuple[str, list[dict]]] = []
     raices = []
+    propios = articulos_propios(sec["id"])
+    if propios:
+        grupos.append(("Artículos del portal", propios))
     if sec.get("productos"):
         grupos.append(("Productos", [tarjeta_producto(p) for p in sec["productos"]]))
     for fuente in sec.get("fuentes", []):
@@ -276,7 +299,7 @@ def grupos_de_seccion(sec: dict, sidebar) -> tuple[list[tuple[str, list[dict]]],
             elif c["href"]:
                 sueltas.append(tarjeta_mrweb(c["href"], c["text"]))
         if sueltas:
-            pos = 1 if sec.get("productos") else 0
+            pos = bool(sec.get("productos")) + bool(propios)
             grupos.insert(pos, ("Páginas", sueltas))
     # sin duplicados dentro de la sección ni la página raíz de la fuente
     vistos = set(raices) | EXCLUIR
@@ -394,12 +417,12 @@ def html_panal(conteo: dict[str, int]) -> str:
                 f'<span class="ico i-{p["icono"]} a-saltar"></span>'
                 f'<span class="hx-t">{e(p["titulo"])}</span><span class="hx-s">{e(p["sub"])}</span></span></a>')
 
-    mitad = (len(secs) + 1) // 2
-    filas = [secs[:mitad], secs[mitad:]]
+    # Filas de 5 (el ancho de .panal-in en estilo/fuente.css está calculado para 5): primero las secciones y
+    # luego los perfiles, en el mismo flujo; las filas pares van desplazadas media celda.
+    celdas = [hx_sec(s) for s in secs] + [hx_perfil(p) for p in perfiles]
     out = '<div class="panal"><div class="panal-in">'
-    out += f'<div class="fila">{"".join(hx_sec(s) for s in filas[0])}</div>'
-    out += f'<div class="fila fila-par">{"".join(hx_sec(s) for s in filas[1])}</div>'
-    out += f'<div class="fila">{"".join(hx_perfil(p) for p in perfiles)}</div>'
+    for k in range(0, len(celdas), 5):
+        out += f'<div class="fila{" fila-par" if (k // 5) % 2 else ""}">{"".join(celdas[k:k + 5])}</div>'
     return out + "</div></div>"
 
 
@@ -530,10 +553,8 @@ def css() -> str:
         reglas.append(f'.myst-primary-sidebar a[href$="/{s["id"]}"]::before {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
     # inicio, acerca y cambios (antes los ponía js/sidebar-animado.js)
     fijos = {'a.myst-toc-item[href="/"]': "house", 'a[href$="/acerca"]': "info", 'a[href$="/cambios"]': "history",
-             # sección IA: grupo del toc sin página propia (MyST lo dibuja como <div title="IA">) y sus artículos
-             'div[title="IA"]': "brain-circuit", 'a[href$="/pensamiento-sistemico-aumentado"]': "network",
-             'a[href$="/articulo-agentico"]': "bot",
-             # artículos propios de otras secciones (hijos de la página de sección en el toc)
+             # artículos propios (hijos de su página de sección en el toc); el ícono de la sección lo pone el bucle de arriba
+             'a[href$="/pensamiento-sistemico-aumentado"]': "network", 'a[href$="/articulo-agentico"]': "bot",
              'a[href$="/entrenador-socratico"]': "messages-square"}
     for a, icono in fijos.items():
         uri = uri_svg(RAIZ / "estilo/iconos" / f"{icono}.svg")

@@ -21,7 +21,7 @@ project:
     - file: oceano.md
     - file: ciencia-datos.md
     - file: tableros.md
-    - title: IA
+    - file: ia.md
       children:
         - file: ia/pensamiento-sistemico-aumentado.md
         - file: ia/articulo-agentico.md

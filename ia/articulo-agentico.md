@@ -5,6 +5,7 @@ author: "Mauricio Romero Torres"
 date: 2026-12-09
 date-modified: 2026-12-09
 lang: es
+icono: bot
 keywords: [artículo vivo, artículo agéntico, revisiones sistemáticas vivas, Paper2Agent, artefactos nativos para agentes, publicación científica, reproducibilidad]
 kn:
   tipo: REV

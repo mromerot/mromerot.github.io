@@ -5,7 +5,9 @@
 #     · con `grupo`: todo lo que cuelga de esa entrada va en un solo grupo con ese nombre.
 # - productos: ids de la lista `productos` (libros, tableros, cuadernos en sus propios repos).
 # - Una sección puede no tener `fuentes` (solo productos): entonces no lleva «Abrir en MR-Web».
-# Lo genera todo scripts/construir.py; no edites a mano las páginas de secciones/.
+# - Artículos propios del portal: cada <id>/<slug>.md (carpeta con el id de la sección) sale como tarjeta en el
+#   grupo «Artículos del portal», con título, subtítulo, kn.tipo, kn.estado, date-modified e `icono:` de su front matter.
+# Lo genera todo scripts/construir.py; no edites a mano las páginas de sección (<id>.md en la raíz).
 
 mrweb:
   ruta_local: ../MR-Web
@@ -91,6 +93,13 @@ secciones:
     intro: Tableros interactivos y cuadernos reproducibles para explorar datos de política pública, ciencia, riesgo y clima.
     crece: nuevos tableros y cuadernos   # texto de la nota «En construcción» (no sale de MR-Web)
     productos: [pnd, arrecifes]   # cada tablero va aquí y también en Ciencia y tecnología (decisión del autor)
+
+  - id: ia
+    titulo: IA
+    icono: brain-circuit
+    animacion: latir
+    intro: Artículos propios sobre cómo pensar, investigar y publicar con inteligencia artificial.
+    crece: nuevos artículos del portal   # solo artículos propios (carpeta ia/), no sale de MR-Web
 
   - id: vida-laboral
     titulo: Vida laboral

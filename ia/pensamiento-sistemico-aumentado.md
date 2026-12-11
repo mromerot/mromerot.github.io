@@ -5,6 +5,7 @@ author: "Mauricio Romero Torres"
 date: 2026-12-09
 date-modified: 2026-12-09
 lang: es
+icono: network
 keywords: [pensamiento sistémico, IA generativa, aumento cognitivo, mente extendida, diagramas causales, descarga cognitiva, riesgo sistémico]
 kn:
   tipo: REV

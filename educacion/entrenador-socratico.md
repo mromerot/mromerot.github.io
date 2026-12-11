@@ -5,6 +5,7 @@ author: "Mauricio Romero Torres"
 date: 2026-12-10
 date-modified: 2026-12-10
 lang: es
+icono: messages-square
 keywords: [fricción cognitiva, entrenador socrático, dificultades deseables, fracaso productivo, descarga cognitiva, tutores de IA, sicofancia, objeto virtual de aprendizaje]
 kn:
   tipo: REV

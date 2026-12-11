@@ -88,6 +88,12 @@ def locales(urls: list[str]) -> None:
         mal(f"no existe en MR-Web/docs: {u}")
     if not faltan:
         ok(f"{sum(u.startswith(URL_BASE) for u in set(urls))} páginas encontradas")
+    propios = sorted(u for u in set(urls) if u.startswith("/"))
+    for u in propios:
+        if not (RAIZ / (u[1:].split("#")[0] + ".md")).exists():
+            mal(f"tarjeta a un artículo propio que no existe: {u}")
+    if propios:
+        ok(f"{len(propios)} artículos propios del portal con tarjeta")
 
 
 def responde(url: str) -> tuple[str, int | str]:
