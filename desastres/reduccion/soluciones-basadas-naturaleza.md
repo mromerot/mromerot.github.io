@@ -361,6 +361,8 @@ Las preguntas abiertas más útiles para Colombia son tres (*propuesta propia*):
 (recursos-y-ruta-de-aprendizaje)=
 ## Recursos y ruta de aprendizaje
 
+```{table} Recursos sobre SbN. **Nivel (A/B/C)** indica la jerarquía de la fuente: **A**, fuente canónica (síntesis y revisiones evaluadas, estándares, resoluciones y guías oficiales, artículos de referencia revisados por pares), que sostiene las afirmaciones centrales; **B**, fuente de apoyo (artículos específicos, capítulos, libros, informes y páginas institucionales), que aporta detalle y contexto; **C**, fuente de consulta (noticias, plataformas, bases de casos, cursos y videos), útil para explorar pero sin revisión por pares. Todos los enlaces se verificaron el 30 de noviembre de 2026.
+
 | Recurso | Autor o productor | Tipo | Nivel (A/B/C) | Para qué sirve | Acceso |
 |---|---|---|---|---|---|
 | [Guía para gestionar fenómenos asociados a la variabilidad climática mediante SbN](https://colaboracion.dnp.gov.co/CDT/PublishingImages/La_Entidad/Directivos/Direccciones/ambiente-y-desarrollo-sostenible/SbN/Guia_SbN.pdf) ([página](https://www.dnp.gov.co/LaEntidad_/subdireccion-general-prospectiva-desarrollo-nacional/direccion-ambiente-desarrollo-sostenible/Paginas/guia-de-variabilidad-climatica-en-sbn.aspx); [infografía](https://colaboracion.dnp.gov.co/CDT/PublishingImages/La_Entidad/Directivos/Direccciones/ambiente-y-desarrollo-sostenible/SbN/sbn-ilustracion.pdf)) | DNP (2025) | Guía oficial | A | Criterios, medidas por amenaza y formulación de proyectos en Colombia | Abierto |
@@ -391,8 +393,7 @@ Las preguntas abiertas más útiles para Colombia son tres (*propuesta propia*):
 | [Urban Nature Atlas](https://una.city/) | Proyecto NATURVATION | Base de datos | C | Casos de SbN urbanas | Abierto |
 | [TRY plant trait database](https://doi.org/10.1111/gcb.14904) | Kattge et al. (2020) | Base de datos | B | Rasgos funcionales de plantas para seleccionar especies | Abierto |
 | [Curso «Integración de SbN en la planificación urbana»](https://www.youtube.com/@solucionesbasadasenlanatur3309/streams) | Canal Soluciones basadas en la naturaleza (2022) | Curso en video | C | SbN en la planificación urbana | Abierto |
-
-: Recursos sobre SbN. **Nivel (A/B/C)** indica la jerarquía de la fuente: **A**, fuente canónica (síntesis y revisiones evaluadas, estándares, resoluciones y guías oficiales, artículos de referencia revisados por pares), que sostiene las afirmaciones centrales; **B**, fuente de apoyo (artículos específicos, capítulos, libros, informes y páginas institucionales), que aporta detalle y contexto; **C**, fuente de consulta (noticias, plataformas, bases de casos, cursos y videos), útil para explorar pero sin revisión por pares. Todos los enlaces se verificaron el 30 de noviembre de 2026.
+```
 
 **Videos**
 

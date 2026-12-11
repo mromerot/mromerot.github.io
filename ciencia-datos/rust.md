@@ -31,7 +31,7 @@ Para quien trabaja con datos, la razón para conocerlo es más inmediata: buena 
 - **Verificación:** todo el código de las tarjetas y de este artículo se compiló con Rust estable (edición 2024) el 26 de noviembre de 2026. Los que no compilan fallan con el código de error que se indica.
 :::
 
-[Abrir en pantalla completa](demos/rust-tarjetas.html){.btn .btn-outline-primary target="_blank"}
+[Abrir en pantalla completa](demos/rust-tarjetas.html)
 
 <div class="bloque-html bloque-src-ciencia-datos-rust-1"></div>
 

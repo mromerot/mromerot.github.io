@@ -48,6 +48,8 @@ El documento tiene dos partes:
 - **Una parte de visión** (páginas 9 a 98), sin numeración: el capítulo «La Patria Milagro» y un capítulo por eje, escritos como discurso político.
 - **Una parte programática** (páginas 99 a 496), numerada del 1 al 7, con la jerarquía eje → tema → estrategia → iniciativa.
 
+```{table} Jerarquía de las Bases del PND 2026-2030. Los conteos de ejes, temas y estrategias salen del índice; el de iniciativas es una detección automática de subtítulos y es aproximado.
+
 | Nivel | Cuántos | Cómo lo nombra el documento | Qué es en términos de planeación | Ejemplo del eje 5 |
 |---|---|---|---|---|
 | Capítulos de visión | 8 (1 general + 1 por eje) | Sin número | Narrativa política del plan y de cada eje, en las pp. 9-98. Son 8 capítulos: uno general, «La Patria Milagro», y uno de visión por cada uno de los 7 ejes | «Milagro Económico» (pp. 66-93) |
@@ -55,8 +57,7 @@ El documento tiene dos partes:
 | **Temas** | 30 | «Tema» o «temática» (x.y) | Un **problema con su diagnóstico** (cifras, causas) y un **objetivo** declarado: «el objetivo de este tema es…». Es el nivel de objetivo | 5.1 Recuperación y fortalecimiento de la inversión privada: «aumentar la inversión productiva y mejorar su ejecución en sectores con capacidad para generar empleo y valor agregado» |
 | **Estrategias** | 123 | «Estrategia» (x.y.z) | **Línea de acción** que agrupa iniciativas. No trae metas, indicadores ni presupuesto propios | 5.1.1 Reglas de juego, seguridad jurídica y estabilidad regulatoria |
 | **Iniciativas** | unas 367 | Subtítulo sin número dentro de la estrategia | El **nivel operativo**: una entidad responsable «implementará», «desarrollará» o «liderará» algo con nombre propio. Aquí aparecen los **programas, planes, sistemas, proyectos y políticas nacionales** | En 5.1.1: «Confianza y calidad regulatoria», «Coordinación de permisos y proyectos estratégicos», «Obras que avanzan» y «Gestión ambiental y capacidad institucional» |
-
-: Jerarquía de las Bases del PND 2026-2030. Los conteos de ejes, temas y estrategias salen del índice; el de iniciativas es una detección automática de subtítulos y es aproximado.
+```
 
 Tres precisiones sobre lo que el documento **no** es:
 
@@ -510,6 +511,8 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 **Los desastres son un eje completo del plan y casi nada más.** De las 280 menciones de términos de desastres, el 81 % (227) está en el eje 7. Fuera de él aparecen en 10 de las 112 estrategias de los otros seis ejes y en el diagnóstico de 3 temas. El criterio de conteo es estricto: «desastre», UNGRD, SNGRD, FNGRD, «gestión del riesgo de desastres», damnificados, sismo o terremoto, El Niño, La Niña o ENOS, inundación, movimiento en masa, incendio forestal, erosión costera, avenida torrencial y amenaza natural. «Resiliencia», «alerta temprana» y «gestión del riesgo» a secas quedaron fuera, porque el documento también los usa para seguridad digital, supervisión financiera, salud o comercio exterior.
 
 <!-- auto:pnd-tabla-desastres -->
+```{table} Menciones de términos de desastres por eje (criterio estricto). La bibliografía de cada eje no se cuenta.
+
 | Eje | Menciones | % del total | Estrategias con al menos una |
 |---|---|---|---|
 | 1. Milagro de las regiones | 12 | 4 % | 1 de 6 |
@@ -521,8 +524,7 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 | 7. Reconstrucción, transformación y resiliencia | 227 | 81 % | 11 de 11 |
 | Capítulos de visión | 18 | 6 % | — |
 | **Total** | **280** | 100 % | **21 de 123** |
-
-: Menciones de términos de desastres por eje (criterio estricto). La bibliografía de cada eje no se cuenta.
+```
 <!-- /auto:pnd-tabla-desastres -->
 
 (en-que-niveles-aparece)=
@@ -576,6 +578,8 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 **La ciencia, la tecnología y la innovación están repartidas por todo el plan, pero se concentran en dos lugares.** Las menciones cuentan «ciencia», CTeI, I+D, Minciencias, «investigación» e «innovación». La innovación empresarial y la pública también suman, así que el conteo es amplio. En total son 540, y 65 de las 123 estrategias tienen al menos una.
 
 <!-- auto:pnd-tabla-ctei -->
+```{table} Menciones de ciencia, CTeI, I+D, Minciencias, investigación e innovación por eje. La bibliografía no se cuenta.
+
 | Eje | Menciones | % del total | Estrategias con al menos una |
 |---|---|---|---|
 | 1. Milagro de las regiones | 20 | 4 % | 3 de 6 |
@@ -587,8 +591,7 @@ Responde al sismo del 10 de agosto de 2026 y a los riesgos de desastres del paí
 | 7. Reconstrucción, transformación y resiliencia | 32 | 6 % | 4 de 11 |
 | Capítulos de visión | 66 | 12 % | — |
 | **Total** | **540** | 100 % | **65 de 123** |
-
-: Menciones de ciencia, CTeI, I+D, Minciencias, investigación e innovación por eje. La bibliografía no se cuenta.
+```
 <!-- /auto:pnd-tabla-ctei -->
 
 (en-que-niveles-aparece-1)=

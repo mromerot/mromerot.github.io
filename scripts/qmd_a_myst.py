@@ -679,6 +679,7 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     emitir(arbol(proc)["hijos"], final)
 
     final = desplegables(final)
+    final = restos_quarto("\n".join(final)).split("\n")
 
     # La etiqueta (ancla)= no puede repetirse: numerar las repetidas como hace Pandoc (-1, -2…)
     vistos: dict[str, int] = {}
@@ -696,6 +697,66 @@ def convertir(src_rel: str, dst_rel: str) -> tuple[str, list[str], set[str]]:
     cab = yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=1000).strip()
     nota = f"<!-- Migrado de MR-Web: {src_rel} → {dst_rel} (scripts/qmd_a_myst.py) -->"
     return f"---\n{cab}\n---\n\n{nota}\n\n{cuerpo_out}", marcas, copias
+
+
+PIE_TABLA = re.compile(r"^: (\S.*?)\s*(?:\{([^{}]*)\})?\s*$")
+ATRIB_ENLACE = re.compile(r"(\]\([^)\s]*\))\{[.#][^}]*\}")
+
+
+def restos_quarto(texto: str) -> str:
+    """Sintaxis de Quarto que MyST mostraría como texto:
+    - pie de tabla «: Título {#tbl-x .clase tbl-colwidths=…}» junto a una tabla → directiva {table} con :label:;
+    - atributos tras un enlace «[t](u){.btn …}» → se quitan (queda el enlace).
+    Fuera de los bloques de código. Lo usan este conversor y, una vez, las páginas ya migradas."""
+    lineas = texto.split("\n")
+    valla, en_cod = None, [False] * len(lineas)
+    for k, l in enumerate(lineas):
+        m = re.match(r"^\s*(`{3,}|~{3,})", l)
+        if valla:
+            en_cod[k] = True
+            if m and m.group(1)[0] == valla[0] and len(m.group(1)) >= len(valla) and not l.strip()[len(m.group(1)):].strip():
+                valla = None
+        elif m:
+            valla, en_cod[k] = m.group(1), True
+    es_tabla = lambda k: 0 <= k < len(lineas) and not en_cod[k] and lineas[k].lstrip().startswith("|")
+    quitar, envolver = set(), []
+    for k, l in enumerate(lineas):
+        m = PIE_TABLA.match(l)
+        if en_cod[k] or not m:
+            continue
+        j = k - 1
+        while j >= 0 and not lineas[j].strip():
+            j -= 1
+        if es_tabla(j):
+            fin, ini = j, j
+            while es_tabla(ini - 1):
+                ini -= 1
+        else:
+            j = k + 1
+            while j < len(lineas) and not lineas[j].strip():
+                j += 1
+            if not es_tabla(j):
+                continue                      # no es pie de tabla (p. ej., lista de definiciones)
+            ini = fin = j
+            while es_tabla(fin + 1):
+                fin += 1
+        etiqueta = re.search(r"#([\w-]+)", m.group(2) or "")
+        quitar.add(k)
+        envolver.append((ini, fin, m.group(1), etiqueta.group(1) if etiqueta else None))
+    abre, cierra = {}, set()
+    for ini, fin, titulo, etiqueta in envolver:
+        sangria = re.match(r"^\s*", lineas[ini]).group(0)
+        abre[ini] = [f"{sangria}```{{table}} {titulo}"] + ([f"{sangria}:label: {etiqueta}"] if etiqueta else []) + [""]
+        cierra.add(fin)
+    out = []
+    for k, l in enumerate(lineas):
+        if k in quitar:
+            continue
+        out.extend(abre.get(k, []))
+        out.append(l if en_cod[k] else ATRIB_ENLACE.sub(r"\1", l))
+        if k in cierra:
+            out.append(re.match(r"^\s*", l).group(0) + "```")
+    return "\n".join(out)
 
 
 def desplegables(lineas: list[str]) -> list[str]:

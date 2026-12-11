@@ -181,6 +181,8 @@ La prospectiva de ciencia, tecnología e innovación (CTeI) no la hacen solo los
 
 La siguiente tabla reúne 25 de las principales organizaciones del mundo que cumplen las dos condiciones: **financian investigación** y **hacen o encargan ejercicios de prospectiva** con los que orientan esa financiación. Cuando la prospectiva la hace una entidad hermana del mismo sistema (por ejemplo, el CGEE en Brasil o el NISTEP en Japón), se presentan juntas.
 
+```{table} Veinticinco organizaciones que financian ciencia y hacen o encargan prospectiva de CTeI.
+
 | # | Organización | País o ámbito | Cómo financia ciencia | Qué hace en prospectiva |
 |---|---|---|---|---|
 | 1 | **National Science Foundation (NSF)** | Estados Unidos | Principal financiador federal de la investigación básica no médica. | Publica los *Science and Engineering Indicators* (NCSES) y definió agendas de largo plazo como las *10 Big Ideas* (2016). |
@@ -208,8 +210,7 @@ La siguiente tabla reúne 25 de las principales organizaciones del mundo que cum
 | 23 | **Thailand Science Research and Innovation (TSRI)** y **NXPO** | Tailandia | TSRI administra el fondo nacional de ciencia, investigación e innovación. | La NXPO, agencia de política de CTeI, aloja el Centro de Prospectiva Tecnológica de APEC. |
 | 24 | **CSIRO** | Australia | Agencia nacional de ciencia que financia y hace investigación. | CSIRO Futures y los informes de megatendencias *Our Future World*. |
 | 25 | **National Research Foundation (NRF)** | Sudáfrica | Principal agencia de financiación de la investigación. | El país hizo su primer ejercicio nacional de prospectiva tecnológica entre 1996 y 1999, y la NRF orienta sus instrumentos con las estrategias de largo plazo del Gobierno. |
-
-: Veinticinco organizaciones que financian ciencia y hacen o encargan prospectiva de CTeI. {tbl-colwidths="[4,22,14,26,34]"}
+```
 
 **Criterios de selección.**
 
@@ -222,6 +223,8 @@ La siguiente tabla reúne 25 de las principales organizaciones del mundo que cum
 
 Detrás del consenso sobre la definición hay cinco tensiones que dividen a quienes hacen y estudian la prospectiva. No se resuelven eligiendo un polo: cada ejercicio decide dónde ubicarse según su pregunta y sus recursos.
 
+```{table} Cinco tensiones en la prospectiva de CTeI.
+
 | Tensión | Un polo | El otro polo | Quiénes la discuten | Cómo se concilia en la práctica |
 |---|---|---|---|---|
 | **Evidencia o deliberación** | La prospectiva como análisis de grandes volúmenes de evidencia: publicaciones, patentes, minería de textos, inteligencia artificial | La prospectiva como proceso social de debate, visión y estrategia | Kayser y Blind (2017); Mühlroth y Grottke (2022); Cuhls (2020); Miles et al. (2016) | El escaneo y el análisis de tendencias se automatizan; la priorización y los escenarios se deliberan (Cuhls, 2020) |
@@ -229,8 +232,7 @@ Detrás del consenso sobre la definición hay cinco tensiones que dividen a quie
 | **Anticipar o moldear** | La prospectiva describe futuros posibles | La prospectiva también los produce: las expectativas movilizan recursos y actores | van Lente (2012); Andersen y Andersen (2014) | Reconocer que el ejercicio es una intervención en el sistema de innovación, no una observación neutral |
 | **Cualitativo o cuantitativo** | Narrativas de escenarios | Modelos que dan consistencia numérica | Wiebe et al. (2018) | Combinar ambos: narrativas que se cuantifican y modelos que se interpretan |
 | **Personas o inteligencia artificial** | La deliberación humana es insustituible | Los modelos de lenguaje generan borradores de escenarios | Spaniol y Rowland (2023) | Usar la IA para acelerar borradores, no para reemplazar la deliberación |
-
-: Cinco tensiones en la prospectiva de CTeI. {tbl-colwidths="[14,20,20,22,24]"}
+```
 
 **Evidencia o deliberación.** La corriente analítica amplía la base de evidencia de la prospectiva con minería de textos y con inteligencia artificial que detecta temas y tendencias (Kayser y Blind, 2017; Mühlroth y Grottke, 2022), y con la combinación de patentes y redes sociales (Li et al., 2019). La corriente deliberativa responde que eso es solo una parte del juego: el *horizon scanning* puede automatizarse, pero la prospectiva agrega el debate, la construcción de visiones y la estrategia (Cuhls, 2020), en un proceso sistémico que integra inteligencia, imaginación y acción (Saritas, 2013; Miles et al., 2016).
 
@@ -245,6 +247,8 @@ Detrás del consenso sobre la definición hay cinco tensiones que dividen a quie
 
 La tabla compara los métodos más usados con los mismos criterios para todos: el tipo de método, las etapas del ciclo en las que se usa, para qué sirve, las fuentes que lo aplican y los recursos abiertos para usarlo.
 
+```{table} Métodos de prospectiva de CTeI, fuentes que los aplican y recursos para usarlos.
+
 | Método | Tipo | Etapas | Para qué sirve | Fuentes que lo usan | Repositorio, cuaderno o recurso |
 |---|---|---|---|---|---|
 | Bibliometría y análisis de patentes | Cuantitativo, basado en evidencia | 2, 3 | Medir el crecimiento de campos y tecnologías, y quién los produce. | Rotolo et al. (2015); Li et al. (2019) | [pyalex](https://github.com/J535D165/pyalex) (Python, OpenAlex); [bibliometrix](https://github.com/massimoaria/bibliometrix) (R); [API de The Lens](https://docs.api.lens.org/) (patentes) |
@@ -255,8 +259,7 @@ La tabla compara los métodos más usados con los mismos criterios para todos: e
 | Escenarios | Exploratorio y participativo | 5 | Explorar varios futuros plausibles y probar estrategias frente a ellos. | Wiebe et al. (2018); Jafari et al. (2019); Spaniol y Rowland (2023) | [PyCIB](https://github.com/ag-ross/PyCIB) (Python, balance de impactos cruzados); [ScenarioWizard](https://www.cross-impact.org/english/CIB_e_ScW.htm) (programa gratuito); [guía de escenarios para la reducción del riesgo](https://www.jbs.cam.ac.uk/wp-content/uploads/2021/11/crs-developing-scenarios-for-disaster-risk-reduction.pdf) (Universidad de Cambridge) |
 | Modelación cuantitativa | Cuantitativo | 5 | Dar consistencia numérica a los escenarios (por ejemplo, demanda, emisiones o empleo). | Wiebe et al. (2018); Riddell et al. (2020); Reimuth et al. (2024) | [EMA Workbench](https://github.com/quaquel/EMAworkbench) (Python, modelación exploratoria bajo incertidumbre profunda); [pyam](https://github.com/IAMconsortium/pyam) (Python, análisis de escenarios de clima y energía) |
 | Hojas de ruta | Normativo | 6 | Ordenar en el tiempo las acciones para llegar a un futuro deseado. | Hussain et al. (2017); UNISDR (2016) | [Futures Toolkit, GO-Science](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts); [hoja de ruta de CTeI del Marco de Sendai](https://www.preventionweb.net/go/65131) (ejemplo aplicado) |
-
-: Métodos de prospectiva de CTeI, fuentes que los aplican y recursos para usarlos. {tbl-colwidths="[13,11,6,20,22,28]"}
+```
 
 **Lectura de la tabla.** Los métodos cuantitativos (bibliometría, minería de textos, modelación) dan trazabilidad y escala, pero dependen de la calidad de los datos y no dicen qué futuro se prefiere. Los participativos (Delphi, talleres) producen legitimidad y redes, pero son costosos y sensibles a los sesgos de quienes participan. Los exploratorios (*horizon scanning*, escenarios) amplían lo que se considera posible, y los normativos (hojas de ruta) lo convierten en acciones. Ningún método cubre las seis etapas: un ejercicio completo combina al menos uno de cada familia.
 
@@ -313,6 +316,8 @@ Casi todos los ejercicios identificados son de organismos globales, Europa, Esta
 
 Nivel de fuente: **A** canónica (síntesis evaluadas, documentación oficial, manuales y artículos de referencia), **B** de apoyo (artículos e informes específicos), **C** de consulta (repositorios y herramientas).
 
+```{table} Recursos seleccionados para aprender y aplicar la prospectiva de CTeI.
+
 | Recurso | Autor o productor | Tipo | Nivel | Para qué sirve | Acceso |
 |---|---|---|---|---|---|
 | [*Foresight for science, technology and innovation*](https://doi.org/10.1007/978-3-319-32574-3) | Miles, Saritas y Sokolov (2016) | Libro | A | Manual de referencia: conceptos, métodos y usos en política de CTeI | Restringido |
@@ -326,8 +331,7 @@ Nivel de fuente: **A** canónica (síntesis evaluadas, documentación oficial, m
 | [*Scenario best practices for disaster risk reduction*](https://www.jbs.cam.ac.uk/wp-content/uploads/2021/11/crs-developing-scenarios-for-disaster-risk-reduction.pdf) | Universidad de Cambridge (2020) | Guía | B | Construcción de escenarios en GRD | Abierto |
 | [pyalex](https://github.com/J535D165/pyalex) · [bibliometrix](https://github.com/massimoaria/bibliometrix) · [BERTopic](https://github.com/MaartenGr/BERTopic) | Comunidades de código abierto | Software | C | Bibliometría y modelado de temas | Abierto |
 | [EMA Workbench](https://github.com/quaquel/EMAworkbench) · [PyCIB](https://github.com/ag-ross/PyCIB) | Comunidades de código abierto | Software | C | Modelación exploratoria e impactos cruzados para escenarios | Abierto |
-
-: Recursos seleccionados para aprender y aplicar la prospectiva de CTeI. {tbl-colwidths="[28,18,11,6,27,10]"}
+```
 
 **Ruta de aprendizaje** (tiempos estimados por el autor):
 
@@ -352,6 +356,8 @@ La revisión deja dos conclusiones de uso. La primera es que la calidad de un ej
 
 (los-25-articulos-de-referencia)=
 ### Los 25 artículos de referencia
+
+```{table} Veinticinco artículos de referencia sobre prospectiva de CTeI (2011-2026), ordenados por número de citas en OpenAlex.
 
 | # | Referencia | Tema | Citas |
 |---|---|---|---|
@@ -380,8 +386,7 @@ La revisión deja dos conclusiones de uso. La primera es que la calidad de un ej
 | 23 | Kastrinos, N. y Weber, K. M. (2020). Sustainable development goals in the research and innovation policy of the European Union. *Technological Forecasting and Social Change, 157*, 120056. <https://doi.org/10.1016/j.techfore.2020.120056> | Prioridades de investigación y ODS | 107 |
 | 24 | Minkkinen, M., Auffermann, B. y Ahokas, I. (2019). Six foresight frames: Classifying policy foresight processes in foresight systems according to perceived unpredictability and pursued change. *Technological Forecasting and Social Change, 149*, 119753. <https://doi.org/10.1016/j.techfore.2019.119753> | Tipos de prospectiva de política | 104 |
 | 25 | Mao, C., Koide, R., Brem, A. y Akenji, L. (2020). Technology foresight for social good: Social implications of technological innovation by 2050 from a Global Expert Survey. *Technological Forecasting and Social Change, 153*, 119914. <https://doi.org/10.1016/j.techfore.2020.119914> | Impactos sociales de la tecnología | 96 |
-
-: Veinticinco artículos de referencia sobre prospectiva de CTeI (2011-2026), ordenados por número de citas en OpenAlex. {tbl-colwidths="[4,66,20,10]"}
+```
 
 (otras-fuentes-citadas)=
 ### Otras fuentes citadas

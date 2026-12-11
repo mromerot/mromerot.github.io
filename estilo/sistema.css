@@ -707,3 +707,24 @@ html.dark .ova-cab{color:#9cc3ff;border-color:#2e3850}
 .bloque-caja{margin:1rem 0}
 .rv-lugar.rv-con-titulo{font-size:0}
 .rv-lugar.rv-con-titulo>.rv-dd{font-size:1rem}
+
+/* ---------------------------------------------------------------- panel lateral y artículo en blanco
+   Como el tema de Read the Docs (p. ej., flopy.readthedocs.io): la barra lateral es un panel de color de
+   arriba abajo, desde el borde izquierdo, y el artículo va sobre blanco. Solo en pantallas anchas (≥ 1280 px),
+   donde la barra es fija; en las angostas es un menú desplegable y no cambia. La barra (.myst-primary-sidebar-pointer)
+   pasa a empezar en la primera línea de la grilla de MyST (screen-start) y deja 2 rem de aire antes del artículo. */
+:root { --sc-articulo: #FFFFFF; --sc-lateral: var(--sc-superficie); }
+.dark { --sc-articulo: #1C2224; --sc-lateral: #151A1C; }
+@media (min-width: 1280px) {
+  html, body, .myst-top-nav, header.myst-top-nav, nav.myst-top-nav { background: var(--sc-articulo) !important; }
+  :root:not(.dark) .myst-top-nav { border-bottom: 1px solid var(--sc-linea); box-shadow: none; }
+  .myst-primary-sidebar-pointer {
+    grid-column: screen-start / body-start !important;
+    background: var(--sc-lateral);
+    margin-right: 2rem;
+    /* en pantallas muy anchas el menú se arrima al artículo (como en Read the Docs) y el resto del panel queda vacío */
+    padding-left: max(1.25rem, calc(100% - 22rem)); padding-right: .5rem;
+  }
+  /* contraído: una franja de 4 rem pegada al borde izquierdo, sin relleno lateral */
+  html[data-ai-rail] .myst-primary-sidebar-pointer { justify-self: start; padding-left: 0; padding-right: 0; margin-right: 0; }
+}

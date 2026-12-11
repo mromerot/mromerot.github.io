@@ -306,6 +306,8 @@ python rag_evaluar.py rag.db preguntas_es.csv --modo hibrido
 python rag_evaluar.py rag.db preguntas_bilingue.csv
 ```
 
+```{table} Resultados del 30 de noviembre de 2026 (archivo `resultados_2026-11-30.txt`).
+
 | Búsqueda | Preguntas | Acierto@5 | MRR |
 |---|---|---|---|
 | Léxica (BM25) | solo en español | 5/12 (42 %) | 0,38 |
@@ -313,8 +315,7 @@ python rag_evaluar.py rag.db preguntas_bilingue.csv
 | Vectorial (embeddings multilingües) | solo en español | 12/12 (100 %) | 0,88 |
 | Híbrida (BM25 + vectores, RRF) | solo en español | 10/12 (83 %) | 0,51 |
 | Híbrida (BM25 + vectores, RRF) | palabras clave en español e inglés | 12/12 (100 %) | 0,92 |
-
-: Resultados del 30 de noviembre de 2026 (archivo `resultados_2026-11-30.txt`). {tbl-colwidths="[34,30,18,18]"}
+```
 
 Lo que muestra la tabla:
 
@@ -464,14 +465,15 @@ La base **RAG-GRD** es el caso que motivó este artículo:
 - **Sin embeddings, por decisión.** El corpus es en un 80 % inglés, así que las consultas se escriben con palabras clave en español y en inglés a la vez.
 - **Evaluación (acierto@5):**
 
+```{table} Fuente: README y PLAN de RAG-GRD (no publicados), cierre del 2 de noviembre de 2026. La tanda 4 (10 preguntas sobre los libros, 100 %) fue solo una prueba de humo.
+
 | Conjunto | Preguntas | Acierto@5 | Nota |
 |---|---|---|---|
 | Tanda 1 | 20 | 85 % | Sinónimos ajustados con esas mismas preguntas (optimista) |
 | Tanda 2 | 16 | 69 % | Preguntas nuevas |
 | Tanda 3 | 22 | 64 % | Documentos sorteados; los fallos fueron de idioma |
 | Tanda 5 | 15 | 80 %, y 100 % filtrando por guías nacionales | Guías nacionales |
-
-: Fuente: README y PLAN de RAG-GRD (no publicados), cierre del 2 de noviembre de 2026. La tanda 4 (10 preguntas sobre los libros, 100 %) fue solo una prueba de humo.
+```
 
 **Uso.** La base sirve para tres cosas:
 
@@ -594,7 +596,7 @@ Cada consulta SQL con resultado se ejecutó con SQLite sobre la tabla de ejemplo
 
 <div class="bloque-html bloque-src-ciencia-datos-base-datos-rag-2"></div>
 
-[Descargar la versión imprimible (PDF, A4 apaisado)](base-datos-rag-cheatsheet.pdf){.btn .btn-outline-primary download="base-datos-rag-cheatsheet.pdf"}  [Ver el generador](https://github.com/mromerot/mromerot.github.io/blob/main/ciencia-datos/data/rag/cheatsheet/construir_cheatsheet.py).
+[Descargar la versión imprimible (PDF, A4 apaisado)](base-datos-rag-cheatsheet.pdf)  [Ver el generador](https://github.com/mromerot/mromerot.github.io/blob/main/ciencia-datos/data/rag/cheatsheet/construir_cheatsheet.py).
 :::
 
 :::{note} Registro de actualización

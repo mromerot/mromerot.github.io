@@ -213,14 +213,15 @@ Los municipios que cuenten con información a una escala de mayor detalle deben 
 
 La guía de integración de la UNGRD ([2015](https://www.preventionweb.net/quick/44544)) precisa qué métodos de análisis corresponden a cada estudio, según su lectura del decreto:
 
+```{table} Métodos de análisis de la amenaza por tipo de estudio (UNGRD, 2015, figura 31).
+
 | Tipo de estudio | Clase de suelo | Escala | Métodos de análisis |
 |---|---|---|---|
 | Básico | Urbano o expansión urbana | 1:5.000 | Estadístico, determinístico o probabilístico |
 | Básico | Rural | 1:25.000 | Heurístico o estadístico |
 | Detallado | Urbano o expansión urbana | 1:2.000 | Determinístico o probabilístico |
 | Detallado | Rural suburbano | 1:5.000 | Determinístico o probabilístico |
-
-: Métodos de análisis de la amenaza por tipo de estudio (UNGRD, 2015, figura 31).
+```
 
 Los métodos van de menor a mayor complejidad. El **heurístico** pondera los factores de la amenaza según el criterio de un experto y, por eso, introduce subjetividad. El **estadístico** combina esos factores para predecir dónde hay condiciones similares. El **determinístico** modela el fenómeno con sus causas y procesos; en movimientos en masa calcula el factor de seguridad de una ladera y es preciso cuando hay datos de resistencia del terreno. El **probabilístico** trata las variables como aleatorias. La guía recomienda además que, si la amenaza supera el ámbito municipal, los estudios se hagan con los municipios vecinos y con la corporación autónoma regional.
 
@@ -252,13 +253,14 @@ El ordenamiento municipal se articula con otros instrumentos de planificación q
 
 La ley y el decreto dicen qué debe contener el POT; la *Guía de integración* de la UNGRD ([2015](https://www.preventionweb.net/quick/44544)) dice en qué momento del proceso hacerlo. Toma tres de las cinco etapas de un POT (diagnóstico, formulación e implementación del programa de ejecución) y les asigna 20 **acciones de integración**, ligadas a los procesos de conocimiento y reducción del riesgo:
 
+```{table} Las 20 acciones de integración (UNGRD, 2015, figuras 23 y 24). La redacción de cada acción está resumida.
+
 | Etapa del POT | Proceso | Acciones de integración |
 |---|---|---|
 | Diagnóstico | Conocimiento del riesgo | 1. Reconocer y priorizar los escenarios de riesgo del [PMGRD](/desastres/reduccion/pmgrd) · 2. Hacer estudios de amenaza por inundación, movimientos en masa y avenidas torrenciales · 3. Identificar los elementos expuestos · 4. Delimitar las áreas con condición de amenaza y con condición de riesgo |
 | Formulación | Reducción del riesgo (intervención prospectiva) | 5. Definir las áreas que requieren estudios de detalle · 6. Incorporar el desarrollo seguro del territorio como objetivo del ordenamiento · 7. Ajustar el modelo de ordenamiento a los fenómenos amenazantes · 8. Clasificar el suelo · 9. Reglamentar los usos permitidos o compatibles · 10. Establecer medidas de regulación urbanística |
 | Implementación | Conocimiento y reducción del riesgo | 11. Hacer los estudios de detalle · 12. Reclasificar el suelo y ajustar perímetros · 13. Aplicar la regulación urbanística que resulte de los estudios · 14. Adoptar como suelo de protección el riesgo no mitigable · 15. Prohibir allí la ocupación · 16. Proyectar obras de mitigación · 17. Definir instrumentos de gestión del suelo · 18. Articular los proyectos del POT con el plan de desarrollo y el PMGRD · 19. Estructurar programas de reasentamiento y de áreas receptoras · 20. Hacer control urbano para evitar la ocupación del riesgo no mitigable |
-
-: Las 20 acciones de integración (UNGRD, 2015, figuras 23 y 24). La redacción de cada acción está resumida.
+```
 
 La ruta coincide con los estudios del Decreto 1807: las acciones 1 a 4 corresponden a los estudios básicos y las 11 a 17, a los detallados. Su aporte es ponerlas en secuencia y unir el POT con el plan municipal de gestión del riesgo al principio (acción 1) y al final (acción 18). La guía es anterior a la Ley 2294 de 2023, por lo que describe las determinantes con la redacción original del artículo 10 de la Ley 388.
 
@@ -280,6 +282,8 @@ A esto se suma el artículo 121 de la Ley 388 de 1997, según la cita de la guí
 
 La hoja Vigilancia-CTeI muestra que la investigación colombiana casi no estudia el ordenamiento territorial como tal: solo 2 de sus cerca de 1 000 registros tienen ese tema. Pero muchos estudios sobre amenazas, asentamientos y reasentamientos llegan a conclusiones sobre el uso del suelo. Los 14 incluidos, junto con tres documentos encontrados en el texto completo de las guías y los libros de la base RAG-GRD, se agrupan en seis hallazgos:
 
+```{table} Estudios colombianos sobre riesgo y uso del suelo, de la hoja Vigilancia-CTeI y del texto completo de la base RAG-GRD (búsqueda del 30 de noviembre de 2026).
+
 | Hallazgo | Estudios | Lugar |
 |---|---|---|
 | La planificación urbana reacciona después del desastre en lugar de anticiparlo | Vargas Cuervo et al. ([2024](https://doi.org/10.3390/su16083133)); Öztürk et al. ([2025](https://doi.org/10.1007/s10346-025-02680-y)) | Bogotá; área metropolitana de Medellín |
@@ -288,8 +292,7 @@ La hoja Vigilancia-CTeI muestra que la investigación colombiana casi no estudia
 | La evaluación del riesgo puede informar el uso del suelo en lugares muy distintos | Cárdenas de la Ossa et al. ([2023](https://doi.org/10.36868/IJCS.2023.01.12)); Velásquez-Calderón et al. ([2026](https://doi.org/10.1016/j.ocecoaman.2026.108404)); Cardona ([2024](https://doi.org/10.1016/B978-0-443-32824-4.00045-6)); Olaya González et al. ([2023](https://doi.org/10.5281/zenodo.21627275)); UNGRD ([2019](https://www.preventionweb.net/publication/atlas-de-riesgo-de-colombia-revelando-los-desastres-latentes)) | Bajo Sinú; San Andrés y Providencia; Manizales; la Mojana |
 | Las soluciones basadas en la naturaleza encuentran barreras para entrar al ordenamiento | García Londoño et al. ([2023](https://doi.org/10.5281/zenodo.21627380)) | Colombia |
 | Falta capacidad técnica local y articular el riesgo con el desarrollo urbano | Gómez González y Rangel-Buitrago ([2024](https://doi.org/10.1016/j.envsci.2024.103675)); Sandoval y Sarmiento ([2020](https://doi.org/10.1108/DPM-04-2020-0115)); Velásquez ([2011](https://revistas.uptc.edu.co/index.php/perspectiva/article/view/1642)) | Colombia; América Latina y el Caribe |
-
-: Estudios colombianos sobre riesgo y uso del suelo, de la hoja Vigilancia-CTeI y del texto completo de la base RAG-GRD (búsqueda del 30 de noviembre de 2026).
+```
 
 Dos casos dan la medida del costo de no anticiparse. En el sur de Bogotá, el mayor deslizamiento registrado en la ciudad, de 73 ha, destruyó 804 viviendas, dejó 3 000 familias en riesgo y obligó a una intervención de USD 26,05 millones; los autores lo atribuyen a la debilidad en la planificación y el control de la ocupación periférica, con un enfoque de planificación reactivo ([Vargas Cuervo et al., 2024](https://doi.org/10.3390/su16083133)). En junio de 2025, el deslizamiento de Granizal causó 27 muertes en dos jurisdicciones del área metropolitana de Medellín; Öztürk et al. ([2025](https://doi.org/10.1007/s10346-025-02680-y)) sostienen que la segregación socioespacial pudo aumentar su probabilidad y su impacto, y advierten que el cambio climático puede superar los criterios de diseño y exponer también a barrios formales.
 
@@ -433,6 +436,8 @@ Las orientaciones siguen la ruta de 20 acciones de la UNGRD ([2015](https://www.
 
 Nivel de fuente: **A** canónica (normas, marcos internacionales y guías oficiales), **B** de apoyo (artículos e informes específicos), **C** de consulta (prensa y videos).
 
+```{table} Recursos seleccionados sobre ordenamiento territorial y gestión del riesgo.
+
 | Recurso | Autor o productor | Tipo | Nivel | Para qué sirve | Acceso |
 |---|---|---|---|---|---|
 | [Ley 1523 de 2012](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=47141) | Congreso de la República | Norma | A | Arts. 38 a 42: el riesgo en la planificación | Abierto |
@@ -448,8 +453,7 @@ Nivel de fuente: **A** canónica (normas, marcos internacionales y guías oficia
 | [Gestión del riesgo, ordenamiento territorial, reasentamiento y reubicación](https://doi.org/10.5821/siiu.6400) | Vásquez Santamaría et al. (2017) | Ponencia | B | Derechos de las poblaciones reasentadas | Abierto |
 | [*Local disaster risk reduction in Latin American urban areas*](https://doi.org/10.1177/0956247811416435) | Hardoy et al. (2011) | Artículo | B | Experiencias locales en Manizales, Medellín y Santa Fe | Restringido |
 | [97 % de los POT no tiene estudios de amenazas y riesgo urbano](https://www.elnuevosiglo.com.co/articulos/06-2020-97-delos-pot-no-tiene-estudios-de-amenazas-y-riesgo-urbano) | *El Nuevo Siglo* (2020) | Prensa | C | Indicio del tamaño de la brecha | Abierto |
-
-: Recursos seleccionados sobre ordenamiento territorial y gestión del riesgo. {tbl-colwidths="[28,18,11,6,27,10]"}
+```
 
 **Ruta de aprendizaje** (tiempos estimados por el autor):
 

@@ -61,7 +61,7 @@ def tabla(campo, titulo):
     intro = sum(n[campo] for n in N if n['nivel'] == 'introduccion')
     filas.append(f"| Capítulos de visión | {intro} | {100 * intro / tot:.0f} % | — |")
     filas.append(f"| **Total** | **{tot}** | 100 % | **{sum(1 for n in N if n['nivel'] == 'estrategia' and n[campo])} de {sum(1 for n in N if n['nivel'] == 'estrategia')}** |")
-    return "\n".join(filas) + f"\n\n: {titulo}"
+    return f"```{{table}} {titulo}\n\n" + "\n".join(filas) + "\n```"
 
 # Cifras escritas a mano en el cuerpo
 G = sum(n['menciones_desastres'] for n in N); G7 = sum(n['menciones_desastres'] for n in desc('7'))

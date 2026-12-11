@@ -196,6 +196,8 @@ python python/analisis.py     # o: Rscript R/analisis.R
 
 El conjunto tiene 25 857 registros de 1116 municipios y 49 tipos de evento. Las dos versiones dan la misma tabla:
 
+```{table} Emergencias reportadas a la UNGRD por tipo de evento, 2019-2022. Fuente: datos.gov.co, conjunto `wwkg-r6te`; cálculo propio.
+
 | Tipo de evento | 2019 | 2020 | 2021 | 2022 | Total |
 |---|---|---|---|---|---|
 | Incendio de cobertura vegetal | 2453 | 1660 | 749 | 2772 | 7634 |
@@ -204,8 +206,7 @@ El conjunto tiene 25 857 registros de 1116 municipios y 49 tipos de evento. Las 
 | Vendaval | 430 | 290 | 267 | 723 | 1710 |
 | Incendio estructural | 245 | 205 | 273 | 801 | 1524 |
 | Creciente súbita | 11 | 164 | 236 | 1017 | 1428 |
-
-: Emergencias reportadas a la UNGRD por tipo de evento, 2019-2022. Fuente: datos.gov.co, conjunto `wwkg-r6te`; cálculo propio.
+```
 
 ```{figure} images/emergencias-ungrd-2019-2022.png
 :width: 85%

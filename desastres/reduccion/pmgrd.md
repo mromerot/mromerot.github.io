@@ -122,6 +122,8 @@ flowchart LR
   P7 -. actualizar cuando cambian los escenarios .-> P5
 ```
 
+```{table} Los 11 pasos de la guía de la UNGRD (2021). Las columnas de entradas, salidas y criterio para avanzar son una organización propia del contenido de la guía.
+
 | Paso | Objetivo | Entradas | Actividades | Salidas | Para pasar al siguiente |
 |---|---|---|---|---|---|
 | 1 | Definir misión, visión, objetivos estratégicos y estrategias | Ley 1523 de 2012; Plan Nacional de Gestión del Riesgo | Redactar el propósito del plan como estrategia de desarrollo sostenible | Marco estratégico del PMGRD | Objetivos alineados con la política nacional |
@@ -135,8 +137,7 @@ flowchart LR
 | 9 | Adoptar | Plan aprobado por el CMGRD | Acta de aprobación; decreto de adopción con el área jurídica | Decreto de adopción | Inicio de la ejecución |
 | 10 | Armonizar con los demás instrumentos | Plan adoptado | Llevar las acciones al plan de desarrollo, al POT y a los planes sectoriales | Acciones incluidas en otros instrumentos | — |
 | 11 | Inscribir el municipio en MCR2030 | Plan adoptado | Formulario de evaluación de etapa; carta de compromiso firmada por el alcalde; registro en el panel de MCR2030 | Municipio inscrito | — |
-
-: Los 11 pasos de la guía de la UNGRD (2021). Las columnas de entradas, salidas y criterio para avanzar son una organización propia del contenido de la guía. {tbl-colwidths="[5,15,18,30,17,15]"}
+```
 
 Tres decisiones del método merecen atención:
 
@@ -156,14 +157,15 @@ El tutorial recorre las cuatro plantillas que concentran el trabajo del plan: la
 
 La guía da dos criterios de priorización: **frecuencia o recurrencia** (el escenario se ha materializado más de una vez) y **magnitud** (eventos poco frecuentes que pueden causar daños graves y extendidos) ([UNGRD, 2021](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/32750), tabla 3). La guía no fija una escala. Una forma simple de aplicarlos en la sesión del consejo es calificar cada criterio de 1 a 3 y ordenar por la suma (*adaptación propia*):
 
+```{table} Ejemplo ilustrativo de priorización para el municipio ficticio Villariesgo.
+
 | Escenario (por fenómeno) | Frecuencia (1-3) | Magnitud (1-3) | Total | Prioridad |
 |---|---|---|---|---|
 | Inundación por desbordamiento del río | 3 | 2 | 5 | 1 |
 | Movimientos en masa en la ladera norte | 2 | 2 | 4 | 2 |
 | Tsunami | 1 | 3 | 4 | 2 |
 | Incendio de cobertura vegetal | 2 | 1 | 3 | 3 |
-
-: Ejemplo ilustrativo de priorización para el municipio ficticio Villariesgo.
+```
 
 Con una escala aditiva, un evento raro y muy destructivo (el tsunami) puede quedar empatado con uno frecuente y moderado. El consejo debe decidir el desempate con argumentos y dejarlos en el acta.
 
@@ -298,6 +300,8 @@ No se encontró una medición nacional reciente de cuántos municipios tienen el
 
 Nivel de fuente: **A** canónica (normas, guías oficiales, marcos internacionales), **B** de apoyo (artículos e informes específicos), **C** de consulta (videos).
 
+```{table} Recursos seleccionados para formular un PMGRD.
+
 | Recurso | Autor o productor | Tipo | Nivel | Para qué sirve | Acceso |
 |---|---|---|---|---|---|
 | [Guía metodológica para la formulación y actualización de los PMGRD](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/32750) | UNGRD (2021) | Guía oficial | A | El método de los 11 pasos | Abierto |
@@ -311,8 +315,7 @@ Nivel de fuente: **A** canónica (normas, guías oficiales, marcos internacional
 | [Evaluación holística del riesgo de Manizales](https://doi.org/10.1007/s13753-017-0136-7) | Carreño et al. (2017) | Artículo | B | Caracterización avanzada para un plan urbano | Abierto |
 | [Gestión del riesgo en la planificación del desarrollo municipal: Girardot](https://doi.org/10.55467/reder.v10i2.223) | Suárez Pulido et al. (2026) | Artículo | B | Matriz para evaluar un PMGRD | Abierto |
 | [Videos sobre PMGRD](/desastres/reduccion/reducciondelriesgo) | UNGRD y otros | Videos | C | Presentaciones de la guía y de los instrumentos de planificación | Abierto |
-
-: Recursos seleccionados para formular un PMGRD. {tbl-colwidths="[28,18,11,6,27,10]"}
+```
 
 **Ruta de aprendizaje** (tiempos estimados por el autor):
 

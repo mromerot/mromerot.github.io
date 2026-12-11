@@ -80,6 +80,8 @@ Son:
 
 Las herramientas que componen cada ruta se presentan en la siguiente tabla.
 
+```{table} Herramientas que componen cada una de las siete rutas.
+
 | Las siete rutas | Grupo de herramientas: ¿QUÉ está cambiando? | Grupo de herramientas: ¿Y QUÉ significa para nuestros futuros? | Grupo de herramientas: ¿Y AHORA QUÉ hacemos? |
 |----|----|----|----|
 | 1\. Construir inteligencia de futuros | a\. Delphi |   |   |
@@ -107,5 +109,5 @@ Las herramientas que componen cada ruta se presentan en la siguiente tabla.
 |   | c\. Escaneo del horizonte |   | c\. Hoja de ruta |
 |   | d\. Mapa de impulsores |   |   |
 |   | e\. Tres horizontes |   |   |
+```
 
-: Herramientas que componen cada una de las siete rutas.

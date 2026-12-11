@@ -37,6 +37,8 @@ Cuando no hay datos históricos suficientes —lo más común en riesgos institu
 
 En cualquiera de los dos casos, conviene anclar la escala cualitativa a un rango numérico aproximado, de modo que "probable" signifique lo mismo para todo el equipo:
 
+```{table} Ejemplo de escala de probabilidad calibrada con rangos numéricos
+
 | Nivel | Descriptor | Probabilidad estimada | Cómo se sustenta |
 |----|----|----|----|
 | 1 | Raro | Menor al 10 % | No hay antecedentes conocidos; el riesgo es teóricamente posible |
@@ -44,8 +46,7 @@ En cualquiera de los dos casos, conviene anclar la escala cualitativa a un rango
 | 3 | Posible | Entre 30 % y 50 % | Existen antecedentes recientes o condiciones que lo favorecen |
 | 4 | Probable | Entre 50 % y 70 % | Ha ocurrido en la mayoría de los casos comparables recientes |
 | 5 | Casi certero | Mayor al 70 % | Las condiciones que lo generan ya están presentes en el proyecto |
-
-: Ejemplo de escala de probabilidad calibrada con rangos numéricos {.striped}
+```
 
 (que-significa-en-la-practica-impacto)=
 ### Qué significa, en la práctica, "impacto"
@@ -54,6 +55,8 @@ Si la probabilidad responde a la pregunta "¿qué tan posible es que ocurra?", e
 
 Como con la probabilidad, calificar el impacto solo con un adjetivo ("alto", "grave") no basta: el paso 3 de la construcción de la matriz exige anclar cada nivel de impacto a un umbral medible, y ese umbral casi nunca es uno solo, porque el mismo riesgo puede afectar simultáneamente el presupuesto, el cronograma, el alcance y la calidad del proyecto en proporciones distintas. Por eso las matrices más rigurosas —y es el enfoque que recomienda el PMBOK— definen una escala de impacto por cada una de esas dimensiones, y luego toman el nivel más alto entre ellas (o un promedio ponderado, según la metodología del proyecto) como el impacto final del riesgo:
 
+```{table} Ejemplo de escala de impacto calibrada por dimensión del proyecto
+
 | Nivel | Descriptor | Costo | Cronograma | Alcance | Calidad |
 |----|----|----|----|----|----|
 | 1 | Insignificante | Sobrecosto menor al 3 % | Retraso menor a 2 semanas | Ajustes menores, apenas perceptibles | Degradación apenas perceptible |
@@ -61,8 +64,7 @@ Como con la probabilidad, calificar el impacto solo con un adjetivo ("alto", "gr
 | 3 | Moderado | Sobrecosto entre 7 % y 15 % | Retraso entre 1 y 3 meses | Reducción del alcance que el cliente debe aprobar | Reducción de calidad que el cliente debe aprobar |
 | 4 | Mayor | Sobrecosto mayor al 15 % | Retraso mayor a 3 meses | Reducción de alcance inaceptable para el cliente o el financiador | Reducción de calidad inaceptable para el cliente o el financiador |
 | 5 | Extremo | Pone en riesgo la viabilidad financiera del proyecto | Pone en riesgo la fecha de cierre o de desembolso final | El producto resultante deja de cumplir su propósito | El producto resultante es inutilizable o inseguro |
-
-: Ejemplo de escala de impacto calibrada por dimensión del proyecto {.striped}
+```
 
 Retomando el ejemplo del proyecto de reducción del riesgo de inundación de la sección final: el riesgo de "oposición social de las comunidades que serían reasentadas" tiene un impacto calificado en 5 (extremo) no porque sea el riesgo más costoso en términos absolutos, sino porque, de materializarse sin contenerse, puede paralizar por completo la ejecución de las obras —el producto del proyecto deja de poder construirse donde se planeó—, mientras que la "variación del tipo de cambio" queda en un impacto de 3 (moderado): encarece el proyecto, pero un sobrecosto de insumos importados rara vez pone en riesgo su viabilidad completa. Es esa diferencia de magnitud, no de probabilidad, la que explica por qué dos riesgos con calificaciones de probabilidad parecidas terminan en zonas muy distintas de la matriz.
 
@@ -194,6 +196,8 @@ La matriz de riesgos no es un ejercicio documental: cada una de sus zonas y cali
 
 El siguiente ejemplo, simplificado con fines ilustrativos, corresponde a un proyecto hipotético de reducción del riesgo de inundación urbana, ejecutado por un municipio con financiación de cooperación internacional —un caso típico de proyecto de desarrollo en el campo de la gestión del riesgo de desastres.
 
+```{table} Ejemplo de matriz de riesgos para un proyecto de gestión del riesgo de desastres
+
 | Riesgo | Categoría | Probabilidad (1-5) | Impacto (1-5) | Puntaje | Nivel | Estrategia de respuesta |
 |----|----|----|----|----|----|----|
 | Retrasos en la construcción de obras de mitigación por coincidencia con la temporada de lluvias | Operativo / climático | 4 | 3 | 12 | Alto | Mitigar: ajustar el cronograma de obra civil fuera de la temporada más lluviosa |
@@ -201,8 +205,7 @@ El siguiente ejemplo, simplificado con fines ilustrativos, corresponde a un proy
 | Oposición social de las comunidades que serían reasentadas por las obras | Social | 3 | 5 | 15 | Extremo | Evitar / mitigar: plan de reasentamiento con consulta previa y mecanismo de quejas y reclamos |
 | Variación del tipo de cambio que incrementa el costo de insumos importados | Financiero / macroeconómico | 2 | 3 | 6 | Moderado | Transferir: cobertura cambiaria, o aceptar con reserva de contingencia |
 | Cambio de administración municipal que reduzca el respaldo político al proyecto | Político / institucional | 3 | 3 | 9 | Moderado | Mitigar: formalizar los compromisos mediante convenio u ordenanza, no solo voluntad política |
-
-: Ejemplo de matriz de riesgos para un proyecto de gestión del riesgo de desastres {.striped}
+```
 
 (infografia-como-leer-una-matriz-de-riesgos)=
 ## Infografía: cómo leer una matriz de riesgos

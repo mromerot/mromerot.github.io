@@ -83,6 +83,9 @@ El script, los patrones de búsqueda, la asignación de cada publicación y las 
 
 **La Ley 1523 de 2012 define la gestión del riesgo como un proceso social con tres procesos, y la terminología de la UNGRD (2022) precisa once subprocesos, cada uno con un objeto distinto que la ciencia puede servir.** La tabla reúne las definiciones, abreviadas, con la página de la terminología donde aparecen.
 
+```{table} Los once subprocesos de la gestión del riesgo de desastres. Las definiciones de C1 a M4 citan la Ley 1523 de 2012 (art. 4) o son construcción de la UNGRD.
+:label: tbl-definiciones
+
 | Cód. | Subproceso | Definición abreviada (UNGRD, 2022) | Pág. |
 |---|---|---|---|
 | **C1** | Identificación y caracterización de escenarios de riesgo | Identificar de forma permanente las expectativas de daño y pérdida en un territorio o proyecto, y caracterizar sus factores, causas, actores, daños posibles y medidas. | 16 y 19 |
@@ -96,8 +99,7 @@ El script, los patrones de búsqueda, la asignación de cada publicación y las 
 | **M2** | Ejecución de la respuesta | Actividades de atención de la emergencia: accesibilidad, telecomunicaciones, evaluación de daños y necesidades, salud, búsqueda y rescate, albergues, servicios públicos. | 33 |
 | **M3** | Preparación para la recuperación | Acciones previas que agilizan la rehabilitación y la reconstrucción: normas de suelo, financiamiento, gobernanza y procedimientos para el plan de acción específico. | 32 |
 | **M4** | Ejecución de la recuperación | Rehabilitación, reparación o reconstrucción del área afectada sin reproducir las condiciones de riesgo preexistentes. | 33 |
-
-: Los once subprocesos de la gestión del riesgo de desastres. Las definiciones de C1 a M4 citan la Ley 1523 de 2012 (art. 4) o son construcción de la UNGRD. {#tbl-definiciones}
+```
 
 Dos ideas de la terminología orientan el análisis. La primera es que el conocimiento del riesgo existe para alimentar la reducción y el manejo: la definición de comunicación del riesgo termina en «la ejecución de acciones», y la de monitoreo, en los sistemas de alerta. La segunda es que la recuperación tiene un propósito preventivo: evitar que se reproduzca el riesgo que causó el desastre. Por eso una ciencia útil para el SNGRD no se mide solo por cuánto conoce, sino por cuánto llega a los otros dos procesos.
 
@@ -113,6 +115,9 @@ Para las tecnologías se usa el inventario de 30 tecnologías e innovaciones del
 
 De las 918 publicaciones colombianas, 569 (62 %) pudieron asignarse al menos a un subproceso; las demás son, sobre todo, estudios de un fenómeno amenazante (hidrología, El Niño, sismicidad) que sirven a la caracterización y al análisis sin nombrarlos. Una publicación puede pertenecer a más de un subproceso.
 
+```{table} Publicaciones y tecnologías por subproceso. «Documentadas en el mundo» cuenta las tecnologías que aparecen con el subproceso en al menos dos documentos. Fuente: `grd/data/procesos-grd-ctei/resumen_subprocesos.csv`.
+:label: tbl-conteos
+
 | Cód. | Subproceso | Colombia (publicaciones) | Mundo (documentos) | Tecnologías con presencia en Colombia | Tecnologías documentadas en el mundo |
 |---|---|---|---|---|---|
 | C1 | Identificación y caracterización de escenarios | 147 | 65 | 18 | 22 |
@@ -126,8 +131,7 @@ De las 918 publicaciones colombianas, 569 (62 %) pudieron asignarse al menos a u
 | M2 | Ejecución de la respuesta | 31 | **131** | 14 | 23 |
 | M3 | Preparación para la recuperación | **0** | 4 | 0 | 1 |
 | M4 | Ejecución de la recuperación | 8 | 56 | 1 | 19 |
-
-: Publicaciones y tecnologías por subproceso. «Documentadas en el mundo» cuenta las tecnologías que aparecen con el subproceso en al menos dos documentos. Fuente: `grd/data/procesos-grd-ctei/resumen_subprocesos.csv`. {#tbl-conteos}
+```
 
 Los dos corpus no son comparables en tamaño ni en propósito: el colombiano reúne toda la producción en GRD, y el mundial, la literatura sobre tecnologías e innovación. Lo que sí puede compararse es la **distribución**. En Colombia, el análisis y la evaluación del riesgo y la caracterización de escenarios suman la mayor parte de lo asignado; en la literatura mundial, la respuesta y la comunicación encabezan la lista. Este patrón confirma el hallazgo central del informe del estado de la CTeI: cerca del 79 % de la producción colombiana está en el conocimiento del riesgo y llega poco a la decisión ([UNGRD, 2026](https://scr-ungrd.github.io/estado-ctei-grd-colombia/)).
 
@@ -154,28 +158,35 @@ Las tablas siguientes responden las tres preguntas para cada subproceso. Las **p
 (conocimiento-del-riesgo)=
 #### Conocimiento del riesgo
 
+```{table} Conocimiento del riesgo: preguntas, prioridades y tecnologías por subproceso.
+:label: tbl-conocimiento
+
 | Cód. | Preguntas | Prioridades | Tecnologías: Colombia | Tecnologías: mundo | Brecha emergente |
 |---|---|---|---|---|---|
 | **C1** Escenarios | PF1: ¿cómo cambiarán las amenazas hidrometeorológicas hacia 2050 y dónde superarán la capacidad de adaptación? PF2: ¿qué cadenas entre amenazas, conflicto armado y fallas de servicios convierten eventos moderados en desastres nacionales? PF6: ¿qué infraestructuras críticas son los puntos de falla más probables? | P1 riesgo sistémico y en cascada; P5 agua, costas y montañas | Mapas de amenaza, modelación, sensores remotos, IA | Modelación, SIG, sensores remotos, drones ([Mohd Daud et al., 2022](https://doi.org/10.1016/j.scijus.2021.11.002)) | Drones, gemelos digitales |
 | **C2** Análisis y evaluación | PF3: ¿cómo se produce el riesgo urbano en asentamientos informales y ciudades intermedias? PF4: ¿cómo cambiarán el envejecimiento y la migración quién está expuesto? PF5: ¿cuánto determina la desigualdad quién sufre las pérdidas? PF7: ¿cómo interactúan clima, epidemias y desastres en la salud? | P1; P2 desigualdad y justicia; P9 salud y movilidad | Códigos y materiales (sísmico), modelación, IA, sensores remotos, índices de vulnerabilidad | Gestión comunitaria, alerta temprana, SIG, sensores remotos | Gemelos digitales |
 | **C3** Monitoreo | PF8: ¿qué pronósticos y umbrales permiten actuar antes del impacto? PF9: ¿qué tecnologías digitales y de IA mejoran de verdad las decisiones, y con qué supervisión humana? | P4 observar, anticipar y alertar; P5 | Alerta temprana, sensores remotos, IA, modelación | Alerta temprana, IA confiable ([Albahri et al., 2024](https://doi.org/10.1016/j.compeleceng.2024.109409)), apoyo a la decisión | Gemelos digitales |
 | **C4** Comunicación | PF14: ¿cómo cambian la percepción del riesgo y la confianza, y cómo integrar el conocimiento local e indígena? PF10: ¿por qué el conocimiento llega tan poco a la decisión? | P3 del conocimiento a la decisión; P2 | Gestión comunitaria, conocimiento indígena, ciencia ciudadana | Redes sociales y desinformación ([Muhammed y Mathew, 2022](https://doi.org/10.1007/s41060-022-00311-6)), IA, modelación, realidad virtual | Drones, IoT, modelación, gemelos digitales |
-
-: Conocimiento del riesgo: preguntas, prioridades y tecnologías por subproceso. {#tbl-conocimiento}
+```
 
 (reduccion-del-riesgo)=
 #### Reducción del riesgo
+
+```{table} Reducción del riesgo: preguntas, prioridades y tecnologías por subproceso.
+:label: tbl-reduccion
 
 | Cód. | Preguntas | Prioridades | Tecnologías: Colombia | Tecnologías: mundo | Brecha emergente |
 |---|---|---|---|---|---|
 | **R1** Prospectiva | PF3 (qué riesgo heredarán las ciudades en 2050). **Nueva:** ¿qué normas de ordenamiento territorial y de construcción evitan realmente nuevo riesgo, y cómo se mide su cumplimiento? | P3; P6 soluciones basadas en la naturaleza; P5 | Soluciones basadas en la naturaleza, sensores remotos | IA, gestión comunitaria, alerta temprana, gemelos digitales | Drones, gemelos digitales |
 | **R2** Correctiva | PF6 (infraestructura crítica). **Nueva:** ¿qué medidas de mitigación —obras, reforzamiento, soluciones basadas en la naturaleza, reasentamiento— reducen más riesgo por peso invertido, y cómo se evalúa su efectividad? | P6; P10 medición y efectividad | Códigos y materiales, soluciones basadas en la naturaleza, modelación | Gestión comunitaria, IA, conocimiento local, gemelos digitales ([Yu y He, 2022](https://doi.org/10.1007/s11069-021-05190-x)) | Drones, gemelos digitales, apoyo a la decisión |
 | **R3** Protección financiera | PF11: ¿cuánto cuesta no invertir en reducción del riesgo, y qué instrumentos, como los seguros paramétricos, son viables? | P7 financiamiento e inversión informada por el riesgo | Seguros, modelación, IA | Seguros y financiamiento del riesgo, gestión comunitaria | Drones |
-
-: Reducción del riesgo: preguntas, prioridades y tecnologías por subproceso. {#tbl-reduccion}
+```
 
 (manejo-de-desastres)=
 #### Manejo de desastres
+
+```{table} Manejo de desastres: preguntas, prioridades y tecnologías por subproceso.
+:label: tbl-manejo
 
 | Cód. | Preguntas | Prioridades | Tecnologías: Colombia | Tecnologías: mundo | Brecha emergente |
 |---|---|---|---|---|---|
@@ -183,8 +194,7 @@ Las tablas siguientes responden las tres preguntas para cada subproceso. Las **p
 | **M2** Ejecución de la respuesta | PF9 (IA para decidir). PF12 (cadenas de suministro). **Nueva:** ¿qué información en tiempo real necesitan los centros de operaciones de emergencia y cómo se integra? | P4; P2 | Gestión comunitaria, evaluación de necesidades, apoyo a la decisión, modelación | IA, apoyo a la decisión y conciencia situacional ([Kedia et al., 2022](https://doi.org/10.1017/dmp.2020.196)), drones, big data ([Kondraganti et al., 2024](https://doi.org/10.1007/s10479-022-04904-z)) | Gemelos digitales |
 | **M3** Preparación para la recuperación | **Nueva:** ¿qué normas de suelo, mecanismos de financiamiento y arreglos de gobernanza, preparados antes del desastre, aceleran una recuperación que no reproduzca el riesgo? PF11 (instrumentos financieros) | P8 recuperación y «reconstruir mejor»; P7 | Ninguna | Gestión comunitaria (2 documentos) | Ninguna medible: el vacío también es mundial |
 | **M4** Ejecución de la recuperación | PF5 (quién se recupera). **Nueva:** ¿la reconstrucción reprodujo el riesgo preexistente, y cómo se mide? | P8; P2; P10 | Gestión comunitaria | Gestión comunitaria, drones, IA, IoT ([Mohd Daud et al., 2022](https://doi.org/10.1016/j.scijus.2021.11.002)) | Drones, IoT, IA, modelación, gemelos digitales, apoyo a la decisión |
-
-: Manejo de desastres: preguntas, prioridades y tecnologías por subproceso. {#tbl-manejo}
+```
 
 Dos preguntas del informe son transversales y no se asignaron a un subproceso: la PF10, sobre por qué el conocimiento llega poco a la decisión, que se ubicó también en la comunicación, y la PF13, sobre las capacidades científicas que el país necesita hacia 2035.
 
@@ -209,6 +219,9 @@ Dos preguntas del informe son transversales y no se asignaron a un subproceso: l
 - **Brechas tecnológicas:** tecnologías documentadas en el mundo y ausentes en Colombia.
 - **Emergentes presentes:** cuántas de las seis tecnologías emergentes tienen al menos una publicación colombiana en el subproceso.
 
+```{table} Comparación de los once subprocesos con cuatro criterios uniformes. Las emergentes son drones, internet de las cosas, inteligencia artificial, modelación, gemelos digitales y sistemas de apoyo a la decisión. Fuente: `matriz_colombia.csv` y `matriz_mundo.csv`.
+:label: tbl-comparacion
+
 | Cód. | Subproceso | Producción en Colombia | Cobertura de preguntas | Brechas tecnológicas | Emergentes presentes (de 6) |
 |---|---|---|---|---|---|
 | C1 | Escenarios | Alta (147) | Cubierto (PF1, PF2, PF6) | 9 | 4 |
@@ -222,8 +235,7 @@ Dos preguntas del informe son transversales y no se asignaron a un subproceso: l
 | M2 | Ejecución de la respuesta | Media (31) | Parcial: una nueva | 11 | 5 |
 | M3 | Preparación para la recuperación | Ninguna (0) | No cubierto: una nueva | 1 | 0 |
 | M4 | Ejecución de la recuperación | Baja (8) | Parcial: una nueva | 18 | 0 |
-
-: Comparación de los once subprocesos con cuatro criterios uniformes. Las emergentes son drones, internet de las cosas, inteligencia artificial, modelación, gemelos digitales y sistemas de apoyo a la decisión. Fuente: `matriz_colombia.csv` y `matriz_mundo.csv`. {#tbl-comparacion}
+```
 
 **Compromisos.** El conocimiento del riesgo tiene mucha producción y pocas brechas, pero la producción no garantiza uso: es allí donde la pregunta PF10 sigue abierta. El manejo de desastres tiene pocas publicaciones, pero las brechas son de dos clases distintas. En la respuesta (M1 y M2), el mundo ya tiene tecnologías probadas que pueden **transferirse**. En la recuperación (M3 y M4), el vacío es también mundial y exige **investigación nueva**, sobre todo en la preparación para la recuperación, que la terminología colombiana define con detalle y la literatura casi no estudia.
 

@@ -65,12 +65,13 @@ La matriz DOFA (Debilidades, Oportunidades, Fortalezas y Amenazas), conocida tam
 
 Al cruzar estos dos ejes (interno/externo y favorable/desfavorable) se obtiene una matriz de cuatro cuadrantes que permite pasar de un simple diagnóstico a una lectura estructurada de la situación de partida antes de planear.
 
+```{table} Los dos ejes de la matriz DOFA.
+
 | | Favorable | Desfavorable |
 |---|---|---|
 | **Interno** (se controla) | Fortalezas | Debilidades |
 | **Externo** (no se controla) | Oportunidades | Amenazas |
-
-: Los dos ejes de la matriz DOFA.
+```
 
 **Origen.** Durante décadas el origen de la DOFA se atribuyó de forma vaga a los trabajos de planeación corporativa del Stanford Research Institute (SRI) en los años sesenta y setenta, y con frecuencia a Albert Humphrey. Puyt, Lie y Wilderom (2023) reconstruyeron la historia con investigación de archivo y entrevistas a expertos. Atribuyen el enfoque original a **Robert F. Stewart**, del SRI, con el nombre **SOFT**: *Satisfactory* (lo satisfactorio que hay que proteger), *Opportunities* (oportunidades que abrir), *Faults* (fallas que corregir) y *Threats* (amenazas que frustrar). Más tarde se renombró SWOT. En la versión original, cada gerente escribía entre 8 y 10 asuntos clave de su unidad y los calificaba **con evidencia** en una de las cuatro categorías. Luego, subgrupos de gerentes dialogaban sobre esos asuntos, con la instrucción de incluir las necesidades de todas las partes interesadas, y sus propuestas alimentaban al comité de planeación. Es decir, la DOFA nació como un **proceso participativo de planeación de largo plazo**, no como una plantilla de cuatro casillas.
 
@@ -81,6 +82,8 @@ Parte de la popularidad de la matriz DOFA radica en que no exige herramientas so
 
 Construir una matriz DOFA rigurosa implica siete pasos que van más allá de llenar cuatro casillas. Los cinco primeros producen el diagnóstico; el sexto lo convierte en estrategias; el séptimo, en un plan.
 
+```{table} Los siete pasos de una DOFA basada en evidencia (propuesta del autor a partir de Weihrich, 1982, y Puyt et al., 2023).
+
 | # | Objetivo | Entradas | Actividades | Salidas | Criterio para seguir |
 |---|---|---|---|---|---|
 | 1 | Definir objetivo y alcance | La decisión que se quiere apoyar | Escribir la pregunta estratégica; fijar unidad de análisis, horizonte y límites | Pregunta y alcance por escrito | Todos saben qué decisión alimenta la matriz |
@@ -90,8 +93,7 @@ Construir una matriz DOFA rigurosa implica siete pasos que van más allá de lle
 | 5 | Priorizar y validar | Lista consolidada | Quitar duplicados, redactar cada factor de forma específica, ponderar | 3 a 5 factores por cuadrante | Cada factor es específico y verificable |
 | 6 | Cruzar las dimensiones (TOWS) | Matriz priorizada | Combinar FO, DO, FA y DA | Estrategias | Cada estrategia usa factores de los dos cuadrantes que cruza |
 | 7 | Plan y seguimiento | Estrategias | Asignar objetivos, indicadores, responsables y fecha de revisión | Plan de acción | Hay fecha para actualizar la matriz |
-
-: Los siete pasos de una DOFA basada en evidencia (propuesta del autor a partir de Weihrich, 1982, y Puyt et al., 2023).
+```
 
 **Pasos 1 a 3: diagnóstico.** No es lo mismo analizar una organización completa que un proyecto específico o una línea de trabajo; el alcance determina qué información es relevante. Para el entorno interno son útiles las auditorías internas, las entrevistas con el equipo y la revisión de indicadores de desempeño. Para el entorno externo suelen usarse otras metodologías de análisis estratégico:
 
@@ -182,6 +184,8 @@ El ejemplo que sigue es **ficticio**. Lo construyó el autor para mostrar el mé
 
 La DOFA tiene variantes que corrigen sus debilidades y alternativas que responden a otras preguntas. Se comparan con los mismos criterios: qué agrega, qué exige y cuándo conviene.
 
+```{table} Variantes y alternativas a la matriz DOFA.
+
 | Método | Qué agrega a la DOFA básica | Qué exige | Cuándo conviene | Fuente |
 |---|---|---|---|---|
 | **SOFT** (versión original) | Proceso participativo: cada responsable aporta asuntos con evidencia y los discute con otros | Tiempo y participación de varias unidades | Planeación de largo plazo de una organización completa | Puyt et al. (2023) |
@@ -190,8 +194,7 @@ La DOFA tiene variantes que corrigen sus debilidades y alternativas que responde
 | **FODA con interrelaciones** (Futures Toolkit) | Analiza cómo se afectan los factores entre sí y conecta con el largo plazo | Un taller con sesión informativa previa | Políticas públicas y ejercicios de prospectiva | [GO-Science (2024)](/ciencia-tecnologia/futures-toolkit/foda) |
 | **PESTEL** (alternativa parcial) | Análisis profundo solo del entorno externo | Información sectorial y de contexto | Como insumo del paso 3, no como reemplazo | [PESTEL](/gestion-proyectos/pestel) |
 | **Escenarios** (alternativa) | Varios futuros posibles en lugar de una foto del presente | Más tiempo y método | Cuando el entorno es muy incierto y el horizonte largo | [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios) |
-
-: Variantes y alternativas a la matriz DOFA.
+```
 
 **Cuándo usar cuál.** Para un proyecto con una decisión concreta y poco tiempo, sirve la DOFA con TOWS. Para priorizar entre muchas estrategias con actores que discrepan, conviene A'WOT. Si el entorno cambia tanto que una foto del presente no basta, hacen falta escenarios, y la DOFA puede ser su punto de partida.
 
@@ -222,6 +225,8 @@ Pese a estas críticas, la revisión de Helms y Nixon (2010) encontró que la li
 
 Nivel de fuente: **A** canónica, **B** de apoyo, **C** de consulta.
 
+```{table} Recursos para aprender y aplicar la matriz DOFA.
+
 | Recurso | Autor o productor | Tipo | Nivel | Para qué sirve | Acceso |
 |---|---|---|---|---|---|
 | [*The origins of SWOT analysis*](https://doi.org/10.1016/j.lrp.2023.102304) | Puyt, Lie y Wilderom (2023) | Artículo | A | Origen y versión participativa original | Por verificar |
@@ -232,8 +237,7 @@ Nivel de fuente: **A** canónica, **B** de apoyo, **C** de consulta.
 | [FODA en el Futures Toolkit](/ciencia-tecnologia/futures-toolkit/foda) | GO-Science (2024), traducción no oficial | Guía oficial | A | Taller paso a paso con interrelaciones | Abierto |
 | [FODA y métodos cuantitativos](/gestion-proyectos/swot) · [PESTEL](/gestion-proyectos/pestel) | Este sitio | Artículos | — | Ponderación y diagnóstico externo | Abierto |
 | Videos de la lista de abajo | Canales de YouTube | Video | C | Introducción rápida | Abierto |
-
-: Recursos para aprender y aplicar la matriz DOFA. {tbl-colwidths="[30,20,10,6,24,10]"}
+```
 
 **Videos introductorios (nivel C, sin revisión):**
 

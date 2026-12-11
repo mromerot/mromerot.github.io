@@ -339,6 +339,8 @@ Para que un municipio o departamento cumpla el artículo 46 y aproveche el SNIGR
 
 Nivel de fuente: **A** canónica (normas, marcos internacionales y artículos de referencia), **B** de apoyo (artículos específicos y comunicados institucionales), **C** de consulta.
 
+```{table} Recursos seleccionados sobre sistemas de información para la gestión del riesgo.
+
 | Recurso | Autor o productor | Tipo | Nivel | Para qué sirve | Acceso |
 |---|---|---|---|---|---|
 | [Ley 1523 de 2012](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=47141) | Congreso de la República | Norma | A | Mandato del sistema nacional (art. 45) y de los territoriales (art. 46) | Abierto |
@@ -352,8 +354,7 @@ Nivel de fuente: **A** canónica (normas, marcos internacionales y artículos de
 | [El incremento del riesgo por COVID-19 y el estado de la información](https://doi.org/10.21017/rev.repub.2020.v29.a92) | Vásquez Santamaría (2020) | Artículo | B | Crítica a la desactualización y desarticulación de los sistemas | Abierto |
 | [ICDE](https://www.icde.gov.co/) | IGAC | Infraestructura de datos | B | Estándares e información geoespacial del país | Abierto |
 | [DesInventar](https://www.desinventar.net/) | LA RED y UNDRR | Base de datos | C | Consulta de series de desastres por municipio | Abierto |
-
-: Recursos seleccionados sobre sistemas de información para la gestión del riesgo. {tbl-colwidths="[28,18,11,6,27,10]"}
+```
 
 **Ruta de aprendizaje** (tiempos estimados por el autor):
 

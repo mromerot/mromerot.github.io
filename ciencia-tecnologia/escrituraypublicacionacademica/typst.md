@@ -97,6 +97,8 @@ Con eso, dos tipos de regla controlan la apariencia de todo el documento: las **
 
 Escribir un documento con Typst sigue siete pasos. Los pasos 1 a 6 sirven para cualquier documento; el 7 es para quien produce documentos en serie o integrados a un flujo reproducible.
 
+```{table} Los siete pasos para escribir con Typst (propuesta del autor a partir de la documentación oficial).
+
 | # | Objetivo | Entradas | Actividades | Salidas | Criterio para seguir |
 |---|---|---|---|---|---|
 | 1 | Elegir el entorno | Si se trabaja solo o en equipo, en línea o local | Aplicación web, CLI o editor con Tinymist | Entorno listo | Se puede compilar un archivo vacío |
@@ -106,8 +108,7 @@ Escribir un documento con Typst sigue siete pasos. Los pasos 1 a 6 sirven para c
 | 5 | Agregar bibliografía | Archivo `.bib` o `.yml` | `\@clave` en el texto y `#bibliography(...)` con un estilo CSL | Citas y lista de referencias | Todas las citas resuelven |
 | 6 | Compilar y revisar | Documento completo | `typst compile` o `typst watch`, vista previa en el editor | PDF final | Revisión visual y de referencias cruzadas |
 | 7 | Automatizar (opcional) | Datos en CSV o JSON, o un flujo con Quarto o GitHub Actions | Bucles sobre los datos, `format: typst` en Quarto, compilación en la nube | Documentos por lote o integrados | El resultado se reproduce desde los archivos fuente |
-
-: Los siete pasos para escribir con Typst (propuesta del autor a partir de la documentación oficial).
+```
 
 (paso-1-elegir-el-entorno)=
 ### Paso 1: elegir el entorno
@@ -282,14 +283,15 @@ Así se combinan la escritura en Markdown, el código ejecutable (Python, R) y l
 (cual-usar)=
 ### Cuál usar
 
+```{table} Alternativas para escribir documentos académicos y técnicos.
+
 | Herramienta | Qué ofrece | Qué exige | Cuándo conviene |
 |---|---|---|---|
 | **Typst** | Calidad tipográfica, sintaxis simple, compilación inmediata, *scripting* | Aprender un lenguaje nuevo; ecosistema más joven | Documentos nuevos que se controlan de principio a fin |
 | **LaTeX** | El ecosistema más grande y el estándar de muchas revistas | Curva de aprendizaje larga; distribución pesada | Cuando la revista o los coautores lo exigen, o hace falta un paquete sin equivalente |
 | **Word** | Familiaridad y control de cambios | Difícil de automatizar y de reproducir | Coautoría con quien no usa otra herramienta, plantillas institucionales |
 | **Quarto con Typst** | Markdown, código ejecutable (Python, R) y PDF con Typst | Instalar Quarto | Informes y artículos reproducibles con datos y figuras generadas por código |
-
-: Alternativas para escribir documentos académicos y técnicos.
+```
 
 (limitaciones-y-errores-frecuentes)=
 ## Limitaciones y errores frecuentes
@@ -327,6 +329,8 @@ Typst se usa para artículos, tesis, informes, presentaciones, currículos y doc
 
 Nivel de fuente: **A** canónica (documentación oficial), **B** de apoyo, **C** de consulta. Todos los enlaces respondían el 29 de noviembre de 2026.
 
+```{table} Recursos para aprender y usar Typst.
+
 | Recurso | Autor o productor | Tipo | Nivel | Para qué sirve | Acceso |
 |---|---|---|---|---|---|
 | [Tutorial oficial](https://typst.app/docs/tutorial/) | Typst | Documentación oficial | A | Aprender desde cero, con dificultad gradual | Abierto |
@@ -338,8 +342,7 @@ Nivel de fuente: **A** canónica (documentación oficial), **B** de apoyo, **C**
 | [Typst Examples Book](https://sitandr.github.io/typst-examples-book/book/) | Comunidad | Libro de ejemplos | B | Fragmentos, trucos y tutoriales | Abierto |
 | [awesome-typst](https://github.com/qjcg/awesome-typst) | Comunidad | Lista curada | C | Explorar herramientas y plantillas | Abierto |
 | Videos de este artículo | Canales de YouTube | Video | C | Introducciones rápidas | Abierto |
-
-: Recursos para aprender y usar Typst. {tbl-colwidths="[28,16,16,6,26,8]"}
+```
 
 **Ruta de aprendizaje** (tiempos estimados por el autor):
 
@@ -426,7 +429,7 @@ Lo esencial de Typst para tener al lado mientras se escribe: la línea de comand
 
 <div class="bloque-html bloque-src-ciencia-tecnologia-escrituraypublicacionacademica-typst-2"></div>
 
-[Descargar la versión imprimible (PDF, A4 apaisado)](typst-cheatsheet.pdf){.btn .btn-outline-primary download="typst-cheatsheet.pdf"}  [Ver el generador](https://github.com/mromerot/mromerot.github.io/blob/main/ciencia-tecnologia/data/typst/cheatsheet/construir_cheatsheet.py).
+[Descargar la versión imprimible (PDF, A4 apaisado)](typst-cheatsheet.pdf)  [Ver el generador](https://github.com/mromerot/mromerot.github.io/blob/main/ciencia-tecnologia/data/typst/cheatsheet/construir_cheatsheet.py).
 :::
 
 :::{note} Registro de actualización

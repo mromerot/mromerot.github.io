@@ -56,14 +56,15 @@ Observe que:
 - Puede aplicarse color a filas especificas (no se explica aquí).
 ```
 
+```{table} Demostración de sintaxis de tabla.
+
 | Prederminada | Izquierda | Derecha | Centrado |
 |--------------|:----------|--------:|:--------:|
 | C            | 12        |      12 |    12    |
 | B            | 123       |     123 |   123    |
 | A            | 1         |       1 |    1     |
 | Decisión     | Vender    | Comprar |  Neutro  |
-
-: Demostración de sintaxis de tabla.
+```
 
 (ejemplo-2-con-div-envolvente)=
 ### Ejemplo 2 con div envolvente
@@ -86,13 +87,15 @@ Observe que:
 ```
 
 <!-- MIGRAR: bloque ::: {style="color: black; font-family: Arial, sans-serif;"} sin equivalente; se dejó solo su contenido -->
+```{table} Precios promedio de frutas.
+:label: tbl-frutas
+
 | Fruta  | Precio |
 |--------|--------|
 | apple  | 2.05   |
 | pear   | 1.37   |
 | orange | 3.09   |
-
-: Precios promedio de frutas. {#tbl-frutas .striped .hover tbl-colwidths="[75,25]"}
+```
 
 En la [](#tbl-frutas) se observa el precio promedio de las frutas (así se generan referencias cruzadas).
 

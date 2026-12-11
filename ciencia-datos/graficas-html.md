@@ -82,14 +82,14 @@ Estos repositorios marcan el estado del arte de la visualización en la web, des
 (plantillas-genericas)=
 ### Plantillas genéricas
 
-[Abrir en pantalla completa](demos/plantillas-diapositivas.html){.btn .btn-outline-primary target="_blank"}
+[Abrir en pantalla completa](demos/plantillas-diapositivas.html)
 
 <div class="bloque-html bloque-src-ciencia-datos-graficas-html-1"></div>
 
 (plantillas-aplicadas-a-la-gestion-del-riesgo)=
 ### Plantillas aplicadas a la gestión del riesgo
 
-[Abrir en pantalla completa](demos/plantillas-gestion-riesgo.html){.btn .btn-outline-primary target="_blank"}
+[Abrir en pantalla completa](demos/plantillas-gestion-riesgo.html)
 
 <div class="bloque-html bloque-src-ciencia-datos-graficas-html-2"></div>
 
@@ -116,7 +116,7 @@ Cada plantilla resuelve una pregunta distinta sobre el territorio. Los valores s
 | 5 | Antes, después y cambio | ¿Dónde mejoró y dónde empeoró? | Alternar período 1, período 2 y cambio |
 | 6 | Mapa + ranking | ¿Cuáles son los diez mayores y dónde están? | Selección vinculada entre barras y mapa |
 
-[Abrir en pantalla completa](demos/mapas-colombia.html){.btn .btn-outline-primary target="_blank"}
+[Abrir en pantalla completa](demos/mapas-colombia.html)
 
 <div class="bloque-html bloque-src-ciencia-datos-graficas-html-3"></div>
 

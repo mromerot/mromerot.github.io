@@ -68,16 +68,19 @@ Los siguientes ejemplos, de naturaleza distinta —uno de acceso a un servicio b
 
 **Ejemplo 1: acceso a agua segura**
 
+```{table} Ejemplo de línea base, indicador y meta para un proyecto de acceso a agua segura
+
 | Elemento | Pregunta que responde | Valor | Rol en el proyecto |
 |----|----|----|----|
 | Línea base | ¿Dónde estamos ahora? | 35 % de las familias consume agua segura | Punto de partida para medir el cambio |
 | Indicador | ¿Qué vamos a medir? | Porcentaje de familias que consume agua segura | Define la variable que se medirá |
 | Meta | ¿A dónde queremos llegar? | 80 % de las familias | Establece el resultado esperado |
 | Cambio esperado | ¿Cuánto se espera cambiar? | +45 puntos porcentuales | Magnitud del cambio atribuible al proyecto |
-
-: Ejemplo de línea base, indicador y meta para un proyecto de acceso a agua segura {.striped}
+```
 
 **Ejemplo 2: familias productoras de cacao**
+
+```{table} Ejemplo de línea base, indicador y meta para un proyecto de ingresos productivos
 
 | Elemento | Pregunta que responde | Valor | Rol en el proyecto |
 |----|----|----|----|
@@ -85,8 +88,7 @@ Los siguientes ejemplos, de naturaleza distinta —uno de acceso a un servicio b
 | Indicador | ¿Qué vamos a medir? | Ingreso promedio mensual de las familias productoras de cacao | Define la variable que se medirá |
 | Meta | ¿A dónde queremos llegar? | USD 400 mensuales | Establece el resultado esperado |
 | Cambio esperado | ¿Cuánto se espera cambiar? | +USD 150 mensuales (incremento del 60 %) | Magnitud del cambio atribuible al proyecto |
-
-: Ejemplo de línea base, indicador y meta para un proyecto de ingresos productivos {.striped}
+```
 
 La idea clave detrás de ambos ejemplos es la misma: línea base + indicador + meta = cambio esperado y medible. Sin una buena línea base es difícil saber cuánto cambió realmente un indicador, y un proyecto no solo debe demostrar lo que hizo, sino qué cambió gracias a su intervención.
 
