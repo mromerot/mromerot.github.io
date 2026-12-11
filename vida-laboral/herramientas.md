@@ -1,0 +1,43 @@
+---
+title: Herramientas de trabajo
+lang: es
+---
+
+<!-- Migrado de MR-Web: vidalaboral/herramientas.qmd → vida-laboral/herramientas.md (scripts/qmd_a_myst.py) -->
+
+(herramientas-de-trabajo)=
+# Herramientas de trabajo
+
+-   Infografias
+    -   Napkin. [*Link*](https://app.napkin.ai/signin)
+-   PDF
+    -   I Love PDF. [*Link*](https://www.ilovepdf.com/).
+    -   Tinywow. [*Link*](https://tinywow.com/tools/pdf).
+    -   OCR. [*Link*](https://pdfcandy.com/es/pdf-ocr.html)
+-   Webinars
+    -   Airmeet. [*Link*](https://www.airmeet.com/).
+-   Encuestas
+    -   Typeform. [*Link*](https://www.typeform.com/).
+-   Documentos compartidos
+    -   Notion. [*Link*](https://www.notion.so/).
+-   Encontrar agenda compartida
+    -   Doodle. [*Link*](https://doodle.com/).
+    -   Calendly. [*Link*](https://calendly.com/).
+    -   World time buddy. [*Link*](https://www.worldtimebuddy.com/)
+-   Generador de imagenes en AI.
+    -   Crayion. [*Link*](https://www.craiyon.com/)
+-   Tableros de ideas
+    -   Miro. [*Link*](https://miro.com/templates/planning/)
+    -   Zoom. [*Link*](https://www.zoom.com/es/products/online-whiteboard/)
+-   Lluvia de ideas.
+    -   Figma. [*Link*](https://www.figma.com/)
+-   Carta de presentación
+    -   Cover letrero AI. [Link](https://coverletterai.app/)
+-   Imagenes
+    -   Remover EXIF data. [*Link*](https://abraia.me/view-exif-data/)
+-   Voz/video a texto
+    -   Con OpenAI y Python. [*Link*](https://gist.github.com/midudev/2bc13e6ef38ccc4716fba8b7258f1403), [*Collab*](https://colab.research.google.com/gist/EdixonAlberto/a3707c6299a8f68012ede327e765133c/whisperai.ipynb)
+-   UTC Time Zone Converter
+    -   UTC Time Zone Converter. [*Link*](https://www.utctime.net/utc-time-zone-converter).
+-   Otros
+    -   Texto a número. [*Link*](https://www.letrasnumeros.com/)

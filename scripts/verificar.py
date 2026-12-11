@@ -93,7 +93,7 @@ def locales(urls: list[str]) -> None:
         if not (RAIZ / (u[1:].split("#")[0] + ".md")).exists():
             mal(f"tarjeta a un artículo propio que no existe: {u}")
     if propios:
-        ok(f"{len(propios)} artículos propios del portal con tarjeta")
+        ok(f"{len(propios)} páginas del portal con tarjeta (artículos propios y páginas migradas)")
 
 
 def responde(url: str) -> tuple[str, int | str]:

@@ -421,6 +421,11 @@ html[data-ai-js] .myst-primary-sidebar-nav :is(.myst-toc-item, .myst-primary-sid
   html[data-ai-rail] .myst-primary-sidebar-nav { overflow-x: hidden; }
   html[data-ai-rail] .myst-primary-sidebar-nav a.myst-toc-item { font-size: 0; display: flex; justify-content: center; padding-left: .5rem; padding-right: .5rem; }
   html[data-ai-rail] .myst-primary-sidebar-nav a.myst-toc-item::before { margin: 0; width: 1.25rem; height: 1.25rem; }
+  /* Secciones con artículos hijos (Educación, IA): MyST pone el enlace dentro de div.myst-toc-item, con el botón de abrir */
+  html[data-ai-rail] .myst-primary-sidebar-nav div.myst-toc-item { padding-left: 0; gap: 0; }
+  html[data-ai-rail] .myst-primary-sidebar-nav div.myst-toc-item > a { font-size: 0; display: flex; justify-content: center; padding: .5rem; }
+  html[data-ai-rail] .myst-primary-sidebar-nav div.myst-toc-item > a::before { margin: 0; width: 1.25rem; height: 1.25rem; }
+  html[data-ai-rail] .myst-primary-sidebar-nav div.myst-toc-item > button { display: none; }
   html[data-ai-rail] .myst-primary-sidebar .myst-primary-sidebar-footer { display: none; }
   html[data-ai-rail] .ai-rail-btn { justify-content: center; margin-right: .5rem; }
   html[data-ai-rail] .ai-rail-label { display: none; }
@@ -483,6 +488,13 @@ details.rv-dd[open]>summary::after{content:"Ocultar";animation:none;background:#
 details.rv-dd[open]>summary{border-bottom:1px solid #dde2ec}
 html.dark details.rv-dd{background:#1b2233;border-color:#2e3850}
 html.dark details.rv-dd>summary{color:#9cc3ff}
+/* Botón al pie del resumen visual abierto: encogerlo sin volver arriba (js/resumen-visual.js) */
+details.rv-dd .rv-dd-pie{display:flex;justify-content:center;padding:.6rem 1rem;border-top:1px solid #dde2ec}
+details.rv-dd .rv-dd-cerrar{font:inherit;font-size:.82rem;font-weight:600;color:#fff;background:#5b6577;border:0;border-radius:999px;padding:.3rem .9rem;cursor:pointer}
+details.rv-dd .rv-dd-cerrar:hover,details.rv-dd .rv-dd-cerrar:focus-visible{background:#0a2f5c}
+html.dark details.rv-dd .rv-dd-pie{border-color:#2e3850}
+html.dark details.rv-dd .rv-dd-cerrar{background:#2e3850;color:#e8ecf4}
+html.dark details.rv-dd .rv-dd-cerrar:hover,html.dark details.rv-dd .rv-dd-cerrar:focus-visible{background:#2c5aa0}
 @keyframes rv-latido{0%,100%{box-shadow:0 0 0 0 rgba(10,47,92,.35)}50%{box-shadow:0 0 0 6px rgba(10,47,92,0)}}
 @media (prefers-reduced-motion:reduce){details.rv-dd>summary::after{animation:none}}
 

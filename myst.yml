@@ -17,6 +17,8 @@ project:
     - file: educacion.md
       children:
         - file: educacion/entrenador-socratico.md
+        - file: educacion/docenciaeducacion.md
+        - file: educacion/ova.md
     - file: biologia-ecologia.md
     - file: oceano.md
     - file: ciencia-datos.md
@@ -26,6 +28,10 @@ project:
         - file: ia/pensamiento-sistemico-aumentado.md
         - file: ia/articulo-agentico.md
     - file: vida-laboral.md
+      children:
+        - file: vida-laboral/cafe.md
+        - file: vida-laboral/herramientas.md
+        - file: vida-laboral/vidalaboral.md
     - file: cambios.md
 site:
   template: book-theme

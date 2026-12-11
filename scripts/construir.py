@@ -28,6 +28,9 @@ FORZADOS = CONF.get("tipos_forzados", {})
 RESUMIR = set(CONF.get("resumir", []))
 EXCLUIR = set(CONF.get("excluir", []))
 ICONOS = CONF.get("iconos_tarjetas", {})
+# Páginas de MR-Web ya migradas al portal (scripts/qmd_a_myst.py): ruta en MR-Web → ruta en el portal
+_MIG = RAIZ / "datos/migradas.yml"
+MIGRADAS: dict[str, str] = (yaml.safe_load(_MIG.read_text(encoding="utf-8")) or {}) if _MIG.exists() else {}
 DIR_ICONOS = RAIZ / "estilo/iconos"
 GENERICOS: list[str] = []   # tarjetas que cayeron en el ícono por tipo o por defecto (aviso al final)
 USADOS: set[str] = set()    # íconos de tarjetas que van a estilo/sistema.css
@@ -47,9 +50,14 @@ def fecha_es(iso: str) -> str:
 
 
 # ---------------------------------------------------------------- MR-Web
+def archivo(ruta: str) -> Path:
+    """El archivo vivo de una página de MR-Web: el del portal si ya se migró, si no el de MR-Web."""
+    return RAIZ / MIGRADAS[ruta] if ruta in MIGRADAS else MRWEB / ruta
+
+
 def front_matter(ruta: str) -> dict:
-    """Front matter YAML de un .qmd/.md de MR-Web; {} si no hay o no se puede leer."""
-    p = MRWEB / ruta
+    """Front matter YAML de un .qmd/.md de MR-Web (o de su versión en el portal si ya se migró); {} si no hay."""
+    p = archivo(ruta)
     if not p.exists() or p.suffix == ".ipynb":
         return {}
     texto = p.read_text(encoding="utf-8", errors="replace")
@@ -141,7 +149,7 @@ def primera_oracion(ruta: str) -> str:
     Salta front matter, bloques de código, divs/callouts (:::), títulos, imágenes, tablas, listas, citas,
     HTML y shortcodes; limpia el marcado de enlaces y énfasis. En los .ipynb usa las celdas de Markdown.
     """
-    p = MRWEB / ruta
+    p = archivo(ruta)
     if not p.exists():
         return ""
     if p.suffix == ".ipynb":
@@ -156,6 +164,7 @@ def primera_oracion(ruta: str) -> str:
         texto = re.sub(r"^---\s*\n.*?\n---\s*\n", "", texto, count=1, flags=re.S)
     texto = re.sub(r"^(```|~~~).*?^\1\s*$", "", texto, flags=re.S | re.M)
     texto = re.sub(r"<!--.*?-->", "", texto, flags=re.S)
+    texto = re.sub(r"^\([\w-]+\)=\s*$", "", texto, flags=re.M)   # etiquetas de MyST (páginas migradas)
     for parrafo in re.split(r"\n\s*\n", texto):
         lineas = [l.strip() for l in parrafo.strip().splitlines() if not re.match(r"^\s*:::", l)]  # cierres de bloques
         if not lineas or re.match(r"^(#|:::|!\[|\||[-*+] |\d+[.)] |>|<|\{|\{\{<|\$\$|\\|---|===)", lineas[0]):
@@ -203,8 +212,8 @@ def tarjeta_mrweb(ruta: str, texto: str, paginas: int = 0) -> dict:
         "tipo": tipo,
         "estado": ESTADOS.get(str(kn.get("estado", "")).lower()),
         "fecha": f,
-        "url": url_mrweb(ruta),
-        "origen": "MR-Web",
+        "url": "/" + MIGRADAS[ruta].removesuffix(".md") if ruta in MIGRADAS else url_mrweb(ruta),
+        "origen": "Migrada" if ruta in MIGRADAS else "MR-Web",  # «Migrada»: sin etiqueta en el pie
     }
 
 
@@ -220,8 +229,8 @@ def articulos_propios(sid: str) -> list[dict]:
     """Tarjetas de los artículos propios del portal: <id de sección>/<slug>.md (no los _*.md ni las subcarpetas)."""
     out = []
     for f in sorted((RAIZ / sid).glob("*.md")) if (RAIZ / sid).is_dir() else []:
-        if f.name.startswith("_"):
-            continue
+        if f.name.startswith("_") or f.relative_to(RAIZ).as_posix() in MIGRADAS.values():
+            continue  # las páginas migradas de MR-Web salen con su tarjeta de siempre, no como artículo propio
         m = re.match(r"^---\s*\n(.*?)\n---\s*\n", f.read_text(encoding="utf-8"), re.S)
         fm = (yaml.safe_load(m.group(1)) or {}) if m else {}
         kn = fm.get("kn") if isinstance(fm.get("kn"), dict) else {}
@@ -336,7 +345,7 @@ def html_tarjeta(c: dict) -> str:
     if c["estado"]:
         tags += f'<span class="tag tag-estado">{e(c["estado"])}</span>'
     # Pie: el origen solo para los productos (lo demás es MR-Web); la fecha siempre a la derecha.
-    pie = (f'<span>{e(c["origen"])}</span>' if c["origen"] != "MR-Web" else "") + (
+    pie = (f'<span>{e(c["origen"])}</span>' if c["origen"] not in ("MR-Web", "Migrada") else "") + (
         f'<span class="tarjeta-fecha">{fecha_es(c["fecha"])}</span>' if c["fecha"] else "")
     cab = (f'<span class="tarjeta-cab"><span class="tarjeta-ico i-{c["icono"]}" aria-hidden="true"></span>'
            + (f'<span class="tarjeta-tags">{tags}</span>' if tags else "") + "</span>")
@@ -353,6 +362,8 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
     tipos = sorted({c["tipo"] for c in todas} - SIN_TAG, key=lambda t: (not t.startswith("KN"), t))
     # «Abrir en MR-Web» solo si la sección sale de MR-Web (Tableros, p. ej., solo tiene productos)
     abrir = url_mrweb(raices[0] if raices else sec["fuentes"][0]["href"]) if sec.get("fuentes") else None
+    if not any(c["origen"] == "MR-Web" for c in todas):
+        abrir = None  # todo lo de la sección ya está en el portal
     n_kn = sum(c["tipo"].startswith("KN") for c in todas)
     cifra = lambda v, k: f'<span class="franja-item"><span class="franja-v">{v}</span><span class="franja-k">{k}</span></span>'
     franja = (

@@ -1,0 +1,7 @@
+# Páginas de MR-Web migradas al portal (las escribe scripts/qmd_a_myst.py).
+# construir.py enlaza sus tarjetas a la página del portal; inyectar_js.py hará las redirecciones desde /web/.
+educacion/docenciaeducacion.qmd: educacion/docenciaeducacion.md
+educacion/ova/index.qmd: educacion/ova.md
+vidalaboral/cafe.qmd: vida-laboral/cafe.md
+vidalaboral/herramientas.qmd: vida-laboral/herramientas.md
+vidalaboral/vidalaboral.qmd: vida-laboral/vidalaboral.md

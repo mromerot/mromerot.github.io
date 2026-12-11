@@ -13,12 +13,18 @@ function montar(div){
   var m=(div.className||'').match(/\brv-src-([a-z0-9-]+)/);if(!m)return;
   var d=document.createElement('details');d.className='rv-dd';
   d.innerHTML='<summary><span class="rv-dd-t">Resumen visual interactivo del artículo</span></summary>';
+  /* Botón al pie: encoge el tablero sin volver arriba y deja a la vista el encabezado del desplegable. */
+  var pie=document.createElement('div');pie.className='rv-dd-pie';
+  pie.innerHTML='<button type="button" class="rv-dd-cerrar">▲ Ocultar resumen visual</button>';
+  pie.firstChild.addEventListener('click',function(){d.open=false;
+    var y=d.getBoundingClientRect().top;if(y<0||y>innerHeight)d.scrollIntoView({behavior:'smooth',block:'start'})});
+  d.appendChild(pie);
   var f=null;
   d.addEventListener('toggle',function(){
     if(!d.open){if(f)f.contentWindow.postMessage({rvParar:1},'*');return}
     if(!f){f=document.createElement('iframe');f.title='Resumen visual interactivo del artículo';f.loading='lazy';
       f.src='/rv/'+m[1]+'.html'+(oscuro()?'?oscuro=1':'');f.style.cssText='width:100%;height:900px;border:0;display:block';
-      d.appendChild(f)}
+      d.insertBefore(f,pie)}
     else f.contentWindow.postMessage({rvReiniciar:1,rvTema:oscuro()},'*')});
   div.appendChild(d);
 }
