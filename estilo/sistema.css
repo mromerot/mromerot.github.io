@@ -604,6 +604,8 @@ html[data-ai-js] .myst-primary-sidebar-nav :is(.myst-toc-item, .myst-primary-sid
   html[data-ai-rail] .myst-primary-sidebar-nav div.myst-toc-item > a { font-size: 0; display: flex; justify-content: center; padding: .5rem; }
   html[data-ai-rail] .myst-primary-sidebar-nav div.myst-toc-item > a::before { margin: 0; width: 1.25rem; height: 1.25rem; }
   html[data-ai-rail] .myst-primary-sidebar-nav div.myst-toc-item > button { display: none; }
+  /* los subítems de una sección abierta no tienen ícono: en el carril solo dejarían huecos */
+  html[data-ai-rail] .myst-primary-sidebar-nav .collapsible-content { display: none; }
   html[data-ai-rail] .myst-primary-sidebar .myst-primary-sidebar-footer { display: none; }
   html[data-ai-rail] .ai-rail-btn { justify-content: center; margin-right: .5rem; }
   html[data-ai-rail] .ai-rail-label { display: none; }

@@ -64,5 +64,7 @@ var k=0;function start(){var a=document.querySelector('.myst-primary-sidebar a')
     else if(m.type==='attributes'){if(m.target!==document.documentElement)poner(m.target);else if(m.attributeName==='lang')poner(document.body);}
     else m.addedNodes.forEach(poner);});})
     .observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATR.concat(['lang'])});}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+/* Arranca cuando React ya enganchó la página: si se cambia el HTML antes, React avisa del error #418
+   (el texto no coincide con el del servidor). También espera la carga completa y un momento libre del navegador. Límite de 5 s. */
+(function esperar(i){var e=document.querySelector('article, .myst-primary-sidebar');if((e&&Object.keys(e).some(function(k){return k.indexOf('__reactFiber')===0})&&document.readyState==='complete')||i>100)(window.requestIdleCallback||function(f){setTimeout(f,50)})(start,{timeout:800});else setTimeout(function(){esperar(i+1)},50)})(0);
 })();

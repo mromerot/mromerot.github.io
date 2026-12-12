@@ -179,6 +179,48 @@ def generadores() -> None:
             mal(f"desactualizado (corre {arreglo} y compila):\n" + (r.stdout + r.stderr).strip())
 
 
+def rotulos() -> None:
+    """¿Algún enlace a una sección cae en otra página? MyST resuelve los #rótulo en todo el proyecto: si
+    el mismo rótulo está en dos páginas (las 10 secciones KN se llaman igual en todos los artículos), toma
+    uno cualquiera. Un enlace a una sección del mismo artículo necesita un rótulo con prefijo propio,
+    p. ej. (sbn-estado-del-conocimiento)=."""
+    import json
+    print("7. Enlaces a secciones con rótulo repetido")
+    paginas, donde = {}, {}
+    def recorrer(n, f):
+        if isinstance(n, dict):
+            yield n
+            for v in n.values():
+                yield from recorrer(v, f)
+        elif isinstance(n, list):
+            for v in n:
+                yield from recorrer(v, f)
+    for j in sorted((RAIZ / "_build" / "html").glob("*.json")):
+        try:
+            d = json.loads(j.read_text())
+        except (ValueError, OSError):
+            continue
+        if not isinstance(d, dict) or "mdast" not in d:
+            continue
+        nodos = list(recorrer(d["mdast"], j))
+        paginas[j.stem] = nodos
+        for n in nodos:
+            if n.get("type") in ("heading", "mystTarget", "container", "div", "admonition") and n.get("identifier"):
+                donde.setdefault(n["identifier"], set()).add(j.stem)
+    repetidos = {i for i, ps in donde.items() if len(ps) > 1}
+    errores = []
+    for pagina, nodos in paginas.items():
+        propia = "/" + pagina.replace(".", "/")
+        for n in nodos:
+            i, url = n.get("identifier"), n.get("url") or ""
+            if n.get("type") == "crossReference" and i in repetidos and pagina in donde.get(i, ()) and url not in ("", propia):
+                errores.append(f"{pagina}: #{i} lleva a {url}")
+    if errores:
+        mal("enlaces que caen en otra página (dale al rótulo un prefijo del artículo):\n    " + "\n    ".join(errores))
+    else:
+        ok(f"ningún enlace a una sección propia cae en otra página ({len(repetidos)} rótulos repetidos, sin enlaces ambiguos)")
+
+
 def main() -> None:
     estable()
     urls = secciones()
@@ -189,6 +231,7 @@ def main() -> None:
         red(urls)
     compilado()
     generadores()
+    rotulos()
     print()
     if fallos:
         print(f"FALLÓ: {len(fallos)} problema(s)")

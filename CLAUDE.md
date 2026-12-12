@@ -30,6 +30,8 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - El sidebar lleva solo íconos estáticos (máscaras CSS); los SVG animados del sidebar se quitaron porque en el celular salían duplicados.
 - mystmd está fijado en 1.15.0, igual en local que en el workflow. El workflow usa Node 24 y acciones con Node 24 (checkout, setup-node y setup-python v7; upload-pages-artifact y deploy-pages v5). Los scripts inyectados (`sidebar-animado.js`, `filtro-tags.js`, `espanol.js`) dependen de clases y textos internos del tema: al subir de versión, revisar el sidebar y el filtro.
 - Pages está configurado con fuente «GitHub Actions» (`build_type: workflow`).
+- **Enlaces a una sección del mismo artículo:** MyST resuelve `[x](#rótulo)` en todo el proyecto y, si el rótulo se repite en otra página (las 10 secciones KN se llaman igual en todos los artículos), puede llevar a la otra página. Dale a la sección enlazada un rótulo con prefijo del artículo (`(sbn-estado-del-conocimiento)=`) y enlaza a ese. `verificar.py` (sección 7) falla si algún enlace cae en otra página. Los resúmenes visuales pueden seguir pidiendo el id sin prefijo: `js/resumen-visual.js` busca también `[id$="-<id>"]`.
+- Los scripts inyectados arrancan cuando React ya enganchó la página (marca `__reactFiber` en `article`, carga completa y un momento libre); si cambian el HTML antes, React da el error #418.
 
 ## Artículos propios y objetos virtuales de aprendizaje
 

@@ -793,7 +793,7 @@ El PND no nombra el [Marco de Sendai](/desastres/cienciaytecnologia/marco-sendai
 
 **Implicación** (*inferido*). El eje 7 podría reportarse como contribución nacional al Marco de Sendai, que termina en 2030 como el PND. Para eso, sus iniciativas tendrían que vincularse a los indicadores del Monitor de Sendai. Hacerlo sería poco costoso y daría coherencia internacional al plan.
 
-(sistemas-de-informacion)=
+(pnd-sistemas-de-informacion)=
 ### Sistemas de información
 
 El eje 7 descansa sobre información. El artículo de [sistemas de información](/desastres/sistemas-informacion) mostró que el SNIGRD se lanzó el 22 de mayo de 2026 solo con datos de la UNGRD y sin integración territorial evaluada. El PND le encarga a la UNGRD fortalecerlo con información «nacional, regional, local y sectorial», interoperable y con análisis de escenarios de riesgo, daños y pérdidas.

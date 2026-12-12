@@ -35,7 +35,7 @@ function grupo(g,empujar){if(!g||g==='todas')root.removeAttribute('data-grupo');
   if(empujar)history.replaceState(history.state,'',g&&g!=='todas'?'#g-'+g:location.pathname+location.search);}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.grupo-btn');if(!a)return;
   e.preventDefault();e.stopPropagation();grupo(gslug(a),true);a.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});},true);  /* captura: antes que el enrutador de MyST */
-function grupoInicial(){var m=location.hash.match(/^#g-([a-z0-9-]+)$/);
+function grupoInicial(){var m=location.hash.match(/^#(?:[a-z0-9-]+?-)?g-([a-z0-9-]+)$/);  /* #<sección>-g-<grupo> o el viejo #g-<grupo> */
   var btn=m&&document.querySelector('.grupo-btn.g-'+m[1]);
   if(!btn){root.removeAttribute('data-grupo');marcarGrupos();return;}
   grupo(m[1],false);
@@ -64,5 +64,7 @@ var n=0;function start(){var a=document.querySelector('.myst-primary-sidebar a')
     if(location.pathname!==ruta){ruta=location.pathname;root.removeAttribute('data-filtro');grupoInicial();}pintar();barras();});}).observe(document.body,{childList:true,subtree:true});
   var ini=new URLSearchParams(location.search).get('tipo');if(ini)root.setAttribute('data-filtro',ini);
   grupoInicial();pintar();barras();}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+/* Arranca cuando React ya enganchó la página: si se cambia el HTML antes, React avisa del error #418
+   (el texto no coincide con el del servidor). También espera la carga completa y un momento libre del navegador. Límite de 5 s. */
+(function esperar(i){var e=document.querySelector('article, .myst-primary-sidebar');if((e&&Object.keys(e).some(function(k){return k.indexOf('__reactFiber')===0})&&document.readyState==='complete')||i>100)(window.requestIdleCallback||function(f){setTimeout(f,50)})(start,{timeout:800});else setTimeout(function(){esperar(i+1)},50)})(0);
 })();

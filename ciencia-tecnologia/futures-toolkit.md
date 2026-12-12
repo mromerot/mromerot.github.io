@@ -87,7 +87,7 @@ Nos centramos en cómo pueden aplicarse estas herramientas a las políticas o a 
 - [Técnicas de futuros experienciales](/ciencia-tecnologia/futures-toolkit/futuros-experienciales)
 - [Otros enfoques para construir escenarios](/ciencia-tecnologia/futures-toolkit/otros-escenarios)
 - [Glosario](/ciencia-tecnologia/futures-toolkit/glosario)
-- [Agradecimientos](/ciencia-tecnologia/futures-toolkit/glosario#agradecimientos)
+- [Agradecimientos](/ciencia-tecnologia/futures-toolkit/glosario#futures-agradecimientos)
 
 (enlaces-externos)=
 ## Enlaces externos

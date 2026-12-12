@@ -66,7 +66,7 @@ El problema es que las plataformas vienen de dos tradiciones que rara vez se com
 
 **Alcance.** Plataformas vigentes en diciembre de 2026, con énfasis en proyectos que combinan texto, datos y código en Python o R. Quedan fuera las herramientas que no publican sitios o libros: Typst compone PDF, Shiny construye aplicaciones y FastAPI, que aparece en la lista de generadores de [Ciencia reproducible](/ciencia-tecnologia/cienciareproduc), es un framework para construir API, según su propia página ([FastAPI](https://fastapi.tiangolo.com/)).
 
-**Método.** Es una revisión narrativa con búsqueda documentada, hecha por un autor con apoyo de IA, sin doble tamizaje. Las características de cada plataforma vienen de su documentación oficial y de sus versiones publicadas en GitHub o PyPI, leídas el 6 de diciembre de 2026. El detalle de la búsqueda está al final de [Estado del conocimiento](#estado-del-conocimiento).
+**Método.** Es una revisión narrativa con búsqueda documentada, hecha por un autor con apoyo de IA, sin doble tamizaje. Las características de cada plataforma vienen de su documentación oficial y de sus versiones publicadas en GitHub o PyPI, leídas el 6 de diciembre de 2026. El detalle de la búsqueda está al final de [Estado del conocimiento](#plataformas-estado-del-conocimiento).
 
 (fundamentos-conceptuales)=
 ## Fundamentos conceptuales
@@ -83,7 +83,7 @@ El problema es que las plataformas vienen de dos tradiciones que rara vez se com
 
 **Botón de lanzamiento.** Enlace que abre el cuaderno de la página en un entorno donde se puede ejecutar: Binder, un JupyterHub, el propio navegador (JupyterLite) o Google Colab. Colab abre cualquier cuaderno público de GitHub con una dirección de la forma `colab.research.google.com/github/<usuario>/<repositorio>/blob/<rama>/<ruta>.ipynb` ([Google Colab, *Using Google Colab with GitHub*](https://colab.research.google.com/github/googlecolab/colabtools/blob/main/notebooks/colab-github-demo.ipynb)). Colab ejecuta cuadernos, pero no publica sitios: sus condiciones prohíben usar sus máquinas para alojar archivos o servicios web ([Colab FAQ](https://research.google.com/colaboratory/faq.html)).
 
-(estado-del-conocimiento)=
+(plataformas-estado-del-conocimiento)=
 ## Estado del conocimiento
 
 (dos-familias-que-convergen)=
@@ -188,7 +188,7 @@ La madurez varía mucho. Quarto publicó su versión 1.11.9 el 30 de octubre de 
 | **Mintlify** | Sitio web; PDF solo en Enterprise | No documentado | Servicio propio; Git Sync | Plan gratuito (hasta 5 editores); Pro desde 450 USD al mes; Pro gratuito para código abierto no comercial, por solicitud |
 | **Read the Docs** | La de la herramienta; agrega descargas PDF y ePub (Sphinx) | La de la herramienta | Servicio propio | Community: gratuito para código abierto, con anuncios; Business: de pago |
 
-**Fuentes de las tablas:** documentación oficial de cada plataforma (enlazada en [Recursos y ruta de aprendizaje](#recursos-y-ruta-de-aprendizaje)) y páginas de versiones en GitHub y PyPI, leídas el 6 de diciembre de 2026.
+**Fuentes de las tablas:** documentación oficial de cada plataforma (enlazada en [Recursos y ruta de aprendizaje](#plataformas-recursos-y-ruta-de-aprendizaje)) y páginas de versiones en GitHub y PyPI, leídas el 6 de diciembre de 2026.
 
 **Lo que se gana y lo que se pierde.** Las plataformas científicas ganan en cómputo y en salidas académicas (PDF, Word, JATS, citas), y pierden en diseño de interfaz y en componentes interactivos de React o Vue. Las web ganan en experiencia de usuario, búsqueda, idiomas y versiones, y pierden todo lo que tiene que ver con ejecutar y citar. Las alojadas ahorran instalación y servidor, a cambio de costos y dependencia de un proveedor. Read the Docs no compite con ninguna: aloja a casi todas.
 
@@ -234,7 +234,7 @@ La madurez varía mucho. Quarto publicó su versión 1.11.9 el 30 de octubre de 
 
 **Para la gestión del riesgo en Colombia.** Un sistema de información de riesgos o un análisis de ciudad combina mapas, datos y código, y necesita que sus cálculos se puedan repetir. Las plataformas científicas son las que permiten publicarlo con sus cuadernos y su trazabilidad; una plataforma web solo publicaría el resultado final. Esto es una propuesta del autor, no un hallazgo de la literatura revisada.
 
-(recursos-y-ruta-de-aprendizaje)=
+(plataformas-recursos-y-ruta-de-aprendizaje)=
 ## Recursos y ruta de aprendizaje
 
 | Recurso | Autor o productor | Tipo | Nivel (A/B/C) | Para qué sirve | Acceso | Verificado |

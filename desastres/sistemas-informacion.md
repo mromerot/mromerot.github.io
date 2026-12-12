@@ -85,7 +85,7 @@ Un sistema de información es más que una plataforma web o una base de datos. E
 
 El valor de un sistema de información no depende de la cantidad de datos que almacena, sino de su capacidad para **alimentar decisiones**. La información fluye en un ciclo: se produce en las entidades técnicas y territoriales, se integra bajo estándares comunes, se analiza para construir escenarios de riesgo, se divulga a los distintos públicos y se usa en la planificación, la inversión y la respuesta. Cuando cualquiera de esos eslabones falla, por ejemplo cuando los datos existen pero nadie los actualiza, o se publican pero en formatos que no pueden cruzarse, el sistema pierde su razón de ser.
 
-(estado-del-conocimiento)=
+(sistemas-info-estado-del-conocimiento)=
 ## Estado del conocimiento
 
 (lo-que-dice-la-ley-1523-de-2012)=
@@ -297,7 +297,7 @@ Los dos cuadros muestran el mismo patrón. El SNIGRD avanza en lo que depende de
 
 **Límites de esta revisión.** La búsqueda académica fue corta (tres consultas en una sola base, 12 resultados por consulta) y no se usaron Scopus ni las bases regionales SciELO y Redalyc. Dos documentos institucionales pertinentes, el análisis de la gestión del riesgo en Colombia del Banco Mundial (2012) y la revisión de la gobernanza del riesgo de la OCDE (2019), no pudieron descargarse para verificarlos y no se citan como evidencia. El portal del SNIGRD no se exploró módulo por módulo.
 
-(implicaciones-y-uso)=
+(sistemas-info-implicaciones-y-uso)=
 ## Implicaciones y uso
 
 (que-fuente-conviene-segun-la-tarea)=
@@ -358,13 +358,13 @@ Nivel de fuente: **A** canónica (normas, marcos internacionales y artículos de
 
 **Ruta de aprendizaje** (tiempos estimados por el autor):
 
-1. **Empieza aquí** (30 minutos). Los artículos 45 y 46 de la [Ley 1523 de 2012](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=47141) y la sección [Estado del conocimiento](#estado-del-conocimiento) de este artículo.
+1. **Empieza aquí** (30 minutos). Los artículos 45 y 46 de la [Ley 1523 de 2012](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=47141) y la sección [Estado del conocimiento](#sistemas-info-estado-del-conocimiento) de este artículo.
 2. **Fundamentos** (1 hora). La prioridad 1 del [Marco de Sendai](https://www.undrr.org/publication/sendai-framework-disaster-risk-reduction-2015-2030) y los [principios FAIR](https://doi.org/10.1038/sdata.2016.18).
 3. **Estado del arte** (medio día). El [comunicado de lanzamiento del SNIGRD](https://portal.gestiondelriesgo.gov.co/Paginas/Noticias/2026/UNGRD-lanza-sistema-que-permitira-consultar-riesgos-emergencias-e-inversion-en-un-solo-portal.aspx) y una consulta guiada al [portal](https://sni.gestiondelriesgo.gov.co/) del municipio propio.
 4. **Contraste** (medio día). Marulanda, Cardona y Barbat ([2010](https://doi.org/10.1111/j.1467-7717.2009.01143.x)) y Moriyama, Sasaki y Ono ([2018](https://doi.org/10.20965/jdr.2018.p1007)), para entender qué dejan por fuera los registros oficiales.
-5. **Aplica** (1 a 2 semanas). Hacer el inventario de información del municipio con las orientaciones de la sección [Implicaciones y uso](#implicaciones-y-uso).
+5. **Aplica** (1 a 2 semanas). Hacer el inventario de información del municipio con las orientaciones de la sección [Implicaciones y uso](#sistemas-info-implicaciones-y-uso).
 
-**Ver también:** [Ordenamiento territorial y gestión del riesgo](/desastres/reduccion/ordenamiento-territorial) (usa la información de este sistema) · [Sistemas de alerta temprana](/desastres/sat) · [SIDRo](/desastres/sidro) (caso de sistema local) · [Repositorios FAIR](/desastres/repositorios) · [Gestión del riesgo](/desastres/gestiondelriesgo) · [Plan Nacional de Desarrollo 2026-2030](/desastres/politica-publica/plan-nacional-desarrollo#sistemas-de-informacion) (el SNIGRD y los demás sistemas que crea el plan).
+**Ver también:** [Ordenamiento territorial y gestión del riesgo](/desastres/reduccion/ordenamiento-territorial) (usa la información de este sistema) · [Sistemas de alerta temprana](/desastres/sat) · [SIDRo](/desastres/sidro) (caso de sistema local) · [Repositorios FAIR](/desastres/repositorios) · [Gestión del riesgo](/desastres/gestiondelriesgo) · [Plan Nacional de Desarrollo 2026-2030](/desastres/politica-publica/plan-nacional-desarrollo#pnd-sistemas-de-informacion) (el SNIGRD y los demás sistemas que crea el plan).
 
 (conclusiones)=
 ## Conclusiones

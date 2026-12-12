@@ -446,12 +446,13 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         # Barra de grupos (como los botones de eje del tablero PND): enlaces a cada grupo. Cada tarjeta está
         # una sola vez en la página. Sin JS, cada botón lleva a su grupo; con JS (js/filtro-tags.js) muestra
         # solo ese grupo. «Todas» lleva al inicio de los grupos.
-        botones = ['<a class="grupo-btn g-todas" href="#g-todas"><span class="grupo-num">★</span>Todas</a>']
-        botones += [f'<a class="grupo-btn g-{slug_tag(n)}" href="#g-{slug_tag(n)}"><span class="grupo-num">{k}</span>{e(n)}</a>'
+        gid = sec["id"] + "-g-"   # el id lleva la sección: MyST resuelve los #id en todo el proyecto y los repetidos caen en otra página
+        botones = [f'<a class="grupo-btn g-todas" href="#{gid}todas"><span class="grupo-num">★</span>Todas</a>']
+        botones += [f'<a class="grupo-btn g-{slug_tag(n)}" href="#{gid}{slug_tag(n)}"><span class="grupo-num">{k}</span>{e(n)}</a>'
                     for k, (n, _) in enumerate(grupos, 1)]
         lineas += ["", '<div class="barra-grupos">' + "".join(botones) + "</div>", "",
-                   '<div class="grupos" id="g-todas">'
-                   + "".join(f'<div class="grupo g-{slug_tag(n)}" id="g-{slug_tag(n)}"><div class="grupo-titulo">{e(n)}</div>'
+                   f'<div class="grupos" id="{gid}todas">'
+                   + "".join(f'<div class="grupo g-{slug_tag(n)}" id="{gid}{slug_tag(n)}"><div class="grupo-titulo">{e(n)}</div>'
                              + bloque(cs) + "</div>" for n, cs in grupos) + "</div>"]
     return "\n".join(lineas) + "\n", len(todas), fechas[0] if fechas else ""
 

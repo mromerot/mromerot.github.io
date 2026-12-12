@@ -53,14 +53,14 @@ tags:
 
 :::{tip} Diez preguntas que responde este artículo
 
-1. ¿Qué son las SbN y en qué se diferencian de la Eco-RRD, la adaptación basada en ecosistemas y la infraestructura verde? → [Fundamentos conceptuales](#fundamentos-conceptuales)
-2. ¿Qué tan efectivas son frente a cada amenaza y qué tan sólida es la evidencia? → [Estado del conocimiento](#estado-del-conocimiento)
+1. ¿Qué son las SbN y en qué se diferencian de la Eco-RRD, la adaptación basada en ecosistemas y la infraestructura verde? → [Fundamentos conceptuales](#sbn-fundamentos-conceptuales)
+2. ¿Qué tan efectivas son frente a cada amenaza y qué tan sólida es la evidencia? → [Estado del conocimiento](#sbn-estado-del-conocimiento)
 3. ¿Son más baratas que las obras grises? → [Costos y beneficios](#costos-y-beneficios)
 4. ¿Qué evidencia hay en Colombia? → [Evidencia colombiana](#evidencia-colombiana)
 5. ¿Qué dicen las políticas colombianas sobre las SbN? → [Marco de política en Colombia](#marco-de-politica-en-colombia)
-6. ¿Por qué hay quien las ve como una distracción o un riesgo? → [Perspectivas en contraste](#perspectivas-en-contraste)
-7. ¿En qué se diferencian de las obras grises y cuándo son la opción adecuada? → [Análisis comparativo](#analisis-comparativo) y [Guía de decisión](#guia-de-decision)
-8. ¿Por qué cuesta incorporarlas en la planificación y la inversión territorial? → [Síntesis crítica](#sintesis-critica)
+6. ¿Por qué hay quien las ve como una distracción o un riesgo? → [Perspectivas en contraste](#sbn-perspectivas-en-contraste)
+7. ¿En qué se diferencian de las obras grises y cuándo son la opción adecuada? → [Análisis comparativo](#sbn-analisis-comparativo) y [Guía de decisión](#sbn-guia-de-decision)
+8. ¿Por qué cuesta incorporarlas en la planificación y la inversión territorial? → [Síntesis crítica](#sbn-sintesis-critica)
 9. ¿Cómo se formula un proyecto de SbN en Colombia? → [Formular un proyecto](#formular-un-proyecto)
 10. ¿Cómo se financian y cómo se mide su efecto? → [Financiar y medir](#financiar-y-medir)
 :::
@@ -86,7 +86,7 @@ La tabla de fuentes y la de candidatos de Vigilancia-CTeI están en `grd/data/sb
 El autor de este sitio es coautor del capítulo 12 del libro *Investigaciones en Gestión del Riesgo de Desastres para Colombia* (García Londoño et al., [2023](https://doi.org/10.5281/zenodo.21627380)), que se usa en la Síntesis crítica.
 :::
 
-(fundamentos-conceptuales)=
+(sbn-fundamentos-conceptuales)=
 ## Fundamentos conceptuales
 
 (soluciones-basadas-en-la-naturaleza)=
@@ -125,7 +125,7 @@ Un ecosistema reduce el riesgo de tres maneras (*inferido* a partir de las fuent
 - **reduce la exposición:** un manglar o un arrecife disipan la energía del oleaje antes de que llegue a las viviendas;
 - **reduce la vulnerabilidad:** los ecosistemas sanos dan agua, alimento e ingresos que ayudan a las comunidades a recuperarse.
 
-(estado-del-conocimiento)=
+(sbn-estado-del-conocimiento)=
 ## Estado del conocimiento
 
 (una-evolucion-rapida)=
@@ -206,7 +206,7 @@ Otros estudios colombianos tratan los bosques urbanos frente al calor extremo (G
 - **Estrategia nacional de SbN y Red Nacional de SbN.** El DNP lidera la estrategia, construida con actores públicos y privados. La red reúne a más de 20 entidades, coordinadas por el DNP, MinAmbiente, el Centro de Agua y Biodiversidad de la ANDI, el proyecto SolNatura y la Universidad del Valle ([DNP, s. f.](https://www.dnp.gov.co/LaEntidad_/subdireccion-general-prospectiva-desarrollo-nacional/direccion-ambiente-desarrollo-sostenible/Paginas/guia-de-variabilidad-climatica-en-sbn.aspx)).
 - **Planes sectoriales de cambio climático.** Los de agricultura, minas y energía, y vivienda, agua y saneamiento contemplan SbN, por ejemplo sistemas de drenaje urbano sostenible y conservación de cuencas abastecedoras (DNP, 2025).
 
-(perspectivas-en-contraste)=
+(sbn-perspectivas-en-contraste)=
 ## Perspectivas en contraste
 
 **Postura 1: las SbN son costo-efectivas y multifuncionales.** Sus defensores destacan que un mismo ecosistema reduce el riesgo, capta carbono, protege la biodiversidad y da medios de vida, y que se adapta al clima en lugar de envejecer como una obra. La sostienen las valoraciones globales de arrecifes y manglares (Beck et al., [2018](https://doi.org/10.1038/s41467-018-04568-z); Menéndez et al., [2020](https://doi.org/10.1038/s41598-020-61136-6)), los análisis de costo-beneficio costeros (Narayan et al., [2016](https://doi.org/10.1371/journal.pone.0154735); Reguero et al., [2018](https://doi.org/10.1371/journal.pone.0192132)) y los organismos multilaterales y la banca de desarrollo.
@@ -219,7 +219,7 @@ Otros estudios colombianos tratan los bosques urbanos frente al calor extremo (G
 
 **Una tensión transversal: la equidad.** Las SbN urbanas pueden valorizar el suelo y desplazar a los habitantes de menores ingresos, lo que se ha llamado «gentrificación verde». García Londoño et al. ([2023](https://doi.org/10.5281/zenodo.21627380)) lo incluyen entre los retos pendientes en Colombia. La gobernanza incluyente es uno de los criterios del Estándar de la UICN ([2020](https://doi.org/10.2305/IUCN.CH.2020.08.en)) justamente por eso.
 
-(analisis-comparativo)=
+(sbn-analisis-comparativo)=
 ## Análisis comparativo
 
 **Criterios.** Se comparan las tres familias de medidas con los mismos criterios: tiempo hasta proteger, protección frente a eventos extremos, adaptación al cambio, beneficios adicionales, costo de mantenimiento, incertidumbre del desempeño y espacio que requieren. Las celdas resumen las fuentes de este artículo; la calificación es del autor (*inferido*).
@@ -245,7 +245,7 @@ Otros estudios colombianos tratan los bosques urbanos frente al calor extremo (G
 
 **Los *trade-offs*.** Una obra gris compra certeza y rapidez a cambio de rigidez y costo de mantenimiento. Una SbN compra multifuncionalidad y adaptación a cambio de tiempo, espacio e incertidumbre. La solución híbrida reparte esas ventajas, y es probablemente la más realista donde hay población expuesta y no se puede esperar a que un ecosistema madure (*inferido*).
 
-(sintesis-critica)=
+(sbn-sintesis-critica)=
 ## Síntesis crítica
 
 **Lo que está bien sustentado.** Con alta confianza, ciertos ecosistemas reducen amenazas concretas:
@@ -293,7 +293,7 @@ Estas barreras coinciden con las que señala la literatura internacional sobre f
 (implicaciones-y-uso)=
 ## Implicaciones y uso
 
-(guia-de-decision)=
+(sbn-guia-de-decision)=
 ### Guía de decisión
 
 Esta guía es una propuesta del autor a partir de las fuentes del artículo (*propuesta propia*).

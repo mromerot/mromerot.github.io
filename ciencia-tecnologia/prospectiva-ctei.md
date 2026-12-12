@@ -112,7 +112,7 @@ La prospectiva de CTeI combina herramientas analíticas y participativas. No hay
 5. **Construcción de escenarios futuros.** Se elaboran escenarios plausibles de evolución científica y tecnológica. Por ejemplo, un escenario de fuerte crecimiento de la innovación social y otro de revolución de la inteligencia artificial aplicada a la geoanalítica. Los escenarios pueden ser cualitativos (narrativas) o cuantitativos (modelos), y lo más útil suele ser combinarlos (Wiebe et al., 2018). Spaniol y Rowland (2023) discuten el uso de modelos de lenguaje como ChatGPT para generar escenarios: sirven para acelerar borradores, pero no reemplazan la deliberación entre personas.
 6. **Priorización, hoja de ruta y seguimiento.** Los escenarios se traducen en prioridades, programas y hojas de ruta. Hussain et al. (2017) proponen construir primero los escenarios y luego la hoja de ruta, y definir "puntos de inflexión" que funcionen como un radar para saber hacia cuál escenario se está moviendo la realidad. Esta etapa cierra el ciclo y lo vuelve a abrir: el seguimiento alimenta el siguiente ejercicio.
 
-Los métodos de cada etapa se comparan en el [análisis comparativo](#analisis-comparativo).
+Los métodos de cada etapa se comparan en el [análisis comparativo](#prospectiva-analisis-comparativo).
 
 (que-produce)=
 ### Qué produce
@@ -242,7 +242,7 @@ Detrás del consenso sobre la definición hay cinco tensiones que dividen a quie
 
 **Práctica o teoría.** Una sexta discusión atraviesa a las demás: la prospectiva es un campo guiado por la práctica, y Piirainen y Gonzalez (2015) se preguntan qué significaría tener una teoría de la prospectiva y dentro de ella. Por eso muchas elecciones de método se justifican por experiencia y no por evidencia comparada.
 
-(analisis-comparativo)=
+(prospectiva-analisis-comparativo)=
 ## Análisis comparativo
 
 La tabla compara los métodos más usados con los mismos criterios para todos: el tipo de método, las etapas del ciclo en las que se usa, para qué sirve, las fuentes que lo aplican y los recursos abiertos para usarlo.

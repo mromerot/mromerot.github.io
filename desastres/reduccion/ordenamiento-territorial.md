@@ -405,7 +405,7 @@ Las cifras son asociaciones entre municipios comparables, no efectos causales de
 
 **Límites de esta revisión.** La búsqueda académica fue corta (tres consultas en una sola base, 12 resultados por consulta) y no se usaron Scopus ni las bases regionales SciELO y Redalyc. El análisis del Banco Mundial sobre la gestión del riesgo en Colombia ([Campos García et al., 2011](https://doi.org/10.1596/12308)) se cita solo por su resumen, porque el informe completo no pudo descargarse. Las modificaciones del Decreto 1077 de 2015 posteriores a la compilación del Decreto 1807 no se revisaron.
 
-(implicaciones-y-uso)=
+(ordenamiento-implicaciones-y-uso)=
 ## Implicaciones y uso
 
 (que-hacer-segun-la-situacion-del-municipio)=
@@ -461,7 +461,7 @@ Nivel de fuente: **A** canónica (normas, marcos internacionales y guías oficia
 2. **Fundamentos** (medio día). Los artículos 9 a 35 de la [Ley 388 de 1997](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=339) sobre instrumentos, componentes y clases de suelo.
 3. **Estado del arte** (1 a 2 días). El [Decreto 1807 de 2014](https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=59488), la [guía de integración de la UNGRD](https://www.preventionweb.net/quick/44544) y la [guía de Minvivienda](https://minvivienda.gov.co/viceministerio-de-vivienda-espacio-urbano-y-territorial-plan-ordenamiento-territorial-gestion-del-riesgo-pot).
 4. **Contraste** (medio día). Calderón Ramírez y Frey ([2017](https://doi.org/10.12804/revistas.urosario.edu.co/territorios/a.4795)), Bernal et al. ([2017](https://doi.org/10.1007/s13753-017-0135-8)) y Vásquez Santamaría et al. ([2017](https://doi.org/10.5821/siiu.6400)).
-5. **Aplica** (según el proceso). Las orientaciones de la sección [Implicaciones y uso](#implicaciones-y-uso) en la revisión del POT del municipio.
+5. **Aplica** (según el proceso). Las orientaciones de la sección [Implicaciones y uso](#ordenamiento-implicaciones-y-uso) en la revisión del POT del municipio.
 
 ::::{grid} 2
 ```{iframe} https://www.youtube.com/embed/LW5jfQsTcOY

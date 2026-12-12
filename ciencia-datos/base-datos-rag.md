@@ -513,7 +513,7 @@ Para verificar, la usa la orden `ragrd evidencia`. Busca cada cifra de las tabla
 3. **Aplica** (medio día). Ejecuta el tutorial de la sección 4 con los tres PDF. Después cambia el corpus por 20 documentos tuyos y escribe 15 preguntas de prueba. Objetivo: tener una base propia con su acierto@5 medido.
 4. **Mejora** (1 o 2 días). Prueba la capa vectorial, otro tamaño de fragmento y la fragmentación contextual. Mide cada cambio con las mismas preguntas y reserva algunas que no uses para ajustar. Objetivo: decidir con datos, no por moda.
 5. **Profundiza** (variable). Lee BEIR, *Lost in the Middle*, RAGAs y Magesh et al. (2025). Objetivo: conocer los límites antes de confiar en las respuestas.
-6. **Ten a mano** la [hoja de referencia rápida](#cheat-sheet) del final del artículo mientras construyes.
+6. **Ten a mano** la [hoja de referencia rápida](#rag-cheat-sheet) del final del artículo mientras construyes.
 
 Los tiempos son estimados por el autor.
 
@@ -580,7 +580,7 @@ Quedan abiertos tres frentes:
 - Wang, L., Yang, N., Huang, X., Yang, L., Majumder, R. y Wei, F. (2024). *Multilingual E5 text embeddings: A technical report* (arXiv:2402.05672). <https://doi.org/10.48550/arXiv.2402.05672>
 - Yu, H., Gan, A., Zhang, K., Tong, S., Liu, Q. y Liu, Z. (2025). Evaluation of retrieval-augmented generation: A survey. En *Communications in Computer and Information Science* (pp. 102-120). Springer. <https://doi.org/10.1007/978-981-96-1024-2_8>
 
-(cheat-sheet)=
+(rag-cheat-sheet)=
 :::{tip} Hoja de referencia rápida (cheat sheet)
 
 Lo esencial para construir la base mientras se trabaja:

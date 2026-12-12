@@ -60,7 +60,7 @@ function buscar(){document.querySelectorAll('.bloque-html').forEach(montarBloque
 addEventListener('message',function(e){var x=e.data||{};
   document.querySelectorAll('.rv-dd iframe, .ova-caja iframe, .bloque-caja iframe').forEach(function(f){if(f.contentWindow!==e.source)return;
     if(x.rvAlto)f.style.height=(x.rvAlto+4)+'px';
-    if(x.rvIr){var t=document.getElementById(x.rvIr);if(t){t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(history.state,'','#'+x.rvIr)}}})});
+    if(x.rvIr){var t=document.getElementById(x.rvIr)||document.querySelector('[id$="-'+CSS.escape(x.rvIr)+'"]');if(t){t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(history.state,'','#'+t.id)}}})});
 /* Se monta después de que React hidrata la página: tocar el DOM antes provoca el error #418 de React. */
 function arrancar(){buscar();new MutationObserver(function(){buscar()}).observe(document.documentElement,{childList:true,subtree:true})}
 new MutationObserver(function(){document.querySelectorAll('.rv-dd iframe, .ova-caja iframe, .bloque-caja iframe').forEach(function(f){f.contentWindow&&f.contentWindow.postMessage({rvTema:oscuro()},'*')})}).observe(root,{attributes:true,attributeFilter:['class']});

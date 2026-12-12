@@ -82,7 +82,7 @@ Los términos se presentan en el orden del original en inglés, que aparece entr
 
 **Túnel de viento (*Wind-tunnelling*):** otro nombre de las pruebas de estrés de políticas.
 
-(agradecimientos)=
+(futures-agradecimientos)=
 ### Agradecimientos
 
 La Government Office for Science agradece a todas las personas que contribuyeron al trabajo de este proyecto y que aportaron generosamente material o comentarios.
