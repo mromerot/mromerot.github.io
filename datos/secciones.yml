@@ -78,7 +78,7 @@ secciones:
     icono: chart-spline
     animacion: subir
     intro: Herramientas, lenguajes, inteligencia artificial y visualización; también matemáticas y estadística.
-    productos: [datascience]
+    productos: [datascience, cienciometria]
     fuentes:
       - href: datascience/index.qmd
       - href: math-stats/math-stats.qmd
@@ -164,6 +164,14 @@ productos:
     icono: book-marked
     url: https://mromerot.github.io/data.science/
     repo: ../../libros-quarto-myst/Data-science-book
+  - id: cienciometria
+    titulo: Infometría, cienciometría y bibliometría para CTI agroalimentaria
+    corto: Cienciometría
+    sub: Libro de entrenamiento con cuadernos en Python y R y datos abiertos, de la publicación científica a la política pública.
+    tipo: Libro
+    icono: network
+    url: https://mromerot.github.io/cienciometria/
+    repo: ../../libros-quarto-myst/cienciometria
 
 # Páginas de MR-Web que no llevan tarjeta (p. ej. fichas de un producto que ya tiene su tarjeta).
 excluir:
