@@ -78,7 +78,7 @@ secciones:
     icono: chart-spline
     animacion: subir
     intro: Herramientas, lenguajes, inteligencia artificial y visualización; también matemáticas y estadística.
-    productos: [datascience, cienciometria]
+    productos: [datascience, cienciometria, curso-r]
     fuentes:
       - href: datascience/index.qmd
       - href: math-stats/math-stats.qmd
@@ -172,11 +172,20 @@ productos:
     icono: network
     url: https://mromerot.github.io/cienciometria/
     repo: ../../libros-quarto-myst/cienciometria
+  - id: curso-r
+    titulo: "R: minicurso de análisis de datos y estadística"
+    corto: Curso de R
+    sub: Once cuadernos reproducibles en español para aprender R desde cero hasta modelos mixtos, series de tiempo, redes y análisis espacial.
+    tipo: Curso
+    icono: sigma
+    url: https://mromerot.github.io/curso-de-r/
+    repo: ../../libros-quarto-myst/curso-de-r
 
 # Páginas de MR-Web que no llevan tarjeta (p. ej. fichas de un producto que ya tiene su tarjeta).
 excluir:
   - grd/sidro.qmd
   - grd/sincelejo.qmd
+  - math-stats/R/index.qmd   # el curso de R tiene tarjeta de producto en Ciencia de datos
   - grd/teoria.qmd
   - educacion/ova/index.qmd   # reescrita como artículo del portal (ver promovidos)
 

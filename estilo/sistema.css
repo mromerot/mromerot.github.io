@@ -263,7 +263,6 @@ html[data-grupo="ecologia-marina"] .grupo:not(.g-ecologia-marina) { display: non
 html[data-grupo="escritura-y-publicacion-academica"] .grupo:not(.g-escritura-y-publicacion-academica) { display: none !important; }
 html[data-grupo="financiacion"] .grupo:not(.g-financiacion) { display: none !important; }
 html[data-grupo="gestion-del-riesgo-de-desastres"] .grupo:not(.g-gestion-del-riesgo-de-desastres) { display: none !important; }
-html[data-grupo="matematicas-y-estadistica"] .grupo:not(.g-matematicas-y-estadistica) { display: none !important; }
 html[data-grupo="paginas"] .grupo:not(.g-paginas) { display: none !important; }
 html[data-grupo="politica-publica"] .grupo:not(.g-politica-publica) { display: none !important; }
 html[data-grupo="productos"] .grupo:not(.g-productos) { display: none !important; }
