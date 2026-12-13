@@ -165,7 +165,7 @@ productos:
     url: https://mromerot.github.io/data.science/
     repo: ../../libros-quarto-myst/Data-science-book
   - id: cienciometria
-    titulo: Infometría, cienciometría y bibliometría para CTI agroalimentaria
+    titulo: Infometría, cienciometría y bibliometría para CTI
     corto: Cienciometría
     sub: Libro de entrenamiento con cuadernos en Python y R y datos abiertos, de la publicación científica a la política pública.
     tipo: Libro
