@@ -99,6 +99,13 @@ secciones:
     intro: Artículos propios sobre cómo pensar, investigar y publicar con inteligencia artificial.
     crece: nuevos artículos del portal   # solo artículos propios (carpeta ia/), no sale de MR-Web
 
+  - id: sector-publico
+    titulo: Sector público
+    icono: building-2
+    animacion: latir
+    intro: Artículos propios sobre cómo funciona el Estado colombiano y cómo llega a él la evidencia.
+    crece: nuevos artículos del portal   # solo artículos propios (carpeta sector-publico/)
+
   - id: vida-laboral
     titulo: Vida laboral
     icono: coffee

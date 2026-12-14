@@ -185,6 +185,9 @@ project:
       children:
         - file: ia/pensamiento-sistemico-aumentado.md
         - file: ia/articulo-agentico.md
+    - file: sector-publico.md
+      children:
+        - file: sector-publico/politica-publica.md
     - file: vida-laboral.md
       children:
         - file: vida-laboral/cafe.md
