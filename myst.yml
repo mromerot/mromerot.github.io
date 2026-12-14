@@ -188,6 +188,7 @@ project:
     - file: sector-publico.md
       children:
         - file: sector-publico/politica-publica.md
+        - file: sector-publico/contratacion-publica.md
     - file: vida-laboral.md
       children:
         - file: vida-laboral/cafe.md

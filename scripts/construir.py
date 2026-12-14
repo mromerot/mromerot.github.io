@@ -607,7 +607,8 @@ def css() -> str:
              # artículos propios (hijos de su página de sección en el toc); el ícono de la sección lo pone el bucle de arriba
              'a[href$="/pensamiento-sistemico-aumentado"]': "network", 'a[href$="/articulo-agentico"]': "bot",
              'a[href$="/entrenador-socratico"]': "messages-square", 'a[href$="/educacion/ova"]': "layers",
-             'a[href$="/sector-publico/politica-publica"]': "scale"}
+             'a[href$="/sector-publico/politica-publica"]': "scale",
+             'a[href$="/sector-publico/contratacion-publica"]': "scroll-text"}
     for a, icono in fijos.items():
         uri = uri_svg(RAIZ / "estilo/iconos" / f"{icono}.svg")
         reglas.append(f'.myst-primary-sidebar {a}::before {{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
