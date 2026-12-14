@@ -552,3 +552,19 @@ html.dark .ova-cab{color:#9cc3ff;border-color:#2e3850}
   /* contraído: una franja de 4 rem pegada al borde izquierdo, sin relleno lateral */
   html[data-ai-rail] .myst-primary-sidebar-pointer { justify-self: start; padding-left: 0; padding-right: 0; margin-right: 0; }
 }
+
+/* Botón «English» de la barra superior (partes/traducir.md → proxy de Google Translate; js/traducir.js
+   lo apunta a la página actual). El ícono languages lo pone construir.py como máscara. */
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"] {
+  display: inline-flex; align-items: center; gap: .4em; padding: .3em .8em; border: 1px solid var(--sc-acento);
+  border-radius: 999px; color: var(--sc-acento); font-size: .875rem; font-weight: 500; text-decoration: none;
+}
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]:is(:hover, :focus-visible) { background: var(--sc-acento); color: #fff; }
+html.dark :is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]:is(:hover, :focus-visible) { color: #0b1414; }
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"] > svg { display: none; }
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]::before {
+  content: ""; display: inline-block; flex: none; width: 1.1em; height: 1.1em; background-color: currentColor;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain;
+}
+

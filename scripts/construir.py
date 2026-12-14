@@ -628,6 +628,10 @@ def css() -> str:
         reglas.append(f"{f} .tarjeta:not(:has(.tag-{s})), {f} .tarjetas:not(:has(.tag-{s})), "
                       f"{f} .grupo:not(:has(.tag-{s})) {{ display: none !important; }}")
         reglas.append(f"{f} .leyenda-tags .tag-{s} {{ outline: 2px solid var(--sc-acento); outline-offset: 1px; }}")
+    # botón «English» de la barra superior (partes/traducir.md, Google Translate): ícono languages
+    uri = uri_svg(RAIZ / "estilo/iconos/languages.svg")
+    reglas.append(':is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]::before '
+                  f'{{ -webkit-mask-image: url("{uri}"); mask-image: url("{uri}"); }}')
     base = (RAIZ / "estilo/fuente.css").read_text(encoding="utf-8")
     return base.replace("/* ICONOS */", "\n".join(reglas))
 

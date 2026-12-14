@@ -295,6 +295,7 @@ html[data-filtro="tablero"] .tarjeta:not(:has(.tag-tablero)), html[data-filtro="
 html[data-filtro="tablero"] .leyenda-tags .tag-tablero { outline: 2px solid var(--sc-acento); outline-offset: 1px; }
 html[data-filtro="traduccion"] .tarjeta:not(:has(.tag-traduccion)), html[data-filtro="traduccion"] .tarjetas:not(:has(.tag-traduccion)), html[data-filtro="traduccion"] .grupo:not(:has(.tag-traduccion)) { display: none !important; }
 html[data-filtro="traduccion"] .leyenda-tags .tag-traduccion { outline: 2px solid var(--sc-acento); outline-offset: 1px; }
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg class=%22lucide lucide-languages%22 xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22m5 8 6 6%22 /%3E %3Cpath d=%22m4 14 6-6 2-3%22 /%3E %3Cpath d=%22M2 5h12%22 /%3E %3Cpath d=%22M7 2h1%22 /%3E %3Cpath d=%22m22 22-5-10-5 10%22 /%3E %3Cpath d=%22M14 18h6%22 /%3E %3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg class=%22lucide lucide-languages%22 xmlns=%22http://www.w3.org/2000/svg%22 width=%2224%22 height=%2224%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 %3E %3Cpath d=%22m5 8 6 6%22 /%3E %3Cpath d=%22m4 14 6-6 2-3%22 /%3E %3Cpath d=%22M2 5h12%22 /%3E %3Cpath d=%22M7 2h1%22 /%3E %3Cpath d=%22m22 22-5-10-5 10%22 /%3E %3Cpath d=%22M14 18h6%22 /%3E %3C/svg%3E"); }
 
 /* Animaciones al pasar el cursor o enfocar, al estilo de animate-ui (sin React: transformaciones CSS) */
 @keyframes sc-sacudir { 0%,100% { transform: rotate(0) } 20% { transform: rotate(-12deg) } 40% { transform: rotate(10deg) } 60% { transform: rotate(-6deg) } 80% { transform: rotate(4deg) } }
@@ -729,3 +730,19 @@ html.dark .ova-cab{color:#9cc3ff;border-color:#2e3850}
   /* contraído: una franja de 4 rem pegada al borde izquierdo, sin relleno lateral */
   html[data-ai-rail] .myst-primary-sidebar-pointer { justify-self: start; padding-left: 0; padding-right: 0; margin-right: 0; }
 }
+
+/* Botón «English» de la barra superior (partes/traducir.md → proxy de Google Translate; js/traducir.js
+   lo apunta a la página actual). El ícono languages lo pone construir.py como máscara. */
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"] {
+  display: inline-flex; align-items: center; gap: .4em; padding: .3em .8em; border: 1px solid var(--sc-acento);
+  border-radius: 999px; color: var(--sc-acento); font-size: .875rem; font-weight: 500; text-decoration: none;
+}
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]:is(:hover, :focus-visible) { background: var(--sc-acento); color: #fff; }
+html.dark :is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]:is(:hover, :focus-visible) { color: #0b1414; }
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"] > svg { display: none; }
+:is(.myst-navbar-end, .myst-primary-sidebar-navbar-end) a[href*="translate.goog"]::before {
+  content: ""; display: inline-block; flex: none; width: 1.1em; height: 1.1em; background-color: currentColor;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain;
+}
+

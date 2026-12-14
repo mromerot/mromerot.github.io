@@ -194,6 +194,8 @@ project:
 site:
   template: book-theme
   title: Sistema de conocimiento
+  parts:
+    navbar_end: ./partes/traducir.md
   options:
     logo: estilo/logo.svg
     logo_dark: estilo/logo_oscuro.svg
