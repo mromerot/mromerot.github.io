@@ -6,7 +6,7 @@ lang: es
 
 <!-- Migrado de MR-Web: cyt/futures-toolkit/rutas.qmd → ciencia-tecnologia/futures-toolkit/rutas.md (scripts/qmd_a_myst.py) -->
 
-Abreviaturas usadas en esta página: 7P = [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas) y documento de temas; EH = [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte).
+Abreviaturas usadas en esta página: 7P = [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas) y documento de temas; EH = [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte).
 
 (ruta-1.-construir-inteligencia-de-futuros-al-delimitar-un-reto-futuro)=
 ## RUTA 1. Construir inteligencia de futuros al delimitar un reto futuro
@@ -46,9 +46,9 @@ Esta ruta consiste en recoger inteligencia del entorno que lo rodea. Puede repet
 **Los pasos son:**
 
 - Recoger opiniones. Elaborar un documento de temas a partir de uno o ambos de los siguientes:
-   - un ejercicio [Delphi](/ciencia-tecnologia/futures-toolkit/delphi);
-   - una serie de entrevistas de [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas).
-- [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte). Puede hacerse en paralelo con las otras herramientas, que lo alimentan. La buena práctica es que sea un ejercicio permanente.
+   - un ejercicio [Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi);
+   - una serie de entrevistas de [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas).
+- [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte). Puede hacerse en paralelo con las otras herramientas, que lo alimentan. La buena práctica es que sea un ejercicio permanente.
 - Resumir los hallazgos para poder comunicarlos a su equipo, destacando las implicaciones.
 
 (ruta-2.-crear-una-vision-compartida-del-exito-futuro)=
@@ -88,12 +88,12 @@ Esta ruta consiste en crear una ambición compartida mediante el desarrollo de u
 
 **Los pasos son:**
 
-- Puede empezar con [Delphi](/ciencia-tecnologia/futures-toolkit/delphi). Es opcional.
-- Puede partir de un [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) si ya ha usado la herramienta. Si no, tendrá que hacer un ejercicio de escaneo del horizonte.
-- Realizar un taller de [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores).
-- Realizar un ejercicio de [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios). El resultado será un conjunto de 4 escenarios para considerar.
+- Puede empezar con [Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi). Es opcional.
+- Puede partir de un [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) si ya ha usado la herramienta. Si no, tendrá que hacer un ejercicio de escaneo del horizonte.
+- Realizar un taller de [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores).
+- Realizar un ejercicio de [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios). El resultado será un conjunto de 4 escenarios para considerar.
 - Para ahorrar tiempo, podría usar escenarios ya existentes.
-- Realizar el ejercicio de [Construcción de visión](/ciencia-tecnologia/futures-toolkit/vision).
+- Realizar el ejercicio de [Construcción de visión](/ciencia-tecnologia/prospectiva/futures-toolkit/vision).
 - Elaborar un resumen que recoja toda la reflexión y que ayude a comunicarla a su equipo y, posiblemente, a personas externas.
 
 (ruta-3.-poner-a-prueba-opciones-de-politica-con-escenarios-de-futuros-cuando-hay-poco-tiempo)=
@@ -135,9 +135,9 @@ Esta ruta sirve para poner a prueba rápidamente opciones de política. Los esce
 **Los pasos son:**
 
 - Presentar los escenarios o la visión.
-- Usar [Ruedas del futuro](/ciencia-tecnologia/futures-toolkit/ruedas-futuro) para explorar los impactos de la política o estrategia.
-- Usar el [FODA](/ciencia-tecnologia/futures-toolkit/foda) para explorar dónde hay oportunidades y amenazas para la política o estrategia.
-- Usar las [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres) para ver qué tan resiliente es su política o estrategia en cada escenario o visión.
+- Usar [Ruedas del futuro](/ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro) para explorar los impactos de la política o estrategia.
+- Usar el [FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) para explorar dónde hay oportunidades y amenazas para la política o estrategia.
+- Usar las [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres) para ver qué tan resiliente es su política o estrategia en cada escenario o visión.
 - Resumir y compartir las conclusiones del taller con los participantes.
 
 (ruta-4.-poner-a-prueba-opciones-de-politica-con-escenarios-de-futuros)=
@@ -179,12 +179,12 @@ Esta ruta consiste en desarrollar un nuevo conjunto de escenarios que refleje la
 
 **Los pasos son:**
 
-- Puede empezar con [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas). Es opcional.
-- Aplicar la herramienta de [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores) en un taller.
-- Crear cuatro escenarios con la herramienta de [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios).
-- Aplicar la herramienta [FODA](/ciencia-tecnologia/futures-toolkit/foda) para explorar las oportunidades y amenazas en cada uno de los escenarios.
-- Usar las [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres) para poner a prueba los objetivos de su política o estrategia frente a todos los escenarios.
-- Puede aplicar la herramienta de [Ruedas del futuro](/ciencia-tecnologia/futures-toolkit/ruedas-futuro) para explorar los impactos de su política en cada escenario.
+- Puede empezar con [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas). Es opcional.
+- Aplicar la herramienta de [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores) en un taller.
+- Crear cuatro escenarios con la herramienta de [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios).
+- Aplicar la herramienta [FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) para explorar las oportunidades y amenazas en cada uno de los escenarios.
+- Usar las [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres) para poner a prueba los objetivos de su política o estrategia frente a todos los escenarios.
+- Puede aplicar la herramienta de [Ruedas del futuro](/ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro) para explorar los impactos de su política en cada escenario.
 - Documentar el proceso, los escenarios y los resultados de las pruebas de estrés, con sugerencias para modificar las opciones de política.
 
 (ruta-5.-explorar-las-dinamicas-de-cambio-para-entender-formas-alternativas-en-que-podria-desarrollarse-la-politica)=
@@ -226,11 +226,11 @@ Esta ruta se puede adaptar fácilmente. Puede usarla como un ejercicio de aprend
 
 **Los pasos son:**
 
-- Usar [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas) o [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte), o ambos, para entender qué está cambiando.
-- Usar el [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores) para identificar los impulsores clave del cambio y luego explorarlos más con la herramienta de [Tres horizontes](/ciencia-tecnologia/futures-toolkit/tres-horizontes).
-- Crear sus propios escenarios con la herramienta de [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios), o usar escenarios existentes si son apropiados.
-- Usar la herramienta [FODA](/ciencia-tecnologia/futures-toolkit/foda) para identificar oportunidades y amenazas.
-- Aplicar la herramienta de [Hojas de ruta](/ciencia-tecnologia/futures-toolkit/hojas-ruta) para identificar las áreas de política que tendrá que abordar en adelante.
+- Usar [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas) o [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte), o ambos, para entender qué está cambiando.
+- Usar el [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores) para identificar los impulsores clave del cambio y luego explorarlos más con la herramienta de [Tres horizontes](/ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes).
+- Crear sus propios escenarios con la herramienta de [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios), o usar escenarios existentes si son apropiados.
+- Usar la herramienta [FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) para identificar oportunidades y amenazas.
+- Aplicar la herramienta de [Hojas de ruta](/ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta) para identificar las áreas de política que tendrá que abordar en adelante.
 - Resumir los hallazgos para poder comunicarlos más ampliamente.
 
 (ruta-6.-identificar-vacios-en-su-conocimiento-sobre-lo-que-sera-importante-en-el-futuro-para-priorizar-areas-de-indagacion-adicional)=
@@ -268,13 +268,13 @@ El proyecto puede durar desde varias semanas hasta varios meses.
 (el-enfoque-5)=
 ### El enfoque
 
-Esta ruta se centra en el marco de [Tres horizontes](/ciencia-tecnologia/futures-toolkit/tres-horizontes), que le ayuda a descubrir acontecimientos emergentes a partir de señales débiles. Destacará tendencias y desarrollos que conviene seguir en el tiempo.
+Esta ruta se centra en el marco de [Tres horizontes](/ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes), que le ayuda a descubrir acontecimientos emergentes a partir de señales débiles. Destacará tendencias y desarrollos que conviene seguir en el tiempo.
 
 **Los pasos son:**
 
-- Empezar con [Delphi](/ciencia-tecnologia/futures-toolkit/delphi) y la herramienta de [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas), y elaborar un documento de temas que alimente el [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte); si hay poco tiempo, ambos pueden hacerse a la vez.
-- Aplicar la herramienta de [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores) en un taller.
-- Llevar todos los hallazgos a un taller de [Tres horizontes](/ciencia-tecnologia/futures-toolkit/tres-horizontes). Le ayudará a explorar más a fondo qué impulsa el cambio y con qué velocidad relativa surgirá.
+- Empezar con [Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi) y la herramienta de [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas), y elaborar un documento de temas que alimente el [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte); si hay poco tiempo, ambos pueden hacerse a la vez.
+- Aplicar la herramienta de [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores) en un taller.
+- Llevar todos los hallazgos a un taller de [Tres horizontes](/ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes). Le ayudará a explorar más a fondo qué impulsa el cambio y con qué velocidad relativa surgirá.
 - Resumir los hallazgos, identificando los vacíos y dónde puede necesitarse más trabajo.
 
 (ruta-7.-proceso-de-futuros-riguroso-para-informar-retos-estrategicos-de-politica)=
@@ -316,11 +316,11 @@ Esta ruta desarrolla un enfoque robusto e integral frente a los retos estratégi
 
 **Los pasos son:**
 
-- Empezar con [Delphi](/ciencia-tecnologia/futures-toolkit/delphi) y la herramienta de [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas), y elaborar un documento de temas.
-- Realizar un ejercicio de [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) o aprovechar las percepciones de un escaneo permanente.
-- Aplicar las herramientas de [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores) y [Tres horizontes](/ciencia-tecnologia/futures-toolkit/tres-horizontes) como antesala del ejercicio de escenarios.
-- Aplicar la herramienta de [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios).
-- Usar las [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres) para poner a prueba los objetivos de su política o estrategia frente a todos los escenarios.
-- Usar lo aprendido en la herramienta de [Retroproyección](/ciencia-tecnologia/futures-toolkit/backcasting) para identificar algunos de los pasos que tendrá que dar para llegar a los futuros preferidos.
-- Aplicar la herramienta de [Hojas de ruta](/ciencia-tecnologia/futures-toolkit/hojas-ruta) para detallar las áreas de política que tendrá que abordar en adelante.
+- Empezar con [Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi) y la herramienta de [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas), y elaborar un documento de temas.
+- Realizar un ejercicio de [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) o aprovechar las percepciones de un escaneo permanente.
+- Aplicar las herramientas de [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores) y [Tres horizontes](/ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes) como antesala del ejercicio de escenarios.
+- Aplicar la herramienta de [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios).
+- Usar las [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres) para poner a prueba los objetivos de su política o estrategia frente a todos los escenarios.
+- Usar lo aprendido en la herramienta de [Retroproyección](/ciencia-tecnologia/prospectiva/futures-toolkit/backcasting) para identificar algunos de los pasos que tendrá que dar para llegar a los futuros preferidos.
+- Aplicar la herramienta de [Hojas de ruta](/ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta) para detallar las áreas de política que tendrá que abordar en adelante.
 - Resumir los hallazgos para poder comunicarlos más ampliamente.

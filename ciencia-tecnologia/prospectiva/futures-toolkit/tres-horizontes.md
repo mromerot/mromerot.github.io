@@ -103,7 +103,7 @@ Los mismos ejes y líneas del gráfico anterior, con las nubes reemplazadas por 
 
 El Horizonte tres describe el futuro. Lo exploramos a continuación para poder tender el puente (Horizonte dos) entre sus visiones de lo que podría ser el futuro y el hoy. Este horizonte trata de lo que está surgiendo hoy y se volverá común en el futuro. Puede llamarse la mentalidad visionaria o aspiracional.
 
-Puede ayudar a los participantes que haga una breve presentación de tendencias emergentes, señales débiles y factores disruptivos. Un ejercicio de [escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) habrá identificado algunos de ellos.
+Puede ayudar a los participantes que haga una breve presentación de tendencias emergentes, señales débiles y factores disruptivos. Un ejercicio de [escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) habrá identificado algunos de ellos.
 
 - En subgrupos, pongan tantas ideas como puedan en la línea de tiempo del Horizonte tres (roja en el gráfico anterior). Ubiquen en la línea de tiempo cuándo creen que se volverán corrientes.
 - Pida a las personas que consideren:
@@ -136,12 +136,12 @@ Guarde una copia o fotografía en alta resolución del tablero. También es impo
 (siguientes-pasos)=
 ### Siguientes pasos
 
-Este ejercicio puede ser una buena antesala de la herramienta de [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios), porque ofrece una comprensión más profunda de las incertidumbres que enfrenta el mundo hoy.
+Este ejercicio puede ser una buena antesala de la herramienta de [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios), porque ofrece una comprensión más profunda de las incertidumbres que enfrenta el mundo hoy.
 
 (necesita-ahorrar-tiempo)=
 ### ¿Necesita ahorrar tiempo?
 
-A los participantes puede resultarles complejo trabajar con Tres horizontes. Puede ayudarles preparando algunas ideas para los horizontes 1 y 3. El Horizonte 1 son los supuestos de hoy, y podría tomarlos de los medios actuales. Para el Horizonte 3, puede tomarlas de catálogos de tendencias (como el [Trend Deck de GO-Science](https://www.gov.uk/government/collections/trend-deck-spring-2021)), del [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) y del [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores). Si los participantes tienen estas ideas por anticipado, la discusión será más rica, y también podría ahorrar algo de tiempo en cada uno de los pasos 1 a 3. Por otro lado, existe el riesgo de restringir la discusión a temas que usted ya había considerado.
+A los participantes puede resultarles complejo trabajar con Tres horizontes. Puede ayudarles preparando algunas ideas para los horizontes 1 y 3. El Horizonte 1 son los supuestos de hoy, y podría tomarlos de los medios actuales. Para el Horizonte 3, puede tomarlas de catálogos de tendencias (como el [Trend Deck de GO-Science](https://www.gov.uk/government/collections/trend-deck-spring-2021)), del [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) y del [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores). Si los participantes tienen estas ideas por anticipado, la discusión será más rica, y también podría ahorrar algo de tiempo en cada uno de los pasos 1 a 3. Por otro lado, existe el riesgo de restringir la discusión a temas que usted ya había considerado.
 
 (estudio-de-caso)=
 ### Estudio de caso

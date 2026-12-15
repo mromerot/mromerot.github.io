@@ -78,7 +78,7 @@ La [caja de herramientas *Futures Bazaar*](https://www.bbc.co.uk/gel/features/fu
 (imagenes-y-diseno-especulativo)=
 ### Imágenes y diseño especulativo
 
-Usar imágenes ayuda a las personas a entrar rápidamente en la mentalidad de un futuro nuevo, como punto de partida para conversar sobre cómo sería vivir en él. Para hacer más experiencial una herramienta existente, como los [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios), podría contratar a un ilustrador para ilustrar los escenarios o las tendencias emergentes. Los generadores de imágenes con inteligencia artificial pueden crear rápidamente imágenes potentes para estimular la discusión sobre la marcha.
+Usar imágenes ayuda a las personas a entrar rápidamente en la mentalidad de un futuro nuevo, como punto de partida para conversar sobre cómo sería vivir en él. Para hacer más experiencial una herramienta existente, como los [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios), podría contratar a un ilustrador para ilustrar los escenarios o las tendencias emergentes. Los generadores de imágenes con inteligencia artificial pueden crear rápidamente imágenes potentes para estimular la discusión sobre la marcha.
 
 ```{figure} images/Image_1_Pg_106.webp
 Ilustración de una escena callejera futurista con 6 áreas resaltadas que muestran distintos cambios respecto al presente.

@@ -629,7 +629,7 @@ El eje 7 tiene dos mitades:
 
 Esta sección cruza el eje con seis referentes del sitio:
 
-- el artículo de [prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei);
+- el artículo de [prospectiva de CTeI](/ciencia-tecnologia/prospectiva/prospectiva-ctei);
 - los [PMGRD](/desastres/reduccion/pmgrd);
 - el [ordenamiento territorial](/desastres/reduccion/ordenamiento-territorial);
 - la [hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct) del Marco de Sendai;
@@ -661,7 +661,7 @@ Las iniciativas, cifras y citas son del documento (*documentado*). Las correspon
 (prospectiva)=
 ### Prospectiva
 
-**Cómo interactúa el artículo de prospectiva con el eje 7.** El artículo de [prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei) concluye que en Colombia no hay un ejercicio nacional de prospectiva de CTeI dedicado a la gestión del riesgo. Propone hacerlo a partir de la vigilancia científica, con los HIPs como taxonomía y conectado con los financiadores. El PND **no usa la palabra «prospectiva» en el eje 7**. Sí trae los tres ingredientes que ese ejercicio necesitaría:
+**Cómo interactúa el artículo de prospectiva con el eje 7.** El artículo de [prospectiva de CTeI](/ciencia-tecnologia/prospectiva/prospectiva-ctei) concluye que en Colombia no hay un ejercicio nacional de prospectiva de CTeI dedicado a la gestión del riesgo. Propone hacerlo a partir de la vigilancia científica, con los HIPs como taxonomía y conectado con los financiadores. El PND **no usa la palabra «prospectiva» en el eje 7**. Sí trae los tres ingredientes que ese ejercicio necesitaría:
 
 1. **El anclaje institucional.** En 5.2.1, Minciencias consolidará «capacidades permanentes de prospectiva, vigilancia tecnológica y evaluación». En 7.2.2, «CTeI Reconstruye y transforma» quiere pasar «de la evidencia territorial a la acción», con datos abiertos, pilotos evaluados y escalamiento a política pública. Son la etapa 6 del ciclo de prospectiva (priorización, hoja de ruta y seguimiento) y su infraestructura.
 2. **La financiación.** Las convocatorias del SGR-CTeI orientadas a la reconstrucción y la resiliencia (7.3.1) pueden financiar las agendas que salgan del ejercicio.
@@ -844,7 +844,7 @@ Al mismo tiempo, el plan crea o fortalece **otros sistemas que deberán conversa
 ## Referencias
 
 - Bases del Plan Nacional de Desarrollo 2026-2030. *Colombia, la Patria Milagro* (versión del 13 de noviembre de 2026). Documento en PDF, 496 páginas. No se verificó una dirección pública estable del documento.
-- Artículos del sitio usados en la sección del eje 7: [Prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei), [PMGRD](/desastres/reduccion/pmgrd), [Ordenamiento territorial](/desastres/reduccion/ordenamiento-territorial), [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct), [Marco de Sendai](/desastres/cienciaytecnologia/marco-sendai) y [Sistemas de información para la gestión del riesgo](/desastres/sistemas-informacion).
+- Artículos del sitio usados en la sección del eje 7: [Prospectiva de CTeI](/ciencia-tecnologia/prospectiva/prospectiva-ctei), [PMGRD](/desastres/reduccion/pmgrd), [Ordenamiento territorial](/desastres/reduccion/ordenamiento-territorial), [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct), [Marco de Sendai](/desastres/cienciaytecnologia/marco-sendai) y [Sistemas de información para la gestión del riesgo](/desastres/sistemas-informacion).
 
 :::{note} Registro de actualización
 :class: dropdown

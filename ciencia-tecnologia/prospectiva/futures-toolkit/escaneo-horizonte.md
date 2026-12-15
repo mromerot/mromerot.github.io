@@ -97,7 +97,7 @@ Diagrama de las distintas áreas de conocimiento. Un círculo de bordes difusos 
 
 - Los resultados de otros escaneos publicados ("escaneo de escaneos") o recopilaciones de tendencias, incluidas las del Gobierno (por ejemplo, el [Trend Deck de GO-Science](https://www.gov.uk/government/collections/trend-deck-spring-2021)).
 - Búsquedas dirigidas en la web o en la literatura académica (por ejemplo, una búsqueda en la web sobre el tema del estudio de futuros y "2040").
-- Consultas y entrevistas a expertos en la materia y a otras personas con una perspectiva externa, quizás con el método de las [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas).
+- Consultas y entrevistas a expertos en la materia y a otras personas con una perspectiva externa, quizás con el método de las [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas).
 - Revistas profesionales y de la industria pertinentes.
 - Titulares de periódicos, revistas y publicaciones de todo el mundo.
 - Blogs y publicaciones en redes sociales de comentaristas e investigadores destacados.
@@ -129,7 +129,7 @@ Es un proceso productivo y estimulante: 10 autores que elaboren cada uno un esca
 
 El escaneo del horizonte es relativamente sencillo, pero depende en parte de la intuición y la perspicacia. Los escaneadores deberían inclinarse por incluir ideas aunque al principio parezcan irrelevantes.
 
-Los escaneos pueden organizarse con el marco PESTLE (vea [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores)), pero a menudo es más interesante agruparlos por temas que surgen de los propios escaneos (lo que se conoce como "agenda natural").
+Los escaneos pueden organizarse con el marco PESTLE (vea [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores)), pero a menudo es más interesante agruparlos por temas que surgen de los propios escaneos (lo que se conoce como "agenda natural").
 
 (paso-4-analice-sus-escaneos)=
 ### Paso 4: Analice sus escaneos
@@ -153,7 +153,7 @@ Reúna al equipo de escaneo, quizás con otras personas, para revisar los escane
 | **Bajo impacto, baja probabilidad** | **Bajo impacto, alta probabilidad** |
 | Riesgo bajo. Sin prioridad para la planificación | Riesgos medios a bajos. Deberían ser acontecimientos gestionados |
 
-- Podría hacer un ejercicio de [Ruedas del futuro](/ciencia-tecnologia/futures-toolkit/ruedas-futuro) para explorar cuáles podrían ser todos los impactos de un cambio.
+- Podría hacer un ejercicio de [Ruedas del futuro](/ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro) para explorar cuáles podrían ser todos los impactos de un cambio.
 - Caracterice cada impulsor de cambio emergente según qué tan nuevo es para la organización. ¿Ya se entiende bien? ¿Lo entienden todos? ¿Las estrategias o políticas actuales ya tienen plenamente en cuenta esta tendencia emergente?
 - Seleccione quizás de cuatro a ocho impulsores para incluirlos en el informe de escaneo del horizonte. Los del cuadrante de riesgo alto son los más importantes de incluir, pero también querrá cubrir los impulsores de baja probabilidad y alto impacto.
 
@@ -174,7 +174,7 @@ Reúna las conclusiones de su análisis del escaneo y de los talleres en un resu
 (siguientes-pasos)=
 ### Siguientes pasos
 
-El producto puede usarse para informar el [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores), la [Construcción de visión](/ciencia-tecnologia/futures-toolkit/vision), el [Análisis FODA](/ciencia-tecnologia/futures-toolkit/foda) o las [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres).
+El producto puede usarse para informar el [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores), la [Construcción de visión](/ciencia-tecnologia/prospectiva/futures-toolkit/vision), el [Análisis FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) o las [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres).
 
 (necesita-ahorrar-tiempo)=
 ### ¿Necesita ahorrar tiempo?
@@ -187,7 +187,7 @@ Un "escaneo de escaneos" por sí solo le dará un buen insumo, pero inevitableme
 - Un solo escaneador dedicado o un equipo pequeño pueden armar una base de datos de escaneo del horizonte. Para evitar el riesgo de una perspectiva estrecha, tendrían que cuidar especialmente de consultar ampliamente y de incluir un espectro amplio de temas.
 - En lugar de artículos de una página, los elementos de la base de datos de escaneo pueden ser registros estructurados como el ejemplo que aparece en el [Banco de recursos](https://www.gov.uk/government/publications/futures-toolkit-resources-for-government-officials).
 - Puede usar un sistema de base de datos para recopilar y guardar los escaneos. Existe software para reunir enlaces, páginas web, artículos y registros estructurados en una base de datos de escaneo del horizonte.
-- Un ejercicio [Delphi](/ciencia-tecnologia/futures-toolkit/delphi) puede ser un atajo útil para recoger rápidamente percepciones de un abanico de personas.
+- Un ejercicio [Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi) puede ser un atajo útil para recoger rápidamente percepciones de un abanico de personas.
 - Para un enfoque más profundo, podría considerar la idea de que distintas "capas de la civilización" se mueven a velocidades distintas (["capas de ritmo" o *Pace Layers*](https://foresightprojects.blog.gov.uk/2023/06/28/vesteg-x-pace-a-hybrid-framework-for-scanning-depths-and-horizons/)): en este modelo, además de clasificar el cambio, se evalúan la profundidad y la naturaleza de su impacto.
 
 (estudio-de-caso)=

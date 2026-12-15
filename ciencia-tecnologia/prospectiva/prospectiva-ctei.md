@@ -301,7 +301,7 @@ Casi todos los ejercicios identificados son de organismos globales, Europa, Esta
 | Fijar prioridades con la comunidad científica | Delphi | Construye consensos o mapea desacuerdos | [Beiderbeck et al. (2021)](https://doi.org/10.1016/j.mex.2021.101401); controlar sesgos (Bonaccorsi et al., 2020) |
 | Explorar cómo cambiará el riesgo | Escenarios con modelación | Integra crecimiento urbano, clima y exposición | Riddell et al. (2020); [GFDRR (2016)](https://www.gfdrr.org/riskier-future/) |
 | Pasar de los escenarios a las acciones | Hoja de ruta | Ordena en el tiempo programas y responsables | [Hoja de ruta de CTeI de Sendai](https://www.preventionweb.net/go/65131) |
-| Crear capacidad y redes en las organizaciones | Talleres, juegos serios | El aprendizaje es un producto en sí mismo | [Futures Toolkit en español](/ciencia-tecnologia/futures-toolkit); Onencan et al. (2016) |
+| Crear capacidad y redes en las organizaciones | Talleres, juegos serios | El aprendizaje es un producto en sí mismo | [Futures Toolkit en español](/ciencia-tecnologia/prospectiva/futures-toolkit); Onencan et al. (2016) |
 
 **Implicaciones para una estrategia de CTeI en GRD en Colombia** (propuesta propia, a partir de la revisión):
 
@@ -322,7 +322,7 @@ Nivel de fuente: **A** canónica (síntesis evaluadas, documentación oficial, m
 |---|---|---|---|---|---|
 | [*Foresight for science, technology and innovation*](https://doi.org/10.1007/978-3-319-32574-3) | Miles, Saritas y Sokolov (2016) | Libro | A | Manual de referencia: conceptos, métodos y usos en política de CTeI | Restringido |
 | [*Scenario development and foresight analysis*](https://doi.org/10.1146/annurev-environ-102017-030109) | Wiebe et al. (2018) | Revisión | A | Estado del arte de escenarios y modelación | Por verificar |
-| [Futures Toolkit](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts) ([traducción en este sitio](/ciencia-tecnologia/futures-toolkit)) | Government Office for Science (2024) | Guía oficial | A | Paso a paso de 14 herramientas y 7 rutas | Abierto (OGL v3.0) |
+| [Futures Toolkit](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts) ([traducción en este sitio](/ciencia-tecnologia/prospectiva/futures-toolkit)) | Government Office for Science (2024) | Guía oficial | A | Paso a paso de 14 herramientas y 7 rutas | Abierto (OGL v3.0) |
 | [*Foresight toolkit for resilient public policy*](https://doi.org/10.1787/bcdd9304-en) | OCDE (2025) | Guía oficial | A | *Horizon scanning*, escenarios, pruebas de estrés y *backcasting* para el sector público | Abierto |
 | [GAR 2025](https://www.undrr.org/gar/gar2025) | UNDRR (2025) | Informe de evaluación | A | Riesgo futuro y escenarios globales | Abierto |
 | [*Horizon scanning in foresight*](https://doi.org/10.1002/ffo2.23) | Cuhls (2020) | Artículo | B | Diferencia entre escaneo y prospectiva | Por verificar |
@@ -338,11 +338,11 @@ Nivel de fuente: **A** canónica (síntesis evaluadas, documentación oficial, m
 1. **Empieza aquí** (1 hora). La [página de prospectiva estratégica de la Comisión Europea](https://commission.europa.eu/strategy-and-policy/strategic-foresight_en) y Cuhls (2020), para entender qué es y qué no es.
 2. **Fundamentos** (1 a 2 semanas). Los capítulos introductorios de Miles, Saritas y Sokolov (2016) y Minkkinen et al. (2019), para conocer los tipos de prospectiva de política.
 3. **Estado del arte** (medio día). Wiebe et al. (2018), sobre escenarios y modelación, y Bonaccorsi et al. (2020), sobre los sesgos de los expertos.
-4. **Aplica** (2 semanas, con un ejercicio piloto). El [Futures Toolkit en español](/ciencia-tecnologia/futures-toolkit) (escaneo del horizonte, escenarios y hojas de ruta) y la guía Delphi de Beiderbeck et al. (2021).
+4. **Aplica** (2 semanas, con un ejercicio piloto). El [Futures Toolkit en español](/ciencia-tecnologia/prospectiva/futures-toolkit) (escaneo del horizonte, escenarios y hojas de ruta) y la guía Delphi de Beiderbeck et al. (2021).
 5. **Prospectiva en GRD** (1 semana). GFDRR (2016), Riddell et al. (2020) y GAR 2025.
 6. **Profundiza.** El *toolkit* de la OCDE (2025), la gobernanza anticipatoria de Tõnurist y Hanson (2020) y las herramientas de modelación de la tabla.
 
-**Ver también:** [Futures Toolkit](/ciencia-tecnologia/futures-toolkit) (metodología, artículo hermano) · [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct) · [Estado de la ciencia 2024](/desastres/cienciaytecnologia/estado-ciencia) · [Bases de datos con IA](/ciencia-tecnologia/bases-datos-ia) (fuentes para la bibliometría) · [Plan Nacional de Desarrollo 2026-2030](/desastres/politica-publica/plan-nacional-desarrollo#prospectiva) (capacidades de prospectiva de Minciencias y líneas de prospectiva del eje 7).
+**Ver también:** [Futures Toolkit](/ciencia-tecnologia/prospectiva/futures-toolkit) (metodología, artículo hermano) · [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct) · [Estado de la ciencia 2024](/desastres/cienciaytecnologia/estado-ciencia) · [Bases de datos con IA](/ciencia-tecnologia/bases-datos-ia) (fuentes para la bibliometría) · [Plan Nacional de Desarrollo 2026-2030](/desastres/politica-publica/plan-nacional-desarrollo#prospectiva) (capacidades de prospectiva de Minciencias y líneas de prospectiva del eje 7).
 
 (conclusiones)=
 ## Conclusiones

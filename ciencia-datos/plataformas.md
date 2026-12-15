@@ -58,13 +58,13 @@ tags:
 (introduccion)=
 ## Introducción
 
-Publicar un análisis ya no es solo exportar un PDF. Un mismo proyecto puede necesitar un sitio web, un libro, un artículo para una revista y unos cuadernos que otra persona pueda volver a ejecutar. La herramienta con que se publica define qué de eso es posible y cuánto trabajo cuesta. Este sitio, por ejemplo, está construido con Quarto, y su portal de entrada, el [Sistema de conocimiento](https://mromerot.github.io/), con MyST. La página [Ciencia reproducible](/ciencia-tecnologia/cienciareproduc) ya reúne recursos de Quarto, Typst, MyST y Curvenote, Shiny y varios generadores de sitios estáticos (MkDocs, Sphinx, Jekyll), pero no los compara.
+Publicar un análisis ya no es solo exportar un PDF. Un mismo proyecto puede necesitar un sitio web, un libro, un artículo para una revista y unos cuadernos que otra persona pueda volver a ejecutar. La herramienta con que se publica define qué de eso es posible y cuánto trabajo cuesta. Este sitio, por ejemplo, está construido con Quarto, y su portal de entrada, el [Sistema de conocimiento](https://mromerot.github.io/), con MyST. La página [Ciencia reproducible](/ciencia-tecnologia/enfoques-ciencia/cienciareproduc) ya reúne recursos de Quarto, Typst, MyST y Curvenote, Shiny y varios generadores de sitios estáticos (MkDocs, Sphinx, Jekyll), pero no los compara.
 
 El problema es que las plataformas vienen de dos tradiciones que rara vez se comparan entre sí. Unas nacieron en la ciencia, alrededor de los cuadernos de Jupyter y de R Markdown. Otras nacieron en el desarrollo web, para documentar software con React o Vue. Las dos familias producen sitios parecidos a simple vista, pero se separan en lo que importa para la ciencia reproducible: si ejecutan código, si leen cuadernos, si citan, si generan PDF y si dejan abrir un cuaderno en Colab o en Binder.
 
 **Pregunta central.** ¿Qué plataforma de publicación conviene para cada tipo de proyecto técnico-científico (cuadernos reproducibles, libros, documentación de software, sitios personales), según sus características y su costo de adopción?
 
-**Alcance.** Plataformas vigentes en diciembre de 2026, con énfasis en proyectos que combinan texto, datos y código en Python o R. Quedan fuera las herramientas que no publican sitios o libros: Typst compone PDF, Shiny construye aplicaciones y FastAPI, que aparece en la lista de generadores de [Ciencia reproducible](/ciencia-tecnologia/cienciareproduc), es un framework para construir API, según su propia página ([FastAPI](https://fastapi.tiangolo.com/)).
+**Alcance.** Plataformas vigentes en diciembre de 2026, con énfasis en proyectos que combinan texto, datos y código en Python o R. Quedan fuera las herramientas que no publican sitios o libros: Typst compone PDF, Shiny construye aplicaciones y FastAPI, que aparece en la lista de generadores de [Ciencia reproducible](/ciencia-tecnologia/enfoques-ciencia/cienciareproduc), es un framework para construir API, según su propia página ([FastAPI](https://fastapi.tiangolo.com/)).
 
 **Método.** Es una revisión narrativa con búsqueda documentada, hecha por un autor con apoyo de IA, sin doble tamizaje. Las características de cada plataforma vienen de su documentación oficial y de sus versiones publicadas en GitHub o PyPI, leídas el 6 de diciembre de 2026. El detalle de la búsqueda está al final de [Estado del conocimiento](#plataformas-estado-del-conocimiento).
 
@@ -114,7 +114,7 @@ La madurez varía mucho. Quarto publicó su versión 1.11.9 el 30 de octubre de 
 (perspectivas-en-contraste)=
 ## Perspectivas en contraste
 
-**La publicación como compilación del análisis.** Para quienes construyen MyST, Quarto y Jupyter Book, el documento publicado debe salir del mismo código que produjo los resultados, y el PDF es solo una salida más. Cockett et al. ([2024](https://doi.org/10.25080/nkvc9349)) lo llevan más lejos: proponen publicar de forma continua, con piezas reutilizables y vinculadas a los datos, en lugar de un artículo cerrado. Su evidencia son casos de uso (las memorias de SciPy, los cuadernos de la AGU que cita [Ciencia reproducible](/ciencia-tecnologia/cienciareproduc)), no estudios comparativos. Esa evidencia viene de quienes desarrollan las herramientas, no de evaluaciones independientes.
+**La publicación como compilación del análisis.** Para quienes construyen MyST, Quarto y Jupyter Book, el documento publicado debe salir del mismo código que produjo los resultados, y el PDF es solo una salida más. Cockett et al. ([2024](https://doi.org/10.25080/nkvc9349)) lo llevan más lejos: proponen publicar de forma continua, con piezas reutilizables y vinculadas a los datos, en lugar de un artículo cerrado. Su evidencia son casos de uso (las memorias de SciPy, los cuadernos de la AGU que cita [Ciencia reproducible](/ciencia-tecnologia/enfoques-ciencia/cienciareproduc)), no estudios comparativos. Esa evidencia viene de quienes desarrollan las herramientas, no de evaluaciones independientes.
 
 **La documentación como producto web.** Para Docusaurus, Nextra o Starlight, la documentación es parte de la experiencia de un producto de software: importan la velocidad, la búsqueda, los idiomas, las versiones y los componentes interactivos. Estas plataformas escriben en MDX y aprovechan React o Vue, algo que las científicas no ofrecen. Su límite, visto desde la ciencia, es que no ejecutan ni leen cuadernos, no citan con bibliografía y no producen PDF.
 
@@ -265,7 +265,7 @@ La madurez varía mucho. Quarto publicó su versión 1.11.9 el 30 de octubre de 
 4. **Profundiza.** Agrega a tu proyecto la ejecución en la compilación (`freeze` en Quarto; caché en MyST) y un botón de Binder o un enlace de Colab. Unas 4 horas.
 5. **Consulta.** Las tablas de este artículo y la documentación de Read the Docs cuando debas alojar o cambiar de herramienta.
 
-**Ver también:** [Ciencia reproducible](/ciencia-tecnologia/cienciareproduc), [Quarto](/ciencia-datos/quarto), [MyST](/ciencia-datos/myst), [Google Colab](/ciencia-datos/google-colab), [Markdown](/ciencia-datos/markdown) y [GitHub](/ciencia-datos/github).
+**Ver también:** [Ciencia reproducible](/ciencia-tecnologia/enfoques-ciencia/cienciareproduc), [Quarto](/ciencia-datos/quarto), [MyST](/ciencia-datos/myst), [Google Colab](/ciencia-datos/google-colab), [Markdown](/ciencia-datos/markdown) y [GitHub](/ciencia-datos/github).
 
 (conclusiones)=
 ## Conclusiones

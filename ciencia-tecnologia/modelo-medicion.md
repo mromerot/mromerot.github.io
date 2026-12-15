@@ -233,6 +233,6 @@ El último anexo lista la clasificación de áreas científicas de la OCDE que e
 (ver-tambien)=
 ## Ver también
 
-- [Nivel de Madurez Tecnológica (TRL)](/ciencia-tecnologia/trl)
-- [Transferencia de conocimiento y tecnologías](/ciencia-tecnologia/transferencia)
+- [Nivel de Madurez Tecnológica (TRL)](/ciencia-tecnologia/tecnologia-innovacion/trl)
+- [Transferencia de conocimiento y tecnologías](/ciencia-tecnologia/tecnologia-innovacion/transferencia)
 - [Ciencia y tecnología en gestión del riesgo de desastres](/desastres/cienciaytecnologia)

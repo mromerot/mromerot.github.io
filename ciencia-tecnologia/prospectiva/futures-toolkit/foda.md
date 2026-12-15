@@ -14,7 +14,7 @@ El análisis FODA (en inglés, SWOT) identifica las fortalezas, oportunidades, d
 - Identificar prioridades para las áreas de política o de estrategia.
 - Identificar retos que pueden surgir en el futuro a más largo plazo y oportunidades que pueden abrirse para usted.
 - Abrir la reflexión de las personas sobre cómo tender un puente entre el futuro a más largo plazo y el hoy: qué podría necesitarse para mitigar los riesgos y adaptarse a ellos, y dónde pueden encontrarse oportunidades.
-- Obtener una visión más clara de las incertidumbres actuales, que pueden alimentar un ejercicio de [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios) o ayudar a construir un plan estratégico.
+- Obtener una visión más clara de las incertidumbres actuales, que pueden alimentar un ejercicio de [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios) o ayudar a construir un plan estratégico.
 
 (obtendra)=
 ### Obtendrá…
@@ -48,7 +48,7 @@ Hasta 12. Puede involucrar a más personas y dividirlas en subgrupos, pero proba
 
 - Realice varias sesiones con grupos distintos.
 - Comparta con otros grupos pertinentes, como los de áreas de política relacionadas, y recoja sus aportes.
-- Combínelo con [Delphi](/ciencia-tecnologia/futures-toolkit/delphi) o con entrevistas para recoger más opiniones.
+- Combínelo con [Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi) o con entrevistas para recoger más opiniones.
 
 (el-enfoque)=
 ### El enfoque
@@ -72,7 +72,7 @@ Paso 4. Identificar las interrelaciones.
 (paso-1-sesion-informativa-previa-al-taller)=
 ### Paso 1: Sesión informativa previa al taller
 
-Asegúrese de que quienes asistan al taller conozcan los informes de cualquier trabajo previo de [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas) y de [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte), y de que hayan reflexionado sobre el entorno en el que trabajan.
+Asegúrese de que quienes asistan al taller conozcan los informes de cualquier trabajo previo de [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas) y de [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte), y de que hayan reflexionado sobre el entorno en el que trabajan.
 
 (paso-2-factores-internos)=
 ### Paso 2: Factores internos
@@ -107,7 +107,7 @@ Dos círculos concéntricos; el interior se rotula "Internos: fortalezas, debili
 
 (Tiempo estimado para completar este ejercicio: 30 minutos).
 
-Las oportunidades y las amenazas son cambios externos que habrá notado en su [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte). En esta etapa no debería limitarlas a las que cree que puede manejar.
+Las oportunidades y las amenazas son cambios externos que habrá notado en su [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte). En esta etapa no debería limitarlas a las que cree que puede manejar.
 
 **Observe cómo podrían surgir oportunidades y amenazas, por ejemplo, de:**
 
@@ -134,7 +134,7 @@ Debería evitar concentrarse demasiado en las amenazas: asegúrese de dedicar ta
 (siguientes-pasos)=
 ### Siguientes pasos
 
-Esto puede formar luego el núcleo de un posible plan estratégico o, alternativamente, alimentar un ejercicio de [escenarios](/ciencia-tecnologia/futures-toolkit/escenarios).
+Esto puede formar luego el núcleo de un posible plan estratégico o, alternativamente, alimentar un ejercicio de [escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios).
 
 (estudio-de-caso)=
 ### Estudio de caso
@@ -156,6 +156,6 @@ Un departamento universitario usó el análisis FODA para identificar estrategia
 
 Puede hacerlo una sola persona como un ejercicio documental, sin el taller, pero probablemente obtendrá menos ideas creativas.
 
-Podría empezar el FODA sin haber hecho el trabajo de [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas) o de [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte), pero corre el riesgo de pasar por alto cambios emergentes clave.
+Podría empezar el FODA sin haber hecho el trabajo de [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas) o de [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte), pero corre el riesgo de pasar por alto cambios emergentes clave.
 
 **Los recursos para esta herramienta están en el [Banco de recursos](https://www.gov.uk/government/publications/futures-toolkit-resources-for-government-officials). Los estudios de caso están en el [Banco de estudios de caso](https://www.gov.uk/government/publications/futures-tools-and-methods-case-studies).**

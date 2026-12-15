@@ -118,7 +118,7 @@ Si los miembros del panel están dispuestos a renunciar a su anonimato, puede se
 (siguientes-pasos)=
 ### Siguientes pasos
 
-Delphi es el punto de partida de cuatro de nuestras [rutas](/ciencia-tecnologia/futures-toolkit/rutas) y es un ejercicio útil por sí mismo. Puede ser útil repetir el ejercicio periódicamente para seguir cómo cambian las respuestas con el tiempo.
+Delphi es el punto de partida de cuatro de nuestras [rutas](/ciencia-tecnologia/prospectiva/futures-toolkit/rutas) y es un ejercicio útil por sí mismo. Puede ser útil repetir el ejercicio periódicamente para seguir cómo cambian las respuestas con el tiempo.
 
 (estudio-de-caso)=
 ### Estudio de caso

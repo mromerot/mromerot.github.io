@@ -94,7 +94,7 @@ Desarrollar el plan de acción.
 
 (Tiempo estimado para completar este ejercicio: 30 minutos).
 
-Presente el futuro preferido, que puede haberse desarrollado en su ejercicio de [escenarios](/ciencia-tecnologia/futures-toolkit/escenarios) o estar informado por un ejercicio de [construcción de visión](/ciencia-tecnologia/futures-toolkit/vision).
+Presente el futuro preferido, que puede haberse desarrollado en su ejercicio de [escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios) o estar informado por un ejercicio de [construcción de visión](/ciencia-tecnologia/prospectiva/futures-toolkit/vision).
 
 (paso-2-identifique-las-diferencias-clave-entre-el-presente-y-el-futuro-preferido)=
 ### Paso 2: Identifique las diferencias clave entre el presente y el futuro preferido

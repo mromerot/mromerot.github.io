@@ -185,14 +185,26 @@ sidebar:
   contents:
   - text: Bases de datos con IA
     href: cyt/bases-datos-ia.qmd
-  - text: Ciencia reproducible
-    href: cyt/cienciareproduc.qmd
-  - text: Ciencia transdisciplinar
-    href: cyt/transdisciplina.qmd
-  - text: Código abierto, GitHub e innovación en GRD
-    href: cyt/github-innovacion-grd.qmd
-  - text: Desarrollo tecnológico e innovación
-    href: cyt/desarrollo-tecnologico.qmd
+  - section: Enfoques de ciencia
+    href: cyt/enfoques-ciencia/index.qmd
+    contents:
+    - text: Ciencia reproducible
+      href: cyt/cienciareproduc.qmd
+    - text: Ciencia transdisciplinar
+      href: cyt/transdisciplina.qmd
+    - text: Interfaz ciencia-política-sociedad
+      href: cyt/interfaz-cps.qmd
+  - section: Tecnología e innovación
+    href: cyt/tecnologia-innovacion/index.qmd
+    contents:
+    - text: Código abierto, GitHub e innovación en GRD
+      href: cyt/github-innovacion-grd.qmd
+    - text: Desarrollo tecnológico e innovación
+      href: cyt/desarrollo-tecnologico.qmd
+    - text: Nivel de Madurez Tecnológica (TRL)
+      href: cyt/trl.qmd
+    - text: Transferencia de conocimiento y tecnologías
+      href: cyt/transferencia.qmd
   - section: Escritura y publicación académica
     href: cyt/escrituraypublicacionacademica/index.qmd
     contents:
@@ -204,57 +216,54 @@ sidebar:
       href: cyt/escrituraypublicacionacademica/revisiones.qmd
     - text: Typst
       href: cyt/escrituraypublicacionacademica/typst.qmd
-  - section: Futures toolkit
-    href: cyt/futures-toolkit/index.qmd
+  - section: Prospectiva
+    href: cyt/prospectiva/index.qmd
     contents:
-    - text: Futures Toolkit (inicio)
+    - text: Prospectiva de CTeI
+      href: cyt/prospectiva-ctei.qmd
+    - section: Futures toolkit
       href: cyt/futures-toolkit/index.qmd
-    - text: Herramientas y rutas de un vistazo
-      href: cyt/futures-toolkit/herramientas-y-rutas.qmd
-    - text: Las siete rutas
-      href: cyt/futures-toolkit/rutas.qmd
-    - text: Delphi
-      href: cyt/futures-toolkit/delphi.qmd
-    - text: Siete preguntas
-      href: cyt/futures-toolkit/siete-preguntas.qmd
-    - text: Escaneo del horizonte
-      href: cyt/futures-toolkit/escaneo-horizonte.qmd
-    - text: Tres horizontes
-      href: cyt/futures-toolkit/tres-horizontes.qmd
-    - text: Mapeo de impulsores
-      href: cyt/futures-toolkit/mapeo-impulsores.qmd
-    - text: FODA
-      href: cyt/futures-toolkit/foda.qmd
-    - text: Escenarios
-      href: cyt/futures-toolkit/escenarios.qmd
-    - text: Construcción de visión
-      href: cyt/futures-toolkit/vision.qmd
-    - text: Ruedas del futuro
-      href: cyt/futures-toolkit/ruedas-futuro.qmd
-    - text: Pruebas de estrés de políticas
-      href: cyt/futures-toolkit/pruebas-estres.qmd
-    - text: Hojas de ruta
-      href: cyt/futures-toolkit/hojas-ruta.qmd
-    - text: Retroproyección (backcasting)
-      href: cyt/futures-toolkit/backcasting.qmd
-    - text: Ampliar la participación
-      href: cyt/futures-toolkit/participacion.qmd
-    - text: Futuros experienciales
-      href: cyt/futures-toolkit/futuros-experienciales.qmd
-    - text: Otros enfoques de escenarios
-      href: cyt/futures-toolkit/otros-escenarios.qmd
-    - text: Glosario
-      href: cyt/futures-toolkit/glosario.qmd
-  - text: Interfaz ciencia-política-sociedad
-    href: cyt/interfaz-cps.qmd
+      contents:
+      - text: Futures Toolkit (inicio)
+        href: cyt/futures-toolkit/index.qmd
+      - text: Herramientas y rutas de un vistazo
+        href: cyt/futures-toolkit/herramientas-y-rutas.qmd
+      - text: Las siete rutas
+        href: cyt/futures-toolkit/rutas.qmd
+      - text: Delphi
+        href: cyt/futures-toolkit/delphi.qmd
+      - text: Siete preguntas
+        href: cyt/futures-toolkit/siete-preguntas.qmd
+      - text: Escaneo del horizonte
+        href: cyt/futures-toolkit/escaneo-horizonte.qmd
+      - text: Tres horizontes
+        href: cyt/futures-toolkit/tres-horizontes.qmd
+      - text: Mapeo de impulsores
+        href: cyt/futures-toolkit/mapeo-impulsores.qmd
+      - text: FODA
+        href: cyt/futures-toolkit/foda.qmd
+      - text: Escenarios
+        href: cyt/futures-toolkit/escenarios.qmd
+      - text: Construcción de visión
+        href: cyt/futures-toolkit/vision.qmd
+      - text: Ruedas del futuro
+        href: cyt/futures-toolkit/ruedas-futuro.qmd
+      - text: Pruebas de estrés de políticas
+        href: cyt/futures-toolkit/pruebas-estres.qmd
+      - text: Hojas de ruta
+        href: cyt/futures-toolkit/hojas-ruta.qmd
+      - text: Retroproyección (backcasting)
+        href: cyt/futures-toolkit/backcasting.qmd
+      - text: Ampliar la participación
+        href: cyt/futures-toolkit/participacion.qmd
+      - text: Futuros experienciales
+        href: cyt/futures-toolkit/futuros-experienciales.qmd
+      - text: Otros enfoques de escenarios
+        href: cyt/futures-toolkit/otros-escenarios.qmd
+      - text: Glosario
+        href: cyt/futures-toolkit/glosario.qmd
   - text: Modelo nacional de medición
     href: cyt/modelo-medicion.qmd
-  - text: Nivel de Madurez Tecnológica (TRL)
-    href: cyt/trl.qmd
-  - text: Prospectiva de CTeI
-    href: cyt/prospectiva-ctei.qmd
-  - text: Transferencia de conocimiento y tecnologías
-    href: cyt/transferencia.qmd
 - section: Educación
   href: educacion/index.qmd
   contents:

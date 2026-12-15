@@ -299,6 +299,7 @@ iconos_tarjetas:
     - {icono: arrow-left-right, palabras: [transferencia]}
     - {icono: messages-square, palabras: [interfaz ciencia]}
     - {icono: blend, palabras: [transdisciplina]}
+    - {icono: microscope, palabras: [enfoques de ciencia]}
     - {icono: repeat, palabras: [reproducib]}
     - {icono: git-branch, palabras: [codigo abierto]}
     - {icono: rocket, palabras: [desarrollo tecnologico]}

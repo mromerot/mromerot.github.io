@@ -112,41 +112,47 @@ project:
     - file: ciencia-tecnologia.md
       children:
         - file: ciencia-tecnologia/bases-datos-ia.md
-        - file: ciencia-tecnologia/cienciareproduc.md
-        - file: ciencia-tecnologia/transdisciplina.md
-        - file: ciencia-tecnologia/github-innovacion-grd.ipynb
-        - file: ciencia-tecnologia/desarrollo-tecnologico.md
+        - file: ciencia-tecnologia/enfoques-ciencia.md
+          children:
+            - file: ciencia-tecnologia/enfoques-ciencia/cienciareproduc.md
+            - file: ciencia-tecnologia/enfoques-ciencia/transdisciplina.md
+            - file: ciencia-tecnologia/enfoques-ciencia/interfaz-cps.md
+        - file: ciencia-tecnologia/tecnologia-innovacion.md
+          children:
+            - file: ciencia-tecnologia/tecnologia-innovacion/github-innovacion-grd.ipynb
+            - file: ciencia-tecnologia/tecnologia-innovacion/desarrollo-tecnologico.md
+            - file: ciencia-tecnologia/tecnologia-innovacion/trl.md
+            - file: ciencia-tecnologia/tecnologia-innovacion/transferencia.md
         - file: ciencia-tecnologia/escrituraypublicacionacademica.md
           children:
             - file: ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica.md
             - file: ciencia-tecnologia/escrituraypublicacionacademica/parrafos.md
             - file: ciencia-tecnologia/escrituraypublicacionacademica/revisiones.md
             - file: ciencia-tecnologia/escrituraypublicacionacademica/typst.md
-        - file: ciencia-tecnologia/futures-toolkit.md
+        - file: ciencia-tecnologia/prospectiva.md
           children:
-            - file: ciencia-tecnologia/futures-toolkit/herramientas-y-rutas.md
-            - file: ciencia-tecnologia/futures-toolkit/rutas.md
-            - file: ciencia-tecnologia/futures-toolkit/delphi.md
-            - file: ciencia-tecnologia/futures-toolkit/siete-preguntas.md
-            - file: ciencia-tecnologia/futures-toolkit/escaneo-horizonte.md
-            - file: ciencia-tecnologia/futures-toolkit/tres-horizontes.md
-            - file: ciencia-tecnologia/futures-toolkit/mapeo-impulsores.md
-            - file: ciencia-tecnologia/futures-toolkit/foda.md
-            - file: ciencia-tecnologia/futures-toolkit/escenarios.md
-            - file: ciencia-tecnologia/futures-toolkit/vision.md
-            - file: ciencia-tecnologia/futures-toolkit/ruedas-futuro.md
-            - file: ciencia-tecnologia/futures-toolkit/pruebas-estres.md
-            - file: ciencia-tecnologia/futures-toolkit/hojas-ruta.md
-            - file: ciencia-tecnologia/futures-toolkit/backcasting.md
-            - file: ciencia-tecnologia/futures-toolkit/participacion.md
-            - file: ciencia-tecnologia/futures-toolkit/futuros-experienciales.md
-            - file: ciencia-tecnologia/futures-toolkit/otros-escenarios.md
-            - file: ciencia-tecnologia/futures-toolkit/glosario.md
-        - file: ciencia-tecnologia/interfaz-cps.md
+            - file: ciencia-tecnologia/prospectiva/prospectiva-ctei.md
+            - file: ciencia-tecnologia/prospectiva/futures-toolkit.md
+              children:
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/herramientas-y-rutas.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/rutas.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/delphi.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/foda.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/escenarios.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/vision.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/backcasting.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/participacion.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/otros-escenarios.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit/glosario.md
         - file: ciencia-tecnologia/modelo-medicion.md
-        - file: ciencia-tecnologia/trl.md
-        - file: ciencia-tecnologia/prospectiva-ctei.md
-        - file: ciencia-tecnologia/transferencia.md
     - file: educacion.md
       children:
         - file: educacion/entrenador-socratico.md

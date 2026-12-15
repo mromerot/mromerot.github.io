@@ -52,7 +52,7 @@ Al menos 4 a 5 horas para el taller, posiblemente divididas en varias sesiones. 
 ### Cómo incluir más perspectivas
 
 - Los escenarios están entre las herramientas de futuros más atractivas y, bien hechos, pueden funcionar con un abanico amplio de grupos de participantes, incluso en ejercicios de participación pública.
-- Use técnicas [experienciales](/ciencia-tecnologia/futures-toolkit/futuros-experienciales) para dar vida a sus escenarios y ayudar a grupos de fuera de su organización a involucrarse con ellos. Sus respuestas podrían informar su proceso de futuros más amplio.
+- Use técnicas [experienciales](/ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales) para dar vida a sus escenarios y ayudar a grupos de fuera de su organización a involucrarse con ellos. Sus respuestas podrían informar su proceso de futuros más amplio.
 
 (el-enfoque)=
 ### El enfoque
@@ -65,7 +65,7 @@ Ningún escenario futuro se hará realidad por completo, pero es probable que s�
 
 Los escenarios deben situarse a una distancia razonable en el futuro: al menos cinco años, aunque por lo general un mínimo de 10 a 20 años.
 
-Hay distintas formas de crear escenarios. En esta herramienta describimos el enfoque de la matriz de escenarios de 2 × 2, pero en otra parte de la caja de herramientas encontrará dos enfoques alternativos: los [escenarios morfológicos y los arquetipos de escenarios](/ciencia-tecnologia/futures-toolkit/otros-escenarios). Necesitará como insumo para la herramienta de escenarios una lista de impulsores importantes y muy inciertos (las incertidumbres críticas), obtenida con la herramienta de [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores).
+Hay distintas formas de crear escenarios. En esta herramienta describimos el enfoque de la matriz de escenarios de 2 × 2, pero en otra parte de la caja de herramientas encontrará dos enfoques alternativos: los [escenarios morfológicos y los arquetipos de escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/otros-escenarios). Necesitará como insumo para la herramienta de escenarios una lista de impulsores importantes y muy inciertos (las incertidumbres críticas), obtenida con la herramienta de [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores).
 
 (hay-cinco-pasos)=
 #### Hay cinco pasos
@@ -141,7 +141,7 @@ Cuatro cuadrados de colores que forman uno más grande. El eje vertical central 
 
 (Tiempo estimado para completar este ejercicio: 80 a 120 minutos).
 
-Los participantes deben llenar cada cuadrante (recordando incluir los resultados de su [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) y de otras investigaciones), considerando:
+Los participantes deben llenar cada cuadrante (recordando incluir los resultados de su [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) y de otras investigaciones), considerando:
 
 - ¿Cuáles son algunas de las características clave de cada futuro?
 - ¿En qué sería diferente la vida de la de hoy? Piense con la mayor amplitud posible: ¿qué pasa con el trabajo, los desplazamientos, la educación, el ocio, las compras, la economía, la política, el ambiente y el clima, las relaciones internacionales? ¿Qué más?
@@ -173,12 +173,12 @@ Para cada escenario futuro:
 
 Después del taller, tendrá que redactar los cuatro escenarios para poder compartirlos. Puede ser una narrativa breve, o puede querer hacer más trabajo para añadir detalle. En el ejemplo de *Net Zero Society*, los escenarios se usaron como punto de partida para un conjunto de modelos cuantitativos.
 
-Para dar vida a sus escenarios y ayudar a las personas a involucrarse con ellos, podría usar algunos de los métodos de [futuros experienciales](/ciencia-tecnologia/futures-toolkit/futuros-experienciales), como los relatos, los titulares de prensa o "Un día en la vida de". En el proyecto de [prospectiva *Net Zero Society*](https://www.gov.uk/government/publications/net-zero-society-scenarios-and-pathways--2), los escenarios se usaron como base de un ejercicio de participación pública.
+Para dar vida a sus escenarios y ayudar a las personas a involucrarse con ellos, podría usar algunos de los métodos de [futuros experienciales](/ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales), como los relatos, los titulares de prensa o "Un día en la vida de". En el proyecto de [prospectiva *Net Zero Society*](https://www.gov.uk/government/publications/net-zero-society-scenarios-and-pathways--2), los escenarios se usaron como base de un ejercicio de participación pública.
 
 (siguientes-pasos)=
 ### Siguientes pasos
 
-Los escenarios suelen usarse como parte de un proceso de futuros más amplio. Por ejemplo, pueden ser la base de las [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres).
+Los escenarios suelen usarse como parte de un proceso de futuros más amplio. Por ejemplo, pueden ser la base de las [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres).
 
 Según el objeto del ejercicio, puede considerar uno o ambos de los siguientes: entender los impactos en los actores e identificar las principales recomendaciones y temas.
 
@@ -190,7 +190,7 @@ Piense en qué significa cada escenario para sus actores. Algunas preguntas que 
 Dadas las características y condiciones de cada futuro…
 
 - ¿Qué significa esto para usted, sus actores y su política o estrategia?
-- Considere las características en formato [FODA](/ciencia-tecnologia/futures-toolkit/foda):
+- Considere las características en formato [FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda):
    - ¿Cuáles son nuestras fortalezas en política o estrategia para este futuro?
    - ¿Cuáles son nuestras debilidades en política o estrategia para este futuro?
    - ¿Cuáles son las oportunidades que la política o estrategia debe facilitar?
@@ -204,9 +204,9 @@ Este paso tiende el puente entre el futuro descrito en cada escenario y el reto 
 - Suponga que está en este futuro.
 - A partir de esta conversación, ¿qué tres recomendaciones haría para asegurar que la política o estrategia cumpla sus objetivos?
 
-En esta etapa puede aplicar la herramienta de [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres).
+En esta etapa puede aplicar la herramienta de [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres).
 
-Puede usar estas recomendaciones como insumo de un ejercicio de [Hojas de ruta](/ciencia-tecnologia/futures-toolkit/hojas-ruta).
+Puede usar estas recomendaciones como insumo de un ejercicio de [Hojas de ruta](/ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta).
 
 (estudio-de-caso-2)=
 ### Estudio de caso

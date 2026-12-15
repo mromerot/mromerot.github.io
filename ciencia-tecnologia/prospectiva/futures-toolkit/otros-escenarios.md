@@ -11,7 +11,7 @@ La matriz clásica de 2 × 2 que se describe en la caja de herramientas es solo 
 (arquetipos-de-escenarios)=
 ### Arquetipos de escenarios
 
-En lugar de explorar incertidumbres críticas como en la [matriz de escenarios de 2 × 2](/ciencia-tecnologia/futures-toolkit/escenarios), este enfoque usa cuatro "arquetipos" de escenarios estándar, cada uno con ganadores y perdedores. Los arquetipos tienden a los extremos; tendrá que desarrollar descripciones de ellos para su proyecto particular mediante talleres, identificando en cada uno tanto las oportunidades como las amenazas:
+En lugar de explorar incertidumbres críticas como en la [matriz de escenarios de 2 × 2](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios), este enfoque usa cuatro "arquetipos" de escenarios estándar, cada uno con ganadores y perdedores. Los arquetipos tienden a los extremos; tendrá que desarrollar descripciones de ellos para su proyecto particular mediante talleres, identificando en cada uno tanto las oportunidades como las amenazas:
 
 1. **"Crecimiento continuo":** la continuación del rumbo habitual, de lo que vemos ocurrir hoy a nuestro alrededor, prolongado hacia el futuro.
 2. **"Declive y colapso":** un futuro en el que muchos de nuestros supuestos sobre cómo funciona el mundo dejan de ser ciertos. Por lo general, toma los temores presentes en la sociedad de hoy y los desarrolla. El crecimiento se convierte en recesión y luego en depresión; los problemas ambientales se vuelven desastrosos; la alta tecnología nos lleva a una nueva edad oscura.
@@ -41,7 +41,7 @@ Dator, Jim. (2009). [Alternative futures at the Manoa School](https://www.resear
 
 El "análisis morfológico" es un enfoque sistemático para explorar la compatibilidad y la convergencia de distintos estados finales.
 
-A partir del trabajo de [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) y de [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores), realice un ejercicio de ejes de incertidumbre como se describe en la herramienta de [escenarios con matriz de 2 × 2](/ciencia-tecnologia/futures-toolkit/escenarios). Debería terminar con un conjunto de incertidumbres críticas que describan dos estados finales posibles, extremos pero plausibles, en el horizonte temporal con el que trabaja:
+A partir del trabajo de [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) y de [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores), realice un ejercicio de ejes de incertidumbre como se describe en la herramienta de [escenarios con matriz de 2 × 2](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios). Debería terminar con un conjunto de incertidumbres críticas que describan dos estados finales posibles, extremos pero plausibles, en el horizonte temporal con el que trabaja:
 
 ```{figure} images/Image_Pg_110.svg
 Imagen que ilustra los ejes de incertidumbre con tres recuadros, rotulados "Incertidumbre número 1", "Incertidumbre número 2" e "Incertidumbre número 3". De cada recuadro sale una flecha a cada lado, que apunta a "Estado final A en 2030" a la izquierda y a "Estado final B en 2030" a la derecha.

@@ -292,7 +292,7 @@ Para la **estrategia de CTeI en GRD**, la matriz puede convertirse en un indicad
 3. **Estado del arte.** Leer las preguntas fundamentales del informe del estado de la CTeI (sección 4.6) y la revisión de Sun et al. (2020) (1 hora y media).
 4. **Profundiza.** Elegir un subproceso con brecha (por ejemplo, M3) y revisar sus publicaciones en `asignacion_colombia_2026-12-02.csv` y los documentos mundiales de su fila en `ejemplos_mundo.csv` (2 horas).
 
-**Ver también:** [Tecnologías e innovaciones](/desastres/cienciaytecnologia/tecnologias-innovaciones) · [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/prioridades-enfoques-principios) · [30 innovaciones para la reducción del riesgo](/desastres/cienciaytecnologia/innovaciones-rrd) · [Prospectiva de CTeI](/ciencia-tecnologia/prospectiva-ctei) · [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct).
+**Ver también:** [Tecnologías e innovaciones](/desastres/cienciaytecnologia/tecnologias-innovaciones) · [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/prioridades-enfoques-principios) · [30 innovaciones para la reducción del riesgo](/desastres/cienciaytecnologia/innovaciones-rrd) · [Prospectiva de CTeI](/ciencia-tecnologia/prospectiva/prospectiva-ctei) · [Hoja de ruta de ciencia y tecnología](/desastres/cienciaytecnologia/hoja-de-ruta-ct).
 
 (conclusiones)=
 ## Conclusiones

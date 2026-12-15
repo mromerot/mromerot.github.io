@@ -11,62 +11,62 @@ lang: es
 
 **¿QUÉ está cambiando?**
 
-**[Delphi](/ciencia-tecnologia/futures-toolkit/delphi)**
+**[Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi)**
 
 Una herramienta de preguntas estructuradas que se usa para recoger la opinión de un panel de expertos en la materia mediante varias rondas de cuestionarios.
 
-**[Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas)**
+**[Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas)**
 
 Una técnica de entrevista estructurada para recoger las percepciones estratégicas de un abanico de actores internos y externos.
 
-**[Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte)**
+**[Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte)**
 
 La recopilación sistemática de percepciones sobre tendencias emergentes y señales débiles de cambio para identificar posibles amenazas, riesgos y oportunidades.
 
-**[Tres horizontes](/ciencia-tecnologia/futures-toolkit/tres-horizontes)**
+**[Tres horizontes](/ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes)**
 
 Le ayuda a explorar tanto el presente y sus limitaciones como distintos futuros posibles.
 
-**[Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores)**
+**[Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores)**
 
 Registra las tendencias y ordena en un mapa lo encontrado para ver cuáles son las más importantes de abordar.
 
 **¿Y QUÉ significa para nuestros futuros?**
 
-**[Análisis FODA](/ciencia-tecnologia/futures-toolkit/foda)**
+**[Análisis FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda)**
 
 Identifica las fortalezas, oportunidades, debilidades y amenazas pertinentes de una política, un tema o un acontecimiento.
 
-**[Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios)**
+**[Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios)**
 
 Relatos convincentes sobre un abanico de futuros posibles distintos, que ayudan a las personas a entender cómo se sentiría vivir en ellos y qué significarán para usted, sus actores y su política o estrategia.
 
-**[Construcción de visión](/ciencia-tecnologia/futures-toolkit/vision)**
+**[Construcción de visión](/ciencia-tecnologia/prospectiva/futures-toolkit/vision)**
 
 Puede usarse para crear una visión común y positiva del futuro, un conjunto de objetivos comunes para un proyecto, y para describir cómo sería el futuro si se lograran esos objetivos.
 
-**[Ruedas del futuro](/ciencia-tecnologia/futures-toolkit/ruedas-futuro)**
+**[Ruedas del futuro](/ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro)**
 
 Un método de lluvia de ideas estructurada que le ayuda a identificar y mapear conexiones, causalidades e impactos.
 
 **¿Y AHORA QUÉ hacemos?**
 
-**[Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres)**
+**[Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres)**
 
 Un método para poner a prueba opciones de política, estrategia o proyecto frente a un conjunto de escenarios, tendencias o acontecimientos futuros, y ver qué tan bien resisten ante un abanico de condiciones externas posibles.
 
-**[Hojas de ruta](/ciencia-tecnologia/futures-toolkit/hojas-ruta)**
+**[Hojas de ruta](/ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta)**
 
 Representaciones estructuradas de las etapas que conducen a una meta estratégica o a un futuro preferido.
 
-**[Retroproyección (*backcasting*)](/ciencia-tecnologia/futures-toolkit/backcasting)**
+**[Retroproyección (*backcasting*)](/ciencia-tecnologia/prospectiva/futures-toolkit/backcasting)**
 
 Una herramienta para determinar los pasos que deben darse para llegar a un futuro preferido. Es una forma de superar el "sesgo del presente" en nuestra manera de planificar.
 
 (las-rutas-de-un-vistazo)=
 ## Las rutas de un vistazo
 
-Las siete [rutas](/ciencia-tecnologia/futures-toolkit/rutas) sugieren formas de combinar las herramientas para distintos propósitos, aunque no son prescriptivas.
+Las siete [rutas](/ciencia-tecnologia/prospectiva/futures-toolkit/rutas) sugieren formas de combinar las herramientas para distintos propósitos, aunque no son prescriptivas.
 
 Son:
 

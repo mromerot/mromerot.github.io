@@ -16,7 +16,7 @@
 
 - generador: ciencia-tecnologia/data/github-grd/resumen_visual/construir_github.py
   args: ["{base}", "{tmp}/github.html"]
-  salidas: {github.html: ciencia-tecnologia/_github-resumen-visual.html}
+  salidas: {github.html: ciencia-tecnologia/tecnologia-innovacion/_github-resumen-visual.html}
 
 - generador: ciencia-tecnologia/data/escritura/resumen_visual/construir_escritura.py
   args: ["{base}", "{tmp}/escritura.html"]
@@ -32,9 +32,9 @@
   pdf: [ciencia-tecnologia/escrituraypublicacionacademica/typst-cheatsheet.pdf]
 
 - generador: ciencia-tecnologia/data/prospectiva/resumen_visual/construir_prospectiva.py
-  antes: [["ciencia-tecnologia/data/prospectiva/resumen_visual/datos.py", "{raiz}/ciencia-tecnologia/prospectiva-ctei.md"]]
+  antes: [["ciencia-tecnologia/data/prospectiva/resumen_visual/datos.py", "{raiz}/ciencia-tecnologia/prospectiva/prospectiva-ctei.md"]]
   args: ["{base}", "{tmp}/prospectiva.html"]
-  salidas: {prospectiva.html: ciencia-tecnologia/_prospectiva-resumen-visual.html}
+  salidas: {prospectiva.html: ciencia-tecnologia/prospectiva/_prospectiva-resumen-visual.html}
 
 - generador: ciencia-tecnologia/data/prospectiva/linea_tiempo/construir_linea_tiempo.py
   args: ["{tmp}/linea.html"]

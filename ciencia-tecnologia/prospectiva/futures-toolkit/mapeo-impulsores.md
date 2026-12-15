@@ -6,7 +6,7 @@ lang: es
 
 <!-- Migrado de MR-Web: cyt/futures-toolkit/mapeo-impulsores.qmd → ciencia-tecnologia/futures-toolkit/mapeo-impulsores.md (scripts/qmd_a_myst.py) -->
 
-El mapeo de impulsores toma las fuerzas de cambio que recogió en el [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) y las ordena según una clasificación como PESTLE, para asegurarse de haber captado impulsores en las áreas pertinentes. Luego ubica lo encontrado en un mapa para ver cuáles son los más importantes de abordar.
+El mapeo de impulsores toma las fuerzas de cambio que recogió en el [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) y las ordena según una clasificación como PESTLE, para asegurarse de haber captado impulsores en las áreas pertinentes. Luego ubica lo encontrado en un mapa para ver cuáles son los más importantes de abordar.
 
 (usela-para)=
 ### Úsela para…
@@ -115,8 +115,8 @@ La misma matriz del gráfico anterior, con los cuadrantes rotulados así: "Prior
 
 Dependerán del lugar que ocupe este taller en su proceso de futuros general.
 
-- **Si es la primera parte de un ejercicio de escenarios**, como en la [Ruta 4](/ciencia-tecnologia/futures-toolkit/rutas). En este caso, puede concentrarse en el cuadrante superior derecho, donde ubicó los impulsores muy inciertos y estratégicamente importantes para su área de política. Los impulsores de este cuadrante se llaman incertidumbres críticas. Usará estos impulsores como insumo de la primera etapa del ejercicio de [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios), en la que elige sus "ejes de incertidumbre". Estos le ayudan a construir un conjunto de escenarios de futuros distintos para explorar formas alternativas en que podría tener que desarrollarse el área de política.
-- **Si es la primera parte de un taller de construcción de visión**, como en la [Ruta 2](/ciencia-tecnologia/futures-toolkit/rutas). Aquí, concéntrese en el cuadrante superior izquierdo, donde ubicó los impulsores estratégicamente importantes para su área de política y con un desenlace cierto. Son impulsores que ya deberían estar cambiando el entorno de políticas de formas claras y predecibles. Puede usar la [Construcción de visión](/ciencia-tecnologia/futures-toolkit/vision) para describir resultados positivos al abordar estos impulsores.
+- **Si es la primera parte de un ejercicio de escenarios**, como en la [Ruta 4](/ciencia-tecnologia/prospectiva/futures-toolkit/rutas). En este caso, puede concentrarse en el cuadrante superior derecho, donde ubicó los impulsores muy inciertos y estratégicamente importantes para su área de política. Los impulsores de este cuadrante se llaman incertidumbres críticas. Usará estos impulsores como insumo de la primera etapa del ejercicio de [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios), en la que elige sus "ejes de incertidumbre". Estos le ayudan a construir un conjunto de escenarios de futuros distintos para explorar formas alternativas en que podría tener que desarrollarse el área de política.
+- **Si es la primera parte de un taller de construcción de visión**, como en la [Ruta 2](/ciencia-tecnologia/prospectiva/futures-toolkit/rutas). Aquí, concéntrese en el cuadrante superior izquierdo, donde ubicó los impulsores estratégicamente importantes para su área de política y con un desenlace cierto. Son impulsores que ya deberían estar cambiando el entorno de políticas de formas claras y predecibles. Puede usar la [Construcción de visión](/ciencia-tecnologia/prospectiva/futures-toolkit/vision) para describir resultados positivos al abordar estos impulsores.
 
 (necesita-ahorrar-tiempo)=
 ### ¿Necesita ahorrar tiempo?

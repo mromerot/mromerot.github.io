@@ -170,4 +170,4 @@ Algunas recomendaciones para proyectos de ciencia y tecnología en gestión del 
 (en-este-sitio)=
 ### En este sitio
 
-- [Gestión de tecnología e innovación](/gestion-proyectos/gestiontecnologiainnovacion) · [Innovación](/gestion-proyectos/innovacion) · [Interfaz ciencia-política-sociedad](/ciencia-tecnologia/interfaz-cps) · [Código abierto, GitHub e innovación en GRD](https://mromerot.github.io/web/cyt/github-innovacion-grd.html)
+- [Gestión de tecnología e innovación](/gestion-proyectos/gestiontecnologiainnovacion) · [Innovación](/gestion-proyectos/innovacion) · [Interfaz ciencia-política-sociedad](/ciencia-tecnologia/enfoques-ciencia/interfaz-cps) · [Código abierto, GitHub e innovación en GRD](https://mromerot.github.io/web/cyt/github-innovacion-grd.html)

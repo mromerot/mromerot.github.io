@@ -81,7 +81,7 @@ Presentar la visión.
 
 (Tiempo estimado para completar este ejercicio: 20 minutos).
 
-Presente los productos de trabajos previos pertinentes, como el [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte) o las [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas).
+Presente los productos de trabajos previos pertinentes, como el [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte) o las [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas).
 
 (paso-2-describa-la-vision-del-exito-identifique-las-diferencias-clave-entre-el-presente-y-el-futuro-ideal)=
 ### Paso 2: Describa la visión del éxito: identifique las diferencias clave entre el presente y el futuro ideal
@@ -100,7 +100,7 @@ Podría hacerlo pidiendo a los participantes que imaginen que son miembros del e
 - ¿Hay algo que todavía debamos abordar?
 - ¿Cuáles son los retos que enfrentamos ahora?
 
-Si tiene tiempo, las técnicas [experienciales](/ciencia-tecnologia/futures-toolkit/futuros-experienciales) son útiles aquí, como crear algunos titulares de prensa para dar vida a la visión.
+Si tiene tiempo, las técnicas [experienciales](/ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales) son útiles aquí, como crear algunos titulares de prensa para dar vida a la visión.
 
 Compare lo que han desarrollado los participantes:
 

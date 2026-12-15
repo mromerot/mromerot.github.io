@@ -53,41 +53,41 @@ Nos centramos en cómo pueden aplicarse estas herramientas a las políticas o a 
 - [Asegurar el impacto](#asegurar-el-impacto)
 - [Facilitación para los futuros](#facilitacion-para-los-futuros)
 - [Cómo orientarse en la caja de herramientas](#como-orientarse-en-la-caja-de-herramientas)
-- [Las herramientas de un vistazo](/ciencia-tecnologia/futures-toolkit/herramientas-y-rutas#las-herramientas-de-futuros-de-un-vistazo)
-- [Las rutas de un vistazo](/ciencia-tecnologia/futures-toolkit/herramientas-y-rutas#las-rutas-de-un-vistazo)
+- [Las herramientas de un vistazo](/ciencia-tecnologia/prospectiva/futures-toolkit/herramientas-y-rutas#las-herramientas-de-futuros-de-un-vistazo)
+- [Las rutas de un vistazo](/ciencia-tecnologia/prospectiva/futures-toolkit/herramientas-y-rutas#las-rutas-de-un-vistazo)
 
 (las-herramientas)=
 ## Las herramientas
 
 **¿QUÉ está cambiando?**
 
-- [Delphi](/ciencia-tecnologia/futures-toolkit/delphi)
-- [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas)
-- [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte)
-- [Tres horizontes](/ciencia-tecnologia/futures-toolkit/tres-horizontes)
-- [Mapeo de impulsores](/ciencia-tecnologia/futures-toolkit/mapeo-impulsores)
+- [Delphi](/ciencia-tecnologia/prospectiva/futures-toolkit/delphi)
+- [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas)
+- [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte)
+- [Tres horizontes](/ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes)
+- [Mapeo de impulsores](/ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores)
 
 **¿Y QUÉ significa para nuestros futuros?**
 
-- [FODA](/ciencia-tecnologia/futures-toolkit/foda)
-- [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios)
-- [Construcción de visión](/ciencia-tecnologia/futures-toolkit/vision)
-- [Ruedas del futuro](/ciencia-tecnologia/futures-toolkit/ruedas-futuro)
+- [FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda)
+- [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios)
+- [Construcción de visión](/ciencia-tecnologia/prospectiva/futures-toolkit/vision)
+- [Ruedas del futuro](/ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro)
 
 **¿Y AHORA QUÉ hacemos?**
 
-- [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres)
-- [Hojas de ruta](/ciencia-tecnologia/futures-toolkit/hojas-ruta)
-- [Retroproyección (*backcasting*)](/ciencia-tecnologia/futures-toolkit/backcasting)
+- [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres)
+- [Hojas de ruta](/ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta)
+- [Retroproyección (*backcasting*)](/ciencia-tecnologia/prospectiva/futures-toolkit/backcasting)
 
 (materiales-adicionales)=
 ## Materiales adicionales
 
-- [Ampliar la participación en los futuros](/ciencia-tecnologia/futures-toolkit/participacion)
-- [Técnicas de futuros experienciales](/ciencia-tecnologia/futures-toolkit/futuros-experienciales)
-- [Otros enfoques para construir escenarios](/ciencia-tecnologia/futures-toolkit/otros-escenarios)
-- [Glosario](/ciencia-tecnologia/futures-toolkit/glosario)
-- [Agradecimientos](/ciencia-tecnologia/futures-toolkit/glosario#futures-agradecimientos)
+- [Ampliar la participación en los futuros](/ciencia-tecnologia/prospectiva/futures-toolkit/participacion)
+- [Técnicas de futuros experienciales](/ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales)
+- [Otros enfoques para construir escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/otros-escenarios)
+- [Glosario](/ciencia-tecnologia/prospectiva/futures-toolkit/glosario)
+- [Agradecimientos](/ciencia-tecnologia/prospectiva/futures-toolkit/glosario#futures-agradecimientos)
 
 (enlaces-externos)=
 ## Enlaces externos
@@ -151,7 +151,7 @@ Tendrá consideraciones prácticas: ¿cuánto tiempo y presupuesto tiene? ¿Qué
 
 La diversidad de opiniones y perspectivas dará un resultado más robusto, así que en cualquier ejercicio de futuros debe procurar involucrar a un grupo lo más diverso posible. Además de recurrir a expertos en políticas, académicos y de la industria, piense en a quién afectará su trabajo (ahora y en el futuro) y en cómo podría representarse su perspectiva en él. Piense también en qué podría verse afectado: por ejemplo, la biodiversidad, la seguridad global o la calidad del aire.
 
-Cuando sea posible, también puede hacer más participativa la aplicación de la herramienta. Encontrará más información en la sección [Ampliar la participación en los futuros](/ciencia-tecnologia/futures-toolkit/participacion).
+Cuando sea posible, también puede hacer más participativa la aplicación de la herramienta. Encontrará más información en la sección [Ampliar la participación en los futuros](/ciencia-tecnologia/prospectiva/futures-toolkit/participacion).
 
 Cada herramienta de la caja incluye sugerencias específicas sobre cómo incluir más perspectivas.
 
@@ -160,7 +160,7 @@ Cada herramienta de la caja incluye sugerencias específicas sobre cómo incluir
 
 El pensamiento de futuros trata sobre el cambio. Dondequiera que hay cambio, es probable que haya personas que se resistan y otras que lo apoyen. Identificar estas dinámicas favorecerá una mejor toma de decisiones y una mejor comunicación.
 
-El impacto de un proyecto de futuros suele estar en ideas nuevas, en malas ideas evitadas y en supuestos que salen a la luz con tacto y se resuelven. Demostrar después que estos impactos se deben al trabajo de futuros será difícil, pero provienen de que quienes toman las decisiones participen en el proceso, en lugar de limitarse a recibir un informe final. Piense en cómo puede involucrar a los tomadores de decisiones clave desde el principio y durante todo el proceso. Podría empezar usando las [Siete preguntas](/ciencia-tecnologia/futures-toolkit/siete-preguntas) para entrevistarlos.
+El impacto de un proyecto de futuros suele estar en ideas nuevas, en malas ideas evitadas y en supuestos que salen a la luz con tacto y se resuelven. Demostrar después que estos impactos se deben al trabajo de futuros será difícil, pero provienen de que quienes toman las decisiones participen en el proceso, en lugar de limitarse a recibir un informe final. Piense en cómo puede involucrar a los tomadores de decisiones clave desde el principio y durante todo el proceso. Podría empezar usando las [Siete preguntas](/ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas) para entrevistarlos.
 
 (facilitacion-para-los-futuros)=
 ### Facilitación para los futuros
@@ -188,7 +188,7 @@ Las personas pueden ver la misma situación de formas distintas, y celebrar o te
 
 **Sea desafiante**
 
-Necesita que las personas salgan de la mentalidad predominante. Un enfoque de lluvia de ideas, en el que nada se rechaza por demasiado extremo, suele ser un buen punto de partida. Podría, como en el Horizonte Uno de un ejercicio de [Tres horizontes](/ciencia-tecnologia/futures-toolkit/tres-horizontes), pedir a las personas que expliciten sus supuestos sobre el mundo de hoy y luego preguntar qué podría ocurrir si dejaran de ser ciertos. No se limite a lo que parece probable o aceptable.
+Necesita que las personas salgan de la mentalidad predominante. Un enfoque de lluvia de ideas, en el que nada se rechaza por demasiado extremo, suele ser un buen punto de partida. Podría, como en el Horizonte Uno de un ejercicio de [Tres horizontes](/ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes), pedir a las personas que expliciten sus supuestos sobre el mundo de hoy y luego preguntar qué podría ocurrir si dejaran de ser ciertos. No se limite a lo que parece probable o aceptable.
 
 (como-orientarse-en-la-caja-de-herramientas)=
 ### Cómo orientarse en la caja de herramientas
@@ -197,11 +197,11 @@ El "pensamiento de futuros" no es un proceso de fórmula. Para cada pregunta de 
 
 Desde esta página de inicio puede acceder a cualquiera de las secciones de la caja de herramientas.
 
-En la página [Las herramientas de un vistazo](/ciencia-tecnologia/futures-toolkit/herramientas-y-rutas) encontrará una definición breve de cada herramienta y de lo que hace, para que pueda decidir rápidamente cuál necesita. Las herramientas están ordenadas en los grupos "¿QUÉ está cambiando?", "¿Y QUÉ significa para nuestros futuros?" y "¿Y AHORA QUÉ hacemos?". No tiene que recorrerlas una por una.
+En la página [Las herramientas de un vistazo](/ciencia-tecnologia/prospectiva/futures-toolkit/herramientas-y-rutas) encontrará una definición breve de cada herramienta y de lo que hace, para que pueda decidir rápidamente cuál necesita. Las herramientas están ordenadas en los grupos "¿QUÉ está cambiando?", "¿Y QUÉ significa para nuestros futuros?" y "¿Y AHORA QUÉ hacemos?". No tiene que recorrerlas una por una.
 
-Para ayudarle a pensar qué herramientas podrían ser pertinentes para sus necesidades, hay varias [RUTAS](/ciencia-tecnologia/futures-toolkit/rutas). Son agrupaciones de herramientas para cumplir objetivos particulares, más orientadas a resultados. Puede elegir la que se ajuste a sus necesidades en la página de las siete rutas.
+Para ayudarle a pensar qué herramientas podrían ser pertinentes para sus necesidades, hay varias [RUTAS](/ciencia-tecnologia/prospectiva/futures-toolkit/rutas). Son agrupaciones de herramientas para cumplir objetivos particulares, más orientadas a resultados. Puede elegir la que se ajuste a sus necesidades en la página de las siete rutas.
 
-Si quiere desarrollar más su práctica de futuros, hay secciones sobre [técnicas de futuros experienciales](/ciencia-tecnologia/futures-toolkit/futuros-experienciales), [ampliar la participación en los futuros](/ciencia-tecnologia/futures-toolkit/participacion) y [otras formas de construir escenarios](/ciencia-tecnologia/futures-toolkit/otros-escenarios).
+Si quiere desarrollar más su práctica de futuros, hay secciones sobre [técnicas de futuros experienciales](/ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales), [ampliar la participación en los futuros](/ciencia-tecnologia/prospectiva/futures-toolkit/participacion) y [otras formas de construir escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/otros-escenarios).
 
 Hay un [Banco de recursos](https://www.gov.uk/government/publications/futures-toolkit-resources-for-government-officials) que contiene hojas de trabajo, ejemplos y plantillas para facilitar talleres. También hay un [Banco de estudios de caso](https://www.gov.uk/government/publications/futures-tools-and-methods-case-studies) con ejemplos de cómo se ha usado cada herramienta en la práctica. El Banco de recursos se actualizará con regularidad.
 

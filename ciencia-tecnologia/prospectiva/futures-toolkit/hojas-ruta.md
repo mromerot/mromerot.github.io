@@ -86,7 +86,7 @@ Presentar sus hojas de ruta.
 
 Recuerde a las personas la meta estratégica o el futuro preferido.
 
-Podría usar la herramienta [FODA](/ciencia-tecnologia/futures-toolkit/foda) o una técnica [experiencial](/ciencia-tecnologia/futures-toolkit/futuros-experienciales) para ayudar a las personas a involucrarse con la meta.
+Podría usar la herramienta [FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) o una técnica [experiencial](/ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales) para ayudar a las personas a involucrarse con la meta.
 
 (paso-2-cree-un-primer-borrador-de-la-hoja-de-ruta)=
 ### Paso 2: Cree un primer borrador de la hoja de ruta

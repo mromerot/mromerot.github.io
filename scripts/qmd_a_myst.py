@@ -400,6 +400,10 @@ def enlace(dest: str, origen: Path, destino: Path, mig: dict[str, str], copias: 
     try:
         rel = abs_.relative_to(MRWEB).as_posix()
     except ValueError:
+        # Archivo que ya está en el portal (p. ej. fuentes/cyt/data → ciencia-tecnologia/data): enlace relativo
+        # a la página de destino, para que valga aunque la página no esté en la misma carpeta que sus datos.
+        if abs_.exists() and abs_.is_relative_to(RAIZ.resolve()):
+            return quote(os.path.relpath(abs_, destino.resolve().parent).replace(os.sep, "/")) + ("#" + frag if frag else "")
         avisos.append(f"Enlace fuera de MR-Web: {dest}")
         return dest
     anc = ("#" + ancla_myst(frag)) if frag else ""

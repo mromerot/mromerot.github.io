@@ -36,7 +36,7 @@ Esta visión ampliada encaja con la **apropiación social de la CTeI**, que el g
 (tipos-de-proyecto-madurez-y-transferencia)=
 ## Tipos de proyecto, madurez y transferencia
 
-El *Documento de tipología de proyectos* (versión 6), que usa el Consejo Nacional de Beneficios Tributarios en CTeI, relaciona cada tipo de proyecto con un tramo de la escala de [madurez tecnológica (TRL)](/ciencia-tecnologia/trl). Advierte que "no existe una relación lineal entre los proyectos de I+D+i", así que la equivalencia es aproximada.
+El *Documento de tipología de proyectos* (versión 6), que usa el Consejo Nacional de Beneficios Tributarios en CTeI, relaciona cada tipo de proyecto con un tramo de la escala de [madurez tecnológica (TRL)](/ciencia-tecnologia/tecnologia-innovacion/trl). Advierte que "no existe una relación lineal entre los proyectos de I+D+i", así que la equivalencia es aproximada.
 
 <div class="bloque-html bloque-src-ciencia-tecnologia-transferencia-3"></div>
 
@@ -85,11 +85,11 @@ La guía de Minciencias recuerda la curva de **difusión de innovaciones** de Ev
 (actores)=
 ### Actores
 
-Minciencias reconoce actores del Sistema Nacional de CTeI cuya misión incluye transferir. Según su franja de madurez tecnológica (ver [el artículo sobre TRL](/ciencia-tecnologia/trl)), los principales son:
+Minciencias reconoce actores del Sistema Nacional de CTeI cuya misión incluye transferir. Según su franja de madurez tecnológica (ver [el artículo sobre TRL](/ciencia-tecnologia/tecnologia-innovacion/trl)), los principales son:
 
 <div class="bloque-html bloque-src-ciencia-tecnologia-transferencia-9"></div>
 
-A septiembre de 2022, Minciencias tenía reconocidos 69 actores de estas tipologías, entre ellos 10 CDT, según la guía de transferencia. Sus lecciones aprendidas, con el TRL de cada tecnología, están en el [artículo sobre TRL](/ciencia-tecnologia/trl#casos-colombianos).
+A septiembre de 2022, Minciencias tenía reconocidos 69 actores de estas tipologías, entre ellos 10 CDT, según la guía de transferencia. Sus lecciones aprendidas, con el TRL de cada tecnología, están en el [artículo sobre TRL](/ciencia-tecnologia/tecnologia-innovacion/trl#casos-colombianos).
 
 (spin-off-universitarias)=
 ### Spin-off universitarias
@@ -190,4 +190,4 @@ Algunas recomendaciones, derivadas de las fuentes anteriores:
 (en-este-sitio)=
 ### En este sitio
 
-- [Nivel de Madurez Tecnológica (TRL)](/ciencia-tecnologia/trl) · [Interfaz ciencia-política-sociedad](/ciencia-tecnologia/interfaz-cps) · [Gestión de tecnología e innovación](/gestion-proyectos/gestiontecnologiainnovacion)
+- [Nivel de Madurez Tecnológica (TRL)](/ciencia-tecnologia/tecnologia-innovacion/trl) · [Interfaz ciencia-política-sociedad](/ciencia-tecnologia/enfoques-ciencia/interfaz-cps) · [Gestión de tecnología e innovación](/gestion-proyectos/gestiontecnologiainnovacion)

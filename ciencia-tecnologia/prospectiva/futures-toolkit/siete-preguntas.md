@@ -127,7 +127,7 @@ Agrupe las citas dentro de cada tema según la coincidencia (u oposición) de lo
 (siguientes-pasos)=
 ### Siguientes pasos
 
-Puede usar los hallazgos de las entrevistas de Siete preguntas para sugerir áreas prioritarias para el [Escaneo del horizonte](/ciencia-tecnologia/futures-toolkit/escaneo-horizonte). También puede realizar ambas actividades en paralelo. El producto también puede usarse para informar la [Construcción de visión](/ciencia-tecnologia/futures-toolkit/vision), el [Análisis FODA](/ciencia-tecnologia/futures-toolkit/foda) o las [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres).
+Puede usar los hallazgos de las entrevistas de Siete preguntas para sugerir áreas prioritarias para el [Escaneo del horizonte](/ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte). También puede realizar ambas actividades en paralelo. El producto también puede usarse para informar la [Construcción de visión](/ciencia-tecnologia/prospectiva/futures-toolkit/vision), el [Análisis FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) o las [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres).
 
 (necesita-ahorrar-tiempo)=
 ### ¿Necesita ahorrar tiempo?

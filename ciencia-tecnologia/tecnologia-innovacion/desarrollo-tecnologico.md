@@ -83,5 +83,5 @@ La metodología, los scripts y los datos del piloto están en la carpeta de vigi
 ## Ver también
 
 - [Modelo nacional de medición](/ciencia-tecnologia/modelo-medicion)
-- [Transferencia de conocimiento y tecnologías](/ciencia-tecnologia/transferencia)
-- [Nivel de Madurez Tecnológica (TRL)](/ciencia-tecnologia/trl)
+- [Transferencia de conocimiento y tecnologías](/ciencia-tecnologia/tecnologia-innovacion/transferencia)
+- [Nivel de Madurez Tecnológica (TRL)](/ciencia-tecnologia/tecnologia-innovacion/trl)

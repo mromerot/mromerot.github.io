@@ -191,9 +191,9 @@ La DOFA tiene variantes que corrigen sus debilidades y alternativas que responde
 | **SOFT** (versión original) | Proceso participativo: cada responsable aporta asuntos con evidencia y los discute con otros | Tiempo y participación de varias unidades | Planeación de largo plazo de una organización completa | Puyt et al. (2023) |
 | **TOWS** | Cruce sistemático de cuadrantes para formular estrategias | Una DOFA ya priorizada | Siempre que la DOFA deba terminar en un plan | Weihrich (1982) |
 | **A'WOT** (DOFA + AHP) | Pesos numéricos de factores y cuadrantes mediante comparaciones por pares | Facilitación y cálculo; participantes que comparen consistentemente | Decisiones con varias alternativas y actores que deben justificar prioridades | Kurttila et al. (2000); [FODA y métodos cuantitativos](/gestion-proyectos/swot) |
-| **FODA con interrelaciones** (Futures Toolkit) | Analiza cómo se afectan los factores entre sí y conecta con el largo plazo | Un taller con sesión informativa previa | Políticas públicas y ejercicios de prospectiva | [GO-Science (2024)](/ciencia-tecnologia/futures-toolkit/foda) |
+| **FODA con interrelaciones** (Futures Toolkit) | Analiza cómo se afectan los factores entre sí y conecta con el largo plazo | Un taller con sesión informativa previa | Políticas públicas y ejercicios de prospectiva | [GO-Science (2024)](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) |
 | **PESTEL** (alternativa parcial) | Análisis profundo solo del entorno externo | Información sectorial y de contexto | Como insumo del paso 3, no como reemplazo | [PESTEL](/gestion-proyectos/pestel) |
-| **Escenarios** (alternativa) | Varios futuros posibles en lugar de una foto del presente | Más tiempo y método | Cuando el entorno es muy incierto y el horizonte largo | [Escenarios](/ciencia-tecnologia/futures-toolkit/escenarios) |
+| **Escenarios** (alternativa) | Varios futuros posibles en lugar de una foto del presente | Más tiempo y método | Cuando el entorno es muy incierto y el horizonte largo | [Escenarios](/ciencia-tecnologia/prospectiva/futures-toolkit/escenarios) |
 ```
 
 **Cuándo usar cuál.** Para un proyecto con una decisión concreta y poco tiempo, sirve la DOFA con TOWS. Para priorizar entre muchas estrategias con actores que discrepan, conviene A'WOT. Si el entorno cambia tanto que una foto del presente no basta, hacen falta escenarios, y la DOFA puede ser su punto de partida.
@@ -215,7 +215,7 @@ Pese a estas críticas, la revisión de Helms y Nixon (2010) encontró que la li
 
 - **Empresas, países e industrias.** Helms y Nixon (2010) documentan que la DOFA se extendió de las empresas al análisis de países y sectores. Además se usa en casi todos los casos de negocios para la enseñanza y como herramienta de consultores y formadores.
 - **Gestión de recursos naturales.** Kurttila et al. (2000) presentaron el método A'WOT con un caso de certificación forestal, un ejemplo temprano de la DOFA fuera de la empresa.
-- **Política pública y prospectiva.** El Futures Toolkit del Gobierno británico la incluye entre sus herramientas para identificar prioridades e incertidumbres de largo plazo ([traducción en este sitio](/ciencia-tecnologia/futures-toolkit/foda)).
+- **Política pública y prospectiva.** El Futures Toolkit del Gobierno británico la incluye entre sus herramientas para identificar prioridades e incertidumbres de largo plazo ([traducción en este sitio](/ciencia-tecnologia/prospectiva/futures-toolkit/foda)).
 - **CTeI y gestión del riesgo en Colombia.** La DOFA es de uso corriente en planes institucionales, planes de desarrollo y proyectos. Un ejemplo es la DOFA del sistema de CTeI en gestión del riesgo que se construye para la Estrategia de CTeI en GRD de la UNGRD (en preparación), organizada en cinco categorías: financiación, infraestructura científica, talento humano, gobernanza de la ciencia y producción, transferencia y apropiación del conocimiento (trabajo del autor, no publicado).
 
 **Límites de transferencia.** Lo que se transfiere es el procedimiento, no los factores: una DOFA hecha para una organización no sirve para otra, aunque trabajen en el mismo tema.
@@ -234,7 +234,7 @@ Nivel de fuente: **A** canónica, **B** de apoyo, **C** de consulta.
 | [*Exploring SWOT analysis – where are we now?*](https://doi.org/10.1108/17554251011064837) | Helms y Nixon (2010) | Revisión | A | Usos y críticas en la literatura académica | Por verificar |
 | [*SWOT analysis: It's time for a product recall*](https://doi.org/10.1016/s0024-6301(96)00095-7) | Hill y Westbrook (1997) | Artículo | B | La crítica más citada | Por verificar |
 | [*Utilizing the analytic hierarchy process (AHP) in SWOT analysis*](https://doi.org/10.1016/s1389-9341(99)00004-0) | Kurttila et al. (2000) | Artículo | B | Variante cuantitativa A'WOT | Por verificar |
-| [FODA en el Futures Toolkit](/ciencia-tecnologia/futures-toolkit/foda) | GO-Science (2024), traducción no oficial | Guía oficial | A | Taller paso a paso con interrelaciones | Abierto |
+| [FODA en el Futures Toolkit](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) | GO-Science (2024), traducción no oficial | Guía oficial | A | Taller paso a paso con interrelaciones | Abierto |
 | [FODA y métodos cuantitativos](/gestion-proyectos/swot) · [PESTEL](/gestion-proyectos/pestel) | Este sitio | Artículos | — | Ponderación y diagnóstico externo | Abierto |
 | Videos de la lista de abajo | Canales de YouTube | Video | C | Introducción rápida | Abierto |
 ```
@@ -260,7 +260,7 @@ Matriz FODA y formulación de las estrategias correspondientes al análisis.
 
 1. **Empieza aquí** (30 minutos). La infografía de este artículo y el primer video.
 2. **Fundamentos** (1 hora). Las secciones de fundamentos y del método paso a paso. Después, la versión original SOFT en Puyt et al. (2023).
-3. **Aplica** (medio día). Haz la DOFA de un proyecto real con la plantilla del tutorial, incluido el cruce TOWS. Con un grupo, sigue el taller del [Futures Toolkit](/ciencia-tecnologia/futures-toolkit/foda).
+3. **Aplica** (medio día). Haz la DOFA de un proyecto real con la plantilla del tutorial, incluido el cruce TOWS. Con un grupo, sigue el taller del [Futures Toolkit](/ciencia-tecnologia/prospectiva/futures-toolkit/foda).
 4. **Prioriza con rigor** (1 a 2 días). El método A'WOT en Kurttila et al. (2000) y en [FODA y métodos cuantitativos](/gestion-proyectos/swot).
 5. **Profundiza** (1 día). Las críticas de Hill y Westbrook (1997) y la revisión de Helms y Nixon (2010), para saber cuándo no usarla.
 

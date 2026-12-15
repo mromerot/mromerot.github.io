@@ -66,8 +66,10 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
   - los cheat sheets reescriben su PDF junto a la página.
 - **Plan Nacional de Desarrollo:** el `.md` es la fuente. `desastres/data/pnd/construir_articulo_pnd.py` reescribe solo lo que está entre `<!-- auto:pnd-… -->` y `<!-- /auto:… -->` (ejes y tablas de menciones), desde `pnd_estructura.json`.
 - **Escritura y Prospectiva:** sus resúmenes visuales leen el `.md` del portal. Tras editar la página, corre `generar_html.py`.
+- **Subgrupos de una sección** (p. ej. «Escritura y publicación académica», «Prospectiva» en Ciencia y tecnología): salen de un `section:` con `contents:` en el menú congelado (`datos/mrweb-congelado.yml`). Prospectiva (2026-12-14) no existía en MR-Web: su índice `ciencia-tecnologia/prospectiva.md` va como `cyt/prospectiva/index.qmd` en el menú congelado y en `datos/migradas.yml`.
+- **Mover páginas dentro del portal:** `git mv`, actualizar `myst.yml`, `datos/migradas.yml`, `datos/generadores.yml` y los enlaces `/sección/…`, y añadir el prefijo viejo → nuevo a `MUDANZAS` de `scripts/inyectar_js.py`, que deja una redirección en cada dirección vieja.
 - **Aprender ciencia de datos:** su `construir_articulo.py` es histórico y no se vuelve a correr.
-- **Notebooks con salidas** (`ciencia-tecnologia/github-innovacion-grd.ipynb`, `ciencia-datos/graficas-python-r.ipynb`):
+- **Notebooks con salidas** (`ciencia-tecnologia/tecnologia-innovacion/github-innovacion-grd.ipynb`, `ciencia-datos/graficas-python-r.ipynb`):
   - la fuente es `fuentes/<ruta de MR-Web>.qmd` (ver `fuentes/README.md`; `fuentes/cyt/data` es un enlace simbólico a `ciencia-tecnologia/data`);
   - se regeneran con `qmd_a_notebook.py … --forzar`;
   - el notebook no se edita a mano.

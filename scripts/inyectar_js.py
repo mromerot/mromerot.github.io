@@ -68,3 +68,39 @@ for f in re.findall(r"^\s*- file:\s*(\S+)", (raiz / "myst.yml").read_text(encodi
 """, encoding="utf-8")
     n += 1
 print(f"redirecciones desde /secciones/: {n}")
+
+# Páginas que se mudaron dentro del portal: prefijo viejo → prefijo nuevo. Cada página del toc que hoy está bajo
+# el prefijo nuevo deja una redirección en su dirección vieja (misma forma que las de /secciones/).
+MUDANZAS = {
+    # 2026-12-14: subsección Prospectiva de Ciencia y tecnología
+    "ciencia-tecnologia/prospectiva-ctei": "ciencia-tecnologia/prospectiva/prospectiva-ctei",
+    "ciencia-tecnologia/futures-toolkit": "ciencia-tecnologia/prospectiva/futures-toolkit",
+    # 2026-12-14: subsección Enfoques de ciencia de Ciencia y tecnología
+    "ciencia-tecnologia/cienciareproduc": "ciencia-tecnologia/enfoques-ciencia/cienciareproduc",
+    "ciencia-tecnologia/transdisciplina": "ciencia-tecnologia/enfoques-ciencia/transdisciplina",
+    "ciencia-tecnologia/interfaz-cps": "ciencia-tecnologia/enfoques-ciencia/interfaz-cps",
+    # 2026-12-14: subsección Tecnología e innovación de Ciencia y tecnología
+    "ciencia-tecnologia/github-innovacion-grd": "ciencia-tecnologia/tecnologia-innovacion/github-innovacion-grd",
+    "ciencia-tecnologia/desarrollo-tecnologico": "ciencia-tecnologia/tecnologia-innovacion/desarrollo-tecnologico",
+    "ciencia-tecnologia/trl": "ciencia-tecnologia/tecnologia-innovacion/trl",
+    "ciencia-tecnologia/transferencia": "ciencia-tecnologia/tecnologia-innovacion/transferencia",
+}
+n = 0
+for f in re.findall(r"^\s*- file:\s*(\S+)", (raiz / "myst.yml").read_text(encoding="utf-8"), re.M):
+    pagina = f.removesuffix(".md").removesuffix(".ipynb")
+    for viejo, nuevo_pref in MUDANZAS.items():
+        if pagina != nuevo_pref and not pagina.startswith(nuevo_pref + "/"):
+            continue
+        nueva = "/" + pagina
+        destino = html / (viejo + pagina[len(nuevo_pref):]) / "index.html"
+        if destino.exists():
+            continue  # nunca pisar una página real
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Esta página se mudó</title>
+<link rel="canonical" href="https://mromerot.github.io{nueva}"><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={nueva}">
+<script>location.replace("{nueva}"+location.search+location.hash)</script></head>
+<body><p>Esta página se mudó a <a href="{nueva}">mromerot.github.io{nueva}</a>.</p></body></html>
+""", encoding="utf-8")
+        n += 1
+print(f"redirecciones de páginas mudadas: {n}")

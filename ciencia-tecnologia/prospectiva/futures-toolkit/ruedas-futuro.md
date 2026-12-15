@@ -79,7 +79,7 @@ En lugar de comparar los productos de varios grupos, podría hacerlo dentro de s
 (siguientes-pasos)=
 ### Siguientes pasos
 
-Use el producto de las ruedas del futuro para informar las herramientas de [FODA](/ciencia-tecnologia/futures-toolkit/foda) y de [Pruebas de estrés de políticas](/ciencia-tecnologia/futures-toolkit/pruebas-estres).
+Use el producto de las ruedas del futuro para informar las herramientas de [FODA](/ciencia-tecnologia/prospectiva/futures-toolkit/foda) y de [Pruebas de estrés de políticas](/ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres).
 
 (estudio-de-caso)=
 ### Estudio de caso

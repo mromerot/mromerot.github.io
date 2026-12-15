@@ -278,7 +278,7 @@ format: typst
 ---
 ```
 
-Así se combinan la escritura en Markdown, el código ejecutable (Python, R) y la composición tipográfica de Typst sin instalar una distribución de LaTeX. Ver también [Ciencia reproducible](/ciencia-tecnologia/cienciareproduc).
+Así se combinan la escritura en Markdown, el código ejecutable (Python, R) y la composición tipográfica de Typst sin instalar una distribución de LaTeX. Ver también [Ciencia reproducible](/ciencia-tecnologia/enfoques-ciencia/cienciareproduc).
 
 (cual-usar)=
 ### Cuál usar
@@ -405,7 +405,7 @@ Forget LaTeX: Typst is A Game Changer
 - [simple-typst-thesis](https://github.com/zagoli/simple-typst-thesis): tesis.
 - [quarto-ext/typst-templates](https://github.com/quarto-ext/typst-templates): plantillas para usar con Quarto.
 
-**Ver también:** [Escritura y publicación académica](/ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica) · [Quarto](/ciencia-datos/quarto) · [Ciencia reproducible](/ciencia-tecnologia/cienciareproduc).
+**Ver también:** [Escritura y publicación académica](/ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica) · [Quarto](/ciencia-datos/quarto) · [Ciencia reproducible](/ciencia-tecnologia/enfoques-ciencia/cienciareproduc).
 
 (conclusiones)=
 ## Conclusiones
