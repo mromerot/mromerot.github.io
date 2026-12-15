@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen visual · Metacognición: pensar sobre el propio pensamiento para aprender mejor</title>
+<style>
+#rv{--tinta:#14213d;--acento:#0a2f5c;--azul:#0279b0;--panel:#f4f6fa;--linea:#dde2ec;--fondo:#fff;--tenue:#5b6577;
+ --c1:#fff1d6;--c2:#fcc88a;--c3:#f39a4c;--c4:#d8572a;--c5:#9e1f1a;
+ --doc:#1f6f43;--rep:#0279b0;--inf:#7a4a00;--pro:#6b3fa0;--par:#9e1f1a;
+ font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);
+ padding:14px;box-sizing:border-box;max-width:1100px;margin:0 auto}
+body{margin:0;background:transparent}
+body.oscuro #rv{--tinta:#e8ecf4;--acento:#9cc3ff;--azul:#5cb8e6;--panel:#1b2233;--linea:#2e3850;--fondo:#121826;--tenue:#a3adc2;
+ --doc:#5fc28c;--inf:#e0a84a;--pro:#b48ae6;--par:#ef6b5f}
+#rv *{box-sizing:border-box}
+#rv a{color:var(--azul)}
+#rv .rv-cab{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+#rv .rv-ins{align-self:flex-start;background:#0a2f5c;color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px}
+body.oscuro #rv .rv-ins{background:#2c5aa0}
+#rv h1{font-size:21px;line-height:1.25;margin:0;font-weight:700}
+#rv .rv-f1{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:12px}
+#rv .rv-pnl{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px}
+#rv .rv-pnl h2{font-size:13px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.05em;color:var(--tenue)}
+#rv .rv-bucles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+#rv .rv-bucles button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:999px;padding:3px 10px;cursor:pointer}
+#rv .rv-bucles button[aria-pressed=true]{background:var(--acento);color:var(--fondo);border-color:var(--acento)}
+#rv .rv-bucle-txt{font-size:12.5px;color:var(--tenue);min-height:36px;margin:2px 0 0}
+#rv svg text{fill:var(--tinta);font-family:inherit}
+#rv .nodo rect{fill:var(--fondo);stroke:var(--linea);stroke-width:1.4;transition:stroke .3s,opacity .3s}
+#rv .nodo{cursor:help;transition:opacity .3s}
+#rv .nodo.on rect{stroke:var(--azul);stroke-width:2.2}
+#rv .arco{fill:none;stroke:var(--tenue);stroke-width:1.6;transition:stroke .3s,opacity .3s,stroke-width .3s}
+#rv .arco.on{stroke:var(--azul);stroke-width:2.4}
+#rv .signo{font-size:13px;font-weight:700;transition:opacity .3s}
+#rv .dim{opacity:.18}
+#rv .etq-bucle{font-size:13px;font-weight:700;fill:var(--c4)!important;transition:opacity .3s}
+#rv .rv-mapa ol{margin:0;padding:0;list-style:none;counter-reset:s}
+#rv .rv-mapa li{counter-increment:s}
+#rv .rv-mapa a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .rv-mapa a::before{content:counter(s);font-size:11px;font-weight:700;color:var(--fondo);background:var(--acento);border-radius:999px;min-width:19px;height:19px;display:inline-flex;align-items:center;justify-content:center}
+#rv .rv-mapa a:hover,#rv .rv-mapa a:focus{background:var(--fondo)}
+#rv .rv-mapa a.caja-on{background:var(--fondo);outline:1.5px solid var(--azul)}
+#rv .rv-cajas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+#rv .caja{position:relative;background:var(--fondo);border:1.5px solid var(--linea);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:border-color .3s,box-shadow .3s}
+#rv .caja.on{border-color:var(--azul);box-shadow:0 0 0 3px color-mix(in srgb,var(--azul) 18%,transparent)}
+#rv .caja.parcial{border-style:dashed;border-color:var(--par)}
+#rv .caja.parcial.on{border-color:var(--azul)}
+#rv .caja h3{margin:0;font-size:13px;color:var(--tenue);font-weight:600}
+#rv .caja .grande{font-size:24px;font-weight:700;line-height:1.15;color:var(--acento)}
+#rv .caja .grande.pal{font-size:19px}
+#rv .caja p{margin:0;font-size:13.5px}
+#rv .mini{height:118px;display:flex;align-items:center;justify-content:center}
+#rv .mini svg{width:100%;height:118px}
+#rv .pie-caja{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--tenue);flex-wrap:wrap}
+#rv .est{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff}
+#rv .est.doc{background:var(--doc)}#rv .est.rep{background:var(--rep)}#rv .est.inf{background:var(--inf)}#rv .est.pro{background:var(--pro)}#rv .est.par{background:var(--par)}
+body.oscuro #rv .est{color:#121826}
+#rv .ir{font-size:12px}
+#rv .rv-accion{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px;margin-bottom:10px}
+#rv .rv-accion h2{font-size:15px;margin:0 0 8px}
+#rv .recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+#rv .recursos a{display:block;background:var(--fondo);border:1px solid var(--linea);border-radius:8px;padding:8px 10px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .recursos a b{display:block;color:var(--azul);font-size:12px;margin-bottom:2px}
+#rv .ruta{display:flex;flex-wrap:wrap;gap:6px}
+#rv .chip{font-size:12px;border-radius:999px;padding:3px 10px;background:var(--c1);color:#14213d;border:1px solid var(--c2)}
+#rv .rv-pie{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--tenue)}
+#rv .rv-pie button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:6px;padding:4px 10px;cursor:pointer}
+#rv .tip{position:fixed;z-index:9;max-width:260px;background:var(--tinta);color:var(--fondo);font-size:12.5px;padding:7px 9px;border-radius:7px;pointer-events:none;opacity:0;transition:opacity .15s}
+#rv .barra{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+#rv .anillo{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)}
+#rv .aparece{opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+#rv .aparece.ya{opacity:1;transform:none}
+#rv .brazo{transform-origin:150px 40px;transition:transform 1.2s cubic-bezier(.3,1.4,.5,1)}
+#rv .tl{position:relative;padding:4px 0 0}
+#rv .tl-ej{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#rv .tl-et{font:inherit;text-align:left;background:var(--fondo);border:1.5px solid var(--linea);border-radius:9px;padding:9px 10px;cursor:pointer;color:var(--tinta);transition:border-color .3s,transform .3s,opacity .4s}
+#rv .tl-et .a{display:block;font-size:11.5px;font-weight:700;color:var(--c4)}
+#rv .tl-et .n{display:block;font-size:13px;font-weight:600;line-height:1.25;margin-top:2px}
+#rv .tl-et[aria-pressed=true]{border-color:var(--azul);transform:translateY(-2px)}
+#rv .tl-barra{height:8px;border-radius:999px;background:var(--panel);margin:10px 0 6px;position:relative;overflow:hidden}
+#rv .tl-barra i{position:absolute;top:0;bottom:0;border-radius:999px;transition:left .6s,width .6s}
+#rv .tl-det{background:var(--fondo);border:1px solid var(--linea);border-radius:9px;padding:10px 12px;font-size:13.5px;min-height:104px}
+#rv .tl-det b{color:var(--acento)}
+#rv .tl-det .ej{display:block;margin-top:6px;font-size:12.5px;color:var(--tenue)}
+@media (max-width:620px){
+ #rv .tl-ej{grid-template-columns:1fr 1fr}
+ #rv .rv-f1,#rv .rv-cajas,#rv .recursos{grid-template-columns:1fr}
+ #rv h1{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){#rv *{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="rv" role="region" aria-label="Resumen visual del artículo Metacognición: pensar sobre el propio pensamiento para aprender mejor">
+ <div class="rv-cab">
+  <span class="rv-ins">KN-REV · Resumen visual</span>
+  <h1>Metacognición: un nivel meta que vigila lo que pensamos y lo corrige</h1>
+ </div>
+ <div class="rv-f1">
+  <div class="rv-pnl">
+   <h2>Leer un párrafo difícil: antes, durante y después</h2>
+   <div class="tl" id="rv-tl"><div class="tl-ej" role="group" aria-label="Momentos de la regulación"></div><div class="tl-barra" aria-hidden="true"><i></i></div><div class="tl-det" id="rv-det" aria-live="polite"></div></div>
+  </div>
+  <nav class="rv-pnl rv-mapa" aria-label="Mapa del artículo"><h2>Mapa del artículo</h2><ol id="rv-mapa"></ol></nav>
+ </div>
+ <div class="rv-cajas" id="rv-cajas"></div>
+ <div class="rv-accion">
+  <h2>Por dónde empezar</h2>
+  <div class="recursos">
+   <a href="https://www.cambridgeinternational.org/Images/579620-metacognition-spanish-.pdf" target="_blank" rel="noopener"><b>Guía breve en español</b>Cambridge International (2019)</a>
+   <a href="https://tll.mit.edu/teaching-resources/how-people-learn/metacognition/" target="_blank" rel="noopener"><b>Prácticas universitarias</b>MIT Teaching + Learning Lab</a>
+   <a href="https://doi.org/10.1187/cbe.12-03-0033" target="_blank" rel="noopener"><b>Preguntas listas para el aula</b>Tanner (2012)</a>
+  </div>
+  <div class="ruta" aria-label="Ruta de aprendizaje"><span class="chip">1 Empieza aquí · 30 min</span><span class="chip">2 Fundamentos · 1 h</span><span class="chip">3 Prácticas · 1 h</span><span class="chip">4 Aplica · un mes</span><span class="chip">5 Profundiza</span></div>
+ </div>
+ <div class="rv-pie"><span>Borrador · Fuentes verificadas el 2026-12-14 · Revisión narrativa a partir de 3 fuentes semilla, sin bases de datos · La fuente de neurociencia no se pudo leer</span><button type="button" id="rv-pausa">Pausar recorrido</button></div>
+ <div class="tip" id="rv-tip" role="tooltip"></div>
+</div>
+<script>
+(function(){
+var R=document.getElementById('rv'),$=function(s){return R.querySelector(s)},NS='http://www.w3.org/2000/svg';
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,PAG='/educacion/metacognicion';
+if(/[?&]oscuro=1/.test(location.search))document.body.classList.add('oscuro');
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function irA(id){try{parent.postMessage({rvIr:id},'*')}catch(e){}}
+function enlace(a,id){a.href=PAG+'#'+id;a.target='_top';a.addEventListener('click',function(e){if(parent!==window){e.preventDefault();irA(id)}})}
+var SECC=[['introduccion','Introducción'],['fundamentos','Fundamentos conceptuales'],['estado','Estado del conocimiento'],['perspectivas','Perspectivas en contraste'],['comparativo','Análisis comparativo'],['sintesis','Síntesis crítica'],['implicaciones','Implicaciones y uso'],['recursos','Recursos y ruta de aprendizaje'],['conclusiones','Conclusiones'],['referencias','Referencias']];
+var ol=$('#rv-mapa');SECC.forEach(function(s){var li=document.createElement('li'),a=document.createElement('a');a.textContent=s[1];a.dataset.id=s[0];enlace(a,s[0]);li.appendChild(a);ol.appendChild(li)});
+/* ---- Planificar, monitorear y evaluar con un ejemplo de lectura ---- */
+var ET=[{a:'Antes',n:'Planificar',f:33,c:'var(--azul)',d:'<b>«¿Qué me piden? ¿Qué sé ya de este tema? Voy a leer despacio y subrayar».</b> Conocimiento de la tarea, de uno mismo y de las estrategias.',e:'Prácticas: preevaluación, elección de recursos (Chen et al., 2017).'},
+ {a:'Durante',n:'Monitorear',f:66,c:'var(--c4)',d:'<b>«¿Entendí el párrafo o solo me suenan las palabras?… No: lo releo y busco el término».</b> El monitoreo sube al nivel meta; el control baja y corrige.',e:'Cuidado: la familiaridad se confunde con comprensión (MIT).'},
+ {a:'Después',n:'Evaluar',f:100,c:'var(--doc)',d:'<b>«Cerré el libro y lo expliqué con mis palabras. ¿Qué funcionó y qué haré distinto?».</b> Contrastar con una prueba real, no solo reflexionar.',e:'Prácticas: exam wrappers, diarios, portafolios.'}];
+var ej=$('#rv-tl .tl-ej'),barra=$('#rv-tl .tl-barra i'),bts=[];ej.style.gridTemplateColumns='repeat(3,1fr)';
+ET.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.className='tl-et';b.setAttribute('aria-pressed','false');
+ b.innerHTML='<span class="a">'+x.a+'</span><span class="n">'+x.n+'</span>';b.addEventListener('click',function(){manual=true;etapa(k)});ej.appendChild(b);bts.push(b)});
+function etapa(k){var x=ET[k];bts.forEach(function(b,j){b.setAttribute('aria-pressed',String(j===k))});
+ barra.style.left='0';barra.style.width=x.f+'%';barra.style.background=x.c;
+ $('#rv-det').innerHTML=x.d+'<span class="ej">'+x.e+'</span>'}
+/* ---- Cajas ---- */
+var CAJAS=[
+ {t:'1 · Qué es',g:'2 dimensiones',pal:1,f:'Conocimiento de uno mismo, la tarea y las estrategias; y regulación.',s:'fundamentos',fu:'Flavell (1979); Schraw (1998)',e:'doc',el:'Documentado',m:miniDim},
+ {t:'2 · Cómo funciona',g:'2 niveles',pal:1,f:'El nivel meta monitorea la cognición y la controla.',s:'fundamentos',fu:'Nelson y Narens (1990)',e:'doc',el:'Documentado',m:miniNiveles},
+ {t:'3 · Desde cuándo',g:'18 meses',f:'Edad de niños que ya usan estrategias para corregir errores.',s:'estado',fu:'Citado en Cambridge (2019)',e:'rep',el:'Reportado',m:miniEdad},
+ {t:'4 · El juicio engaña',g:'> 30 min',f:'De demora antes de juzgar lo aprendido: así el juicio es más preciso.',s:'estado',fu:'MIT; Dunlosky y Nelson (1992)',e:'doc',el:'Documentado',m:miniJuicio},
+ {t:'5 · Comparación',g:'10 prácticas',pal:1,f:'Cubren los tres momentos; ninguna enseña a comprobar solo si entendió.',s:'comparativo',fu:'Análisis comparativo',e:'inf',el:'Inferido',m:miniPracticas},
+ {t:'6 · Cómo usarlo',g:'3 preguntas',pal:1,f:'Antes, durante y después de cualquier tarea, comprobando sin mirar.',s:'implicaciones',fu:'Propuesta a partir de Schraw (1998)',e:'pro',el:'Propuesta propia',m:miniPreguntas}];
+var cont=$('#rv-cajas'),anim=[];
+CAJAS.forEach(function(c){var d=document.createElement('article');d.className='caja'+(c.par?' parcial':'');d.dataset.s=c.s;
+ d.innerHTML='<h3>'+c.t+'</h3><div class="grande'+(c.pal?' pal':'')+'">'+c.g+'</div><p>'+c.f+'</p><div class="mini"></div><div class="pie-caja"><span>'+c.fu+' · <a class="ir">Ir a la sección</a></span><span class="est '+c.e+'">'+c.el+'</span></div>';
+ enlace(d.querySelector('.ir'),c.s);cont.appendChild(d);anim.push(c.m(d.querySelector('.mini')))});
+function svgMini(box,lbl){return el('svg',{viewBox:'0 0 300 118',role:'img','aria-label':lbl},box)}
+function txt(s,x,y,t,o){var e=el('text',Object.assign({x:x,y:y,'font-size':11.5},o||{}),s);e.textContent=t;return e}
+function aparecer(g){return function(){g.forEach(function(x,i){x.classList.remove('ya');setTimeout(function(){x.classList.add('ya')},quieto?0:150+i*250)})}}
+function caja(s,x,y,w,h,t1,t2,col){var g=el('g',{'class':'aparece'},s);el('rect',{x:x,y:y,width:w,height:h,rx:9,fill:'var(--panel)',stroke:col,'stroke-width':1.6},g);
+ txt(g,x+w/2,y+(t2?h/2-2:h/2+4),t1,{'text-anchor':'middle','font-size':12.5,'font-weight':700});
+ if(t2){var u=txt(g,x+w/2,y+h/2+13,t2,{'text-anchor':'middle','font-size':10.5});u.style.fill='var(--tenue)'}return g}
+function miniDim(box){var s=svgMini(box,'Dos dimensiones: conocimiento metacognitivo y regulación metacognitiva.');
+ return aparecer([caja(s,8,20,135,66,'Conocimiento','sí mismo · tarea · estrategias','var(--doc)'),caja(s,157,20,135,66,'Regulación','planificar · monitorear · evaluar','var(--azul)')])}
+function miniNiveles(box){var s=svgMini(box,'Nivel meta arriba y nivel objeto abajo; el monitoreo sube y el control baja.');
+ var a=caja(s,90,4,120,34,'Nivel meta','','var(--azul)'),b=caja(s,90,80,120,34,'Nivel objeto','','var(--tenue)');
+ var g=el('g',{'class':'aparece'},s);
+ el('path',{d:'M110 78 L110 42',stroke:'var(--doc)','stroke-width':2,'marker-end':'url(#fl1)'},g);
+ el('path',{d:'M190 42 L190 78',stroke:'var(--c4)','stroke-width':2,'marker-end':'url(#fl2)'},g);
+ var df=el('defs',{},s);[['fl1','var(--doc)'],['fl2','var(--c4)']].forEach(function(m){var mk=el('marker',{id:m[0],viewBox:'0 0 10 10',refX:8,refY:5,markerWidth:6,markerHeight:6,orient:'auto'},df);el('path',{d:'M0 0L10 5L0 10z',fill:m[1]},mk)});
+ txt(g,104,64,'monitoreo',{'text-anchor':'end','font-size':11});txt(g,196,64,'control',{'font-size':11});
+ return aparecer([a,b,g])}
+function miniEdad(box){var s=svgMini(box,'Edades: 18 meses corrigen errores; 3 a 5 años muestran indicios; antes se creía que surgía entre 8 y 10 años.');
+ el('line',{x1:15,y1:60,x2:290,y2:60,stroke:'var(--linea)','stroke-width':3},s);
+ var P=[[1.5,'18 meses','var(--rep)'],[4,'3-5 años','var(--rep)'],[5.5,'5-6 años','var(--rep)'],[9,'8-10 años*','var(--tenue)']],c=[];
+ P.forEach(function(p,i){var x=20+p[0]*28;var k=el('circle',{cx:x,cy:60,r:0,fill:p[2]},s);txt(s,x,i%2?86:44,p[1],{'text-anchor':'middle','font-size':10.5});c.push(k)});
+ var n=txt(s,290,110,'* lo que se creía antes',{'text-anchor':'end','font-size':10});n.style.fill='var(--tenue)';
+ return function(){c.forEach(function(k,i){k.setAttribute('r',0);setTimeout(function(){k.setAttribute('r',7)},quieto?0:i*200)})}}
+function miniJuicio(box){var s=svgMini(box,'Juzgar con la respuesta a la vista o de inmediato sobreestima; recuperar sin mirar y con demora calibra el juicio.');
+ return aparecer([caja(s,8,14,135,40,'Inmediato','la familiaridad engaña','var(--c4)'),caja(s,8,64,135,40,'Con la respuesta','a la vista: sobreestima','var(--c4)'),caja(s,157,30,135,58,'Recuperar sin mirar','con demora: calibra','var(--doc)')])}
+function miniPracticas(box){var s=svgMini(box,'Diez prácticas por momento: 4 para planificar, 5 para monitorear, 5 para evaluar; algunas cuentan en varios.');
+ var D=[['Planificar',4,'var(--azul)'],['Monitorear',5,'var(--c4)'],['Evaluar',5,'var(--doc)']],bs=[];
+ D.forEach(function(b,i){var y=10+i*34;txt(s,6,y+16,b[0]);el('rect',{x:90,y:y,width:170,height:22,rx:5,fill:'var(--panel)'},s);
+  var r=el('rect',{x:90,y:y,width:0,height:22,rx:5,fill:b[2],'class':'barra'},s);txt(s,266,y+16,String(b[1]),{'font-weight':700});bs.push([r,170*b[1]/5])});
+ return function(){bs.forEach(function(b){b[0].setAttribute('width',0);b[0].getBoundingClientRect();setTimeout(function(){b[0].setAttribute('width',b[1])},quieto?0:60)})}}
+function miniPreguntas(box){var s=svgMini(box,'Tres preguntas: antes, durante y después.');
+ return aparecer([caja(s,6,24,90,60,'1 Antes','¿qué sé y cómo?','var(--azul)'),caja(s,105,24,90,60,'2 Durante','¿entiendo o me suena?','var(--c4)'),caja(s,204,24,90,60,'3 Después','¿qué cambio?','var(--pro)')])}
+/* ---- Recorrido ---- */
+var cajas=[].slice.call(R.querySelectorAll('.caja')),idx=-1,timer=null,pausado=quieto,manual=false;
+function resaltar(i){cajas.forEach(function(c,j){c.classList.toggle('on',j===i)});
+ R.querySelectorAll('.rv-mapa a').forEach(function(a){a.classList.toggle('caja-on',i>=0&&a.dataset.id===cajas[i].dataset.s)});
+ if(i>=0)anim[i]();if(!manual)etapa(i%ET.length)}
+function paso(){idx=(idx+1)%cajas.length;resaltar(idx)}
+function iniciar(){parar();idx=-1;manual=false;etapa(1);anim.forEach(function(f){f()});if(!pausado){paso();timer=setInterval(paso,3000)}}
+function parar(){if(timer)clearInterval(timer);timer=null}
+$('#rv-pausa').addEventListener('click',function(){pausado=!pausado;this.textContent=pausado?'Reanudar recorrido':'Pausar recorrido';if(pausado)parar();else{paso();timer=setInterval(paso,3000)}});
+if(quieto)$('#rv-pausa').hidden=true;
+cajas.forEach(function(c,i){c.addEventListener('mouseenter',function(){anim[i]()})});
+function alto(){try{parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)},'*')}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(alto).observe(document.body);addEventListener('load',alto);
+addEventListener('message',function(e){var d=e.data||{};if(d.rvTema!==undefined)document.body.classList.toggle('oscuro',!!d.rvTema);if(d.rvReiniciar)iniciar();if(d.rvParar)parar()});
+iniciar();alto();
+})();
+</script>
+</body>
+</html>

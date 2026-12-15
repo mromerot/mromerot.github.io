@@ -156,6 +156,7 @@ project:
     - file: educacion.md
       children:
         - file: educacion/entrenador-socratico.md
+        - file: educacion/metacognicion.md
         - file: educacion/docenciaeducacion.md
         - file: educacion/ova.md
     - file: biologia-ecologia.md
