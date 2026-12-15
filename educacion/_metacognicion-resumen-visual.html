@@ -114,7 +114,7 @@ body.oscuro #rv .est{color:#121826}
   </div>
   <div class="ruta" aria-label="Ruta de aprendizaje"><span class="chip">1 Empieza aquí · 30 min</span><span class="chip">2 Fundamentos · 1 h</span><span class="chip">3 Prácticas · 1 h</span><span class="chip">4 Aplica · un mes</span><span class="chip">5 Profundiza</span></div>
  </div>
- <div class="rv-pie"><span>Borrador · Fuentes verificadas el 2026-12-14 · Revisión narrativa a partir de 3 fuentes semilla, sin bases de datos · La fuente de neurociencia no se pudo leer</span><button type="button" id="rv-pausa">Pausar recorrido</button></div>
+ <div class="rv-pie"><span>Borrador · Fuentes verificadas el 2026-12-14 · Revisión narrativa a partir de 3 fuentes semilla (Cambridge, MIT y Fleming, 2026), sin bases de datos</span><button type="button" id="rv-pausa">Pausar recorrido</button></div>
  <div class="tip" id="rv-tip" role="tooltip"></div>
 </div>
 <script>
@@ -140,9 +140,9 @@ function etapa(k){var x=ET[k];bts.forEach(function(b,j){b.setAttribute('aria-pre
 /* ---- Cajas ---- */
 var CAJAS=[
  {t:'1 · Qué es',g:'2 dimensiones',pal:1,f:'Conocimiento de uno mismo, la tarea y las estrategias; y regulación.',s:'fundamentos',fu:'Flavell (1979); Schraw (1998)',e:'doc',el:'Documentado',m:miniDim},
- {t:'2 · Cómo funciona',g:'2 niveles',pal:1,f:'El nivel meta monitorea la cognición y la controla.',s:'fundamentos',fu:'Nelson y Narens (1990)',e:'doc',el:'Documentado',m:miniNiveles},
+ {t:'2 · Cómo funciona',g:'2 niveles',pal:1,f:'El nivel meta monitorea la cognición y la controla.',s:'fundamentos',fu:'Nelson y Narens (1990); Fleming (2026)',e:'doc',el:'Documentado',m:miniNiveles},
  {t:'3 · Desde cuándo',g:'18 meses',f:'Edad de niños que ya usan estrategias para corregir errores.',s:'estado',fu:'Citado en Cambridge (2019)',e:'rep',el:'Reportado',m:miniEdad},
- {t:'4 · El juicio engaña',g:'> 30 min',f:'De demora antes de juzgar lo aprendido: así el juicio es más preciso.',s:'estado',fu:'MIT; Dunlosky y Nelson (1992)',e:'doc',el:'Documentado',m:miniJuicio},
+ {t:'4 · El juicio engaña',g:'> 30 min',f:'De demora antes de juzgar lo aprendido: así el juicio es más preciso.',s:'estado',fu:'MIT; Dunlosky y Nelson (1992); Fleming (2026)',e:'doc',el:'Documentado',m:miniJuicio},
  {t:'5 · Comparación',g:'10 prácticas',pal:1,f:'Cubren los tres momentos; ninguna enseña a comprobar solo si entendió.',s:'comparativo',fu:'Análisis comparativo',e:'inf',el:'Inferido',m:miniPracticas},
  {t:'6 · Cómo usarlo',g:'3 preguntas',pal:1,f:'Antes, durante y después de cualquier tarea, comprobando sin mirar.',s:'implicaciones',fu:'Propuesta a partir de Schraw (1998)',e:'pro',el:'Propuesta propia',m:miniPreguntas}];
 var cont=$('#rv-cajas'),anim=[];
