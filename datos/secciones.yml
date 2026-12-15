@@ -166,7 +166,7 @@ productos:
   - id: datascience
     titulo: Herramientas de ciencia de datos
     corto: data.science
-    sub: Libro con Google Colab, MyST, Google Earth Engine y QGIS.
+    sub: Libro con Colab, VS Code, Python y fundamentos de programación y datos (SQL, limpieza, ETL, almacenamiento), más MyST, Earth Engine y QGIS.
     tipo: Libro
     icono: book-marked
     url: https://mromerot.github.io/data.science/
