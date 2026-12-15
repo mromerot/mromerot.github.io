@@ -1,0 +1,14 @@
+id,fuente,tipo,url,acceso,leida,jerarquia,uso,notas
+S1,"Dashboard Design Patterns (sitio: patrones, tipos, equilibrios, proceso y guías, taller, artículo)",sitio_investigacion,https://dashboarddesignpatterns.github.io/,abierto,si (7 páginas 2026-12-14),A,"taxonomía, tipos, equilibrios, proceso de 7 pasos, guías","sin licencia visible; 38 patrones por conteo propio"
+S2,"Bach et al. (2023) Dashboard Design Patterns. TVCG / IEEE VIS 2022. arXiv:2205.00757",articulo,https://doi.org/10.48550/arXiv.2205.00757,abierto,resumen (2026-12-14),A,"144 tableros, 8 grupos, taller de 23 participantes, mención de honor","texto completo no leído"
+S3,Quarto dashboards,documentacion,https://quarto.org/docs/dashboards/,abierto,si,B,"format: dashboard desde v1.4",
+S4,Shinylive para R,documentacion,https://posit-dev.github.io/r-shinylive/,abierto,si,B,"Shiny en el navegador con WebAssembly","página de Python devolvió 404"
+S5,Observable Framework (GitHub),repositorio,https://github.com/observablehq/framework,abierto,si,B,"generador estático libre; licencia ISC","observablehq.com/framework devolvió 429"
+S6,What is D3,documentacion,https://d3js.org/what-is-d3,abierto,si,B,"no es librería de gráficos tradicional; bajo nivel",
+S7,Power BI Desktop y Publish to web (Microsoft Learn),documentacion,https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-publish-to-web,abierto,si,B,"Windows; publicar en la web es público sin autenticación",
+S8,Evidence docs,documentacion,https://docs.evidence.dev/,abierto,si,B,"SQL + Markdown; sitio estático; núcleo MIT",
+S9,Grafana OSS,documentacion,https://grafana.com/oss/grafana/,abierto,si,B,"observabilidad; AGPL-3.0",
+S10,"Repositorios (Streamlit, Dash, Superset, Grafana, Shiny, D3, Evidence)",repositorio,https://github.com/,abierto,si,B,licencias,
+S11,Tableau Public,producto,https://www.tableau.com/products/public,abierto,no (403),C,costo,Por verificar
+S12,Looker Studio,producto,https://lookerstudio.google.com/,abierto,no (301 sin seguir),C,costo,Por verificar
+S13,README del tablero PND 2026-2030 y ciencia (propio),repositorio_propio,https://mromerot.github.io/pnd-ciencia-2027/,abierto,si (local),C,caso HTML puro,

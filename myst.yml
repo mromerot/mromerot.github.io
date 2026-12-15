@@ -188,6 +188,8 @@ project:
         - file: ciencia-datos/rust.md
         - file: ciencia-datos/vs-code.md
     - file: tableros.md
+      children:
+        - file: tableros/diseno-tableros.md
     - file: ia.md
       children:
         - file: ia/pensamiento-sistemico-aumentado.md

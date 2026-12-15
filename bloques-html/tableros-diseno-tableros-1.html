@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tableros-diseno-tableros-1</title><meta name="generator" content="qmd_a_myst.py: adaptado de MR-Web (alto, tema e ir a la sección)"><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:transparent}body.oscuro{color:#e6e6e6}</style></head><body>
+<div id="cs">
+<style>
+#cs{--ink:#14213d;--muted:#5b6475;--panel:#f4f6fa;--line:#dde2ec;--bg:#fff;font-size:13px;color:var(--ink);margin:0 0 1rem}
+#cs .hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 10px}
+#cs .hd b{font-size:26px;color:#0a2f5c;font-family:Georgia,serif}
+#cs .hd span{color:var(--muted)}
+#cs .gr{columns:3 300px;column-gap:12px}
+#cs .bq{break-inside:avoid;border:1px solid var(--line);border-radius:8px;margin:0 0 12px;overflow:hidden;background:var(--bg)}
+#cs h5{margin:0;padding:5px 9px;background:var(--c);color:#fff;font-size:13.5px;font-weight:800}
+#cs .bq>*:not(h5){margin:7px 8px}
+#cs .ej{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:8px;align-items:start}
+#cs pre.cd{position:relative;margin:0;background:var(--panel);border-radius:5px;padding:6px 7px;font-size:11.5px;line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere}
+#cs pre.sh{background:#0f1b33;color:#e9eef8}
+#cs pre.cd code{background:none;color:inherit;padding:0;font-size:inherit;white-space:pre-wrap!important;overflow-wrap:anywhere;word-break:break-word;font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
+#cs .rs{background:#fff;border:1px solid var(--line);border-radius:5px;padding:4px 6px;min-width:0;overflow-x:auto}
+#cs .rs svg{max-width:100%;height:auto;display:block}
+#cs .cp{position:absolute;top:3px;right:3px;font-size:10px;padding:1px 6px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--muted);cursor:pointer;opacity:0;transition:opacity .15s}
+#cs pre.cd:hover .cp,#cs .cp:focus{opacity:1}
+#cs .nt{font-size:11.5px;color:var(--muted)}
+#cs ul{padding-left:18px} #cs li{margin:0 0 3px}
+#cs ul.ck{list-style:none;padding-left:2px} #cs ul.ck input{margin-right:4px;vertical-align:-1px}
+#cs .tb{overflow-x:auto} #cs table{border-collapse:collapse;width:100%;font-size:12px;margin:0}
+#cs th,#cs td{border-bottom:1px solid var(--line);padding:3px 5px;text-align:left;vertical-align:top} #cs th{background:var(--panel)}
+#cs .pie{font-size:11.5px;color:var(--muted);margin-top:4px}
+@media(hover:none){#cs .cp{opacity:1}}
+@media(max-width:620px){#cs .gr{columns:1}}
+body.quarto-dark #cs{--ink:#e9eef8;--muted:#a9b3c6;--panel:#16243f;--line:#2a3d63;--bg:#0f1b33}
+body.quarto-dark #cs .hd b{color:#9cc7ef}
+@media print{#cs .cp{display:none} #cs .gr{columns:3}}
+</style>
+<div class="hd"><b>Diseño de tableros</b><span>Primero el <strong>público y la decisión</strong>, después los <strong>patrones</strong> y al final la <strong>herramienta</strong>. Siete pasos, ocho grupos de patrones, seis tipos de tablero y cuatro parámetros en tensión.</span></div>
+<div class="gr"><section class="bq" style="--c:#0279b0"><h5>1 · Los siete pasos (proceso de Bach et al.)</h5><ul class="ck"><li><label><input type="checkbox"> <span>0. Contexto: quién lo usa, dónde, qué tareas y qué decisiones (3 a 5 preguntas)</span></label></li><li><label><input type="checkbox"> <span>1. Datos e información: indicadores con fuente, frecuencia y umbral</span></label></li><li><label><input type="checkbox"> <span>2. Estructura: una página o varias (jerárquica, paralela, semántica)</span></label></li><li><label><input type="checkbox"> <span>3. Representación visual: una función clara por widget</span></label></li><li><label><input type="checkbox"> <span>4. Diseño de página: lo más importante primero</span></label></li><li><label><input type="checkbox"> <span>5. Espacio en pantalla: probar en las pantallas reales</span></label></li><li><label><input type="checkbox"> <span>6. Interactividad: solo la necesaria; probar con usuarios e iterar</span></label></li></ul><p class="nt">Nombres y orden: dashboarddesignpatterns.github.io; criterios: adaptación del artículo.</p></section><section class="bq" style="--c:#0a2f5c"><h5>2 · Ocho grupos de patrones</h5><div class="tb"><table><thead><tr><th>Grupo</th><th>Patrones</th></tr></thead><tbody><tr><td>Información</td><td>individuales · derivados · filtrados · umbrales · agregados · detallados</td></tr><tr><td>Metainformación</td><td>fuente · advertencia · descripción · actualización · anotaciones</td></tr><tr><td>Representación</td><td>números · flechas · pictogramas · medidores · gráficos firma · detallados · tablas · listas</td></tr><tr><td>Interacción</td><td>exploración · navegación · personalización · filtro y foco</td></tr><tr><td>Espacio</td><td>ajuste a pantalla · desborde · detalle a pedido · parametrizado · varias páginas</td></tr><tr><td>Estructura</td><td>una página · jerárquica · paralela · abierta · semántica</td></tr><tr><td>Diseño de página</td><td>abierto · en tabla · estratificado · agrupado · esquemático</td></tr><tr><td>Color</td><td>distinto · compartido · codifica datos · semántico · emotivo</td></tr></tbody></table></div><p class="nt">Los cuatro primeros son de componentes; los cuatro últimos, de composición. Bach et al. (2023), a partir de 144 tableros.</p></section><section class="bq" style="--c:#0a2f5c"><h5>3 · Seis tipos de tablero</h5><div class="tb"><table><thead><tr><th>Clase</th><th>Tipo</th><th>Rasgo</th></tr></thead><tbody><tr><td>Curado</td><td>Estático</td><td>Sin interacción</td></tr><tr><td>Curado</td><td>Revista</td><td>Con texto, de medios</td></tr><tr><td>Curado</td><td>Infográfico</td><td>Decorado y anotado</td></tr><tr><td>Curado</td><td>Incrustado</td><td>Mini tablero en otra aplicación</td></tr><tr><td>Colección</td><td>Analítico</td><td>Vistas coordinadas; evitar el desborde</td></tr><tr><td>Colección</td><td>Repositorio</td><td>Mucha metainformación y descargas</td></tr></tbody></table></div></section><section class="bq" style="--c:#d8572a"><h5>4 · Equilibrios</h5><ul><li>Cuatro parámetros: <b>espacio en pantalla</b>, <b>páginas</b>, <b>abstracción</b> e <b>interactividad</b>.</li><li>Reducir uno obliga a aumentar al menos otro.</li><li>Menos pantalla (celular) → más páginas, más interacción o más abstracción.</li></ul></section><section class="bq" style="--c:#6b3fa0"><h5>5 · Qué herramienta (propuesta)</h5><div class="tb"><table><thead><tr><th>Situación</th><th>Herramienta</th></tr></thead><tbody><tr><td>Organización en Microsoft 365</td><td>Power BI</td></tr><tr><td>Explorar rápido sin programar</td><td>Tableau, Looker Studio</td></tr><tr><td>Análisis en R o Python con parámetros</td><td>Shiny, Streamlit, Dash</td></tr><tr><td>Reproducible y estático desde código</td><td>Quarto, Observable Framework, Evidence</td></tr><tr><td>Sensores o servicios en tiempo real</td><td>Grafana</td></tr><tr><td>Visualización a medida</td><td>D3</td></tr><tr><td>Curado, liviano y duradero</td><td>HTML puro</td></tr></tbody></table></div><p class="nt">Licencias verificadas: Grafana AGPL-3.0; Superset y Streamlit Apache-2.0; Dash, Shiny y Evidence MIT; D3 y Observable Framework ISC.</p></section><section class="bq" style="--c:#0279b0"><h5>6 · Cuadrícula con áreas (CSS Grid)</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>.tablero{display:grid;gap:10px}
+.tablero.estratificado{grid-template-columns:repeat(3,1fr);
+  grid-template-areas:&quot;k1 k2 k3&quot; &quot;graf graf umbral&quot; &quot;tabla tabla meta&quot;}
+.w[data-area=k1]{grid-area:k1}  /* uno por widget */</code></pre><p class="nt">Cambiar el diseño de página es cambiar grid-template-areas.</p></section><section class="bq" style="--c:#0279b0"><h5>7 · Tema y color con variables</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>:root{--tinta:#14213d;--fondo:#fff;--bien:#1f6f43;--mal:#b42318}
+body.oscuro{--tinta:#e8ecf4;--fondo:#121826;--bien:#5fc28c;--mal:#ef6b5f}
+/* en el SVG: stroke=&quot;var(--mal)&quot; */</code></pre><p class="nt">Nunca colores fijos en el SVG: así cambia solo con el tema.</p></section><section class="bq" style="--c:#0279b0"><h5>8 · Número con flecha de tendencia</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>var v=serie[serie.length-1], a=serie[serie.length-2];
+var p=Math.round(100*(v-a)/a);
+flecha.textContent=(v&gt;a?&#x27;▲ +&#x27;:v&lt;a?&#x27;▼ &#x27;:&#x27;● &#x27;)+p+&#x27; %&#x27;;</code></pre></section><section class="bq" style="--c:#0279b0"><h5>9 · Gráfico firma en SVG</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>var mx=Math.max(...serie);
+var pts=serie.map((y,i)=&gt;(i*120/(serie.length-1))+&#x27;,&#x27;+(32-30*y/mx)).join(&#x27; &#x27;);
+svg.innerHTML=&#x27;&lt;polyline fill=&quot;none&quot; stroke=&quot;var(--mal)&quot; points=&quot;&#x27;+pts+&#x27;&quot;/&gt;&#x27;;</code></pre><p class="nt">SVG con viewBox=&quot;0 0 120 34&quot;.</p></section><section class="bq" style="--c:#0279b0"><h5>10 · Adaptación y movimiento</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>#lab{container-type:inline-size}  /* envoltorio */
+@container (max-width:620px){
+  .tablero{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}}
+td.n{font-variant-numeric:tabular-nums}</code></pre><p class="nt">@container mide a un ancestro con container-type, nunca al propio elemento.</p></section><section class="bq" style="--c:#0279b0"><h5>11 · Alto en un iframe</h5><pre class="cd"><button class="cp" aria-label="Copiar">Copiar</button><code>parent.postMessage({rvAlto:
+  Math.ceil(document.documentElement.scrollHeight)},&#x27;*&#x27;);</code></pre><p class="nt">La página que lo contiene ajusta el alto del iframe al recibir el mensaje.</p></section><section class="bq" style="--c:#9e1f1a"><h5>12 · Errores frecuentes</h5><ul><li><b>Demasiados indicadores</b>: si no responde una pregunta del paso 0, sobra.</li><li><b>Sin metainformación</b>: fuente, actualización y advertencias siempre.</li><li><b>Color sin significado</b>: semántico solo con un umbral real.</li><li><b>Desborde en un tablero analítico</b>: compara sin desplazarse.</li><li><b>Publicar en la web (Power BI)</b>: lo ve cualquiera, sin autenticación.</li><li><b>SVG que no cambia con el tema</b>: colores fijos en lugar de variables.</li><li><b>toLocaleString(&#x27;es-CO&#x27;)</b>: no agrupa cuatro cifras; formatea a mano.</li></ul></section></div>
+<p class="pie">Patrones, tipos y proceso: Bach et al. (2023) y dashboarddesignpatterns.github.io. Código del laboratorio del artículo, probado en Chrome el 14 de diciembre de 2026. Pasa el cursor por un código para copiarlo.</p>
+<script>
+(()=>{const R=document.getElementById('cs');if(!R||R.dataset.ok)return;R.dataset.ok=1;
+R.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',()=>{const t=b.parentElement.querySelector('code').textContent;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar',1500);}).catch(()=>{b.textContent='Selecciona';});}));})();
+</script>
+</div>
+
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

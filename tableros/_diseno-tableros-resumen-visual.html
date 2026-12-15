@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumen visual · Diseño de tableros: patrones, herramientas y HTML puro</title>
+<style>
+#rv{--tinta:#14213d;--acento:#0a2f5c;--azul:#0279b0;--panel:#f4f6fa;--linea:#dde2ec;--fondo:#fff;--tenue:#5b6577;
+ --c1:#fff1d6;--c2:#fcc88a;--c3:#f39a4c;--c4:#d8572a;--c5:#9e1f1a;
+ --doc:#1f6f43;--rep:#0279b0;--inf:#7a4a00;--pro:#6b3fa0;--par:#9e1f1a;
+ font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);
+ padding:14px;box-sizing:border-box;max-width:1100px;margin:0 auto}
+body{margin:0;background:transparent}
+body.oscuro #rv{--tinta:#e8ecf4;--acento:#9cc3ff;--azul:#5cb8e6;--panel:#1b2233;--linea:#2e3850;--fondo:#121826;--tenue:#a3adc2;
+ --doc:#5fc28c;--inf:#e0a84a;--pro:#b48ae6;--par:#ef6b5f}
+#rv *{box-sizing:border-box}
+#rv a{color:var(--azul)}
+#rv .rv-cab{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+#rv .rv-ins{align-self:flex-start;background:#0a2f5c;color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px}
+body.oscuro #rv .rv-ins{background:#2c5aa0}
+#rv h1{font-size:21px;line-height:1.25;margin:0;font-weight:700}
+#rv .rv-f1{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-bottom:12px}
+#rv .rv-pnl{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px}
+#rv .rv-pnl h2{font-size:13px;margin:0 0 6px;text-transform:uppercase;letter-spacing:.05em;color:var(--tenue)}
+#rv .rv-bucles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+#rv .rv-bucles button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:999px;padding:3px 10px;cursor:pointer}
+#rv .rv-bucles button[aria-pressed=true]{background:var(--acento);color:var(--fondo);border-color:var(--acento)}
+#rv .rv-bucle-txt{font-size:12.5px;color:var(--tenue);min-height:36px;margin:2px 0 0}
+#rv svg text{fill:var(--tinta);font-family:inherit}
+#rv .nodo rect{fill:var(--fondo);stroke:var(--linea);stroke-width:1.4;transition:stroke .3s,opacity .3s}
+#rv .nodo{cursor:help;transition:opacity .3s}
+#rv .nodo.on rect{stroke:var(--azul);stroke-width:2.2}
+#rv .arco{fill:none;stroke:var(--tenue);stroke-width:1.6;transition:stroke .3s,opacity .3s,stroke-width .3s}
+#rv .arco.on{stroke:var(--azul);stroke-width:2.4}
+#rv .signo{font-size:13px;font-weight:700;transition:opacity .3s}
+#rv .dim{opacity:.18}
+#rv .etq-bucle{font-size:13px;font-weight:700;fill:var(--c4)!important;transition:opacity .3s}
+#rv .rv-mapa ol{margin:0;padding:0;list-style:none;counter-reset:s}
+#rv .rv-mapa li{counter-increment:s}
+#rv .rv-mapa a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .rv-mapa a::before{content:counter(s);font-size:11px;font-weight:700;color:var(--fondo);background:var(--acento);border-radius:999px;min-width:19px;height:19px;display:inline-flex;align-items:center;justify-content:center}
+#rv .rv-mapa a:hover,#rv .rv-mapa a:focus{background:var(--fondo)}
+#rv .rv-mapa a.caja-on{background:var(--fondo);outline:1.5px solid var(--azul)}
+#rv .rv-cajas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+#rv .caja{position:relative;background:var(--fondo);border:1.5px solid var(--linea);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px;transition:border-color .3s,box-shadow .3s}
+#rv .caja.on{border-color:var(--azul);box-shadow:0 0 0 3px color-mix(in srgb,var(--azul) 18%,transparent)}
+#rv .caja.parcial{border-style:dashed;border-color:var(--par)}
+#rv .caja.parcial.on{border-color:var(--azul)}
+#rv .caja h3{margin:0;font-size:13px;color:var(--tenue);font-weight:600}
+#rv .caja .grande{font-size:24px;font-weight:700;line-height:1.15;color:var(--acento)}
+#rv .caja .grande.pal{font-size:19px}
+#rv .caja p{margin:0;font-size:13.5px}
+#rv .mini{height:118px;display:flex;align-items:center;justify-content:center}
+#rv .mini svg{width:100%;height:118px}
+#rv .pie-caja{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--tenue);flex-wrap:wrap}
+#rv .est{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff}
+#rv .est.doc{background:var(--doc)}#rv .est.rep{background:var(--rep)}#rv .est.inf{background:var(--inf)}#rv .est.pro{background:var(--pro)}#rv .est.par{background:var(--par)}
+body.oscuro #rv .est{color:#121826}
+#rv .ir{font-size:12px}
+#rv .rv-accion{background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:12px;margin-bottom:10px}
+#rv .rv-accion h2{font-size:15px;margin:0 0 8px}
+#rv .recursos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+#rv .recursos a{display:block;background:var(--fondo);border:1px solid var(--linea);border-radius:8px;padding:8px 10px;text-decoration:none;color:var(--tinta);font-size:13px}
+#rv .recursos a b{display:block;color:var(--azul);font-size:12px;margin-bottom:2px}
+#rv .ruta{display:flex;flex-wrap:wrap;gap:6px}
+#rv .chip{font-size:12px;border-radius:999px;padding:3px 10px;background:var(--c1);color:#14213d;border:1px solid var(--c2)}
+#rv .rv-pie{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--tenue)}
+#rv .rv-pie button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:6px;padding:4px 10px;cursor:pointer}
+#rv .tip{position:fixed;z-index:9;max-width:260px;background:var(--tinta);color:var(--fondo);font-size:12.5px;padding:7px 9px;border-radius:7px;pointer-events:none;opacity:0;transition:opacity .15s}
+#rv .barra{transition:width 1s cubic-bezier(.2,.7,.2,1)}
+#rv .anillo{transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)}
+#rv .aparece{opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+#rv .aparece.ya{opacity:1;transform:none}
+#rv .brazo{transform-origin:150px 40px;transition:transform 1.2s cubic-bezier(.3,1.4,.5,1)}
+#rv .tl{position:relative;padding:4px 0 0}
+#rv .tl-ej{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#rv .tl-et{font:inherit;text-align:left;background:var(--fondo);border:1.5px solid var(--linea);border-radius:9px;padding:9px 10px;cursor:pointer;color:var(--tinta);transition:border-color .3s,transform .3s,opacity .4s}
+#rv .tl-et .a{display:block;font-size:11.5px;font-weight:700;color:var(--c4)}
+#rv .tl-et .n{display:block;font-size:13px;font-weight:600;line-height:1.25;margin-top:2px}
+#rv .tl-et[aria-pressed=true]{border-color:var(--azul);transform:translateY(-2px)}
+#rv .tl-barra{height:8px;border-radius:999px;background:var(--panel);margin:10px 0 6px;position:relative;overflow:hidden}
+#rv .tl-barra i{position:absolute;top:0;bottom:0;border-radius:999px;transition:left .6s,width .6s}
+#rv .tl-det{background:var(--fondo);border:1px solid var(--linea);border-radius:9px;padding:10px 12px;font-size:13.5px;min-height:104px}
+#rv .tl-det b{color:var(--acento)}
+#rv .tl-det .ej{display:block;margin-top:6px;font-size:12.5px;color:var(--tenue)}
+#rv .tl .tl-ej{grid-template-columns:repeat(4,1fr)}
+#rv .pats{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+#rv .pats span{font-size:12px;background:var(--panel);border:1px solid var(--linea);border-radius:6px;padding:2px 8px}
+@media (max-width:620px){
+ #rv .tl .tl-ej{grid-template-columns:1fr 1fr}
+ #rv .tl-ej{grid-template-columns:1fr 1fr}
+ #rv .rv-f1,#rv .rv-cajas,#rv .recursos{grid-template-columns:1fr}
+ #rv h1{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){#rv *{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="rv" role="region" aria-label="Resumen visual del artículo Diseño de tableros: patrones, herramientas y HTML puro">
+ <div class="rv-cab">
+  <span class="rv-ins">KN-MTH · Resumen visual</span>
+  <h1>Un tablero se diseña para un público y una decisión; la herramienta viene después</h1>
+ </div>
+ <div class="rv-f1">
+  <div class="rv-pnl">
+   <h2>Los ocho grupos de patrones (Bach et al., 2023)</h2>
+   <div class="tl" id="rv-tl"><div class="tl-ej" role="group" aria-label="Grupos de patrones"></div><div class="tl-barra" aria-hidden="true"><i></i></div><div class="tl-det" id="rv-det" aria-live="polite"></div></div>
+  </div>
+  <nav class="rv-pnl rv-mapa" aria-label="Mapa del artículo"><h2>Mapa del artículo</h2><ol id="rv-mapa"></ol></nav>
+ </div>
+ <div class="rv-cajas" id="rv-cajas"></div>
+ <div class="rv-accion">
+  <h2>Por dónde empezar</h2>
+  <div class="recursos">
+   <a href="https://dashboarddesignpatterns.github.io/" target="_blank" rel="noopener"><b>Los patrones</b>Dashboard Design Patterns</a>
+   <a href="https://doi.org/10.48550/arXiv.2205.00757" target="_blank" rel="noopener"><b>El artículo</b>Bach et al. (2023)</a>
+   <a href="https://github.com/mromerot/mromerot.github.io/blob/main/tableros/_diseno-tableros-ova.html" target="_blank" rel="noopener"><b>Plantilla en HTML puro</b>Laboratorio de este artículo</a>
+  </div>
+  <div class="ruta" aria-label="Ruta de aprendizaje"><span class="chip">1 Empieza aquí · 30 min</span><span class="chip">2 Fundamentos · 1 h</span><span class="chip">3 Método · medio día</span><span class="chip">4 Construye · 1-2 días</span><span class="chip">5 Prueba e itera</span><span class="chip">6 Hoja de referencia</span></div>
+ </div>
+ <div class="rv-pie"><span>Borrador · Fuentes verificadas el 2026-12-14 · Laboratorio interactivo en «Tutorial aplicado» · Hoja de referencia rápida al final</span><button type="button" id="rv-pausa">Pausar recorrido</button></div>
+ <div class="tip" id="rv-tip" role="tooltip"></div>
+</div>
+<script>
+(function(){
+var R=document.getElementById('rv'),$=function(s){return R.querySelector(s)},NS='http://www.w3.org/2000/svg';
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,PAG='/tableros/diseno-tableros';
+if(/[?&]oscuro=1/.test(location.search))document.body.classList.add('oscuro');
+function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function irA(id){try{parent.postMessage({rvIr:id},'*')}catch(e){}}
+function enlace(a,id){a.href=PAG+'#'+id;a.target='_top';a.addEventListener('click',function(e){if(parent!==window){e.preventDefault();irA(id)}})}
+var SECC=[['introduccion','Introducción'],['fundamentos','Fundamentos conceptuales'],['metodo','El método paso a paso'],['tutorial','Tutorial aplicado'],['variantes','Variantes y alternativas'],['limitaciones','Limitaciones y errores frecuentes'],['aplicaciones','Aplicaciones'],['recursos','Recursos y ruta de aprendizaje'],['conclusiones','Conclusiones'],['referencias','Referencias']];
+var ol=$('#rv-mapa');SECC.forEach(function(s){var li=document.createElement('li'),a=document.createElement('a');a.textContent=s[1];a.dataset.id=s[0];enlace(a,s[0]);li.appendChild(a);ol.appendChild(li)});
+/* ---- Explorador de los ocho grupos ---- */
+var ET=[
+ {a:'Componentes',n:'Información',f:12,c:'var(--azul)',d:'<b>¿Qué se muestra, del dato crudo a la abstracción?</b>',p:['valores individuales','derivados','filtrados','umbrales','agregados','detallados']},
+ {a:'Componentes',n:'Metainformación',f:25,c:'var(--azul)',d:'<b>¿Qué contexto explica los datos?</b> Lo que más suele faltar.',p:['fuente','advertencia','descripción','actualización','anotaciones']},
+ {a:'Componentes',n:'Representación',f:37,c:'var(--azul)',d:'<b>¿Cómo se ven los datos?</b>',p:['números','flechas','pictogramas','medidores','gráficos firma','gráficos detallados','tablas','listas de texto']},
+ {a:'Componentes',n:'Interacción',f:50,c:'var(--azul)',d:'<b>¿Qué puede hacer el lector?</b> Minimizarla es una de las guías.',p:['exploración','navegación','personalización','filtro y foco']},
+ {a:'Composición',n:'Espacio',f:62,c:'var(--c4)',d:'<b>¿Cómo se usa la pantalla?</b>',p:['ajuste a pantalla','desborde','detalle a pedido','parametrizado','varias páginas']},
+ {a:'Composición',n:'Estructura',f:75,c:'var(--c4)',d:'<b>¿Cómo se relacionan las páginas?</b>',p:['una página','jerárquica','paralela','abierta','semántica']},
+ {a:'Composición',n:'Diseño de página',f:87,c:'var(--c4)',d:'<b>¿Cómo se acomodan los widgets?</b>',p:['abierto','en tabla','estratificado','agrupado','esquemático']},
+ {a:'Composición',n:'Color',f:100,c:'var(--c4)',d:'<b>¿Qué papel cumple el color?</b>',p:['distinto','compartido','codifica datos','semántico','emotivo']}];
+var ej=$('#rv-tl .tl-ej'),barra=$('#rv-tl .tl-barra i'),bts=[];
+ET.forEach(function(x,k){var b=document.createElement('button');b.type='button';b.className='tl-et';b.setAttribute('aria-pressed','false');
+ b.innerHTML='<span class="a">'+x.a+'</span><span class="n">'+x.n+'</span>';b.addEventListener('click',function(){manual=true;etapa(k)});ej.appendChild(b);bts.push(b)});
+function etapa(k){var x=ET[k];bts.forEach(function(b,j){b.setAttribute('aria-pressed',String(j===k))});
+ barra.style.left='0';barra.style.width=x.f+'%';barra.style.background=x.c;
+ $('#rv-det').innerHTML=x.d+'<div class="pats">'+x.p.map(function(p){return '<span>'+p+'</span>'}).join('')+'</div>'}
+/* ---- Cajas ---- */
+var CAJAS=[
+ {t:'1 · Qué es',g:'6 tipos',pal:1,f:'Curados o de colección de datos: del estático al de repositorio.',s:'fundamentos',fu:'Dashboard Design Patterns',e:'doc',el:'Documentado',m:miniTipos},
+ {t:'2 · El vocabulario',g:'144 tableros',f:'Revisados para describir ocho grupos de patrones (38 por conteo propio).',s:'fundamentos',fu:'Bach et al. (2023)',e:'doc',el:'Documentado',m:miniGrupos},
+ {t:'3 · Los equilibrios',g:'4 parámetros',pal:1,f:'Reducir uno obliga a aumentar otro: no hay tablero perfecto.',s:'fundamentos',fu:'Dashboard Design Patterns',e:'doc',el:'Documentado',m:miniTension},
+ {t:'4 · El método',g:'7 pasos',pal:1,f:'Del contexto (0) a la interactividad (6), e iterar.',s:'metodo',fu:'Proceso del sitio; tabla adaptada',e:'doc',el:'Documentado',m:miniPasos},
+ {t:'5 · Las herramientas',g:'13 opciones',pal:1,f:'Comparadas con los mismos criterios; la elección depende del caso.',s:'variantes',fu:'Comparación propia',e:'inf',el:'Inferido',m:miniHerr},
+ {t:'6 · HTML puro',g:'0 librerías',pal:1,f:'Un archivo, CSS Grid y SVG: bueno para tableros curados y duraderos.',s:'tutorial',fu:'Laboratorio probado; propuesta de uso',e:'pro',el:'Propuesta propia',m:miniHtml}];
+var cont=$('#rv-cajas'),anim=[];
+CAJAS.forEach(function(c){var d=document.createElement('article');d.className='caja';d.dataset.s=c.s;
+ d.innerHTML='<h3>'+c.t+'</h3><div class="grande'+(c.pal?' pal':'')+'">'+c.g+'</div><p>'+c.f+'</p><div class="mini"></div><div class="pie-caja"><span>'+c.fu+' · <a class="ir">Ir a la sección</a></span><span class="est '+c.e+'">'+c.el+'</span></div>';
+ enlace(d.querySelector('.ir'),c.s);cont.appendChild(d);anim.push(c.m(d.querySelector('.mini')))});
+function svgMini(box,lbl){return el('svg',{viewBox:'0 0 300 118',role:'img','aria-label':lbl},box)}
+function txt(s,x,y,t,o){var e=el('text',Object.assign({x:x,y:y,'font-size':11.5},o||{}),s);e.textContent=t;return e}
+function aparecer(g){return function(){g.forEach(function(x,i){x.classList.remove('ya');setTimeout(function(){x.classList.add('ya')},quieto?0:120+i*160)})}}
+function caja(s,x,y,w,h,t1,col,fs){var g=el('g',{'class':'aparece'},s);el('rect',{x:x,y:y,width:w,height:h,rx:7,fill:'var(--panel)',stroke:col,'stroke-width':1.4},g);
+ txt(g,x+w/2,y+h/2+4,t1,{'text-anchor':'middle','font-size':fs||11});return g}
+function miniTipos(box){var s=svgMini(box,'Seis tipos: curados (estático, revista, infográfico, incrustado) y de colección de datos (analítico, repositorio).'),g=[];
+ var a=txt(s,72,12,'Curados',{'text-anchor':'middle','font-size':10.5,'font-weight':700}),b=txt(s,228,12,'Colección de datos',{'text-anchor':'middle','font-size':10.5,'font-weight':700});
+ [['Estático',4,20],['Revista',74,20],['Infográfico',4,64],['Incrustado',74,64]].forEach(function(c){g.push(caja(s,c[1],c[2],66,36,c[0],'var(--azul)',10.5))});
+ [['Analítico',160,20],['Repositorio',160,64]].forEach(function(c){g.push(caja(s,c[1],c[2],136,36,c[0],'var(--c4)'))});return aparecer(g)}
+function miniGrupos(box){var s=svgMini(box,'Patrones por grupo: información 6, metainformación 5, representación 8, interacción 4, espacio 5, estructura 5, diseño de página 5, color 5.');
+ var D=[['Info',6],['Meta',5],['Repr.',8],['Inter.',4],['Espacio',5],['Estruct.',5],['Página',5],['Color',5]],bs=[];
+ D.forEach(function(d,i){var x=8+i*36,hh=d[1]*10;var r=el('rect',{x:x,y:96,width:26,height:0,rx:3,fill:i<4?'var(--azul)':'var(--c4)','class':'barra'},s);
+  r.style.transition='height .8s,y .8s';txt(s,x+13,112,d[0],{'text-anchor':'middle','font-size':8.5});var v=txt(s,x+13,90-hh,String(d[1]),{'text-anchor':'middle','font-size':10,'font-weight':700});bs.push([r,hh])});
+ return function(){bs.forEach(function(b){b[0].setAttribute('height',0);b[0].setAttribute('y',96);b[0].getBoundingClientRect();setTimeout(function(){b[0].setAttribute('height',b[1]);b[0].setAttribute('y',96-b[1])},quieto?0:60)})}}
+function miniTension(box){var s=svgMini(box,'Cuatro parámetros en tensión: espacio en pantalla, páginas, abstracción e interactividad.'),P=[['Espacio',150,16],['Páginas',262,58],['Abstracción',150,102],['Interacción',38,58]],g=el('g',{},s),n=[];
+ el('polygon',{points:'150,22 256,58 150,96 44,58',fill:'none',stroke:'var(--linea)','stroke-width':1.5},g);
+ P.forEach(function(p){var c=el('circle',{cx:p[1],cy:p[2]===16?22:p[2]===102?96:58,r:5,fill:'var(--c4)'},s);n.push(c);txt(s,p[1],p[2]===16?14:p[2]===102?114:p[2]+20,p[0],{'text-anchor':'middle','font-size':10.5})});
+ return function(){var k=0;n.forEach(function(c,i){c.setAttribute('r',5)});if(quieto)return;var t=setInterval(function(){n.forEach(function(c,i){c.setAttribute('r',i===k%4?3:5+(i===(k+1)%4?3:0))});if(++k>8){clearInterval(t);n.forEach(function(c){c.setAttribute('r',5)})}},300)}}
+function miniPasos(box){var s=svgMini(box,'Siete pasos: contexto, datos, estructura, representación, página, espacio, interactividad.'),g=[];
+ ['0 Contexto','1 Datos','2 Estructura','3 Visual','4 Página','5 Espacio','6 Interac.'].forEach(function(n,i){var x=4+(i%4)*74,y=i<4?14:62;g.push(caja(s,x,y,68,34,n,i===0?'var(--doc)':'var(--azul)',10.5))});return aparecer(g)}
+function miniHerr(box){var s=svgMini(box,'Herramientas por cómo se construyen: interfaz gráfica, código con servidor, sitio estático y navegador.'),g=[];
+ [['Interfaz','Power BI · Tableau · Looker',4,'var(--c3)'],['Servidor','Shiny · Streamlit · Dash · Grafana · Superset',30,'var(--azul)'],['Estático','Quarto · Observable · Evidence',56,'var(--doc)'],['Navegador','D3 · HTML puro',82,'var(--pro)']].forEach(function(r){var gg=el('g',{'class':'aparece'},s);
+  el('rect',{x:4,y:r[2],width:70,height:22,rx:6,fill:r[3]},gg);var t=txt(gg,39,r[2]+15,r[0],{'text-anchor':'middle','font-size':10.5,'font-weight':700});t.style.fill='#fff';txt(gg,82,r[2]+15,r[1],{'font-size':10});g.push(gg)});return aparecer(g)}
+function miniHtml(box){var s=svgMini(box,'Un archivo HTML con CSS Grid, SVG y variables CSS.'),g=[];
+ g.push(caja(s,8,10,284,24,'index.html','var(--pro)',11.5));[['CSS Grid',8],['SVG + JS',104],['Variables CSS',200]].forEach(function(c){g.push(caja(s,c[1],48,92,26,c[0],'var(--azul)',10.5))});
+ var gg=el('g',{'class':'aparece'},s);var t=txt(gg,150,100,'sin librerías ni servidor',{'text-anchor':'middle','font-size':10.5});t.style.fill='var(--tenue)';g.push(gg);return aparecer(g)}
+/* ---- Recorrido ---- */
+var cajas=[].slice.call(R.querySelectorAll('.caja')),idx=-1,timer=null,pausado=quieto,manual=false;
+function resaltar(i){cajas.forEach(function(c,j){c.classList.toggle('on',j===i)});
+ R.querySelectorAll('.rv-mapa a').forEach(function(a){a.classList.toggle('caja-on',i>=0&&a.dataset.id===cajas[i].dataset.s)});
+ if(i>=0)anim[i]();if(!manual)etapa((i+1)%ET.length)}
+function paso(){idx=(idx+1)%cajas.length;resaltar(idx)}
+function iniciar(){parar();idx=-1;manual=false;etapa(0);anim.forEach(function(f){f()});if(!pausado){paso();timer=setInterval(paso,3000)}}
+function parar(){if(timer)clearInterval(timer);timer=null}
+$('#rv-pausa').addEventListener('click',function(){pausado=!pausado;this.textContent=pausado?'Reanudar recorrido':'Pausar recorrido';if(pausado)parar();else{paso();timer=setInterval(paso,3000)}});
+if(quieto)$('#rv-pausa').hidden=true;
+cajas.forEach(function(c,i){c.addEventListener('mouseenter',function(){anim[i]()})});
+function alto(){try{parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)},'*')}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(alto).observe(document.body);addEventListener('load',alto);
+addEventListener('message',function(e){var d=e.data||{};if(d.rvTema!==undefined)document.body.classList.toggle('oscuro',!!d.rvTema);if(d.rvReiniciar)iniciar();if(d.rvParar)parar()});
+iniciar();alto();
+})();
+</script>
+</body>
+</html>

@@ -94,3 +94,8 @@
 - generador: desastres/data/sistemas-informacion/resumen_visual/construir_sistemas_informacion.py
   args: ["{base}", "{tmp}/si.html"]
   salidas: {si.html: desastres/_sistemas-informacion-resumen-visual.html}
+
+- generador: tableros/data/diseno-tableros/cheatsheet/construir_cheatsheet.py
+  args: ["{tmp}/tableros-cs.html"]
+  salidas: {tableros-cs.html: bloques-html/tableros-diseno-tableros-1.html}
+  pdf: [tableros/diseno-tableros-cheatsheet.pdf]

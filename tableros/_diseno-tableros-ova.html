@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio de patrones: un tablero en HTML puro</title>
+<style>
+/* Tablero de ejemplo en HTML, CSS y JavaScript puros: sin librerías ni servidor. Datos ficticios. */
+:root{--tinta:#14213d;--tenue:#5b6577;--fondo:#fff;--panel:#f4f6fa;--linea:#dde2ec;--acento:#0a2f5c;--azul:#0279b0;
+ --bien:#1f6f43;--alerta:#b7791f;--mal:#b42318;--s1:#0279b0;--s2:#d8572a;--s3:#6b3fa0;--s4:#1f6f43}
+body.oscuro{--tinta:#e8ecf4;--tenue:#a3adc2;--fondo:#121826;--panel:#1b2233;--linea:#2e3850;--acento:#9cc3ff;--azul:#5cb8e6;
+ --bien:#5fc28c;--alerta:#e0a84a;--mal:#ef6b5f;--s1:#5cb8e6;--s2:#f39a4c;--s3:#b48ae6;--s4:#5fc28c}
+body{margin:0;background:transparent;font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta)}
+*{box-sizing:border-box}
+#lab{container-type:inline-size;padding:12px;background:var(--fondo);max-width:1100px;margin:0 auto}
+.controles{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:var(--panel);border:1px solid var(--linea);border-radius:10px;padding:10px 12px;margin-bottom:12px}
+.controles fieldset{border:0;margin:0;padding:0;display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.controles legend{float:left;font-size:12px;font-weight:700;color:var(--tenue);margin-right:6px;padding:0}
+.controles button{font:inherit;font-size:12px;border:1px solid var(--linea);background:var(--fondo);color:var(--tinta);border-radius:999px;padding:3px 10px;cursor:pointer}
+.controles button[aria-pressed=true]{background:var(--acento);color:var(--fondo);border-color:var(--acento)}
+.controles label{font-size:12.5px;display:flex;gap:5px;align-items:center;cursor:pointer}
+/* El tablero: CSS Grid con áreas nombradas; cada diseño de página solo cambia grid-template-areas */
+.tablero{display:grid;gap:10px}
+.tablero.estratificado{grid-template-columns:repeat(3,1fr);grid-template-areas:"k1 k2 k3" "graf graf umbral" "tabla tabla meta"}
+.tablero.agrupado{grid-template-columns:1fr 1fr;grid-template-areas:"k1 graf" "k2 graf" "k3 umbral" "tabla meta"}
+.tablero.agrupado .w[data-area=k1],.tablero.agrupado .w[data-area=k2],.tablero.agrupado .w[data-area=k3]{background:color-mix(in srgb,var(--azul) 7%,var(--fondo))}
+.tablero.abierto{grid-template-columns:repeat(4,1fr);grid-template-areas:"graf graf k1 umbral" "graf graf k2 k3" "meta tabla tabla tabla"}
+.w[data-area=k1]{grid-area:k1}.w[data-area=k2]{grid-area:k2}.w[data-area=k3]{grid-area:k3}.w[data-area=graf]{grid-area:graf}.w[data-area=umbral]{grid-area:umbral}.w[data-area=tabla]{grid-area:tabla}.w[data-area=meta]{grid-area:meta}
+.w{position:relative;background:var(--fondo);border:1px solid var(--linea);border-radius:10px;padding:10px 12px;min-width:0}
+.w[data-area=tabla]{overflow-x:auto}
+.w h3{margin:0 0 4px;font-size:12.5px;color:var(--tenue);font-weight:600}
+.patron{display:none;position:absolute;top:-9px;right:8px;font-size:10.5px;font-weight:700;background:#ffd166;color:#14213d;border-radius:999px;padding:1px 8px;white-space:nowrap}
+.ver-patrones .patron{display:block}
+.num{font-size:28px;font-weight:700;line-height:1.1}
+.flecha{font-size:13px;font-weight:700;margin-left:4px}
+.spark{display:block;width:100%;height:34px;margin-top:4px}
+.graf svg{display:block;width:100%;height:auto}
+svg text{fill:var(--tinta);font-family:inherit}
+.barra-u{height:14px;border-radius:999px;background:var(--panel);overflow:hidden;margin:8px 0 4px;position:relative}
+.barra-u i{display:block;height:100%;border-radius:999px;transition:width .8s}
+.marca{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--tinta)}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--linea)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.meta p{margin:0 0 4px;font-size:12px;color:var(--tenue)}
+.sin-meta .meta{display:none}
+.tablero.sin-meta.estratificado{grid-template-areas:"k1 k2 k3" "graf graf umbral" "tabla tabla tabla"}
+.tablero.sin-meta.agrupado{grid-template-areas:"k1 graf" "k2 graf" "k3 umbral" "tabla tabla"}
+.tablero.sin-meta.abierto{grid-template-areas:"graf graf k1 umbral" "graf graf k2 k3" "tabla tabla tabla tabla"}
+.tip{position:fixed;z-index:9;background:var(--tinta);color:var(--fondo);font-size:12px;padding:5px 8px;border-radius:6px;pointer-events:none;opacity:0;transition:opacity .12s}
+.nota{font-size:12px;color:var(--tenue);margin:10px 0 0}
+/* Consulta de contenedor: el tablero se reacomoda según el ancho de su envoltorio (#lab), no el de la ventana.
+   Ojo: @container mide a un ancestro con container-type, nunca al propio elemento. */
+@container (max-width:620px){
+ .tablero.estratificado,.tablero.agrupado,.tablero.abierto,.tablero.sin-meta.estratificado,.tablero.sin-meta.agrupado,.tablero.sin-meta.abierto{grid-template-columns:1fr 1fr;grid-template-areas:"k1 k2" "k3 umbral" "graf graf" "tabla tabla" "meta meta"}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="lab">
+ <div class="controles" role="group" aria-label="Controles del laboratorio">
+  <fieldset><legend>Diseño de página</legend>
+   <button type="button" data-lay="estratificado" aria-pressed="true">Estratificado</button>
+   <button type="button" data-lay="agrupado" aria-pressed="false">Agrupado</button>
+   <button type="button" data-lay="abierto" aria-pressed="false">Abierto</button></fieldset>
+  <fieldset><legend>Color</legend>
+   <button type="button" data-col="semantico" aria-pressed="true">Semántico</button>
+   <button type="button" data-col="distinto" aria-pressed="false">Distinto</button>
+   <button type="button" data-col="compartido" aria-pressed="false">Compartido</button></fieldset>
+  <label><input type="checkbox" id="c-meta" checked> Metadatos</label>
+  <label><input type="checkbox" id="c-pat"> Ver nombres de patrones</label>
+  <label><input type="checkbox" id="c-osc"> Tema oscuro</label>
+ </div>
+
+ <div class="tablero estratificado" id="tablero" aria-label="Tablero de ejemplo: lluvias y emergencias en un municipio ficticio">
+  <section class="w" data-area="k1"><span class="patron">Número + flecha + gráfico firma</span><h3>Lluvia del mes (mm)</h3><div><span class="num" id="k1"></span><span class="flecha" id="f1"></span></div><svg class="spark" id="s1" viewBox="0 0 120 34" preserveAspectRatio="none" aria-hidden="true"></svg></section>
+  <section class="w" data-area="k2"><span class="patron">Valor derivado</span><h3>Emergencias del mes</h3><div><span class="num" id="k2"></span><span class="flecha" id="f2"></span></div><svg class="spark" id="s2" viewBox="0 0 120 34" preserveAspectRatio="none" aria-hidden="true"></svg></section>
+  <section class="w" data-area="k3"><span class="patron">Valor individual</span><h3>Personas afectadas</h3><div><span class="num" id="k3"></span><span class="flecha" id="f3"></span></div><svg class="spark" id="s3" viewBox="0 0 120 34" preserveAspectRatio="none" aria-hidden="true"></svg></section>
+  <section class="w graf" data-area="graf"><span class="patron">Gráfico detallado · detalle a pedido</span><h3>Lluvia y emergencias por mes (pasa el cursor)</h3><svg id="g" viewBox="0 0 560 230" role="img" aria-label="Barras de lluvia mensual y línea de emergencias de enero a diciembre"></svg></section>
+  <section class="w" data-area="umbral"><span class="patron">Umbral · barra de progreso</span><h3>Lluvia acumulada frente al umbral de alerta</h3><div class="num" id="u-num"></div><div class="barra-u"><i id="u-barra"></i><span class="marca" id="u-marca" title="Umbral"></span></div><p class="nota" id="u-txt" style="margin:0"></p></section>
+  <section class="w" data-area="tabla"><span class="patron">Tabla</span><h3>Los cuatro meses con más emergencias</h3><table><thead><tr><th>Mes</th><th class="n">Lluvia (mm)</th><th class="n">Emergencias</th><th class="n">Afectados</th></tr></thead><tbody id="tb"></tbody></table></section>
+  <section class="w meta" data-area="meta"><span class="patron">Metainformación</span><h3>Sobre los datos</h3>
+   <p><b>Fuente:</b> datos ficticios, creados para este ejemplo.</p>
+   <p><b>Actualización:</b> enero a diciembre de un año ficticio.</p>
+   <p><b>Advertencia:</b> el umbral de 1800 mm es ilustrativo; no es un umbral oficial.</p></section>
+ </div>
+ <p class="nota">Este tablero no usa librerías: CSS Grid para la página, SVG dibujado con JavaScript para los gráficos y variables CSS para el color y el tema. Datos ficticios. Mira el código con «Ver código fuente».</p>
+ <div class="tip" id="tip" role="tooltip"></div>
+</div>
+<script>
+(function(){
+var NS='http://www.w3.org/2000/svg',$=function(s){return document.querySelector(s)};
+if(/[?&]oscuro=1/.test(location.search)){document.body.classList.add('oscuro');$('#c-osc').checked=true}
+var MES=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+/* Datos ficticios */
+var LLUVIA=[62,88,140,231,265,120,74,81,150,286,248,110], EMERG=[1,2,4,9,12,3,1,1,5,14,11,3], AFECT=[0,15,40,310,520,60,0,10,95,780,430,35];
+var n=MES.length-1, UMBRAL=1800, color='semantico';
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function fmt(v){var s=String(Math.round(v));return s.length>3?s.slice(0,-3)+'.'+s.slice(-3):s}
+function cvar(v){return 'var(--'+v+')'}
+/* Paletas: semántico = el color dice algo (bien / alerta / mal); distinto = un color por widget; compartido = un solo color */
+function colores(){
+ if(color==='semantico')return {k:['alerta','mal','mal'],bar:'s1',lin:'mal'};
+ if(color==='distinto')return {k:['s1','s2','s3'],bar:'s1',lin:'s2'};
+ return {k:['acento','acento','acento'],bar:'acento',lin:'acento'}}
+function kpi(i,serie,id){var c=colores().k[i],v=serie[n],a=serie[n-1],d=v-a,p=a?Math.round(100*d/a):0;
+ $('#k'+id).textContent=fmt(v);$('#k'+id).style.color=cvar(c);
+ var f=$('#f'+id);f.textContent=(d>0?'▲ ':d<0?'▼ ':'● ')+(d>=0?'+':'')+p+' % frente al mes anterior';f.style.color=cvar(c);
+ var s=$('#s'+id);s.innerHTML='';var mx=Math.max.apply(null,serie),pts=serie.map(function(y,j){return (j*120/n).toFixed(1)+','+(32-30*y/mx).toFixed(1)}).join(' ');
+ el('polyline',{points:pts,fill:'none',stroke:cvar(c),'stroke-width':2,'vector-effect':'non-scaling-stroke'},s)}
+function grafico(){var g=$('#g'),C=colores();g.innerHTML='';var x0=40,y0=196,w=500,h=170,mx=300,bw=w/12;
+ [0,100,200,300].forEach(function(t){var y=y0-h*t/mx;el('line',{x1:x0,x2:x0+w,y1:y,y2:y,stroke:'var(--linea)'},g);var tx=el('text',{x:x0-6,y:y+4,'text-anchor':'end','font-size':10},g);tx.textContent=t});
+ var tl=el('text',{x:x0,y:14,'font-size':10.5},g);tl.textContent='Lluvia (mm, barras) y emergencias (línea, eje derecho)';
+ var pts=[];LLUVIA.forEach(function(v,i){var x=x0+i*bw+bw*.15,hh=h*v/mx;
+  var r=el('rect',{x:x,y:y0-hh,width:bw*.7,height:hh,rx:3,fill:cvar(C.bar),opacity:.85},g);
+  r.addEventListener('mousemove',function(e){tip(e,MES[i]+': '+v+' mm · '+EMERG[i]+' emergencias · '+fmt(AFECT[i])+' afectados')});r.addEventListener('mouseleave',ocultar);
+  var m=el('text',{x:x+bw*.35,y:y0+15,'text-anchor':'middle','font-size':10},g);m.textContent=MES[i];
+  pts.push((x+bw*.35).toFixed(1)+','+(y0-h*EMERG[i]/15).toFixed(1))});
+ [0,5,10,15].forEach(function(t){var tx=el('text',{x:x0+w+4,y:y0-h*t/15+4,'font-size':10},g);tx.textContent=t});
+ el('polyline',{points:pts.join(' '),fill:'none',stroke:cvar(C.lin),'stroke-width':2.5},g);
+ pts.forEach(function(p){var q=p.split(',');el('circle',{cx:q[0],cy:q[1],r:3,fill:cvar(C.lin)},g)})}
+function umbral(){var tot=LLUVIA.reduce(function(a,b){return a+b},0),max=2400,pct=Math.min(100,100*tot/max),sup=tot>=UMBRAL;
+ var c=color==='semantico'?(sup?'mal':'bien'):colores().bar;
+ $('#u-num').textContent=fmt(tot)+' mm';$('#u-num').style.color=cvar(c);
+ $('#u-barra').style.width=pct+'%';$('#u-barra').style.background=cvar(c);$('#u-marca').style.left=(100*UMBRAL/max)+'%';
+ $('#u-txt').textContent=(sup?'Por encima':'Por debajo')+' del umbral ilustrativo de '+fmt(UMBRAL)+' mm (línea vertical).'}
+function tabla(){var idx=MES.map(function(m,i){return i}).sort(function(a,b){return EMERG[b]-EMERG[a]}).slice(0,4);
+ $('#tb').innerHTML=idx.map(function(i){return '<tr><td>'+MES[i]+'</td><td class="n">'+LLUVIA[i]+'</td><td class="n">'+EMERG[i]+'</td><td class="n">'+fmt(AFECT[i])+'</td></tr>'}).join('')}
+var T=$('#tip');function tip(e,t){T.textContent=t;T.style.left=Math.min(e.clientX+12,innerWidth-230)+'px';T.style.top=(e.clientY+12)+'px';T.style.opacity=1}function ocultar(){T.style.opacity=0}
+function dibujar(){kpi(0,LLUVIA,1);kpi(1,EMERG,2);kpi(2,AFECT,3);grafico();umbral();tabla();alto()}
+document.querySelectorAll('[data-lay]').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('[data-lay]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+ var t=$('#tablero');t.classList.remove('estratificado','agrupado','abierto');t.classList.add(b.dataset.lay);alto()})});
+document.querySelectorAll('[data-col]').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('[data-col]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});color=b.dataset.col;dibujar()})});
+$('#c-meta').addEventListener('change',function(){$('#tablero').classList.toggle('sin-meta',!this.checked);alto()});
+$('#c-pat').addEventListener('change',function(){$('#tablero').classList.toggle('ver-patrones',this.checked)});
+$('#c-osc').addEventListener('change',function(){document.body.classList.toggle('oscuro',this.checked)});
+var ancho=0;function alto(){try{parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)},'*')}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(function(){if(innerWidth!==ancho){ancho=innerWidth;alto()}}).observe(document.body);
+addEventListener('load',alto);
+addEventListener('message',function(e){var d=e.data||{};if(d.rvTema!==undefined){document.body.classList.toggle('oscuro',!!d.rvTema);$('#c-osc').checked=!!d.rvTema}});
+dibujar();
+})();
+</script>
+</body>
+</html>
