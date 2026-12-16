@@ -51,12 +51,21 @@ def llamar(modelo, cuerpo, intentos=6):
             return json.load(urllib.request.urlopen(req, timeout=300))
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:300]
-            if e.code in (429, 500, 503) and i < intentos - 1:
+            if e.code in (429, 500, 502, 503, 504) and i < intentos - 1:
                 espera = 20 * (i + 1)
                 print(f"  {e.code}, reintento en {espera} s", file=sys.stderr)
                 time.sleep(espera)
                 continue
             sys.exit(f"Error {e.code} de Gemini: {msg}")
+        except (ConnectionError, TimeoutError, urllib.error.URLError) as e:
+            # Conexión cortada o sin respuesta: un tramo largo tarda minutos y la red puede caerse.
+            motivo = getattr(e, "reason", e)
+            if i < intentos - 1:
+                espera = 20 * (i + 1)
+                print(f"  conexión fallida ({motivo}), reintento en {espera} s", file=sys.stderr)
+                time.sleep(espera)
+                continue
+            sys.exit(f"No se pudo conectar con Gemini tras {intentos} intentos: {motivo}")
 
 
 def rutas(md):
