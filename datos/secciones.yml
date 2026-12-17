@@ -10,7 +10,7 @@
 # Lo genera todo scripts/construir.py; no edites a mano las páginas de sección (<id>.md en la raíz).
 
 mrweb:
-  ruta_local: ../MR-Web
+  ruta_local: ../mis-sitios/MR-Web
   url_base: https://mromerot.github.io/web/
 
 secciones:
@@ -127,14 +127,14 @@ productos:
     tipo: Sistema
     icono: map-pinned
     url: https://mromerot.github.io/SIDRo/
-    repo: ../../sistema-EVA-ciudades/SIDRo
+    repo: ../sistema-EVA-ciudades/SIDRo
   - id: sincelejo
     titulo: EVA Sincelejo
     sub: Evaluación y análisis de riesgos de desastres y climáticos de Sincelejo, con ocho amenazas y clima reproducible.
     tipo: Análisis de ciudad
     icono: building-2
     url: https://mromerot.github.io/sincelejo/
-    repo: ../../sistema-EVA-ciudades/sincelejo
+    repo: ../sistema-EVA-ciudades/sincelejo
   - id: leticia
     titulo: EVA Leticia
     sub: Evaluación y análisis de riesgos de desastres de Leticia, en cuadernos de Colab.
@@ -148,7 +148,7 @@ productos:
     tipo: Libro
     icono: library
     url: https://mromerot.github.io/teoria-riesgos/
-    repo: ../../sistema-EVA-ciudades/teoria
+    repo: ../sistema-EVA-ciudades/teoria
   - id: pnd
     titulo: PND 2026-2030 y ciencia
     corto: Tablero PND
@@ -156,7 +156,7 @@ productos:
     tipo: Tablero
     icono: layout-dashboard
     url: https://mromerot.github.io/pnd-ciencia-2027/
-    repo: ../../tableros/pnd-ciencia-2027
+    repo: ../tableros/pnd-ciencia-2027
   - id: arrecifes
     titulo: Estrés térmico en arrecifes del Pacífico
     sub: Calor acumulado (DHW) en arrecifes del Pacífico Tropical Oriental de 1982 a 2026, con temperatura del mar leída desde la nube.
@@ -170,7 +170,7 @@ productos:
     tipo: Libro
     icono: book-marked
     url: https://mromerot.github.io/data.science/
-    repo: ../../libros-quarto-myst/Data-science-book
+    repo: ../libros-quarto-myst/Data-science-book
   - id: cienciometria
     titulo: Infometría, cienciometría y bibliometría para CTI
     corto: Cienciometría
@@ -178,7 +178,7 @@ productos:
     tipo: Libro
     icono: network
     url: https://mromerot.github.io/cienciometria/
-    repo: ../../libros-quarto-myst/cienciometria
+    repo: ../libros-quarto-myst/cienciometria
   - id: curso-r
     titulo: "R: minicurso de análisis de datos y estadística"
     corto: Curso de R
@@ -186,7 +186,7 @@ productos:
     tipo: Curso
     icono: sigma
     url: https://mromerot.github.io/curso-de-r/
-    repo: ../../libros-quarto-myst/curso-de-r
+    repo: ../libros-quarto-myst/curso-de-r
 
 # Páginas de MR-Web que no llevan tarjeta (p. ej. fichas de un producto que ya tiene su tarjeta).
 excluir:
@@ -204,18 +204,18 @@ promovidos:
 # Páginas de MR-Web que pasaron a otro repo (no al portal): ruta en MR-Web → repo local, archivo en ese repo,
 # dirección publicada y etiqueta del pie de la tarjeta. construir.py toma de allí el texto y la fecha.
 reubicadas:
-  math-stats/R/index.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: index.qmd, url: "https://mromerot.github.io/curso-de-r/", origen: Curso de R}
-  math-stats/R/00-fundamentos.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 00-fundamentos.qmd, url: "https://mromerot.github.io/curso-de-r/00-fundamentos.html", origen: Curso de R}
-  math-stats/R/01-programacion.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 01-programacion.qmd, url: "https://mromerot.github.io/curso-de-r/01-programacion.html", origen: Curso de R}
-  math-stats/R/02-datos.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 02-datos.qmd, url: "https://mromerot.github.io/curso-de-r/02-datos.html", origen: Curso de R}
-  math-stats/R/03-visualizacion.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 03-visualizacion.qmd, url: "https://mromerot.github.io/curso-de-r/03-visualizacion.html", origen: Curso de R}
-  math-stats/R/04-estadistica-basica.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 04-estadistica-basica.qmd, url: "https://mromerot.github.io/curso-de-r/04-estadistica-basica.html", origen: Curso de R}
-  math-stats/R/05-modelos-lineales.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 05-modelos-lineales.qmd, url: "https://mromerot.github.io/curso-de-r/05-modelos-lineales.html", origen: Curso de R}
-  math-stats/R/06-modelos-mixtos.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 06-modelos-mixtos.qmd, url: "https://mromerot.github.io/curso-de-r/06-modelos-mixtos.html", origen: Curso de R}
-  math-stats/R/07-gam-series.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 07-gam-series.qmd, url: "https://mromerot.github.io/curso-de-r/07-gam-series.html", origen: Curso de R}
-  math-stats/R/08-redes.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 08-redes.qmd, url: "https://mromerot.github.io/curso-de-r/08-redes.html", origen: Curso de R}
-  math-stats/R/09-espacial.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 09-espacial.qmd, url: "https://mromerot.github.io/curso-de-r/09-espacial.html", origen: Curso de R}
-  math-stats/R/10-aplicaciones.qmd: {repo: ../../libros-quarto-myst/curso-de-r, archivo: 10-aplicaciones.qmd, url: "https://mromerot.github.io/curso-de-r/10-aplicaciones.html", origen: Curso de R}
+  math-stats/R/index.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: index.qmd, url: "https://mromerot.github.io/curso-de-r/", origen: Curso de R}
+  math-stats/R/00-fundamentos.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 00-fundamentos.qmd, url: "https://mromerot.github.io/curso-de-r/00-fundamentos.html", origen: Curso de R}
+  math-stats/R/01-programacion.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 01-programacion.qmd, url: "https://mromerot.github.io/curso-de-r/01-programacion.html", origen: Curso de R}
+  math-stats/R/02-datos.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 02-datos.qmd, url: "https://mromerot.github.io/curso-de-r/02-datos.html", origen: Curso de R}
+  math-stats/R/03-visualizacion.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 03-visualizacion.qmd, url: "https://mromerot.github.io/curso-de-r/03-visualizacion.html", origen: Curso de R}
+  math-stats/R/04-estadistica-basica.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 04-estadistica-basica.qmd, url: "https://mromerot.github.io/curso-de-r/04-estadistica-basica.html", origen: Curso de R}
+  math-stats/R/05-modelos-lineales.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 05-modelos-lineales.qmd, url: "https://mromerot.github.io/curso-de-r/05-modelos-lineales.html", origen: Curso de R}
+  math-stats/R/06-modelos-mixtos.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 06-modelos-mixtos.qmd, url: "https://mromerot.github.io/curso-de-r/06-modelos-mixtos.html", origen: Curso de R}
+  math-stats/R/07-gam-series.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 07-gam-series.qmd, url: "https://mromerot.github.io/curso-de-r/07-gam-series.html", origen: Curso de R}
+  math-stats/R/08-redes.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 08-redes.qmd, url: "https://mromerot.github.io/curso-de-r/08-redes.html", origen: Curso de R}
+  math-stats/R/09-espacial.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 09-espacial.qmd, url: "https://mromerot.github.io/curso-de-r/09-espacial.html", origen: Curso de R}
+  math-stats/R/10-aplicaciones.qmd: {repo: ../libros-quarto-myst/curso-de-r, archivo: 10-aplicaciones.qmd, url: "https://mromerot.github.io/curso-de-r/10-aplicaciones.html", origen: Curso de R}
 
 # Subsecciones largas que van como una sola tarjeta (con su número de páginas) en vez de un grupo.
 resumir:

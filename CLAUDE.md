@@ -11,7 +11,7 @@ Portal personal en MyST (book-theme), publicado en https://mromerot.github.io/ c
 
 **Si cambias un artículo en MR-Web o un producto (libros, tableros, cuadernos), el portal no se entera hasta que repitas los pasos 1 a 3.**
 
-El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions, así que lo generado se guarda en el repo:
+El workflow no regenera nada: es la opción A. `construir.py` lee `../mis-sitios/MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions, así que lo generado se guarda en el repo:
 - las páginas de sección `<id>.md` de la raíz (una por sección de `datos/secciones.yml`)
 - los bloques `auto:` de `index.md` y `cambios.md`
 - `estilo/sistema.css`
@@ -51,10 +51,10 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
 - **Páginas con código** (el portal no ejecuta nada):
   - Python o R → `python3 scripts/qmd_a_notebook.py <ruta en fuentes/> <ruta portal .ipynb> --toc [--padre …]`: convierte la fuente Quarto de `fuentes/`, ejecuta sus bloques con Jupyter junto a sus datos (kernel `python3` o `ir`), resuelve las expresiones en línea `` `{python} …` `` y guarda un notebook con las salidas (Plotly queda interactivo). `echo: false` → `remove-input`. Las tablas en Markdown de las salidas se pasan a HTML (MyST las mostraría como texto).
   - OJS → `qmd_a_myst.py` los pasa a bloques HTML que corren el motor de Observable (runtime 5 y parser 5 desde jsDelivr); cada grupo de bloques seguidos es un iframe con todas las celdas de la página y muestra solo las suyas (no las de datos intermedios).
-- **Se quedan en Quarto:** el curso de R, ahora libro propio (`../../libros-quarto-myst/curso-de-r`, mromerot/curso-de-r), y `acerca/index.qmd` de MR-Web.
+- **Se quedan en Quarto:** el curso de R, ahora libro propio (`../libros-quarto-myst/curso-de-r`, mromerot/curso-de-r), y `acerca/index.qmd` de MR-Web.
 - `python3 scripts/ordenar_toc.py` reordena las páginas migradas de cada sección según el menú de MR-Web (los artículos propios quedan primero). Úsalo después de `--toc`, que agrega al final.
 - MyST pone en inglés el rótulo de los pies numerados («Figure 1:») sin opción para cambiarlo: `js/espanol.js` lo traduce; `numbering` de `myst.yml` cubre las referencias.
-- **MR-Web retirado (2026-12-11):** sus fuentes están en `../MR-Web/_archivo/`; su `docs/` solo redirige. `construir.py` ya no lee MR-Web:
+- **MR-Web retirado (2026-12-11):** sus fuentes están en `../mis-sitios/MR-Web/_archivo/`; su `docs/` solo redirige. `construir.py` ya no lee MR-Web:
   - el menú, las fechas de las páginas y sus días del registro de cambios quedaron en `datos/mrweb-congelado.yml` (`scripts/congelar_mrweb.py`, corrido una vez; no volver a correrlo);
   - una página migrada editada después del corte toma la fecha de su último commit en este repo;
   - las páginas que pasaron a otro repo (el curso de R) van en `reubicadas` de `datos/secciones.yml`: repo local, archivo, dirección y etiqueta del pie;
@@ -75,7 +75,7 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../MR-Web` y 
   - el notebook no se edita a mano.
 - `verificar.py` (sección 6) falla si algún HTML generado o el PND no coincide con su generador. `html_mrweb.py` quedó en `_archivo/scripts/`.
 - **Enlaces a código y Colab:** apuntan a este repo (`github.com/mromerot/mromerot.github.io/…`); el cuaderno de Colab de Hugging Face está en `ciencia-datos/_colab/`.
-- `python3 scripts/redirecciones_web.py` copia `datos/migradas.yml` a `../MR-Web/_migradas.yml` y reescribe allí `docs/<página>.html` como redirección al portal. Después, commit y push en los dos repos.
+- `python3 scripts/redirecciones_web.py` copia `datos/migradas.yml` a `../mis-sitios/MR-Web/_migradas.yml` y reescribe allí `docs/<página>.html` como redirección al portal. Después, commit y push en los dos repos.
 
 ## Pódcast de un artículo propio
 

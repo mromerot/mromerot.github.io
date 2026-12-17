@@ -89,6 +89,7 @@ project:
         - file: cambio-climatico/gestion-cambio-climatico.md
     - file: gestion-proyectos.md
       children:
+        - file: gestion-proyectos/gestion-del-conocimiento.md
         - file: gestion-proyectos/skills-proyectos.md
         - file: gestion-proyectos/conpes.md
         - file: gestion-proyectos/dofa.md

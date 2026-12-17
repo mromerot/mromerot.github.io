@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infografía: la gestión del conocimiento en un vistazo</title>
+<style>
+  body { margin:0; background:transparent; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+
+    .km-infographic {
+      --km-ink: #263746;
+      --km-muted: #61717e;
+      --km-line: #d8e0e6;
+      --km-panel: #f4f7f9;
+      --km-blue: #245b78;
+      --km-teal: #28766f;
+      --km-gold: #946b24;
+      --km-bg: #fff;
+      color: var(--km-ink);
+      margin: 0; padding: 16px;
+    }
+    .km-infographic * { box-sizing: border-box; }
+    .km-infographic .km-kicker {
+      color: var(--km-muted); font-size: .78rem; font-weight: 700;
+      letter-spacing: .08em; text-transform: uppercase; margin-bottom: .35rem;
+    }
+    .km-infographic .km-heading { margin: 0 0 .35rem; font-size: 1.25rem; }
+    .km-infographic .km-intro { color: var(--km-muted); margin: 0 0 1rem; }
+    .km-infographic .km-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem;
+    }
+    .km-infographic .km-card {
+      border: 1px solid var(--km-line); border-radius: .75rem;
+      padding: 1rem; background: var(--km-bg); min-width: 0;
+    }
+    .km-infographic .km-card h4 { font-size: 1rem; margin: 0 0 .35rem; }
+    .km-infographic .km-card p { font-size: .91rem; margin: 0; color: var(--km-muted); }
+    .km-infographic .km-tag {
+      display: inline-block; font-size: .72rem; font-weight: 700;
+      letter-spacing: .04em; text-transform: uppercase; margin-bottom: .5rem;
+      color: var(--km-blue);
+    }
+    .km-infographic .km-flow-wrap {
+      margin: 1rem 0; padding: 1rem; border-radius: .75rem;
+      background: var(--km-panel); border: 1px solid var(--km-line);
+    }
+    .km-infographic .km-flow {
+      display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: .55rem; align-items: stretch; counter-reset: kmstep;
+    }
+    .km-infographic .km-step {
+      position: relative; background: var(--km-bg);
+      border: 1px solid var(--km-line); border-radius: .6rem;
+      padding: .75rem .65rem; min-width: 0;
+    }
+    .km-infographic .km-step::before {
+      counter-increment: kmstep; content: counter(kmstep);
+      display: inline-grid; place-items: center; width: 1.55rem; height: 1.55rem;
+      border-radius: 50%; background: var(--km-blue); color: #fff;
+      font-size: .78rem; font-weight: 700; margin-bottom: .5rem;
+    }
+    .km-infographic .km-step strong { display: block; font-size: .9rem; margin-bottom: .2rem; }
+    .km-infographic .km-step span { display: block; color: var(--km-muted); font-size: .8rem; line-height: 1.35; }
+    .km-infographic .km-subhead { margin: 1.1rem 0 .65rem; font-size: 1.05rem; }
+    .km-infographic .km-components .km-card { border-top: 3px solid var(--km-teal); }
+    .km-infographic .km-results {
+      display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .65rem;
+    }
+    .km-infographic .km-result {
+      border: 1px solid var(--km-line); border-radius: 999px;
+      padding: .4rem .7rem; font-size: .85rem; background: var(--km-bg);
+    }
+    .km-infographic .km-public {
+      margin-top: 1rem; padding: 1rem 1.1rem;
+      border-left: 4px solid var(--km-gold); border-radius: .35rem;
+      background: var(--km-panel);
+    }
+    .km-infographic .km-public h4 { margin: 0 0 .35rem; font-size: 1rem; }
+    .km-infographic .km-public p { margin: 0; font-size: .9rem; color: var(--km-muted); }
+    .km-infographic .km-foot { margin: .75rem 0 0; font-size: .78rem; color: var(--km-muted); }
+    @media (max-width: 700px) {
+      .km-infographic .km-grid { grid-template-columns: 1fr; }
+      .km-infographic .km-flow { grid-template-columns: 1fr; }
+      .km-infographic .km-step { display: grid; grid-template-columns: 2rem 1fr; column-gap: .5rem; align-items: start; }
+      .km-infographic .km-step::before { grid-row: span 2; margin: 0; }
+    }
+  
+    body.oscuro .km-infographic { --km-ink:#e8eefb; --km-muted:#b8c6e3; --km-line:rgba(143,162,198,.28);
+      --km-panel:rgba(255,255,255,.04); --km-bg:#0d1f3c; --km-blue:#5aa2d6; --km-teal:#3fb3a6; --km-gold:#e0b05a; }
+</style>
+</head><body>
+<div class="km-infographic" id="rv" role="group" aria-label="Resumen visual de la gestión del conocimiento">
+
+  <div class="km-kicker">Modelo conceptual</div>
+  <h3 class="km-heading">¿Qué conocimiento se gestiona?</h3>
+  <p class="km-intro">La organización aprovecha saberes que surgen de la experiencia, de las prácticas y de la documentación.</p>
+  <div class="km-grid">
+    <div class="km-card">
+      <span class="km-tag">Experiencia</span>
+      <h4>Conocimiento tácito</h4>
+      <p>Se construye al hacer. Es difícil de formalizar y suele transmitirse mediante la práctica y la interacción.</p>
+    </div>
+    <div class="km-card">
+      <span class="km-tag">Saber codificable</span>
+      <h4>Conocimiento implícito</h4>
+      <p>Aún no está documentado, pero puede expresarse, organizarse y convertirse en conocimiento explícito.</p>
+    </div>
+    <div class="km-card">
+      <span class="km-tag">Documentación</span>
+      <h4>Conocimiento explícito</h4>
+      <p>Está registrado en documentos, guías, informes, bases de datos u otros formatos consultables.</p>
+    </div>
+  </div>
+
+  <div class="km-flow-wrap">
+    <h3 class="km-heading">¿Cómo circula?</h3>
+    <p class="km-intro">Un ciclo práctico conecta la identificación del saber con su aplicación y aprendizaje.</p>
+    <div class="km-flow">
+      <div class="km-step"><strong>Identificar y crear</strong><span>Reconocer necesidades, experiencia y conocimiento disponible.</span></div>
+      <div class="km-step"><strong>Capturar y organizar</strong><span>Registrar, describir y estructurar lo que debe compartirse.</span></div>
+      <div class="km-step"><strong>Almacenar y preservar</strong><span>Conservarlo en espacios y formatos que permitan recuperarlo.</span></div>
+      <div class="km-step"><strong>Transferir y compartir</strong><span>Facilitar el acceso, el intercambio y la comprensión.</span></div>
+      <div class="km-step"><strong>Aplicar y aprender</strong><span>Usarlo en el trabajo, evaluar resultados y actualizarlo.</span></div>
+    </div>
+  </div>
+
+  <h3 class="km-subhead">¿Qué hace posible el sistema?</h3>
+  <div class="km-grid km-components">
+    <div class="km-card"><h4>Personas y cultura</h4><p>Experiencia, colaboración, confianza y disposición para compartir.</p></div>
+    <div class="km-card"><h4>Procesos</h4><p>Prácticas para identificar, documentar, transferir, aplicar y actualizar conocimiento.</p></div>
+    <div class="km-card"><h4>Tecnología</h4><p>Herramientas para registrar, conservar, buscar, analizar y difundir información.</p></div>
+  </div>
+
+  <h3 class="km-subhead">¿Qué resultados puede generar?</h3>
+  <div class="km-results" aria-label="Resultados de la gestión del conocimiento">
+    <span class="km-result">Memoria organizacional</span>
+    <span class="km-result">Aprendizaje continuo</span>
+    <span class="km-result">Decisiones informadas</span>
+    <span class="km-result">Mayor eficiencia</span>
+    <span class="km-result">Colaboración</span>
+    <span class="km-result">Innovación</span>
+  </div>
+
+  <div class="km-public">
+    <h4>Aplicación en Colombia · MIPG</h4>
+    <p>La dimensión de Gestión del Conocimiento y la Innovación busca generar, identificar, capturar, valorar, transferir, apropiar, analizar, difundir y preservar el conocimiento tácito y explícito de las entidades públicas para fortalecer la gestión, facilitar la innovación y mejorar los bienes y servicios.</p>
+  </div>
+  <p class="km-foot">Lectura de la infografía: el conocimiento se convierte en capacidad organizacional cuando las personas, los procesos y la tecnología permiten compartirlo y utilizarlo.</p>
+</div>
+<script>
+// Contrato del portal: tema y alto
+if (/[?&]oscuro=1/.test(location.search)) document.body.classList.add("oscuro");
+function alto(){ try { parent.postMessage({rvAlto:Math.ceil(document.documentElement.scrollHeight)}, "*"); } catch(e){} }
+let ancho = innerWidth;
+addEventListener("resize", () => { if (innerWidth !== ancho) { ancho = innerWidth; alto(); } });
+addEventListener("message", e => { const d = e.data || {}; if (d.rvTema !== undefined) document.body.classList.toggle("oscuro", !!d.rvTema); });
+addEventListener("load", alto); setTimeout(alto, 300); setTimeout(alto, 1500);
+</script>
+</body></html>
