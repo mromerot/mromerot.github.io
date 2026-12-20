@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Metas y sistemas: con la misma meta, solo la rutina cambiada se acerca a ella</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="300" rx="14" fill="#FBFAF7"/>
+<path d="M110,40 L110,276 L530,276" fill="none" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="110.0" y1="82.0" x2="530.0" y2="82.0" stroke="#B0392B" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="120.0" y="70.0" font-size="18" text-anchor="start" fill="#272926" font-style="italic">La misma meta</text>
+<line x1="110.0" y1="232.0" x2="505.0" y2="90.0" stroke="#272926" stroke-width="3"/>
+<text x="122.0" y="150.0" font-size="18" text-anchor="start" fill="#272926" font-style="italic">Rutina cambiada</text>
+<line x1="110.0" y1="232.0" x2="505.0" y2="222.0" stroke="#272926" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="515.0" y="256.0" font-size="18" text-anchor="end" fill="#272926" font-style="italic">Rutina sin cambios</text>
+</svg>

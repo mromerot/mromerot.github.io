@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Caso de Tom: el ingreso sube de 3000 a 3600 dólares y, en un año, el gasto sube hasta igualarlo</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="330" rx="14" fill="#FBFAF7"/>
+<path d="M140,40 L140,280 L530,280" fill="none" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="130.0" y="240.0" font-size="16" text-anchor="end" fill="#272926">US$ 3000</text>
+<text x="130.0" y="100.0" font-size="16" text-anchor="end" fill="#272926">US$ 3600</text>
+<path d="M140,235 L255,235 L255,95 L522,95" fill="none" stroke="#272926" stroke-width="3" stroke-linejoin="round"/>
+<text x="272.0" y="80.0" font-size="18" text-anchor="start" fill="#272926" font-style="italic">Ingreso</text>
+<path d="M140,240 L255,240 C322,240 342,100 424,100 L522,100" fill="none" stroke="#B0392B" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="470.0" y="170.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Gasto</text>
+<line x1="255.0" y1="280.0" x2="255.0" y2="289.0" stroke="#272926" stroke-width="2"/>
+<line x1="522.0" y1="280.0" x2="522.0" y2="289.0" stroke="#272926" stroke-width="2"/>
+<text x="255.0" y="310.0" font-size="17" text-anchor="middle" fill="#272926" font-style="italic">Aumento</text>
+<text x="522.0" y="310.0" font-size="17" text-anchor="end" fill="#272926" font-style="italic">Un año después</text>
+</svg>

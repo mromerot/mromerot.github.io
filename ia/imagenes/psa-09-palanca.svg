@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="600" height="290" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Palanca: un empujón pequeño en un extremo levanta un resultado grande en el otro</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="290" rx="14" fill="#FBFAF7"/>
+<line x1="120.0" y1="252.0" x2="500.0" y2="252.0" stroke="#272926" stroke-width="2"/>
+<polygon points="400.0,207.0 378.0,252.0 422.0,252.0" fill="#FBFAF7" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="150.0" y1="228.0" x2="470.0" y2="203.0" stroke="#272926" stroke-width="8"/>
+<g transform="rotate(-4.5 457 176)"><rect x="436" y="155" width="42" height="42" fill="url(#rayas)" stroke="#272926" stroke-width="2.5"/></g>
+<line x1="162.0" y1="138.0" x2="162.0" y2="214.0" stroke="#272926" stroke-width="2" marker-end="url(#f)"/>
+<text x="176.0" y="160.0" font-size="18" text-anchor="start" fill="#272926" font-style="italic">Empujón pequeño</text>
+<text x="457.0" y="136.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Resultado grande</text>
+</svg>

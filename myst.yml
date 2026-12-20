@@ -194,6 +194,7 @@ project:
     - file: ia.md
       children:
         - file: ia/pensamiento-sistemico-aumentado.md
+        - file: ia/pensamiento-sistemico-aplicado.md
         - file: ia/articulo-agentico.md
     - file: sector-publico.md
       children:

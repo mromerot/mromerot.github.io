@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 385" width="600" height="385" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Iceberg: el evento asoma sobre el agua; debajo están el patrón y, más abajo, la estructura</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="385" rx="14" fill="#FBFAF7"/>
+<line x1="60.0" y1="140.0" x2="252.0" y2="140.0" stroke="#272926" stroke-width="2"/>
+<line x1="348.0" y1="140.0" x2="540.0" y2="140.0" stroke="#272926" stroke-width="2"/>
+<line x1="95.0" y1="156.0" x2="145.0" y2="156.0" stroke="#272926" stroke-width="1.5"/>
+<line x1="118.0" y1="170.0" x2="150.0" y2="170.0" stroke="#272926" stroke-width="1.5"/>
+<line x1="455.0" y1="156.0" x2="505.0" y2="156.0" stroke="#272926" stroke-width="1.5"/>
+<line x1="450.0" y1="170.0" x2="482.0" y2="170.0" stroke="#272926" stroke-width="1.5"/>
+<polygon points="300.0,30.0 281.0,70.0 252.0,140.0 348.0,140.0 322.0,84.0" fill="#FBFAF7" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="316.0" y1="74.0" x2="382.0" y2="60.0" stroke="#272926" stroke-width="1.5"/>
+<text x="390.0" y="66.0" font-size="20" text-anchor="start" fill="#272926" font-style="italic">Evento</text>
+<polygon points="252.0,140.0 348.0,140.0 432.0,190.0 448.0,245.0 150.0,245.0 168.0,190.0" fill="url(#rayas)" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="150.0,245.0 448.0,245.0 462.0,300.0 395.0,352.0 300.0,366.0 205.0,345.0 162.0,300.0" fill="url(#cuadros)" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="263.0" y="182.0" width="74.0" height="27.0" fill="#FBFAF7"/><text x="300.0" y="201.0" font-size="20" text-anchor="middle" fill="#272926" font-style="italic">Patrón</text>
+<rect x="243.0" y="287.0" width="114.0" height="27.0" fill="#FBFAF7"/><text x="300.0" y="306.0" font-size="20" text-anchor="middle" fill="#272926" font-style="italic">Estructura</text>
+</svg>

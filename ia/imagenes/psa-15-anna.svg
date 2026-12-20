@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Caso de Anna: encargo, diseño y archivos finales toman un día cada uno; la aprobación, una semana</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="300" rx="14" fill="#FBFAF7"/>
+<line x1="240.0" y1="40.0" x2="240.0" y2="262.0" stroke="#272926" stroke-width="2.5"/>
+<text x="226.0" y="75.0" font-size="18" text-anchor="end" fill="#272926" font-style="italic">Encargo</text>
+<rect x="240" y="52" width="34" height="34" fill="#FBFAF7" stroke="#272926" stroke-width="2.5"/>
+<text x="288.0" y="75.0" font-size="17" text-anchor="start" fill="#272926" font-style="italic">un día</text>
+<text x="226.0" y="127.0" font-size="18" text-anchor="end" fill="#272926" font-style="italic">Diseño</text>
+<rect x="240" y="104" width="34" height="34" fill="#FBFAF7" stroke="#272926" stroke-width="2.5"/>
+<text x="288.0" y="127.0" font-size="17" text-anchor="start" fill="#272926" font-style="italic">un día</text>
+<text x="226.0" y="179.0" font-size="18" text-anchor="end" fill="#272926" font-style="italic">Aprobación</text>
+<rect x="240" y="156" width="250" height="34" fill="url(#rayas)" stroke="#272926" stroke-width="2.5"/>
+<rect x="315.5" y="162.8" width="99.0" height="23.0" fill="#FBFAF7"/><text x="365.0" y="179.0" font-size="17" text-anchor="middle" fill="#272926" font-style="italic">una semana</text>
+<text x="226.0" y="231.0" font-size="18" text-anchor="end" fill="#272926" font-style="italic">Archivos finales</text>
+<rect x="240" y="208" width="34" height="34" fill="#FBFAF7" stroke="#272926" stroke-width="2.5"/>
+<text x="288.0" y="231.0" font-size="17" text-anchor="start" fill="#272926" font-style="italic">un día</text>
+</svg>

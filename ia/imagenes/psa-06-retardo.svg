@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" width="600" height="310" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Retardo: la llave se gira de inmediato, pero el agua tarda en calentarse</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="310" rx="14" fill="#FBFAF7"/>
+<path d="M110,40 L110,262 L520,262" fill="none" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/><text x="520.0" y="288.0" font-size="17" text-anchor="end" fill="#272926" font-style="italic">Tiempo</text>
+<path d="M110,218 L192,218 L192,92 L512,92" fill="none" stroke="#272926" stroke-width="3" stroke-linejoin="round"/>
+<text x="270.0" y="78.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Llave girada</text>
+<path d="M110,236 L322,236 C364,236 352,104 414,104 L512,104" fill="none" stroke="#272926" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<line x1="322.0" y1="236.0" x2="322.0" y2="186.0" stroke="#272926" stroke-width="1.2" stroke-dasharray="2 4"/>
+<line x1="198" y1="192" x2="316" y2="192" stroke="#B0392B" stroke-width="2" marker-start="url(#fr)" marker-end="url(#fr)"/>
+<text x="257.0" y="180.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Retardo</text>
+<text x="424.0" y="140.0" font-size="17" text-anchor="start" fill="#272926" font-style="italic">El agua se calienta</text>
+</svg>

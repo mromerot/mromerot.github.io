@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Bucle de refuerzo: el ahorro genera intereses, que forman una suma mayor, que genera más intereses</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="320" rx="14" fill="#FBFAF7"/>
+<path d="M346.9,76.7 A100,100 0 0 1 399.8,172.0" fill="none" stroke="#B0392B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#fr)"/>
+<path d="M353.0,249.8 A100,100 0 0 1 247.0,249.8" fill="none" stroke="#B0392B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#fr)"/>
+<path d="M200.2,172.0 A100,100 0 0 1 253.1,76.7" fill="none" stroke="#B0392B" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#fr)"/>
+<text x="300.0" y="40.0" font-size="20" text-anchor="middle" fill="#272926" font-style="italic">Ahorro</text>
+<text x="414.3" y="238.0" font-size="20" text-anchor="middle" fill="#272926" font-style="italic">Intereses</text>
+<text x="185.7" y="238.0" font-size="20" text-anchor="middle" fill="#272926" font-style="italic">Suma mayor</text>
+<text x="300.0" y="171.0" font-size="16" text-anchor="middle" fill="#61625D" font-style="italic">se repite</text>
+</svg>

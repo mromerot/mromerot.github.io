@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Un montón de granos sin relaciones frente a un sistema de partes conectadas que apuntan a un propósito</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="330" rx="14" fill="#FBFAF7"/>
+<line x1="95.0" y1="250.0" x2="245.0" y2="250.0" stroke="#272926" stroke-width="2"/>
+<circle cx="170.0" cy="147.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="157.0" cy="169.5" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="183.0" cy="169.5" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="144.0" cy="192.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="170.0" cy="192.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="196.0" cy="192.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="131.0" cy="214.5" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="157.0" cy="214.5" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="183.0" cy="214.5" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="209.0" cy="214.5" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="118.0" cy="237.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="144.0" cy="237.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="170.0" cy="237.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="196.0" cy="237.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="222.0" cy="237.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<line x1="420.0" y1="125.0" x2="486.6" y2="173.4" stroke="#B0392B" stroke-width="2"/>
+<line x1="420.0" y1="195.0" x2="420.0" y2="125.0" stroke="#B0392B" stroke-width="2"/>
+<line x1="486.6" y1="173.4" x2="461.1" y2="251.6" stroke="#B0392B" stroke-width="2"/>
+<line x1="420.0" y1="195.0" x2="486.6" y2="173.4" stroke="#B0392B" stroke-width="2"/>
+<line x1="461.1" y1="251.6" x2="378.9" y2="251.6" stroke="#B0392B" stroke-width="2"/>
+<line x1="420.0" y1="195.0" x2="461.1" y2="251.6" stroke="#B0392B" stroke-width="2"/>
+<line x1="378.9" y1="251.6" x2="353.4" y2="173.4" stroke="#B0392B" stroke-width="2"/>
+<line x1="420.0" y1="195.0" x2="378.9" y2="251.6" stroke="#B0392B" stroke-width="2"/>
+<line x1="353.4" y1="173.4" x2="420.0" y2="125.0" stroke="#B0392B" stroke-width="2"/>
+<line x1="420.0" y1="195.0" x2="353.4" y2="173.4" stroke="#B0392B" stroke-width="2"/>
+<circle cx="420.0" cy="125.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="486.6" cy="173.4" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="461.1" cy="251.6" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="378.9" cy="251.6" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="353.4" cy="173.4" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<circle cx="420.0" cy="195.0" r="13" fill="#FBFAF7" stroke="#272926" stroke-width="2"/>
+<line x1="420.0" y1="110.0" x2="420.0" y2="72.0" stroke="#272926" stroke-width="2" marker-end="url(#f)"/>
+<text x="420.0" y="58.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Propósito</text>
+<text x="170.0" y="288.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Un montón</text>
+<text x="420.0" y="300.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Un sistema</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Escalera de cuatro niveles de cambio, del más débil al más fuerte: cantidades, hábitos, reglas y el propósito</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="300" rx="14" fill="#FBFAF7"/>
+<polygon points="116.0,272.0 116.0,236.0 212.0,236.0 212.0,192.0 308.0,192.0 308.0,148.0 404.0,148.0 404.0,100.0 500.0,100.0 500.0,272.0" fill="url(#rayas)" stroke="#272926" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="164.0" y="226.0" font-size="17" text-anchor="middle" fill="#272926" font-style="italic">Cantidades</text>
+<text x="260.0" y="182.0" font-size="17" text-anchor="middle" fill="#272926" font-style="italic">Hábitos</text>
+<text x="356.0" y="138.0" font-size="17" text-anchor="middle" fill="#272926" font-style="italic">Reglas</text>
+<text x="452.0" y="90.0" font-size="17" text-anchor="middle" fill="#272926" font-style="italic">El propósito</text>
+</svg>

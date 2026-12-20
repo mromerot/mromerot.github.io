@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 345" width="600" height="345" role="img" aria-labelledby="titulo" font-family="Georgia, 'Times New Roman', serif">
+<title id="titulo">Holgura: sin capacidad de reserva la sorpresa desborda; con holgura cabe dentro</title>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#272926"/></marker>
+<marker id="fr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B0392B"/></marker>
+<pattern id="rayas" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#B0392B" stroke-width="1"/></pattern>
+<pattern id="rayas-t" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="4" y1="0" x2="4" y2="8" stroke="#272926" stroke-width=".9"/></pattern>
+<pattern id="cuadros" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M3.5,0 V7 M0,3.5 H7" stroke="#B0392B" stroke-width=".9"/></pattern>
+</defs>
+<rect width="600" height="345" rx="14" fill="#FBFAF7"/>
+<rect x="170" y="110" width="90" height="180" fill="url(#rayas-t)" stroke="#272926" stroke-width="2.5"/>
+<rect x="170" y="66" width="90" height="44" fill="url(#cuadros)" stroke="#B0392B" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="176.0" y="78.8" width="78.0" height="21.6" fill="#FBFAF7"/><text x="215.0" y="94.0" font-size="16" text-anchor="middle" fill="#272926" font-style="italic">Sorpresa</text>
+<rect x="340" y="150" width="90" height="140" fill="url(#rayas-t)" stroke="#272926" stroke-width="2.5"/>
+<rect x="340" y="110" width="90" height="40" fill="url(#cuadros)" stroke="#272926" stroke-width="2.5"/>
+<text x="215.0" y="320.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Sin holgura</text>
+<text x="385.0" y="320.0" font-size="18" text-anchor="middle" fill="#272926" font-style="italic">Con holgura</text>
+</svg>

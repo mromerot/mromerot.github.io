@@ -605,7 +605,8 @@ def css() -> str:
     # inicio, acerca y cambios (antes los ponía js/sidebar-animado.js)
     fijos = {'a.myst-toc-item[href="/"]': "house", 'a[href$="/acerca"]': "info", 'a[href$="/cambios"]': "history",
              # artículos propios (hijos de su página de sección en el toc); el ícono de la sección lo pone el bucle de arriba
-             'a[href$="/pensamiento-sistemico-aumentado"]': "network", 'a[href$="/articulo-agentico"]': "bot",
+             'a[href$="/pensamiento-sistemico-aumentado"]': "network", 'a[href$="/pensamiento-sistemico-aplicado"]': "repeat",
+             'a[href$="/articulo-agentico"]': "bot",
              'a[href$="/entrenador-socratico"]': "messages-square", 'a[href$="/educacion/ova"]': "layers", 'a[href$="/educacion/metacognicion"]': "brain", 'a[href$="/tableros/diseno-tableros"]': "layout-dashboard",
              'a[href$="/sector-publico/politica-publica"]': "scale",
              'a[href$="/sector-publico/contratacion-publica"]': "scroll-text",
