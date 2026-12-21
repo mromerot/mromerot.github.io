@@ -10,6 +10,8 @@ keywords: [pensamiento sistémico, stocks y flujos, bucles de retroalimentación
 
 <!-- Figuras: ia/imagenes/psa-*.svg, generadas por ia/data/pensamiento-sistemico-aplicado/figuras.py. No editarlas a mano. -->
 
+<div class="pod-lugar pod-src-pensamiento-sistemico-aplicado"></div>
+
 :::{note} Sobre esta página
 Traducción no oficial al español de *How to Use Systems Thinking to Win at Life*, un documento de ocho páginas que la cuenta BookNote publicó en X el 13 de diciembre de 2026 ([publicación original](https://x.com/BookNoteApp/status/2132106701067411949)). Se tradujo completo y en el mismo orden, y sus diagramas se redibujaron con los rótulos en español. Las cifras en dólares son las del original.
 

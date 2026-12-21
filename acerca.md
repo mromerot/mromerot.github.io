@@ -10,11 +10,11 @@ site:
 
 ## Perfil
 
-Doctor en biociencias. Experiencia en formulación, ejecución, gestión, y evaluación de proyectos de ciencia con énfasis en desastres, biodiversidad, y cambio climático para sistemas terrestres y marinos. Experiencia en procesos científicos, técnicos, y administrativos enfocados al cumplimiento de programas, proyectos, y estrategias en el sector público, académico, y no gubernamental en donde he adquirido una visión inter y transdisciplinar buscando nexos entre la ciencia y los desafíos sociales. Tengo buenas habilidades interpersonales y de comunicación para trabajar en equipos técnicos, o con proyectos orientados a cumplir objetivos institucionales.
+Doctor en biociencias. Experiencia en el ciclo completo de proyectos de ciencia sobre desastres, biodiversidad, y cambio climático para sistemas terrestres y marinos. He liderado la gestión científica, técnica y administrativa de proyectos y estrategias en los sectores público, académico y no gubernamental, con un enfoque transdisciplinar que conecta la ciencia con los desafíos sociales. Pongo en práctica la ciencia abierta con datos y código FAIR, cuadernos reproducibles con publicación automatizada, DOI en Zenodo, cienciometría y libros y memorias académicos de acceso abierto. Coordino equipos multidisciplinarios y actores institucionales para convertir los objetivos en resultados verificables.
 
 ## Áreas de trabajo
 
-<div class="areas"><span class="area">Gestión del riesgo de desastres</span><span class="area">Gestión de proyectos de ciencia y tecnología</span><span class="area">Cambio climático</span><span class="area">Ecología terrestre y marina</span><span class="area">Conservación de la biodiversidad</span><span class="area">Escritura y publicación científica</span><span class="area">Ciencia reproducible</span><span class="area">Café</span></div>
+<div class="areas"><span class="area">Gestión del riesgo de desastres</span><span class="area">Cambio climático</span><span class="area">Ecología terrestre y marina</span><span class="area">Conservación de la biodiversidad</span><span class="area">Gestión de programas y proyectos de CTeI</span><span class="area">Política y estrategia de CTeI</span><span class="area">Cienciometría y evaluación de la investigación</span><span class="area">Edición y publicación científica</span><span class="area">Ciencia abierta y reproducible</span><span class="area">Café</span></div>
 
 ## Este sitio
 
