@@ -205,6 +205,9 @@ project:
         - file: vida-laboral/cafe.md
         - file: vida-laboral/herramientas.md
         - file: vida-laboral/vidalaboral.md
+    - file: libros-reproducibles.md   # fuera del sidebar; se entra por el panal
+      hidden: true
+      searchable: true
     - file: cambios.md
 site:
   template: book-theme

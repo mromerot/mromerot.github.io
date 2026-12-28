@@ -114,6 +114,13 @@ secciones:
     fuentes:
       - href: vidalaboral/index.qmd
 
+  - id: libros-reproducibles   # oculta en el sidebar (hidden: true en myst.yml); se entra por el panal
+    titulo: Libros reproducibles
+    icono: library
+    animacion: hojear
+    intro: Libros en línea con código y datos abiertos, para aprender y repetir cada análisis.
+    productos: [teoria, datascience, cienciometria, curso-r]
+
 perfiles:
   - {titulo: LinkedIn, sub: Trayectoria, icono: linkedin, url: "https://www.linkedin.com/in/mauricio-romero-torres-1b33b95/"}
   - {titulo: GitHub, sub: "@mromerot", icono: github, url: "https://github.com/mromerot"}
