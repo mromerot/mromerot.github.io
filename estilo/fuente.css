@@ -511,6 +511,17 @@ article table{display:block;max-width:100%;overflow-x:auto}
 .pod-dur{font-size:.85rem;color:#5b6577}
 .pod-caja audio{width:100%;display:block}
 .pod-nota{font-size:.8rem;color:#5b6577;margin:8px 0 0}
+/* Página Podcast: lista de episodios con el mismo reproductor, sin caja propia */
+.pod-lista{display:grid;gap:1rem;margin:1.2rem 0}
+.pod-item{border:1px solid #d6dbe4;border-radius:12px;padding:12px 14px;background:#f7f9fc}
+.pod-item-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;margin-bottom:8px}
+.pod-item-t{font-weight:700}
+.pod-item-s{font-size:.85rem;color:#5b6577}
+.pod-item .pod-lugar{min-height:54px}
+.pod-item .pod-caja{border:0;padding:0;margin:0;background:none}
+html.dark .pod-item{background:#162033;border-color:#2b3950}
+html.dark .pod-item-s{color:#9aa7bd}
+html.dark .pod-item .pod-caja{background:none}
 html.dark .pod-caja{background:#162033;border-color:#2b3950}
 html.dark .pod-t{color:#cfe0ff}
 html.dark .pod-dur,html.dark .pod-nota{color:#9aa7bd}

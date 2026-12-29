@@ -30,15 +30,18 @@ function montar(div){
     else f.contentWindow.postMessage({rvReiniciar:1,rvTema:oscuro()},'*')});
   div.appendChild(d);
 }
-/* Pódcast: <div class="pod-lugar pod-src-<slug>"> → reproductor de /audio/<slug>.mp3 (scripts/podcast.py). */
+/* Pódcast: <div class="pod-lugar pod-src-<slug>"> → reproductor de /audio/<slug>.mp3 (scripts/podcast.py).
+   Con la clase pod-breve (página Podcast) va solo el audio y la descarga: el título y la nota ya están en la página. */
 function montarPod(div){ if(div.dataset.podListo)return;div.dataset.podListo='1';
   var m=(div.className||'').match(/\bpod-src-([a-z0-9-]+)/);if(!m)return;var src='/audio/'+m[1]+'.mp3';
+  var breve=div.classList.contains('pod-breve');
   var c=document.createElement('div');c.className='pod-caja';
-  c.innerHTML='<div class="pod-cab"><span class="pod-t">Escuchar el pódcast del artículo</span><span class="pod-dur"></span></div>';
+  if(!breve)c.innerHTML='<div class="pod-cab"><span class="pod-t">Escuchar el pódcast del artículo</span><span class="pod-dur"></span></div>';
   var a=document.createElement('audio');a.controls=true;a.preload='metadata';a.src=src;c.appendChild(a);
-  a.addEventListener('loadedmetadata',function(){if(isFinite(a.duration))c.querySelector('.pod-dur').textContent=Math.round(a.duration/60)+' min'});
+  a.addEventListener('play',function(){document.querySelectorAll('.pod-caja audio').forEach(function(o){if(o!==a)o.pause()})});
+  if(!breve)a.addEventListener('loadedmetadata',function(){if(isFinite(a.duration))c.querySelector('.pod-dur').textContent=Math.round(a.duration/60)+' min'});
   var p=document.createElement('p');p.className='pod-nota';
-  p.innerHTML='Conversación con voces sintéticas (Gemini) a partir del texto del artículo; puede simplificar o omitir matices. El artículo es la fuente. <a download href="'+src+'">Descargar MP3</a>';
+  p.innerHTML=(breve?'':'Conversación con voces sintéticas (Gemini) a partir del texto del artículo; puede simplificar o omitir matices. El artículo es la fuente. ')+'<a download href="'+src+'">Descargar MP3</a>';
   c.appendChild(p);div.appendChild(c);}
 /* Objeto virtual de aprendizaje: <div class="ova-lugar ova-src-<slug>"> → iframe visible a /ova/<slug>.html
    (copiado por inyectar_js.py desde <sección>/_<slug>-ova.html). Usa los mismos mensajes que el resumen visual. */

@@ -208,6 +208,9 @@ project:
     - file: libros-reproducibles.md   # fuera del sidebar; se entra por el panal
       hidden: true
       searchable: true
+    - file: podcast.md   # fuera del sidebar; se entra por el panal
+      hidden: true
+      searchable: true
     - file: cambios.md
 site:
   template: book-theme

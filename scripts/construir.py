@@ -457,6 +457,45 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
     return "\n".join(lineas) + "\n", len(todas), fechas[0] if fechas else ""
 
 
+def pagina_podcast(sec: dict) -> tuple[str, int, str]:
+    """Lista de todos los pódcast (<sección>/audio/<slug>.mp3), en orden alfabético por título de su artículo.
+
+    Usa el mismo reproductor y el mismo /audio/<slug>.mp3 que el artículo: no duplica ningún audio.
+    """
+    titulos = {s["id"]: s["titulo"] for s in CONF["secciones"]}
+    eps = []
+    for mp3 in sorted(RAIZ.glob("*/audio/*.mp3")):
+        md = mp3.parent.parent / f"{mp3.stem}.md"
+        if not md.exists():
+            print(f"  ⚠ {mp3.relative_to(RAIZ)} no tiene artículo {md.name}: no entra en la página Podcast")
+            continue
+        m = re.match(r"^---\s*\n(.*?)\n---\s*\n", md.read_text(encoding="utf-8"), re.S)
+        fm = (yaml.safe_load(m.group(1)) or {}) if m else {}
+        sid = md.parent.name
+        eps.append({"slug": mp3.stem, "titulo": str(fm.get("title") or md.stem), "url": f"/{sid}/{md.stem}",
+                    "seccion": titulos.get(sid, sid),
+                    # un audio recién grabado aún no tiene commit
+                    "fecha": fecha_git(RAIZ, mp3.relative_to(RAIZ).as_posix()) or date.today().isoformat()})
+    eps.sort(key=lambda x: sin_tildes(x["titulo"]))
+    ultimo = max((x["fecha"] for x in eps), default="")
+    cifra = lambda v, k: f'<span class="franja-item"><span class="franja-v">{v}</span><span class="franja-k">{k}</span></span>'
+    items = "".join(
+        f'<div class="pod-item"><div class="pod-item-cab"><a class="pod-item-t" href="{e(x["url"])}">{e(x["titulo"])}</a>'
+        f'<span class="pod-item-s">{e(x["seccion"])} · {fecha_es(x["fecha"])}</span></div>'
+        f'<div class="pod-lugar pod-breve pod-src-{x["slug"]}"></div></div>' for x in eps)
+    lineas = [
+        "---", f"title: {sec['titulo']}", "site:", "  hide_footer_links: true", "  hide_outline: true", "---", "",
+        "<!-- Página generada por scripts/construir.py desde los <sección>/audio/*.mp3. No editar a mano. -->", "",
+        f'<div class="seccion-intro"><span class="ico i-{sec["icono"]} a-{sec["animacion"]}"></span><span>{e(sec["intro"])}</span></div>', "",
+        '<div class="cabecera"><div class="franja">' + cifra(len(eps), "pódcast")
+        + cifra(fecha_es(ultimo) if ultimo else "—", "último cambio") + "</div></div>", "",
+        "Son conversaciones con voces sintéticas (Gemini) a partir del texto de cada artículo; pueden simplificar u omitir "
+        "matices. El artículo es la fuente: su título lleva a él.", "",
+        f'<div class="pod-lista">{items}</div>',
+    ]
+    return "\n".join(lineas) + "\n", len(eps), ultimo
+
+
 def html_panal(conteo: dict[str, int]) -> str:
     """Panal del inicio; cada sección muestra cuántas tarjetas tiene (conteo: id → n)."""
     secs, perfiles = CONF["secciones"], CONF["perfiles"]
@@ -466,7 +505,7 @@ def html_panal(conteo: dict[str, int]) -> str:
         return (f'<a class="hx" href="{s["id"]}.md"><span class="hx-in">'
                 f'<span class="ico i-{s["icono"]} a-{s["animacion"]}"></span>'
                 f'<span class="hx-t">{e(s["titulo"])}</span>'
-                f'<span class="hx-s">{n} tarjeta{"" if n == 1 else "s"}</span></span></a>')
+                f'<span class="hx-s">{f"{n} pódcast" if s.get("podcast") else f"{n} tarjeta" + ("" if n == 1 else "s")}</span></span></a>')
 
     def hx_perfil(p):
         return (f'<a class="hx hx-perfil" href="{e(p["url"])}"><span class="hx-in">'
@@ -660,7 +699,7 @@ def main() -> None:
     sidebar = CONGELADO["sidebar"]   # menú de MR-Web congelado: ordena las tarjetas de cada sección
     cambiados, resumen, conteo = [], [], {}
     for sec in CONF["secciones"]:
-        texto, n, f = pagina_seccion(sec, sidebar)
+        texto, n, f = pagina_podcast(sec) if sec.get("podcast") else pagina_seccion(sec, sidebar)
         if escribir(RAIZ / f"{sec['id']}.md", texto):
             cambiados.append(f"{sec['id']}.md")
         resumen.append((sec["titulo"], n, f))

@@ -121,6 +121,13 @@ secciones:
     intro: Libros en línea con código y datos abiertos, para aprender y repetir cada análisis.
     productos: [teoria, datascience, cienciometria, curso-r]
 
+  - id: podcast   # oculta en el sidebar, como la anterior; la lista sale sola de los <sección>/audio/<slug>.mp3
+    titulo: Podcast
+    icono: podcast
+    animacion: latir
+    intro: Los artículos del portal en audio, en orden alfabético.
+    podcast: true
+
 perfiles:
   - {titulo: LinkedIn, sub: Trayectoria, icono: linkedin, url: "https://www.linkedin.com/in/mauricio-romero-torres-1b33b95/"}
   - {titulo: GitHub, sub: "@mromerot", icono: github, url: "https://github.com/mromerot"}

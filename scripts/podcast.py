@@ -170,6 +170,7 @@ def audio(md):
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3],
                                capture_output=True, text=True).stdout)
     print(f"{mp3}: {dur / 60:.1f} min, {mp3.stat().st_size / 1e6:.1f} MB")
+    print("Falta: scripts/compilar.sh, que lo añade a la página Podcast (podcast.md).")
 
 
 if __name__ == "__main__":

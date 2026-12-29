@@ -64,6 +64,14 @@ def secciones() -> list[str]:
     urls = []
     for sec in CONF["secciones"]:
         texto = (RAIZ / f"{sec['id']}.md").read_text(encoding="utf-8")
+        if sec.get("podcast"):  # lista de audios, no tarjetas: cada <sección>/audio/<slug>.mp3 una sola vez
+            listados = re.findall(r"pod-src-([a-z0-9-]+)", texto)
+            audios = [m.stem for m in RAIZ.glob("*/audio/*.mp3")]
+            if sorted(listados) == sorted(audios):
+                ok(f"{sec['titulo']}: {len(listados)} pódcast, los mismos que hay en <sección>/audio/")
+            else:
+                mal(f"{sec['titulo']}: la lista no coincide con los audios {sorted(set(listados) ^ set(audios)) or 'repetidos'}")
+            continue
         # La pestaña «Todas» repite las tarjetas: se cuentan solo las de fuera de ella o, si no hay pestañas, todas.
         partes = re.split(r":::\{tab-item\} ", texto)
         cuerpo = "".join(partes[2:]) if len(partes) > 2 else texto
