@@ -246,13 +246,13 @@ fig("innovacion-camino", "Una idea solo es innovación cuando llega al uso", "Tr
 # 9. Fondo Verde para el Clima: la ruta y quién actúa
 act = ["Proponente", "DNP (NDA)", "Entidad acreditada", "GCF"]
 pasos = [("Alinear la idea con las prioridades del país", (0, 1)), ("Presentar la idea al DNP", (0, 1)), ("Conseguir una entidad acreditada", (0, 2)),
-         ("Nota conceptual (opcional, recomendada)", (2, 3)), ("Apoyo PPF para los estudios, si hace falta", (0, 2, 3)), ("Formular la propuesta de financiación", (0, 2)),
+         ("Nota conceptual (opcional, recomendada)", (1, 2, 3)), ("Apoyo PPF para los estudios, si hace falta", (0, 1, 2, 3)), ("Formular la propuesta de financiación", (0, 2)),
          ("Carta de no objeción", (1,)), ("Presentación y revisión técnica", (2, 3)), ("Aprobación de la Junta", (3,)), ("Acuerdo legal y desembolsos", (0, 2, 3))]
 c = '<div class="car"><b></b>' + "".join(f"<b>{x}</b>" for x in act)
 for k, (n, q) in enumerate(pasos, 1):
     c += f'<span><span class="num">{k}</span>{n}</span>' + "".join(f'<i class="{"on" if j in q else ""}" title="{act[j]}{": participa" if j in q else ""}"></i>' for j in range(4))
 fig("fondo-verde-ruta", "Del proyecto al desembolso: diez pasos y cuatro actores", "El proponente no llega solo al Fondo: necesita la entidad acreditada y la no objeción del DNP", c + "</div>",
-    "Pasos: instructivo de este artículo. Los actores de cada paso son una lectura del autor; en el paso 10 el proponente aparece si es el ejecutor local.",
+    "Pasos: instructivo de este artículo. Actores: lectura del autor, contrastada con el <a href='https://greenclimate.fund/sites/default/files/decision/b17/decision-b17-09-b17-a4.pdf'>ciclo de proyectos del GCF (decisión B.17/09)</a>. El apoyo PPF también necesita la no objeción del DNP. En el paso 10 el proponente aparece si es el ejecutor local.",
     ".car{display:grid;grid-template-columns:minmax(150px,2.2fr) repeat(4,1fr);align-items:stretch;font-size:.88rem}.car>*{border-bottom:1px solid var(--linea);padding:6px 2px}.car b{font-size:.76rem;color:var(--tenue);text-align:center;align-self:end}.car>span{display:flex;gap:8px;align-items:center;line-height:1.25}.car .num{flex:none}.car i{display:grid;place-items:center}.car i.on::after{content:'';width:15px;height:15px;border-radius:50%;background:var(--a)}@media(max-width:480px){.car{font-size:.8rem;grid-template-columns:2fr repeat(4,1fr)}.car b{font-size:.6rem;hyphens:auto}}")
 
 # 10. Ciencia transdisciplinar
@@ -309,7 +309,7 @@ fig("sat-pilares", "Una alerta temprana solo sirve si funcionan sus cuatro parte
 # ------------------------------------------------------------------ fenómenos (esquemas sin escala; dibujo y pasos en escenas.py)
 enl = lambda u, x: f'<a href="{u}">{x}</a>'
 fig("tsunami-formacion", "Un tsunami crece justo cuando frena", "Del sismo submarino a la costa, paso a paso", escenas.tsunami,
-    f'Esquema sin escala; altura exagerada. La velocidad se calcula con la profundidad del dibujo (√(g·h)). Fuentes: {enl("https://oceanservice.noaa.gov/facts/tsunami.html", "NOAA Ocean Service")} y {enl("https://pubs.usgs.gov/circ/c1187/", "USGS, Circular 1187")}.', escenas.CSS)
+    f'Esquema sin escala; altura exagerada. La velocidad se calcula con la profundidad del dibujo (√(g·h)). Fuentes: {enl("https://oceanservice.noaa.gov/facts/tsunami.html", "NOAA Ocean Service")}, {enl("https://noaa.gov/node/10981", "NOAA, datos sobre tsunamis")} (velocidad) y {enl("https://pubs.usgs.gov/circ/c1187/", "USGS, Circular 1187")}.', escenas.CSS)
 fig("volcan-amenazas", "Un volcán no es una sola amenaza, y no todas llegan igual de lejos", "Seis procesos de un estratovolcán", escenas.volcan,
     f'Esquema sin escala. Los pasos pueden ocurrir por separado. Fuente: {enl("https://pubs.usgs.gov/fs/2018/3075/fs2018-3075.pdf", "USGS, Fact Sheet 2018-3075")}. Para cada volcán de Colombia, consulta los mapas de amenaza del SGC.', escenas.CSS)
 fig("enso-fases", "El Niño y La Niña: el viento decide dónde queda el agua cálida", "Corte del Pacífico ecuatorial", escenas.enso,
@@ -320,7 +320,7 @@ c = '<p class="s" style="margin:18px 0 6px"><b style="color:var(--tinta)">Escala
 for n, a, b in cat:
     c += f'<span>Categoría {n}{" (mayor)" if int(n) > 2 else ""}</span><div class="rg"><u style="left:{px(a):.1f}%;width:{(px(b) if b else 100) - px(a):.1f}%"></u><em style="{f"left:{px(b) + 1.5:.1f}%" if b and b < 230 else f"right:{101.5 - px(a):.1f}%"}">{f"{a}–{b}" if b else f"{a} o más"}</em></div>'
 fig("huracan-partes", "La categoría mide el viento, no el agua", "Cómo funciona un ciclón tropical y cómo se clasifica", escenas.huracan + c + "</div>",
-    f'Corte sin escala. La escala no considera la marea de tormenta, la lluvia ni los tornados. Fuentes: {enl("https://oceanservice.noaa.gov/facts/how-hurricanes-form.html", "NOAA Ocean Service")}, {enl("https://www.nhc.noaa.gov/aboutsshws.php", "NHC, escala Saffir-Simpson")} y {enl("https://www.nhc.noaa.gov/aboutgloss.shtml", "glosario del NHC")}.',
+    f'Corte sin escala. La escala no considera la marea de tormenta, la lluvia ni los tornados. Fuentes: {enl("https://oceanservice.noaa.gov/facts/how-hurricanes-form.html", "NOAA Ocean Service")}, {enl("https://www.aoml.noaa.gov/hrd/tcfaq/A11.html", "NOAA AOML, el ojo")}, {enl("https://www.nhc.noaa.gov/aboutsshws.php", "NHC, escala Saffir-Simpson")} y {enl("https://www.nhc.noaa.gov/aboutgloss.shtml", "glosario del NHC")}.',
     escenas.CSS + ".rg{position:relative;height:22px;background:linear-gradient(var(--linea),var(--linea)) 0 50%/100% 1px no-repeat}.rg u{position:absolute;top:4px;height:14px;border-radius:4px;background:var(--a)}.rg em{position:absolute;top:1px;font-style:normal;font-size:.82rem;color:var(--tenue);background:var(--fondo);padding:0 3px;white-space:nowrap}")
 fig("movimientos-masa-tipos", "«Deslizamiento» no es todo: seis formas en que falla una ladera", "En color, el material que se mueve", escenas.masas,
     f'Esquemas sin escala. Tipos según {enl("https://pubs.usgs.gov/fs/2004/3072/fs-2004-3072.html", "USGS, Fact Sheet 2004-3072")}; la reptación, un movimiento muy lento, es allí una clase de flujo.', escenas.CSS)

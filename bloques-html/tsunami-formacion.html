@@ -78,7 +78,7 @@ flujos.forEach(function(o){var v=E.vel[o.f.id];o.u+=dt*(v===undefined?(+o.f.data
 if(rep&&reloj-ini>(P.d||3)+1.4){if(paso<PASOS.length-1)ir(paso+1);else{rep=false;rot()}}cuadro()}requestAnimationFrame(bucle)}
 if('IntersectionObserver' in window)new IntersectionObserver(function(e){visto=e[e.length-1].isIntersecting}).observe(sv);
 var h=/step=(\d+)/.exec(location.hash);ir(h?Math.min(PASOS.length-1,+h[1]):0);requestAnimationFrame(bucle)})();
-</script><figcaption>Esquema sin escala; altura exagerada. La velocidad se calcula con la profundidad del dibujo (√(g·h)). Fuentes: <a href="https://oceanservice.noaa.gov/facts/tsunami.html">NOAA Ocean Service</a> y <a href="https://pubs.usgs.gov/circ/c1187/">USGS, Circular 1187</a>.</figcaption></figure>
+</script><figcaption>Esquema sin escala; altura exagerada. La velocidad se calcula con la profundidad del dibujo (√(g·h)). Fuentes: <a href="https://oceanservice.noaa.gov/facts/tsunami.html">NOAA Ocean Service</a>, <a href="https://noaa.gov/node/10981">NOAA, datos sobre tsunamis</a> (velocidad) y <a href="https://pubs.usgs.gov/circ/c1187/">USGS, Circular 1187</a>.</figcaption></figure>
 <script>(function(){var b=document.body;
 function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
 tema(/[?&]oscuro=1/.test(location.search));
