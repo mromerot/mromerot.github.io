@@ -378,7 +378,7 @@ fig("vision-ruta", "Primero se acuerda el destino; después, los pasos para lleg
 t = leer("gestion-proyectos/skills-proyectos.md")
 com = {k: v for k, v in re.findall(r"^## (.+?) \((.+?)\)$", t, re.M)}
 fas = ["Formular", "Financiar", "Ejecutar", "Rendir cuentas"]
-uso = {"Marco lógico": "1000", "Desarrollo de propuestas": "1100", "Inteligencia de alianzas públicas": "1100", "Movilización de recursos": "0100", "Gestión de relaciones": "0110",
+uso = {"Marco lógico": "1000", "Desarrollo de propuestas": "1100", "Inteligencia de alianzas públicas": "1100", "Movilización de recursos": "0101", "Gestión de relaciones": "0110",
        "Gestión de cronogramas": "1010", "Trabajo colaborativo": "0010", "Fortalecimiento de capacidades": "0010", "Colaboración en incidencia": "0010", "Aseguramiento de calidad": "0011",
        "Cumplimiento normativo": "0011", "Gestión basada en resultados": "1011", "Contenido estratégico": "0011", "Intercambio de conocimiento": "0011", "Reporte a donantes": "0001"}
 assert set(uso) == set(com), set(uso) ^ set(com)
