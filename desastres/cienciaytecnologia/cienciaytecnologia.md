@@ -134,7 +134,7 @@ Scientific and Technical Advisory Group (STAG) en PreventionWeb
 :::
 :::{tab-item} Key Recommendations Américas
 
-[![](https://www.un-spider.org/sites/default/files/UNDRR_KeyRec_Cover.PNG){fig-align="left" width="250"}](https://www.undrr.org/publication/key-recommendations-strengthened-use-science-and-technology-disaster-risk-reduction)
+[![](images/undrr-key-recommendations.png){fig-align="left" width="250"}](https://www.undrr.org/publication/key-recommendations-strengthened-use-science-and-technology-disaster-risk-reduction)
 
 Key recommendations for a strengthened use of science and technology in Disaster Risk Reduction in the Americas and the Caribbean
 :::

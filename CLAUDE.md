@@ -12,6 +12,7 @@ Portal personal en MyST (book-theme), publicado en https://mromerot.github.io/ c
 **Si cambias un artículo en MR-Web o un producto (libros, tableros, cuadernos), el portal no se entera hasta que repitas los pasos 1 a 3.**
 
 El workflow no regenera nada: es la opción A. `construir.py` lee `../mis-sitios/MR-Web` y el historial de git de los repos vecinos, que no existen en GitHub Actions, así que lo generado se guarda en el repo:
+- `datos/cache-myst/`: metadatos de los DOI y copias de las imágenes externas (`scripts/cache_myst.py`; `compilar.sh` la guarda y el workflow la restaura). Sin ella el despliegue puede tardar unos 10 min y las citas que doi.org no responde salen sin datos. Va en el commit; las imágenes son de terceros (no las cubre la licencia del repo)
 - las páginas de sección `<id>.md` de la raíz (una por sección de `datos/secciones.yml`)
 - los bloques `auto:` de `index.md` y `cambios.md`
 - `estilo/sistema.css`

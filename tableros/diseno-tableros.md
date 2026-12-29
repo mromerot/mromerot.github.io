@@ -23,6 +23,8 @@ kn:
   ova: true
 ---
 
+<div class="pod-lugar pod-src-diseno-tableros"></div>
+
 :::{note} Ficha del artículo
 **Tipo:** KN-MTH · Metodología y herramientas · **Nivel:** intermedio · **Estado:** borrador
 

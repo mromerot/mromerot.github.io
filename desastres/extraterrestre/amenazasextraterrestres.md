@@ -29,7 +29,7 @@ lang: es
 -   NOAA Space Weather Portal. [*Link*](https://www.ncei.noaa.gov/cloud-access/space-weather-portal). [*Link*](https://www.ncei.noaa.gov/news/new-noaa-space-weather-portal-now-available)
 -   International Astronomical Union (IAU). [*Link*](https://astro4dev.org/)
 
-```{figure} https://www.ncei.noaa.gov/sites/g/files/anmtlf171/files/inline-images/SPOT-collage1.png
+```{figure} images/noaa-space-weather-portal.png
 :width: 400
 :align: left
 [Space Weather Portal](https://www.ncei.noaa.gov/cloud-access/space-weather-portal)

@@ -5,3 +5,4 @@ cd "$(dirname "$0")/.."
 python3 scripts/construir.py
 myst build --html
 python3 scripts/inyectar_js.py
+python3 scripts/cache_myst.py guardar

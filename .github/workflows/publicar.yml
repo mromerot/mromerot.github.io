@@ -40,6 +40,8 @@ jobs:
         run: |
           for f in js/sidebar-animado.js estilo/sistema.css; do test -s "$f" || { echo "Falta $f: corre scripts/construir.py en local"; exit 1; }; done
           ls desastres.md ia/*.md > /dev/null
+      - name: Restaurar la caché de DOI e imágenes externas (evita cientos de consultas a doi.org)
+        run: python3 scripts/cache_myst.py restaurar
       - name: Compilar
         run: myst build --html
       - name: Inyectar los scripts del sidebar animado y del filtro por tipo

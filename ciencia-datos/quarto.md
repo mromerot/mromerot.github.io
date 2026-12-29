@@ -163,7 +163,7 @@ https://www.youtube.com/embed/srgbUPu9Mo4
 ``` {.Markdown style="color: gray"}
 Insertar imagen
 
-![](https://mdg.imgix.net/assets/images/markdown-flowchart.png?auto=format&fit=clip&q=40&w=1080)
+![](https://www.markdownguide.org/assets/images/markdown-flowchart.png)
 ```
 
 (callout-blocks)=

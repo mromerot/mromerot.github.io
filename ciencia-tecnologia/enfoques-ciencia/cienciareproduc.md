@@ -180,7 +180,7 @@ Revise también la sección [Markdown](/ciencia-datos/markdown) de Ciencia de da
 
 Markdown es un lenguaje de marcado ligero que permite añadir elementos de formato a documentos de texto sin formato. Creado por [John Gruber](https://daringfireball.net/projects/markdown/) en 2004, Markdown es actualmente uno de los lenguajes de marcado más populares del mundo. Markdown se puede usar para todo. Se usa para crear sitios web, documentos, notas, libros, presentaciones, correos electrónicos y documentación técnica. Markdown es independiente de la plataforma.
 
-![](https://mdg.imgix.net/assets/images/markdown-flowchart.png?auto=format&fit=clip&q=40&w=1080)
+![](https://www.markdownguide.org/assets/images/markdown-flowchart.png)
 
 -   Markdown Guide Org. [*Link*](https://markdownguide.offshoot.io/basic-syntax/) \*\*\*
 -   The Markdown Guide. [*Link*](https://www.markdownguide.org/book/).

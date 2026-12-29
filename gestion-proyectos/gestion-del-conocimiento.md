@@ -9,6 +9,9 @@ lang: es
 icono: library
 keywords: [gestión del conocimiento, knowledge management, conocimiento tácito, conocimiento explícito, MIPG, Función Pública, comunidades de práctica]
 ---
+
+<div class="pod-lugar pod-src-gestion-del-conocimiento"></div>
+
 ## Qué es la gestión del conocimiento
 
 La **gestión del conocimiento** (*Knowledge Management*, KM) comprende las prácticas para identificar, organizar, almacenar y difundir información y experiencia dentro de una organización. Busca aprovechar el conocimiento colectivo, facilitar el aprendizaje y apoyar las decisiones y actividades institucionales.
