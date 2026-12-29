@@ -18,6 +18,8 @@ lang: es
 (amenaza-por-ciclones-tropicales)=
 # Amenaza por ciclones tropicales
 
+<div class="bloque-html bloque-src-huracan-partes"></div>
+
 (historico-de-huracanes)=
 ## Histórico de huracanes
 
@@ -28,7 +30,7 @@ lang: es
 ## Visores
 
 <div>
-<iframe src="https://re.ssec.wisc.edu/s/t3kpJ5" width="100%" height="700" style="border: 2px solid #333; border-radius: 8px; margin: 20px 0;" allowfullscreen></iframe>
+<div class="bloque-html bloque-src-huracanes-visor-satelital"></div>
 </div>
 
 [![\[Real Time Tropical Cyclones\](https://polarwx.com/tropical/)](images/Real-Time-Tropical-Cyclones.webp){width="400"}](https://polarwx.com/tropical/)

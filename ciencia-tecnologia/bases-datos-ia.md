@@ -32,6 +32,8 @@ Cada base se evalúa con cuatro criterios:
 | **MCP** | Existe un servidor *Model Context Protocol* que permite a un asistente de IA (Claude, ChatGPT, Copilot, Gemini) consultar la base directamente. Se distingue entre **oficial** (publicado por el dueño de la base) y **comunitario** (hecho por terceros sobre la API). |
 | **Modelo propio** | La organización entrenó o publica su propio modelo de IA, en lugar de usar solo un modelo comercial de terceros. |
 
+<div class="bloque-html bloque-src-bases-ia-matriz"></div>
+
 (bases-de-datos-mundiales-por-suscripcion)=
 ## Bases de datos mundiales por suscripción
 

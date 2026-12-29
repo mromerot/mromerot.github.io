@@ -90,6 +90,8 @@ Esta distinción es más importante para la ciencia de datos que la de SQL frent
 
 La orientación por columnas es la idea clave detrás de los formatos modernos: si una consulta solo necesita las columnas `fecha` y `precipitacion` de una tabla de cincuenta columnas, un formato columnar lee solo esas dos, no las cincuenta.
 
+<div class="bloque-html bloque-src-filas-columnas"></div>
+
 (otros-tipos-especializados)=
 ### Otros tipos especializados
 

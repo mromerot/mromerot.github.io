@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>enso-fases</title><meta name="generator" content="qmd_a_myst.py: adaptado de MR-Web (alto, tema e ir a la sección)"><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:transparent}body.oscuro{color:#e6e6e6}</style></head><body>
+<style>
+:root{--tinta:#191919;--tenue:#5f6368;--linea:#dfe3e8;--caja:#f6f8fa;--fondo:#fff;--a:#257de0;--a2:#b6d5f8;--b:#f47230;--c:#00b894;
+--agua:#9dc8f7;--agua2:#519ced;--tierra:#cdb79a;--tierra2:#a78b66;--calor:#f47230}
+body.oscuro{--tinta:#efefef;--tenue:#a9b0b4;--linea:#3a4245;--caja:#272d30;--fondo:#1d2224;--a:#338ced;--a2:#1c4a80;--b:#e76624;--c:#00a888;
+--agua:#1b4f86;--agua2:#338ced;--tierra:#6d5b44;--tierra2:#8f7857;--calor:#e76624}
+.f{margin:0;color:var(--tinta);font-size:15px;line-height:1.4;padding:2px}
+.f h3{font-size:1.1rem;font-weight:650;margin:0 0 2px}.f .s{color:var(--tenue);margin:0 0 12px;font-size:.92rem}
+.f figcaption{color:var(--tenue);font-size:.8rem;margin-top:12px;border-top:1px solid var(--linea);padding-top:7px}
+.f figcaption a{color:inherit}.f svg{display:block;width:100%;height:auto}
+.ley{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.84rem;color:var(--tenue);margin:0 0 10px}
+.ley i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.esc{max-width:660px;margin:0 auto}
+ol.n{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px 18px}
+ol.n li{display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:.9rem}
+.num{width:23px;height:23px;border-radius:50%;background:var(--tinta);color:var(--fondo);font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.t text{font-family:inherit;fill:var(--tinta)}.t .m circle{fill:var(--tinta)}.t .m text{fill:var(--fondo);font-size:14px;font-weight:700;text-anchor:middle}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.p{background:var(--caja);border:1px solid var(--linea);border-radius:10px;padding:10px 12px;font-size:.88rem}
+.p b{display:block;font-size:.96rem}.p p{margin:4px 0 0;color:var(--tenue)}
+.bar{display:grid;grid-template-columns:minmax(125px,34%) 1fr;gap:3px 10px;align-items:center;font-size:.87rem}
+.bar>span{line-height:1.2;hyphens:auto}.pista{display:flex;gap:2px;align-items:center;height:18px}.pista u{display:block;height:13px;text-decoration:none}
+.pista u:last-of-type{border-radius:0 4px 4px 0}.pista em{font-style:normal;margin-left:5px;font-size:.8rem;color:var(--tenue);white-space:nowrap}
+.rec{position:relative;height:18px}.rec::before{content:"";position:absolute;left:0;right:0;top:8.5px;height:1px;background:var(--linea)}
+.rec s{position:absolute;top:8px;height:2px;background:var(--a2)}.rec i{position:absolute;top:4px;width:10px;height:10px;border-radius:50%;margin-left:-5px;background:var(--a);box-shadow:0 0 0 2px var(--fondo)}
+.rec i.v{background:var(--fondo);border:2px solid var(--tenue)}
+.grp{grid-column:1/-1;font-weight:650;margin-top:8px}
+[data-t]{cursor:default}#tt{position:fixed;z-index:9;pointer-events:none;background:var(--tinta);color:var(--fondo);font-size:.8rem;padding:4px 8px;border-radius:6px;max-width:240px;display:none}
+
+:root{--n0:#eef0f2;--n1:#d9dde1;--n2:#b9bfc5;--n3:#8d959c;--n4:#4c5359;--mar:#dcebfa;--mar2:#c4dcf5}
+body.oscuro{--n0:#30373b;--n1:#465056;--n2:#5a656c;--n3:#7f8b92;--n4:#c3cbd0;--mar:#1b3047;--mar2:#25415f}
+.es{max-width:660px;margin:0 auto}.es svg{border:1px solid var(--linea);border-radius:10px}
+.es svg text{font-size:15px;font-weight:600;fill:var(--tinta);paint-order:stroke;stroke:var(--fondo);stroke-width:4px;stroke-linejoin:round}
+.es .guia{stroke:var(--tinta);stroke-width:1;fill:none}[data-p]{transition:opacity .4s}
+.fila{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.fila button{font:inherit;font-size:.84rem;min-height:34px;padding:4px 11px;border-radius:17px;border:1px solid var(--linea);background:var(--caja);color:var(--tinta);cursor:pointer}
+.fila button:hover{border-color:var(--tenue)}.fila button:focus-visible{outline:2px solid var(--a);outline-offset:2px}.fila button[aria-pressed=true]{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+.ctl{align-items:center}.ctl+.fila{margin-top:6px}.fra{min-height:4.3em;margin:10px 0 0}.tel{flex:1 1 110px;font-size:.84rem;color:var(--tenue);margin:0;font-variant-numeric:tabular-nums;min-height:1.4em}
+.mm{grid-template-columns:repeat(3,1fr)}@media(max-width:560px){.mm{grid-template-columns:1fr 1fr;gap:8px}.mm .p{padding:8px}}
+</style><figure class="f"><h3>El Niño y La Niña: el viento decide dónde queda el agua cálida</h3><p class="s">Corte del Pacífico ecuatorial</p><div class="es"><div class="ley"><span><i style="background:var(--a)"></i>Viento</span><span><i style="background:var(--b)"></i>Agua cálida</span><span><i style="background:var(--c)"></i>Agua fría y lluvia</span></div><svg viewBox="0 0 480 270" role="img" aria-label="Corte del Pacífico ecuatorial entre Asia y Suramérica, en condiciones neutrales, de El Niño y de La Niña"><path d="M40 110H440L470 92H70Z" fill="var(--mar2)"/><rect x="40" y="110" width="400" height="140" fill="var(--mar)"/><path id="cal" fill="var(--b)" opacity=".85"/><path id="cal2" fill="var(--b)" opacity=".55"/><path d="M0 100H34L48 250H0Z" fill="var(--n2)"/><path d="M0 100L30 82H60L34 100Z" fill="var(--n1)"/><path d="M480 78H456L436 100L424 250H480Z" fill="var(--n2)"/><path d="M436 100L456 78H480V70H462Z" fill="var(--n1)"/><g id="nub"><g fill="var(--n3)"><circle cx="-18" cy="42" r="15"/><circle cx="2" cy="33" r="19"/><circle cx="22" cy="42" r="14"/></g><path d="M-16 60l-6 18M2 60l-6 18M20 60l-6 18" stroke="var(--c)" stroke-width="3" stroke-linecap="round"/></g><path id="vie" class="fj" data-p="*" data-n="16" data-v="55" data-r="3.4" data-c="var(--a)" d="M410 86H120V20H410Z" fill="none" stroke="var(--a)" stroke-width="1.5" stroke-opacity="0.45"/><path id="afl" class="fj" data-p="0 1 2 3 4" data-n="6" data-v="40" data-r="4" data-c="var(--c)" d="M412 236C412 190 408 150 400 118" fill="none" stroke="var(--c)" stroke-width="1.5" stroke-opacity="0.45"/><text x="6" y="266" >Asia y Oceanía</text><text x="474" y="266" text-anchor="end">Suramérica</text><g data-p="0"><path class="guia" d="M198 155L120 128"/><circle cx="120" cy="128" r="2.5" fill="var(--tinta)"/><text x="250" y="160" text-anchor="middle">Agua cálida</text></g><g data-p="0 2"><path class="guia" d="M300 204L404 180"/><circle cx="404" cy="180" r="2.5" fill="var(--tinta)"/><text x="300" y="218" text-anchor="middle">Agua fría que sube</text></g><g data-p="0 1"><path class="guia" d="M250 71L250 86"/><circle cx="250" cy="86" r="2.5" fill="var(--tinta)"/><text x="250" y="66" text-anchor="middle">Vientos alisios</text></g><g data-p="3"><path class="guia" d="M300 176L310 126"/><circle cx="310" cy="126" r="2.5" fill="var(--tinta)"/><text x="300" y="190" text-anchor="middle">Agua cálida</text></g><g data-p="4"><path class="guia" d="M220 176L90 140"/><circle cx="90" cy="140" r="2.5" fill="var(--tinta)"/><text x="220" y="190" text-anchor="middle">Agua cálida</text></g></svg><div class="fila ctl"><p class="tel"></p></div><div class="fila pasos" role="group" aria-label="Pasos"></div><p class="fra" aria-live="polite"></p></div><script>var PASOS=[{"b": "Neutral", "t": "Los vientos alisios soplan hacia el occidente, el agua cálida se acumula cerca de Asia y allí llueve más.", "s": {"k": 0}}, {"b": "1 Viento", "t": "Cerca de la superficie el aire va de oriente a occidente, sube sobre el agua cálida y regresa por lo alto: es la circulación de Walker.", "s": {"k": 0}}, {"b": "2 Agua fría", "t": "Como el viento se lleva el agua cálida, frente a Suramérica asciende agua fría y profunda. Es el afloramiento.", "s": {"k": 0}}, {"b": "3 El Niño", "t": "Los alisios se debilitan. El agua cálida y la lluvia se corren hacia el centro y el oriente, y sube menos agua fría.", "s": {"k": 1}}, {"b": "4 La Niña", "t": "Los alisios se fortalecen. El agua cálida se recoge en el occidente y sube más agua fría.", "s": {"k": -1}}];
+function pinta(s,p,E,paso){
+var k=s.k,xe=215+(k>0?205:95)*k,yo=178-16*k,x0=42,n=92+(k>0?150:28)*k;
+E.pon('cal','d','M'+x0+' 110H'+xe+'C'+(xe-30)+' '+(122+10*k)+' '+(x0+90)+' '+(yo-6)+' '+(x0+7)+' '+yo+'Z');E.pon('cal2','d','M'+x0+' 110H'+xe+'L'+Math.min(462,xe+30)+' 92H72Z');
+E.pon('nub','transform','translate('+n+',0)');E.pon('vie','d','M412 86H'+(n+14)+'V16H412Z');E.vel.vie=52*(1-.62*k);E.vel.afl=38*(1-.8*k);
+E.tel(['','','','Umbral: Niño-3.4 al menos +0,5 °C','Umbral: Niño-3.4 al menos −0,5 °C'][paso]);
+}
+
+(function(){var $=function(q){return document.querySelector(q)},NS='http://www.w3.org/2000/svg',sv=$('.es svg');
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,paso=0,ini=0,rep=false,andar=!quieto,visto=true,ult=0,reloj=0,s=Object.assign({},PASOS[0].s);
+var E={pon:function(id,k,v){var n=document.getElementById(id);if(n)n.setAttribute(k,v)},tel:function(x){var n=$('.tel');if(n.textContent!==x)n.textContent=x},vel:{}};
+var flujos=[].map.call(sv.querySelectorAll('.fj'),function(f){var n=+f.dataset.n||6,g=document.createElementNS(NS,'g');g.setAttribute('data-p',f.dataset.p||'*');
+for(var i=0;i<n;i++){var c=document.createElementNS(NS,'circle');c.setAttribute('r',f.dataset.r||3.4);c.setAttribute('fill',f.dataset.c);g.appendChild(c)}f.parentNode.insertBefore(g,f.nextSibling);return{f:f,g:g,n:n,u:0}});
+var ctl=$('.ctl'),fila=$('.pasos'),bs=PASOS.map(function(P,i){var b=document.createElement('button');b.type='button';b.textContent=P.b;b.onclick=function(){rep=false;ir(i)};fila.appendChild(b);return b});
+var br=document.createElement('button');br.type='button';br.className='rep';br.onclick=function(){rep=!rep;andar=rep||andar;if(rep)ir(paso>=PASOS.length-1?0:paso);rot()};ctl.appendChild(br);
+var bp=document.createElement('button');bp.type='button';bp.onclick=function(){andar=!andar;if(!andar)rep=false;rot()};ctl.appendChild(bp);
+function rot(){br.textContent=rep?'Detener ciclo':'Reproducir ciclo';bp.textContent=andar?'Pausa':'Animar'}
+function ir(i){paso=i;ini=reloj;bs.forEach(function(b,j){b.setAttribute('aria-pressed',j===i)});$('.fra').textContent=PASOS[i].t;
+[].forEach.call(sv.querySelectorAll('[data-p]'),function(n){var p=n.dataset.p;n.style.opacity=p==='*'||p.split(' ').indexOf(String(i))>=0?1:0});
+if(!andar){for(var k in PASOS[i].s)s[k]=PASOS[i].s[k]}rot();cuadro()}
+function cuadro(){var P=PASOS[paso],d=P.d||3,p=andar?Math.min(1,((reloj-ini)%(d+1.4))/d):1;pinta(s,p,E,paso);
+flujos.forEach(function(o){if(o.g.style.opacity==='0')return;var L=o.f.getTotalLength();for(var i=0;i<o.n;i++){var q=o.f.getPointAtLength(((o.u/L+i/o.n)%1)*L),c=o.g.childNodes[i];c.setAttribute('cx',q.x);c.setAttribute('cy',q.y)}})}
+function bucle(t){var dt=Math.min(.05,(t-ult)/1000);ult=t;if(andar&&visto){reloj+=dt;var P=PASOS[paso];for(var k in P.s)s[k]+=(P.s[k]-s[k])*Math.min(1,dt*3.2);
+flujos.forEach(function(o){var v=E.vel[o.f.id];o.u+=dt*(v===undefined?(+o.f.dataset.v||55):v)});
+if(rep&&reloj-ini>(P.d||3)+1.4){if(paso<PASOS.length-1)ir(paso+1);else{rep=false;rot()}}cuadro()}requestAnimationFrame(bucle)}
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){visto=e[e.length-1].isIntersecting}).observe(sv);
+var h=/step=(\d+)/.exec(location.hash);ir(h?Math.min(PASOS.length-1,+h[1]):0);requestAnimationFrame(bucle)})();
+</script><figcaption>Esquema sin escala. El umbral es la anomalía de temperatura en la región Niño-3.4; debe persistir, o esperarse que persista, cinco trimestres móviles, con respuesta de la atmósfera. Fuentes: <a href="https://www.climate.gov/enso">Climate.gov</a>, <a href="https://www.climate.gov/news-features/blogs/enso/walker-circulation-ensos-atmospheric-buddy">circulación de Walker</a> y <a href="https://oceanservice.noaa.gov/facts/ninonina.html">NOAA Ocean Service</a>.</figcaption></figure>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

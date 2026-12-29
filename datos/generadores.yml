@@ -99,3 +99,29 @@
   args: ["{tmp}/tableros-cs.html"]
   salidas: {tableros-cs.html: bloques-html/tableros-diseno-tableros-1.html}
   pdf: [tableros/diseno-tableros-cheatsheet.pdf]
+
+# Figuras en HTML puro de 20 artículos (datos leídos de sus tablas; fenómenos en escenas.py)
+- generador: scripts/figuras/construir_figuras.py
+  args: ["{raiz}", "{tmp}"]
+  salidas:
+    estado-ciencia-avance.html: bloques-html/estado-ciencia-avance.html
+    prioridades-consenso.html: bloques-html/prioridades-consenso.html
+    tecnologias-cambio.html: bloques-html/tecnologias-cambio.html
+    innovaciones-huella.html: bloques-html/innovaciones-huella.html
+    hoja-ruta-acciones.html: bloques-html/hoja-ruta-acciones.html
+    filas-columnas.html: bloques-html/filas-columnas.html
+    bases-ia-matriz.html: bloques-html/bases-ia-matriz.html
+    innovacion-camino.html: bloques-html/innovacion-camino.html
+    fondo-verde-ruta.html: bloques-html/fondo-verde-ruta.html
+    transdisciplina-trenza.html: bloques-html/transdisciplina-trenza.html
+    parrafo-posiciones.html: bloques-html/parrafo-posiciones.html
+    delphi-rondas.html: bloques-html/delphi-rondas.html
+    riesgo-componentes.html: bloques-html/riesgo-componentes.html
+    sat-pilares.html: bloques-html/sat-pilares.html
+    tsunami-formacion.html: bloques-html/tsunami-formacion.html
+    volcan-amenazas.html: bloques-html/volcan-amenazas.html
+    movimientos-masa-tipos.html: bloques-html/movimientos-masa-tipos.html
+    enso-fases.html: bloques-html/enso-fases.html
+    huracan-partes.html: bloques-html/huracan-partes.html
+    huracanes-visor-satelital.html: bloques-html/huracanes-visor-satelital.html
+    erosion-balance.html: bloques-html/erosion-balance.html

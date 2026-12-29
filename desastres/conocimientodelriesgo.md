@@ -20,6 +20,8 @@ Procesos de la gestión del riesgo de desastres acorde con la ley 1523 de 2012
 (introduccion-a-la-grd)=
 # Introducción a la GRD
 
+<div class="bloque-html bloque-src-riesgo-componentes"></div>
+
 ::::{grid} 2
 ```{iframe} https://www.youtube.com/embed/GAMzrlqlRis
 :width: 100%

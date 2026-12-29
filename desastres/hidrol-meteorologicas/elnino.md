@@ -29,6 +29,8 @@ Extraordinary animation reveals ocean’s role in El Niños
 (mecanismos-y-procesos)=
 # Mecanismos y procesos
 
+<div class="bloque-html bloque-src-enso-fases"></div>
+
 - NOAA El Nino Southern Oscillation. [*Link*](http://www.cpc.ncep.noaa.gov/products/precip/CWlink/MJO/enso.shtml).
 - El Niño & La Niña (El Niño-Southern Oscillation) - Climate.gov. [*Link*](https://www.climate.gov/enso).
 - ENSO \@ the Australian Bureau of Meteorology. [*Link*](http://www.bom.gov.au/climate/enso/outlook/).

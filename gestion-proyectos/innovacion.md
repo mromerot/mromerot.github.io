@@ -27,6 +27,8 @@ De ahí se desprenden varias ideas que ordenan el resto de la página:
 La **creatividad** produce ideas; la **invención** produce algo nuevo que funciona; la **innovación** lo lleva al uso y genera valor. Las tres se alimentan entre sí, pero solo la última se mide por el resultado en las personas.
 :::
 
+<div class="bloque-html bloque-src-innovacion-camino"></div>
+
 (conceptos-clave)=
 ## Conceptos clave
 

@@ -200,6 +200,8 @@ El artículo [Prioridades, enfoques y principios](/desastres/cienciaytecnologia/
 
 La tabla muestra cuántas veces aparece cada innovación en las tres hojas de vigilancia (conteo del 1 de diciembre de 2026). Las columnas de publicaciones separan 2020–2022 y 2023–2026; «–» indica que la innovación no se buscó en patentes porque no es un objeto patentable.
 
+<div class="bloque-html bloque-src-innovaciones-huella"></div>
+
 | Cód. | Innovación | Publicaciones | 2020–22 | 2023–26 | Patentes | Repositorios |
 |---|---|---|---|---|---|---|
 | P01 | SIG y sensores remotos | 67 | 19 | 48 | 4 | 38 |

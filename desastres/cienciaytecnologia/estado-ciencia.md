@@ -330,6 +330,8 @@ Cada acción de la Hoja de Ruta se calificó en el informe original en una escal
 
 Las tablas siguientes reconstruyen la Matriz del Estado de Implementación de Resultados por Prioridad de Acción (Tabla 6 del informe original), en una escala de 1 (deficiente) a 5 (excelente), comparando los tres ciclos de evaluación de la Hoja de Ruta.
 
+<div class="bloque-html bloque-src-estado-ciencia-avance"></div>
+
 **2020**
 
 | Resultado | PA1 | PA2 | PA3 | PA4 | Promedio |

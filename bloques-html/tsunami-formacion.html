@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tsunami-formacion</title><meta name="generator" content="qmd_a_myst.py: adaptado de MR-Web (alto, tema e ir a la sección)"><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:transparent}body.oscuro{color:#e6e6e6}</style></head><body>
+<style>
+:root{--tinta:#191919;--tenue:#5f6368;--linea:#dfe3e8;--caja:#f6f8fa;--fondo:#fff;--a:#257de0;--a2:#b6d5f8;--b:#f47230;--c:#00b894;
+--agua:#9dc8f7;--agua2:#519ced;--tierra:#cdb79a;--tierra2:#a78b66;--calor:#f47230}
+body.oscuro{--tinta:#efefef;--tenue:#a9b0b4;--linea:#3a4245;--caja:#272d30;--fondo:#1d2224;--a:#338ced;--a2:#1c4a80;--b:#e76624;--c:#00a888;
+--agua:#1b4f86;--agua2:#338ced;--tierra:#6d5b44;--tierra2:#8f7857;--calor:#e76624}
+.f{margin:0;color:var(--tinta);font-size:15px;line-height:1.4;padding:2px}
+.f h3{font-size:1.1rem;font-weight:650;margin:0 0 2px}.f .s{color:var(--tenue);margin:0 0 12px;font-size:.92rem}
+.f figcaption{color:var(--tenue);font-size:.8rem;margin-top:12px;border-top:1px solid var(--linea);padding-top:7px}
+.f figcaption a{color:inherit}.f svg{display:block;width:100%;height:auto}
+.ley{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.84rem;color:var(--tenue);margin:0 0 10px}
+.ley i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.esc{max-width:660px;margin:0 auto}
+ol.n{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px 18px}
+ol.n li{display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:.9rem}
+.num{width:23px;height:23px;border-radius:50%;background:var(--tinta);color:var(--fondo);font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.t text{font-family:inherit;fill:var(--tinta)}.t .m circle{fill:var(--tinta)}.t .m text{fill:var(--fondo);font-size:14px;font-weight:700;text-anchor:middle}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.p{background:var(--caja);border:1px solid var(--linea);border-radius:10px;padding:10px 12px;font-size:.88rem}
+.p b{display:block;font-size:.96rem}.p p{margin:4px 0 0;color:var(--tenue)}
+.bar{display:grid;grid-template-columns:minmax(125px,34%) 1fr;gap:3px 10px;align-items:center;font-size:.87rem}
+.bar>span{line-height:1.2;hyphens:auto}.pista{display:flex;gap:2px;align-items:center;height:18px}.pista u{display:block;height:13px;text-decoration:none}
+.pista u:last-of-type{border-radius:0 4px 4px 0}.pista em{font-style:normal;margin-left:5px;font-size:.8rem;color:var(--tenue);white-space:nowrap}
+.rec{position:relative;height:18px}.rec::before{content:"";position:absolute;left:0;right:0;top:8.5px;height:1px;background:var(--linea)}
+.rec s{position:absolute;top:8px;height:2px;background:var(--a2)}.rec i{position:absolute;top:4px;width:10px;height:10px;border-radius:50%;margin-left:-5px;background:var(--a);box-shadow:0 0 0 2px var(--fondo)}
+.rec i.v{background:var(--fondo);border:2px solid var(--tenue)}
+.grp{grid-column:1/-1;font-weight:650;margin-top:8px}
+[data-t]{cursor:default}#tt{position:fixed;z-index:9;pointer-events:none;background:var(--tinta);color:var(--fondo);font-size:.8rem;padding:4px 8px;border-radius:6px;max-width:240px;display:none}
+
+:root{--n0:#eef0f2;--n1:#d9dde1;--n2:#b9bfc5;--n3:#8d959c;--n4:#4c5359;--mar:#dcebfa;--mar2:#c4dcf5}
+body.oscuro{--n0:#30373b;--n1:#465056;--n2:#5a656c;--n3:#7f8b92;--n4:#c3cbd0;--mar:#1b3047;--mar2:#25415f}
+.es{max-width:660px;margin:0 auto}.es svg{border:1px solid var(--linea);border-radius:10px}
+.es svg text{font-size:15px;font-weight:600;fill:var(--tinta);paint-order:stroke;stroke:var(--fondo);stroke-width:4px;stroke-linejoin:round}
+.es .guia{stroke:var(--tinta);stroke-width:1;fill:none}[data-p]{transition:opacity .4s}
+.fila{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.fila button{font:inherit;font-size:.84rem;min-height:34px;padding:4px 11px;border-radius:17px;border:1px solid var(--linea);background:var(--caja);color:var(--tinta);cursor:pointer}
+.fila button:hover{border-color:var(--tenue)}.fila button:focus-visible{outline:2px solid var(--a);outline-offset:2px}.fila button[aria-pressed=true]{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+.ctl{align-items:center}.ctl+.fila{margin-top:6px}.fra{min-height:4.3em;margin:10px 0 0}.tel{flex:1 1 110px;font-size:.84rem;color:var(--tenue);margin:0;font-variant-numeric:tabular-nums;min-height:1.4em}
+.mm{grid-template-columns:repeat(3,1fr)}@media(max-width:560px){.mm{grid-template-columns:1fr 1fr;gap:8px}.mm .p{padding:8px}}
+</style><figure class="f"><h3>Un tsunami crece justo cuando frena</h3><p class="s">Del sismo submarino a la costa, paso a paso</p><div class="es"><div class="ley"><span><i style="background:var(--a)"></i>Superficie del agua</span><span><i style="background:var(--b)"></i>Empuje del fondo</span></div><svg viewBox="0 0 480 270" role="img" aria-label="Corte del mar desde la zona de subducción hasta la costa, con la ola de un tsunami"><path id="mt" fill="var(--mar2)"/><path id="mf" fill="var(--mar)"/><path id="lin" fill="none" stroke="var(--a)" stroke-width="3"/><path id="su" fill="var(--n2)"/><path id="st" fill="var(--n1)"/><path d="M0 222L112 222L250 270H0Z" fill="var(--n3)"/><path d="M112 222L250 270" stroke="var(--n4)" stroke-width="2.5"/><g id="casa"><path d="M428 62h20v17h-20z" fill="var(--n3)"/><path d="M424 63l14-13 14 13z" fill="var(--n4)"/></g><path id="emp" data-p="1" fill="none" stroke="var(--b)" stroke-width="5" stroke-linecap="round" d="M150 196V150M138 162L150 148L162 162"/><g data-p="0 1"><path class="guia" d="M120 242L150 235"/><circle cx="150" cy="235" r="2.5" fill="var(--tinta)"/><text x="120" y="256" text-anchor="middle">Falla</text></g><g data-p="0"><path class="guia" d="M120 47L120 130"/><circle cx="120" cy="130" r="2.5" fill="var(--tinta)"/><text x="120" y="42" text-anchor="middle">Mar profundo</text></g><g data-p="0"><path class="guia" d="M318 47L338 118"/><circle cx="338" cy="118" r="2.5" fill="var(--tinta)"/><text x="318" y="42" text-anchor="middle">Plataforma</text></g><g data-p="0"><path class="guia" d="M420 29L436 48"/><circle cx="436" cy="48" r="2.5" fill="var(--tinta)"/><text x="420" y="24" text-anchor="middle">Costa</text></g><g data-p="3"><path class="guia" d="M357 29L384 66"/><circle cx="384" cy="66" r="2.5" fill="var(--tinta)"/><text x="300" y="34" text-anchor="middle">La ola crece</text></g></svg><div class="fila ctl"><p class="tel"></p></div><div class="fila pasos" role="group" aria-label="Pasos"></div><p class="fra" aria-live="polite"></p></div><script>var PASOS=[{"b": "Vista general", "t": "El mar visto en corte: a la izquierda, la zona de subducción; a la derecha, la costa. La línea azul es la superficie.", "s": {"u": 0}}, {"b": "1 Sismo", "t": "La placa de arriba se suelta y levanta el fondo del mar. El agua que está encima sube con él.", "s": {"u": 1}, "d": 2}, {"b": "2 Viaja", "t": "La ola parte en las dos direcciones. En aguas profundas va tan rápido como un avión, pero casi no se nota.", "s": {"u": 1}, "d": 2.6}, {"b": "3 Frena y crece", "t": "Al subir el fondo, la ola pierde velocidad y gana altura.", "s": {"u": 1}, "d": 4}, {"b": "4 Inunda", "t": "El agua entra a tierra. En la costa más cercana puede ocurrir minutos después del sismo.", "s": {"u": 1}, "d": 2.6}];
+function pinta(s,p,E,paso){
+var N=95,X=[0,112,128,230,330,404,480],Y=[222,222,206,200,124,95,66],u=paso===1?p:(paso===0?0:1);
+function fondo(x){for(var i=1;i<X.length;i++)if(x<=X[i]){var y=Y[i-1]+(Y[i]-Y[i-1])*(x-X[i-1])/(X[i]-X[i-1]);break}return y-(x>112&&x<230?9*u*Math.sin(Math.PI*(x-112)/118):0)}
+function prof(x){return Math.max(20,(fondo(x)-N)/111*4000)}
+if(!E.tab){E.tab=[[0,165]];var t=0;for(var x=165;x<396;x+=1){t+=1/Math.sqrt(Math.max(120,prof(x)));E.tab.push([t,x])}}
+var T=E.tab,ini=0,fin=0,k;for(k=0;k<T.length;k++){if(T[k][1]<=290)ini=T[k][0]}fin=T[T.length-1][0];
+var tt=paso<2?0:paso===2?ini*p:paso===3?ini+(fin-ini)*p:fin,xo=165;for(k=0;k<T.length;k++)if(T[k][0]<=tt)xo=T[k][1];
+var h0=prof(170),h=prof(xo),A=paso===0?0:paso===1?7*p:7*Math.pow(h0/h,.25),W=Math.max(9,34*Math.sqrt(h/h0)),inu=paso===4?p:0;
+function sup(x){var y=N,g=function(c,a,w){var z=(x-c)/w;return a*Math.exp(-z*z)};if(paso===4)y-=22*p*Math.max(0,Math.min(1,(x-335)/60))+g(396,A*(1-p),W);else y-=g(xo,A,W);if(paso>1)y-=g(165-(xo-165)*1.3,6,34);return y}
+var a=[],b=[],c=[],d=[];for(x=0;x<=440;x+=4){var f=fondo(x),y=Math.min(sup(x),f);a.push(x+' '+y.toFixed(1));b.unshift(x+' '+f.toFixed(1));c.unshift((x+34)+' '+(y-16).toFixed(1));d.push(x+' '+f.toFixed(1));}
+E.pon('mf','d','M'+a.join('L')+'L'+b.join('L')+'Z');E.pon('mt','d','M'+a.join('L')+'L'+c.join('L')+'Z');
+var corte=a.filter(function(q){var z=q.split(' ');return +z[1]<fondo(+z[0])-.2});E.pon('lin','d','M'+corte.join('L'));
+E.pon('su','d','M'+d.join('L')+'L440 270L0 270Z');
+var e=[];for(x=440;x>=360;x-=4)if(sup(x)>=fondo(x)-.2)e.push(x);var t1=e.map(function(q){return q+' '+fondo(q).toFixed(1)}),t2=e.slice().reverse().map(function(q){return(q+34)+' '+(fondo(q)-16).toFixed(1)});
+E.pon('st','d',(e.length>1?'M'+t1.join('L')+'L'+t2.join('L')+'Z':'')+'M440 '+fondo(440)+'L474 '+(fondo(440)-16)+'V270H440Z');
+var v=Math.sqrt(9.81*h)*3.6;E.tel(paso===2||paso===3?'Profundidad '+Math.round(h/10)*10+' m · velocidad ≈ '+Math.round(v/10)*10+' km/h (escala ilustrativa)':'');
+}
+
+(function(){var $=function(q){return document.querySelector(q)},NS='http://www.w3.org/2000/svg',sv=$('.es svg');
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,paso=0,ini=0,rep=false,andar=!quieto,visto=true,ult=0,reloj=0,s=Object.assign({},PASOS[0].s);
+var E={pon:function(id,k,v){var n=document.getElementById(id);if(n)n.setAttribute(k,v)},tel:function(x){var n=$('.tel');if(n.textContent!==x)n.textContent=x},vel:{}};
+var flujos=[].map.call(sv.querySelectorAll('.fj'),function(f){var n=+f.dataset.n||6,g=document.createElementNS(NS,'g');g.setAttribute('data-p',f.dataset.p||'*');
+for(var i=0;i<n;i++){var c=document.createElementNS(NS,'circle');c.setAttribute('r',f.dataset.r||3.4);c.setAttribute('fill',f.dataset.c);g.appendChild(c)}f.parentNode.insertBefore(g,f.nextSibling);return{f:f,g:g,n:n,u:0}});
+var ctl=$('.ctl'),fila=$('.pasos'),bs=PASOS.map(function(P,i){var b=document.createElement('button');b.type='button';b.textContent=P.b;b.onclick=function(){rep=false;ir(i)};fila.appendChild(b);return b});
+var br=document.createElement('button');br.type='button';br.className='rep';br.onclick=function(){rep=!rep;andar=rep||andar;if(rep)ir(paso>=PASOS.length-1?0:paso);rot()};ctl.appendChild(br);
+var bp=document.createElement('button');bp.type='button';bp.onclick=function(){andar=!andar;if(!andar)rep=false;rot()};ctl.appendChild(bp);
+function rot(){br.textContent=rep?'Detener ciclo':'Reproducir ciclo';bp.textContent=andar?'Pausa':'Animar'}
+function ir(i){paso=i;ini=reloj;bs.forEach(function(b,j){b.setAttribute('aria-pressed',j===i)});$('.fra').textContent=PASOS[i].t;
+[].forEach.call(sv.querySelectorAll('[data-p]'),function(n){var p=n.dataset.p;n.style.opacity=p==='*'||p.split(' ').indexOf(String(i))>=0?1:0});
+if(!andar){for(var k in PASOS[i].s)s[k]=PASOS[i].s[k]}rot();cuadro()}
+function cuadro(){var P=PASOS[paso],d=P.d||3,p=andar?Math.min(1,((reloj-ini)%(d+1.4))/d):1;pinta(s,p,E,paso);
+flujos.forEach(function(o){if(o.g.style.opacity==='0')return;var L=o.f.getTotalLength();for(var i=0;i<o.n;i++){var q=o.f.getPointAtLength(((o.u/L+i/o.n)%1)*L),c=o.g.childNodes[i];c.setAttribute('cx',q.x);c.setAttribute('cy',q.y)}})}
+function bucle(t){var dt=Math.min(.05,(t-ult)/1000);ult=t;if(andar&&visto){reloj+=dt;var P=PASOS[paso];for(var k in P.s)s[k]+=(P.s[k]-s[k])*Math.min(1,dt*3.2);
+flujos.forEach(function(o){var v=E.vel[o.f.id];o.u+=dt*(v===undefined?(+o.f.dataset.v||55):v)});
+if(rep&&reloj-ini>(P.d||3)+1.4){if(paso<PASOS.length-1)ir(paso+1);else{rep=false;rot()}}cuadro()}requestAnimationFrame(bucle)}
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){visto=e[e.length-1].isIntersecting}).observe(sv);
+var h=/step=(\d+)/.exec(location.hash);ir(h?Math.min(PASOS.length-1,+h[1]):0);requestAnimationFrame(bucle)})();
+</script><figcaption>Esquema sin escala; altura exagerada. La velocidad se calcula con la profundidad del dibujo (√(g·h)). Fuentes: <a href="https://oceanservice.noaa.gov/facts/tsunami.html">NOAA Ocean Service</a> y <a href="https://pubs.usgs.gov/circ/c1187/">USGS, Circular 1187</a>.</figcaption></figure>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

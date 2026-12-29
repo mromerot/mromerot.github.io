@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>huracan-partes</title><meta name="generator" content="qmd_a_myst.py: adaptado de MR-Web (alto, tema e ir a la sección)"><base target="_top"><script>(function(){var ae=EventTarget.prototype.addEventListener;
+window.addEventListener=function(t,f,o){if(t!=='resize'||!f)return ae.call(window,t,f,o);var w=innerWidth;
+return ae.call(window,t,function(e){if(innerWidth===w)return;w=innerWidth;return typeof f==='function'?f.call(this,e):f.handleEvent(e)},o)};
+})();</script><style>*,*::before,*::after{box-sizing:border-box}body{margin:0;display:flow-root;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:16px;line-height:1.5;color:#212529}h1,h2,h3,h4,h5,h6{margin:0 0 .5rem;font-weight:500;line-height:1.2}p{margin:0 0 1rem}img,video{max-width:100%;height:auto}table{border-collapse:collapse}a{color:#0d6efd}body{background:transparent}body.oscuro{color:#e6e6e6}</style></head><body>
+<style>
+:root{--tinta:#191919;--tenue:#5f6368;--linea:#dfe3e8;--caja:#f6f8fa;--fondo:#fff;--a:#257de0;--a2:#b6d5f8;--b:#f47230;--c:#00b894;
+--agua:#9dc8f7;--agua2:#519ced;--tierra:#cdb79a;--tierra2:#a78b66;--calor:#f47230}
+body.oscuro{--tinta:#efefef;--tenue:#a9b0b4;--linea:#3a4245;--caja:#272d30;--fondo:#1d2224;--a:#338ced;--a2:#1c4a80;--b:#e76624;--c:#00a888;
+--agua:#1b4f86;--agua2:#338ced;--tierra:#6d5b44;--tierra2:#8f7857;--calor:#e76624}
+.f{margin:0;color:var(--tinta);font-size:15px;line-height:1.4;padding:2px}
+.f h3{font-size:1.1rem;font-weight:650;margin:0 0 2px}.f .s{color:var(--tenue);margin:0 0 12px;font-size:.92rem}
+.f figcaption{color:var(--tenue);font-size:.8rem;margin-top:12px;border-top:1px solid var(--linea);padding-top:7px}
+.f figcaption a{color:inherit}.f svg{display:block;width:100%;height:auto}
+.ley{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.84rem;color:var(--tenue);margin:0 0 10px}
+.ley i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.esc{max-width:660px;margin:0 auto}
+ol.n{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px 18px}
+ol.n li{display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:.9rem}
+.num{width:23px;height:23px;border-radius:50%;background:var(--tinta);color:var(--fondo);font-size:.8rem;font-weight:700;display:grid;place-items:center}
+.t text{font-family:inherit;fill:var(--tinta)}.t .m circle{fill:var(--tinta)}.t .m text{fill:var(--fondo);font-size:14px;font-weight:700;text-anchor:middle}
+.pan{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.p{background:var(--caja);border:1px solid var(--linea);border-radius:10px;padding:10px 12px;font-size:.88rem}
+.p b{display:block;font-size:.96rem}.p p{margin:4px 0 0;color:var(--tenue)}
+.bar{display:grid;grid-template-columns:minmax(125px,34%) 1fr;gap:3px 10px;align-items:center;font-size:.87rem}
+.bar>span{line-height:1.2;hyphens:auto}.pista{display:flex;gap:2px;align-items:center;height:18px}.pista u{display:block;height:13px;text-decoration:none}
+.pista u:last-of-type{border-radius:0 4px 4px 0}.pista em{font-style:normal;margin-left:5px;font-size:.8rem;color:var(--tenue);white-space:nowrap}
+.rec{position:relative;height:18px}.rec::before{content:"";position:absolute;left:0;right:0;top:8.5px;height:1px;background:var(--linea)}
+.rec s{position:absolute;top:8px;height:2px;background:var(--a2)}.rec i{position:absolute;top:4px;width:10px;height:10px;border-radius:50%;margin-left:-5px;background:var(--a);box-shadow:0 0 0 2px var(--fondo)}
+.rec i.v{background:var(--fondo);border:2px solid var(--tenue)}
+.grp{grid-column:1/-1;font-weight:650;margin-top:8px}
+[data-t]{cursor:default}#tt{position:fixed;z-index:9;pointer-events:none;background:var(--tinta);color:var(--fondo);font-size:.8rem;padding:4px 8px;border-radius:6px;max-width:240px;display:none}
+
+:root{--n0:#eef0f2;--n1:#d9dde1;--n2:#b9bfc5;--n3:#8d959c;--n4:#4c5359;--mar:#dcebfa;--mar2:#c4dcf5}
+body.oscuro{--n0:#30373b;--n1:#465056;--n2:#5a656c;--n3:#7f8b92;--n4:#c3cbd0;--mar:#1b3047;--mar2:#25415f}
+.es{max-width:660px;margin:0 auto}.es svg{border:1px solid var(--linea);border-radius:10px}
+.es svg text{font-size:15px;font-weight:600;fill:var(--tinta);paint-order:stroke;stroke:var(--fondo);stroke-width:4px;stroke-linejoin:round}
+.es .guia{stroke:var(--tinta);stroke-width:1;fill:none}[data-p]{transition:opacity .4s}
+.fila{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.fila button{font:inherit;font-size:.84rem;min-height:34px;padding:4px 11px;border-radius:17px;border:1px solid var(--linea);background:var(--caja);color:var(--tinta);cursor:pointer}
+.fila button:hover{border-color:var(--tenue)}.fila button:focus-visible{outline:2px solid var(--a);outline-offset:2px}.fila button[aria-pressed=true]{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+.ctl{align-items:center}.ctl+.fila{margin-top:6px}.fra{min-height:4.3em;margin:10px 0 0}.tel{flex:1 1 110px;font-size:.84rem;color:var(--tenue);margin:0;font-variant-numeric:tabular-nums;min-height:1.4em}
+.mm{grid-template-columns:repeat(3,1fr)}@media(max-width:560px){.mm{grid-template-columns:1fr 1fr;gap:8px}.mm .p{padding:8px}}
+.rg{position:relative;height:22px;background:linear-gradient(var(--linea),var(--linea)) 0 50%/100% 1px no-repeat}.rg u{position:absolute;top:4px;height:14px;border-radius:4px;background:var(--a)}.rg em{position:absolute;top:1px;font-style:normal;font-size:.82rem;color:var(--tenue);background:var(--fondo);padding:0 3px;white-space:nowrap}</style><figure class="f"><h3>La categoría mide el viento, no el agua</h3><p class="s">Cómo funciona un ciclón tropical y cómo se clasifica</p><div class="es"><div class="ley"><span><i style="background:var(--b)"></i>Aire cálido y húmedo</span><span><i style="background:var(--a)"></i>Aire que sale, baja o empuja</span><span><i style="background:var(--c)"></i>Nivel del mar</span></div><svg viewBox="0 0 480 270" role="img" aria-label="Corte de un huracán sobre el mar cálido: ojo, pared del ojo, bandas de lluvia y marea de tormenta"><g fill="var(--n2)"><path d="M198 206C192 140 172 70 92 40C140 20 206 24 224 44L230 206Z"/><path d="M282 206C288 140 308 70 388 40C340 20 274 24 256 44L250 206Z"/></g><g fill="var(--n1)"><path d="M112 206C116 160 108 116 82 92H132C146 120 150 160 150 206Z"/><path d="M368 206C364 160 372 116 398 92H348C334 120 330 160 330 206Z"/><path d="M34 206C38 176 32 150 18 134H56C66 152 68 180 68 206Z"/></g><path id="mt" fill="var(--mar2)"/><path id="ma" fill="var(--mar)"/><path id="ml" fill="none" stroke="var(--c)" stroke-width="3"/><path d="M404 250L446 200H480V270H404Z" fill="var(--n3)"/><path d="M452 183h15v17h-15z" fill="var(--n2)"/><path d="M448 184l11.500-11 11.500 11z" fill="var(--n4)"/><path id="ev" class="fj" data-p="0 1" data-n="9" data-v="50" data-r="4" data-c="var(--b)" d="M60 214C100 200 170 202 206 196" fill="none" stroke="var(--b)" stroke-width="1.5" stroke-opacity="0.45"/><path id="ev2" class="fj" data-p="0 1" data-n="9" data-v="50" data-r="4" data-c="var(--b)" d="M400 210C370 200 310 202 274 196" fill="none" stroke="var(--b)" stroke-width="1.5" stroke-opacity="0.45"/><path id="su" class="fj" data-p="2" data-n="9" data-v="80" data-r="4" data-c="var(--b)" d="M206 198C210 140 200 80 212 52" fill="none" stroke="var(--b)" stroke-width="1.5" stroke-opacity="0.45"/><path id="su2" class="fj" data-p="2" data-n="9" data-v="80" data-r="4" data-c="var(--b)" d="M274 198C270 140 280 80 268 52" fill="none" stroke="var(--b)" stroke-width="1.5" stroke-opacity="0.45"/><path id="sa" class="fj" data-p="3" data-n="9" data-v="60" data-r="4" data-c="var(--a)" d="M212 44C180 28 130 28 60 42" fill="none" stroke="var(--a)" stroke-width="1.5" stroke-opacity="0.45"/><path id="sa2" class="fj" data-p="3" data-n="9" data-v="60" data-r="4" data-c="var(--a)" d="M268 44C300 28 350 28 420 42" fill="none" stroke="var(--a)" stroke-width="1.5" stroke-opacity="0.45"/><path id="ojo" class="fj" data-p="3" data-n="6" data-v="28" data-r="4" data-c="var(--a)" d="M240 40V180" fill="none" stroke="var(--a)" stroke-width="1.5" stroke-opacity="0.45"/><path id="emp" class="fj" data-p="4" data-n="10" data-v="110" data-r="4" data-c="var(--a)" d="M290 200C330 196 380 198 428 196" fill="none" stroke="var(--a)" stroke-width="1.5" stroke-opacity="0.45"/><g data-p="0 3"><path class="guia" d="M240 25L240 90"/><circle cx="240" cy="90" r="2.5" fill="var(--tinta)"/><text x="240" y="20" text-anchor="middle">Ojo</text></g><g data-p="0 2"><path class="guia" d="M269 153L276 130"/><circle cx="276" cy="130" r="2.5" fill="var(--tinta)"/><text x="330" y="158" text-anchor="middle">Pared del ojo</text></g><g data-p="0"><path class="guia" d="M62 83L118 112"/><circle cx="118" cy="112" r="2.5" fill="var(--tinta)"/><text x="62" y="78" text-anchor="middle">Bandas de lluvia</text></g><g data-p="0 1"><path class="guia" d="M110 238L110 224"/><circle cx="110" cy="224" r="2.5" fill="var(--tinta)"/><text x="110" y="252" text-anchor="middle">Mar cálido</text></g><g data-p="4"><path class="guia" d="M356 165L418 194"/><circle cx="418" cy="194" r="2.5" fill="var(--tinta)"/><text x="356" y="160" text-anchor="middle">Marea de tormenta</text></g></svg><div class="fila ctl"><p class="tel"></p></div><div class="fila pasos" role="group" aria-label="Pasos"></div><p class="fra" aria-live="polite"></p></div><script>var PASOS=[{"b": "Vista general", "t": "Un huracán cortado por la mitad. Alrededor de un centro casi en calma, el ojo, gira un anillo de nubes de tormenta.", "s": {"m": 0}}, {"b": "1 Mar cálido", "t": "El aire cálido y húmedo sobre el mar es su combustible y avanza hacia el centro.", "s": {"m": 0}}, {"b": "2 Pared del ojo", "t": "Ese aire sube, se enfría y forma nubes de tormenta. En la pared del ojo están las más intensas.", "s": {"m": 0}}, {"b": "3 Ojo", "t": "Por arriba el aire sale hacia afuera. En el ojo desciende, y por eso allí hay poca nube y poco viento.", "s": {"m": 0}}, {"b": "4 Marea", "t": "El viento empuja el agua contra la costa y el nivel del mar sube de forma anormal: es la marea de tormenta.", "s": {"m": 1}}];
+function pinta(s,p,E,paso){var x,a=[],c=[];for(x=0;x<=446;x+=6){var y=218-26*s.m*Math.pow(Math.max(0,(x-230)/200),1.6);a.push(x+' '+y.toFixed(1))}
+E.pon('ma','d','M'+a.join('L')+'V270H0Z');E.pon('ml','d',s.m>.03?'M'+a.slice(38,72).join('L'):'');E.tel('');}
+
+(function(){var $=function(q){return document.querySelector(q)},NS='http://www.w3.org/2000/svg',sv=$('.es svg');
+var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches,paso=0,ini=0,rep=false,andar=!quieto,visto=true,ult=0,reloj=0,s=Object.assign({},PASOS[0].s);
+var E={pon:function(id,k,v){var n=document.getElementById(id);if(n)n.setAttribute(k,v)},tel:function(x){var n=$('.tel');if(n.textContent!==x)n.textContent=x},vel:{}};
+var flujos=[].map.call(sv.querySelectorAll('.fj'),function(f){var n=+f.dataset.n||6,g=document.createElementNS(NS,'g');g.setAttribute('data-p',f.dataset.p||'*');
+for(var i=0;i<n;i++){var c=document.createElementNS(NS,'circle');c.setAttribute('r',f.dataset.r||3.4);c.setAttribute('fill',f.dataset.c);g.appendChild(c)}f.parentNode.insertBefore(g,f.nextSibling);return{f:f,g:g,n:n,u:0}});
+var ctl=$('.ctl'),fila=$('.pasos'),bs=PASOS.map(function(P,i){var b=document.createElement('button');b.type='button';b.textContent=P.b;b.onclick=function(){rep=false;ir(i)};fila.appendChild(b);return b});
+var br=document.createElement('button');br.type='button';br.className='rep';br.onclick=function(){rep=!rep;andar=rep||andar;if(rep)ir(paso>=PASOS.length-1?0:paso);rot()};ctl.appendChild(br);
+var bp=document.createElement('button');bp.type='button';bp.onclick=function(){andar=!andar;if(!andar)rep=false;rot()};ctl.appendChild(bp);
+function rot(){br.textContent=rep?'Detener ciclo':'Reproducir ciclo';bp.textContent=andar?'Pausa':'Animar'}
+function ir(i){paso=i;ini=reloj;bs.forEach(function(b,j){b.setAttribute('aria-pressed',j===i)});$('.fra').textContent=PASOS[i].t;
+[].forEach.call(sv.querySelectorAll('[data-p]'),function(n){var p=n.dataset.p;n.style.opacity=p==='*'||p.split(' ').indexOf(String(i))>=0?1:0});
+if(!andar){for(var k in PASOS[i].s)s[k]=PASOS[i].s[k]}rot();cuadro()}
+function cuadro(){var P=PASOS[paso],d=P.d||3,p=andar?Math.min(1,((reloj-ini)%(d+1.4))/d):1;pinta(s,p,E,paso);
+flujos.forEach(function(o){if(o.g.style.opacity==='0')return;var L=o.f.getTotalLength();for(var i=0;i<o.n;i++){var q=o.f.getPointAtLength(((o.u/L+i/o.n)%1)*L),c=o.g.childNodes[i];c.setAttribute('cx',q.x);c.setAttribute('cy',q.y)}})}
+function bucle(t){var dt=Math.min(.05,(t-ult)/1000);ult=t;if(andar&&visto){reloj+=dt;var P=PASOS[paso];for(var k in P.s)s[k]+=(P.s[k]-s[k])*Math.min(1,dt*3.2);
+flujos.forEach(function(o){var v=E.vel[o.f.id];o.u+=dt*(v===undefined?(+o.f.dataset.v||55):v)});
+if(rep&&reloj-ini>(P.d||3)+1.4){if(paso<PASOS.length-1)ir(paso+1);else{rep=false;rot()}}cuadro()}requestAnimationFrame(bucle)}
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){visto=e[e.length-1].isIntersecting}).observe(sv);
+var h=/step=(\d+)/.exec(location.hash);ir(h?Math.min(PASOS.length-1,+h[1]):0);requestAnimationFrame(bucle)})();
+</script><p class="s" style="margin:18px 0 6px"><b style="color:var(--tinta)">Escala Saffir-Simpson:</b> viento máximo sostenido (km/h)</p><div class="bar ss"><span>Categoría 1</span><div class="rg"><u style="left:9.5%;width:17.0%"></u><em style="left:28.0%">119–153</em></div><span>Categoría 2</span><div class="rg"><u style="left:27.0%;width:11.5%"></u><em style="left:40.0%">154–177</em></div><span>Categoría 3 (mayor)</span><div class="rg"><u style="left:39.0%;width:15.0%"></u><em style="left:55.5%">178–208</em></div><span>Categoría 4 (mayor)</span><div class="rg"><u style="left:54.5%;width:21.0%"></u><em style="right:47.0%">209–251</em></div><span>Categoría 5 (mayor)</span><div class="rg"><u style="left:76.0%;width:24.0%"></u><em style="right:25.5%">252 o más</em></div></div><figcaption>Corte sin escala. La escala no considera la marea de tormenta, la lluvia ni los tornados. Fuentes: <a href="https://oceanservice.noaa.gov/facts/how-hurricanes-form.html">NOAA Ocean Service</a>, <a href="https://www.nhc.noaa.gov/aboutsshws.php">NHC, escala Saffir-Simpson</a> y <a href="https://www.nhc.noaa.gov/aboutgloss.shtml">glosario del NHC</a>.</figcaption></figure>
+<script>(function(){var b=document.body;
+function tema(o){b.classList.toggle('oscuro',o);b.classList.toggle('quarto-dark',o);b.classList.toggle('quarto-light',!o)}
+tema(/[?&]oscuro=1/.test(location.search));
+var ult=0;function alto(){var h=Math.ceil(document.documentElement.scrollHeight);if(Math.abs(h-ult)>2){ult=h;parent.postMessage({rvAlto:h},'*')}}
+addEventListener('load',alto);addEventListener('resize',alto);setTimeout(alto,300);setTimeout(alto,1500);setTimeout(alto,4000);
+if(window.ResizeObserver)new ResizeObserver(alto).observe(b);
+addEventListener('message',function(e){var d=e.data||{};if('rvTema' in d)tema(!!d.rvTema)});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+  var id=decodeURIComponent(a.getAttribute('href').slice(1));if(!id||document.getElementById(id))return;
+  e.preventDefault();e.stopPropagation();parent.postMessage({rvIr:id.normalize('NFD').replace(/[\u0300-\u036f]/g,'')},'*')},true);
+})();</script></body></html>

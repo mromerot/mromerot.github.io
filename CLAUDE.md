@@ -78,6 +78,13 @@ El workflow no regenera nada: es la opción A. `construir.py` lee `../mis-sitios
 - **Enlaces a código y Colab:** apuntan a este repo (`github.com/mromerot/mromerot.github.io/…`); el cuaderno de Colab de Hugging Face está en `ciencia-datos/_colab/`.
 - `python3 scripts/redirecciones_web.py` copia `datos/migradas.yml` a `../mis-sitios/MR-Web/_migradas.yml` y reescribe allí `docs/<página>.html` como redirección al portal. Después, commit y push en los dos repos.
 
+## Figuras en HTML puro (SVG + CSS + JS, sin librerías)
+
+- `scripts/figuras/construir_figuras.py` genera las figuras de 20 artículos (`bloques-html/<id>.html`), registradas en `datos/generadores.yml`. En el `.md` va `<div class="bloque-html bloque-src-<id>"></div>`. Se regeneran con `python3 scripts/generar_html.py figuras`.
+- Las figuras de datos leen las tablas del `.md`: tras editar una de esas tablas, regenerarlas. Si el dato deja de sostener el título, el generador falla con un `assert`: cambiar el título.
+- Los fenómenos físicos están en `scripts/figuras/escenas.py` y siguen `ciencia-datos/ilustraciones.md`: corte, estructura en grises, color solo para lo invisible o activo, pasos con una frase, un solo modelo para dibujo y cifras, `#step=N`. Toda ilustración nueva sigue esa guía.
+- Cada figura dice su fuente y si es un esquema sin escala.
+
 ## Pódcast de un artículo propio
 
 `scripts/podcast.py` (API de Gemini; clave en `~/.config/gemini/api_key`; requiere ffmpeg):

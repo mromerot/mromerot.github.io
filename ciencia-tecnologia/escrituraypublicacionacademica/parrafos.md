@@ -40,6 +40,8 @@ En cada caso, la versión enfocada precisa *qué* aspecto del tema se va a discu
 
 La posición de la oración temática depende de lo que se quiera lograr en el párrafo:
 
+<div class="bloque-html bloque-src-parrafo-posiciones"></div>
+
 - **Al inicio.** La más frecuente, sobre todo en escritura académica y técnica: el lector conoce el punto desde el principio y el resto del párrafo construye sobre esa base.
 - **Al final.** El párrafo presenta primero los detalles y cierra con la afirmación que los resume; genera un efecto de conclusión o énfasis.
 - **Al inicio y al final.** La idea se plantea al comienzo y se retoma, con otras palabras, al cierre, útil para remarcar un punto especialmente importante.

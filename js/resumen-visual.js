@@ -67,6 +67,9 @@ addEventListener('message',function(e){var x=e.data||{};
 /* Se monta después de que React hidrata la página: tocar el DOM antes provoca el error #418 de React. */
 function arrancar(){buscar();new MutationObserver(function(){buscar()}).observe(document.documentElement,{childList:true,subtree:true})}
 new MutationObserver(function(){document.querySelectorAll('.rv-dd iframe, .ova-caja iframe, .bloque-caja iframe').forEach(function(f){f.contentWindow&&f.contentWindow.postMessage({rvTema:oscuro()},'*')})}).observe(root,{attributes:true,attributeFilter:['class']});
-function tarde(){setTimeout(arrancar,400)}
-if(document.readyState==='complete')tarde();else addEventListener('load',tarde);
+var yaArranco=false;function tarde(){setTimeout(function(){if(!yaArranco){yaArranco=true;arrancar()}},400)}
+if(document.readyState==='complete')tarde();else{addEventListener('load',tarde);
+/* Un iframe externo lento (p. ej. el visor satelital de Huracanes) puede retrasar «load» casi un minuto:
+   si React ya enganchó el artículo, se monta 4 s después sin esperar más. */
+(function esperar(i){var e=document.querySelector('article');if(e&&Object.keys(e).some(function(k){return k.indexOf('__reactFiber')===0}))setTimeout(tarde,4000);else if(i<240)setTimeout(function(){esperar(i+1)},250)})(0)}
 })();

@@ -69,6 +69,8 @@ La hoja de ruta es un documento estratégico y, en un principio, tenía una dura
 
 El seguimiento del progreso también se realizará a través de los Compromisos Voluntarios del Marco de Sendai en línea, así como mediante conferencias periódicas de socios de ciencia y tecnología como GADRI, IRDR, entre otros.
 
+<div class="bloque-html bloque-src-hoja-ruta-acciones"></div>
+
 (prioridad-para-la-accion-1.-comprender-el-riesgo-de-desastres)=
 ## Prioridad para la acción 1. Comprender el riesgo de desastres
 

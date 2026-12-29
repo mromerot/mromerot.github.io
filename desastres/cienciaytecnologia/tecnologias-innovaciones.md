@@ -159,6 +159,8 @@ El criterio se aplicó a los 338 documentos del corpus, divididos en dos periodo
 - **Señal débil:** cumple la condición de crecimiento, pero suma menos de 10 documentos.
 - **Consolidada:** su porcentaje se mantiene, crece menos de 1,5 veces o baja.
 
+<div class="bloque-html bloque-src-tecnologias-cambio"></div>
+
 | Tecnología o innovación | Documentos | % 2019–22 | % 2023–26 | Cambio | Clasificación |
 |---|---|---|---|---|---|
 | Inteligencia artificial y aprendizaje automático | 48 | 7,0 | 19,4 | ×2,8 | **Emergente** |

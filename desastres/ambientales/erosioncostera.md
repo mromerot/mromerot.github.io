@@ -57,6 +57,8 @@ lang: es
 (amenaza-por-erosion-costera)=
 # Amenaza por erosión costera
 
+<div class="bloque-html bloque-src-erosion-balance"></div>
+
 - Programa Integral para el Monitoreo y Mitigación de la erosión Costera en el Litoral Antioqueño - PIMECLA-: Fases I y II
 
 - Costero. Invemar. [*Link*](https://costero.invemar.org.co/)

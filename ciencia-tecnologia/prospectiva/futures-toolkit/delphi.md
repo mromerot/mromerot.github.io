@@ -54,6 +54,8 @@ Incorpore expertos de distintas disciplinas.
 
 El método Delphi usa varias rondas de cuestionarios enviados a un panel de expertos para obtener, afinar y estructurar sus respuestas a una pregunta de alcance. Es especialmente útil para explorar temas sobre los que hay debate o falta de claridad.
 
+<div class="bloque-html bloque-src-delphi-rondas"></div>
+
 Las respuestas a un cuestionario Delphi siempre se mantienen anónimas, para reducir el sesgo. Aunque las rondas suelen hacerse por correo electrónico, existe software especializado que automatiza tanto el proceso como el producto. El software es particularmente útil cuando quiere consultar a un gran número de personas, aunque puede tomar más tiempo.
 
 **Hay cinco pasos**

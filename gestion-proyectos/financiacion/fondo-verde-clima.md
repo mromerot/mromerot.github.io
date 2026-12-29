@@ -113,6 +113,8 @@ Escoja una entidad con experiencia en su sector (agua, bosques, ciudades, agricu
 (instructivo-paso-a-paso)=
 ## Instructivo paso a paso
 
+<div class="bloque-html bloque-src-fondo-verde-ruta"></div>
+
 1. **Alinee la idea con las prioridades del país.** Revise la NDC y los planes de adaptación y mitigación; el DNP confirma esa coherencia.
 2. **Contacte al DNP (NDA)** y presente la idea. Sin respaldo nacional no hay carta de no objeción.
 3. **Consiga una entidad acreditada** que apadrine y presente el proyecto.

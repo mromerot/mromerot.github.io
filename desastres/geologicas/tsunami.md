@@ -23,6 +23,8 @@ lang: es
 (amenaza-por-tsunami)=
 # Amenaza por tsunami
 
+<div class="bloque-html bloque-src-tsunami-formacion"></div>
+
 ```{iframe} https://www.youtube.com/embed/xgUoaEO13LA
 :width: 100%
 Navigating the Challenge of Sequential Hazards: Evolving Building Design for Earthquakes and Tsunami

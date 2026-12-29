@@ -5,6 +5,8 @@ lang: es
 
 <!-- Migrado de MR-Web: grd/sat.qmd → desastres/sat.md (scripts/qmd_a_myst.py) -->
 
+<div class="bloque-html bloque-src-sat-pilares"></div>
+
 (recursos)=
 # Recursos
 

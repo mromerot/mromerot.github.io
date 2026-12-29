@@ -63,6 +63,8 @@ lang: es
 (amenaza-volcanica)=
 ## Amenaza volcánica
 
+<div class="bloque-html bloque-src-volcan-amenazas"></div>
+
 -   Mapas de amenaza volcánica. [*Link*](https://srvags.sgc.gov.co/JSViewer/Amenaza_volcanica_JS/?itemid=d749a30e99eb46d69b20f908db9ccda9&page=Azufral&views=View-2%2CMachin "Mapas Amenaza Volcanica")
 -   Global volcanic hazards and risk: Summary background paper. 2015. UNDRR. [*Link*](https://www.undrr.org/publication/global-volcanic-hazards-and-risk-summary-background-paper#downloads).
 -   Global volcanic hazards and risk: Technical background paper. 2015. UNDRR. [*Link*](https://www.undrr.org/publication/global-volcanic-hazards-and-risk-technical-background-paper).

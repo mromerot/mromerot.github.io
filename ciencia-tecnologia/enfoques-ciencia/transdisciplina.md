@@ -62,6 +62,8 @@ Proyectos transdisciplinares
 (conceptos-clave)=
 ## Conceptos clave
 
+<div class="bloque-html bloque-src-transdisciplina-trenza"></div>
+
 Un vocabulario común facilita hablar de TD entre disciplinas que no comparten el mismo lenguaje metodológico:
 
 -   **Co-diseño (*co-design*)**: la definición conjunta de la pregunta de investigación entre investigadores y actores no académicos, antes de que comience la investigación misma.

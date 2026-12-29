@@ -313,6 +313,8 @@ Los criterios de la primera tabla describen cada documento: el **tipo de lista**
 
 La segunda tabla responde la pregunta de convergencia. Cada columna es un documento y cada fila un tema; ● indica que el tema es un elemento de la lista del documento, ○ que aparece de forma secundaria en el texto, y – que no aparece.
 
+<div class="bloque-html bloque-src-prioridades-consenso"></div>
+
 | Tema | ISC | OMM | Ginebra | UNDRR 2026 | GADRI | WCRP | OMS | Belmont | PN26 | Total ● |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Tecnología, datos e IA | ● | ● | ● | ● | ● | ● | ● | ● | ● | 9 |

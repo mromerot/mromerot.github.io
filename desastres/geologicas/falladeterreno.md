@@ -23,6 +23,8 @@ lang: es
 (amenaza-por-movimientos-en-masa)=
 # Amenaza por movimientos en masa
 
+<div class="bloque-html bloque-src-movimientos-masa-tipos"></div>
+
 -   **SGC**
     -   Guía metodológica para estudios de amenaza vulnerabilidad y riesgo por movimientos en masa. SGC. 2015. [*Link*](https://repositorio.gestiondelriesgo.gov.co/handle/20.500.11762/19776).
     -   Mapa nacional integrado de amenaza y susceptibilidad por Movimientos en Masa a escala 1:100.000 y 1:500.000. [*Link*](https://www2.sgc.gov.co/sgc/mapas/Paginas/Imagenes-de-amenazas-.aspx)
