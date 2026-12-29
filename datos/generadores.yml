@@ -61,6 +61,10 @@
   args: ["{base}", "{tmp}/ova.html"]
   salidas: {ova.html: educacion/_ova-resumen-visual.html}
 
+- generador: oceano/data/resiliencia-arrecifes-pto/resumen_visual/construir_arrecifes.py
+  args: ["{base}", "{tmp}/arrecifes.html"]
+  salidas: {arrecifes.html: oceano/_resiliencia-arrecifes-pto-resumen-visual.html}
+
 - generador: desastres/data/procesos-grd-ctei/matriz_procesos.py
   red: true
   entorno: {SALIDA_FRAGMENTO: "{tmp}"}

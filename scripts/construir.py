@@ -647,6 +647,7 @@ def css() -> str:
              'a[href$="/pensamiento-sistemico-aumentado"]': "network", 'a[href$="/pensamiento-sistemico-aplicado"]': "repeat",
              'a[href$="/articulo-agentico"]': "bot",
              'a[href$="/entrenador-socratico"]': "messages-square", 'a[href$="/educacion/ova"]': "layers", 'a[href$="/educacion/metacognicion"]': "brain", 'a[href$="/tableros/diseno-tableros"]': "layout-dashboard",
+             'a[href$="/oceano/resiliencia-arrecifes-pto"]': "shell",
              'a[href$="/sector-publico/politica-publica"]': "scale",
              'a[href$="/sector-publico/contratacion-publica"]': "scroll-text",
              'a[href$="/gestion-proyectos/gestion-del-conocimiento"]': "library"}

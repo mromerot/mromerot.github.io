@@ -164,6 +164,7 @@ project:
     - file: oceano.md
       children:
         - file: oceano/ecologia-conservacion-marina.md
+        - file: oceano/resiliencia-arrecifes-pto.md
     - file: ciencia-datos.md
       children:
         - file: ciencia-datos/cienciadedatos.md
