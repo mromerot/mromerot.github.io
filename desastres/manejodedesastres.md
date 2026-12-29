@@ -5,6 +5,8 @@ lang: es
 
 <!-- Migrado de MR-Web: grd/manejodedesastres.qmd → desastres/manejodedesastres.md (scripts/qmd_a_myst.py) -->
 
+<div class="bloque-html bloque-src-manejo-desastres-ciclo"></div>
+
 (instituciones-internacionales)=
 # Instituciones internacionales
 

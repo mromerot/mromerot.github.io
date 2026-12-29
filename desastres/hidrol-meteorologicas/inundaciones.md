@@ -25,6 +25,8 @@ lang: es
 (amenaza-por-inundaciones)=
 ## Amenaza por inundaciones
 
+<div class="bloque-html bloque-src-inundaciones-tipos"></div>
+
 - Manchas de inundación Cordoba. Fondo Adaptación. [*Link*](https://experience.arcgis.com/experience/ac4c70eea5744589bfe36708582f4cb2/page/Inundaciones-C%C3%B3rdoba-2026)
 
 - Inundaciones en La Mojana: cómo los servicios de observación de la Tierra están transformando la gestión de riesgos en Colombia. Copernicus. [*Link*](https://www.copernicuslac-panama.eu/blog-es/inundaciones-en-la-mojana-como-los-servicios-de-observacion-de-la-tierra-estan-transformando-la-gestion-de-riesgos-en-colombia/)

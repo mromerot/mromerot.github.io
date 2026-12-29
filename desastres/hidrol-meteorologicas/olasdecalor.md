@@ -5,6 +5,8 @@ lang: es
 
 <!-- Migrado de MR-Web: grd/hidrol-meteorologicas/olasdecalor.qmd → desastres/hidrol-meteorologicas/olasdecalor.md (scripts/qmd_a_myst.py) -->
 
+<div class="bloque-html bloque-src-calor-ciudad"></div>
+
 (evaluacion-del-riesgo)=
 # Evaluación del riesgo
 

@@ -10,6 +10,8 @@ lang: es
 
 Gestionar un proyecto de desarrollo, cooperación o CTeI exige un conjunto de competencias que van más allá de la planeación clásica: gestionar resultados, movilizar recursos, reportar a donantes, incidir en política pública o construir capacidades en otros son funciones que aparecen sistemáticamente en los términos de referencia de estos cargos. Esta página reúne, en orden alfabético, quince de esas competencias con definiciones de alto nivel —del PMI, la OCDE, el PNUD, *Harvard Business Review* y otros organismos de referencia—, sus fases o etapas típicas, cómo se mide su calidad o cumplimiento, y cómo suelen clasificarse.
 
+<div class="bloque-html bloque-src-skills-proyecto-fases"></div>
+
 (aseguramiento-de-calidad-quality-assurance)=
 ## Aseguramiento de calidad (Quality Assurance)
 

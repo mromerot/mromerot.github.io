@@ -90,6 +90,8 @@ Puede enviar la redacción de la entrevista al entrevistado para que la revise, 
 (las-siete-preguntas)=
 ### Las Siete preguntas:
 
+<div class="bloque-html bloque-src-siete-preguntas-tiempo"></div>
+
 En el horizonte temporal de la pregunta de alcance…
 
 **El viajero del tiempo.** Si pudiera pasar un tiempo con alguien que conociera el desenlace, un viajero del tiempo si existiera, ¿qué querría saber? ¿Qué identificaría como el tema crítico para el futuro?

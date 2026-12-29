@@ -100,7 +100,7 @@
   salidas: {tableros-cs.html: bloques-html/tableros-diseno-tableros-1.html}
   pdf: [tableros/diseno-tableros-cheatsheet.pdf]
 
-# Figuras en HTML puro de 20 artículos (datos leídos de sus tablas; fenómenos en escenas.py)
+# Figuras en HTML puro de 27 artículos (datos leídos de sus tablas; fenómenos en escenas.py)
 - generador: scripts/figuras/construir_figuras.py
   args: ["{raiz}", "{tmp}"]
   salidas:
@@ -125,3 +125,10 @@
     huracan-partes.html: bloques-html/huracan-partes.html
     huracanes-visor-satelital.html: bloques-html/huracanes-visor-satelital.html
     erosion-balance.html: bloques-html/erosion-balance.html
+    inundaciones-tipos.html: bloques-html/inundaciones-tipos.html
+    incendio-comportamiento.html: bloques-html/incendio-comportamiento.html
+    calor-ciudad.html: bloques-html/calor-ciudad.html
+    manejo-desastres-ciclo.html: bloques-html/manejo-desastres-ciclo.html
+    siete-preguntas-tiempo.html: bloques-html/siete-preguntas-tiempo.html
+    vision-ruta.html: bloques-html/vision-ruta.html
+    skills-proyecto-fases.html: bloques-html/skills-proyecto-fases.html

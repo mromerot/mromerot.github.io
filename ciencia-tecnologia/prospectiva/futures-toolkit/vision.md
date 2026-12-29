@@ -56,6 +56,8 @@ Esta herramienta crea un futuro ideal, sin las restricciones que tendría que co
 (hay-cuatro-pasos)=
 #### Hay cuatro pasos:
 
+<div class="bloque-html bloque-src-vision-ruta"></div>
+
 (paso-1)=
 #### Paso 1
 

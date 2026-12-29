@@ -210,3 +210,82 @@ if(T)n.setAttribute('transform',T)})}
 function rot(){b.textContent=an?'Pausa':'Reproducir'}r.oninput=function(){an=false;rot();pinta(r.value/100)};
 b.onclick=function(){an=!an;t0=performance.now()-(r.value>=100?0:r.value*30);rot();if(an)requestAnimationFrame(paso)};
 function paso(t){if(!an)return;var p=Math.max(0,((t-t0)/3000)%1.35);p=Math.min(1,p);r.value=Math.round(p*100);pinta(p);requestAnimationFrame(paso)}rot();pinta(.6)})();</script>""")
+
+# ---------------------------------------------------------------- inundaciones
+inundacion = escena(
+    "Corte del terreno desde la montaña hasta el mar, con río, llanura, ciudad y costa que se inundan de distinta manera",
+    '<path id="tt" fill="var(--n1)"/><path id="tf" fill="var(--n2)"/><path id="rio" fill="var(--mar2)"/><path id="agu" fill="var(--a)" opacity=".85"/>'
+    '<g fill="var(--n3)"><path d="M276 134h16v34h-16zM300 118h20v50h-20zM328 140h16v28h-16z"/></g><path d="M268 168H352" stroke="var(--n4)" stroke-width="5"/>'
+    '<g fill="var(--n4)"><path d="M222 166h14v11h-14zM219 167l10-9 10 9z"/><path d="M372 164h12v10h-12zM369 165l9-8 9 8z"/></g>'
+    '<g id="nm"><g fill="var(--n3)"><circle cx="40" cy="30" r="14"/><circle cx="60" cy="23" r="17"/><circle cx="80" cy="31" r="13"/></g></g>'
+    '<g id="nc"><g fill="var(--n3)"><circle cx="292" cy="38" r="14"/><circle cx="312" cy="31" r="17"/><circle cx="332" cy="39" r="13"/></g></g>'
+    + "".join(fj(f"ll{k}", f"M{x} 46L{x - 9} {y}", "c", "1 2", 4, 95, 2.6) for k, (x, y) in enumerate([(42, 84), (60, 98), (78, 112)]))
+    + "".join(fj(f"lc{k}", f"M{x} 54L{x - 9} {y}", "c", "3", 4, 95, 2.6) for k, (x, y) in enumerate([(296, 128), (316, 108), (340, 134)]))
+    + fj("baja", "M20 78C60 104 104 146 150 180", "a", "2", 12, 150, 4) + fj("curso", "M165 194H198", "a", "1", 3, 14, 3, False)
+    + fj("esc", "M280 164H350L384 176", "a", "3", 9, 45, 3) + fj("vto", "M474 150H400", "b", "4", 7, 70, 4)
+    + et(120, 60, "Montaña", 66, 104, "0") + et(180, 120, "Río", 182, 188, "0") + et(312, 92, "Ciudad", 312, 116, "0") + et(430, 130, "Mar", 440, 198, "0")
+    + et(200, 120, "El río se desborda", 214, 174, "1") + et(190, 90, "Creciente súbita", 96, 138, "2") + et(236, 100, "Suelo sellado", 272, 164, "3") + et(410, 120, "Viento y marea", 430, 150, "4"),
+    [dict(b="Vista general", t="Un corte del terreno, de la montaña al mar. El agua llega por caminos distintos y con tiempos distintos.", s=dict(r=0, q=0, c=0, m=0)),
+     dict(b="1 Lenta", t="El río sube por encima de sus orillas cuando llueve durante mucho tiempo en la cuenca. Cubre la llanura.", s=dict(r=1, q=0, c=0, m=0), d=4),
+     dict(b="2 Súbita", t="Mucha lluvia en poco tiempo, por lo general menos de seis horas. El agua baja con fuerza y deja minutos u horas para reaccionar.", s=dict(r=.55, q=1, c=0, m=0), d=2),
+     dict(b="3 Urbana", t="Techos y pavimentos no dejan que el agua entre al suelo. Escurre enseguida y se acumula en las calles.", s=dict(r=.1, q=0, c=1, m=0), d=2.5),
+     dict(b="4 Costera", t="La marea más alta de lo normal entra a tierra. El viento que sopla desde el mar y la lluvia la empeoran.", s=dict(r=.1, q=0, c=0, m=1), d=3)],
+    """
+var X=[0,40,150,162,200,212,262,268,352,362,392,412,480],Y=[66,92,176,198,198,176,176,168,168,172,178,212,232];
+function T(x){for(var i=1;i<X.length;i++)if(x<=X[i])return Y[i-1]+(Y[i]-Y[i-1])*(x-X[i-1])/(X[i]-X[i-1]);return 232}
+var a=[],b=[],x;for(x=0;x<=480;x+=2){a.push(x+' '+T(x).toFixed(1));b.unshift((x+14)+' '+(T(x)-9).toFixed(1))}
+E.pon('tf','d','M'+a.join('L')+'V270H0Z');E.pon('tt','d','M'+a.join('L')+'L'+b.join('L')+'Z');
+function lam(x0,x1,n){var u=[],v=[];for(var x=x0;x<=x1;x+=2){var t=T(x),y=Math.min(typeof n==='function'?n(x,t):n,t);u.push(x+' '+y.toFixed(1));v.unshift(x+' '+t.toFixed(1))}return 'M'+u.join('L')+'L'+v.join('L')+'Z'}
+var nr=186-21*s.r,nm=192-21*s.m;
+E.pon('rio','d',lam(150,212,186)+lam(392,480,192));
+E.pon('agu','d',(s.r>.02?lam(140,266,nr):'')+(s.q>.02?lam(10,160,function(x,t){return t-6*s.q}):'')+(s.c>.02?lam(268,352,168-11*s.c):'')+(s.m>.02?lam(352,480,nm):''));E.tel('');
+""", ley=ley(("a", "Agua que inunda"), ("c", "Lluvia"), ("b", "Viento")))
+
+# ---------------------------------------------------------------- incendio forestal
+incendio = escena(
+    "Ladera con árboles donde avanza un incendio, más o menos rápido según el combustible, el viento y la pendiente",
+    '<path id="ter" fill="var(--n2)"/><path id="cara" fill="var(--n1)"/><g id="arb"></g><g id="lla" fill="var(--b)"></g>'
+    + fj("vi1", "M20 40H200", "a", "2 4", 7, 120, 3.6) + fj("vi2", "M60 66H260", "a", "2 4", 7, 120, 3.6)
+    + '<path id="fle" data-p="3 4" fill="none" stroke="var(--c)" stroke-width="3" stroke-linecap="round"/>'
+    + et(120, 90, "Frente del fuego", 74, 160, "0") + et(330, 90, "Combustible", 330, 160, "0") + et(300, 40, "Viento", 262, 62, "2") + et(150, 100, "Ladera arriba", 196, 172, "3"),
+    [dict(b="Punto de partida", t="Vegetación húmeda, terreno plano y sin viento. El fuego avanza poco, porque primero tiene que evaporar el agua.", s=dict(h=.35, w=0, a=0), d=4),
+     dict(b="1 Combustible", t="Con baja humedad en el aire la vegetación se seca: prende con más facilidad y arde más rápido.", s=dict(h=1, w=0, a=0), d=4),
+     dict(b="2 Viento", t="El viento trae oxígeno e inclina la llama hacia la vegetación que aún no arde.", s=dict(h=1, w=1, a=0), d=4),
+     dict(b="3 Pendiente", t="El fuego suele subir más rápido de lo que baja o de lo que avanza en terreno plano.", s=dict(h=1, w=0, a=1), d=4),
+     dict(b="4 Los tres", t="Combustible seco, viento y ladera juntos: de los cinco casos, el de avance más rápido.", s=dict(h=1, w=1, a=1), d=4)],
+    """
+var NS='http://www.w3.org/2000/svg',N=17,i,g=document.getElementById('arb'),l=document.getElementById('lla');
+if(!g.childNodes.length)for(i=0;i<N;i++){g.appendChild(document.createElementNS(NS,'path'));l.appendChild(document.createElementNS(NS,'path'))}
+function Y(x){return 206-s.a*105*Math.pow(Math.max(0,(x-30)/450),1.15)}
+var a=[],b=[],x;for(x=0;x<=480;x+=8){a.push(x+' '+Y(x).toFixed(1));b.unshift((x+16)+' '+(Y(x)-10).toFixed(1))}
+E.pon('ter','d','M'+a.join('L')+'V270H0Z');E.pon('cara','d','M'+a.join('L')+'L'+b.join('L')+'Z');
+var v=s.h*(1+.9*s.w+.9*s.a),fr=48+p*125*v,inc=7*s.w+5*s.a;
+for(i=0;i<N;i++){x=24+i*27;var y=Y(x)-3,h=30+(i*7%5)*3,q=x<fr-34,ar=!q&&x<fr;
+var n=g.childNodes[i];n.setAttribute('d',q?'M'+(x-1.5)+' '+y+'v'+(-h*.6)+'h3v'+h*.6+'z':'M'+(x-1.5)+' '+y+'v-9h3v9zM'+(x-9)+' '+(y-8)+'L'+x+' '+(y-h)+'L'+(x+9)+' '+(y-8)+'Z');
+n.setAttribute('fill',q?'var(--n4)':'var(--n3)');
+var f=l.childNodes[i],H=(18+20*s.h)*(1+.12*Math.sin(p*60+i*2));f.setAttribute('d',ar?'M'+(x-10)+' '+y+'C'+(x-12)+' '+(y-H*.5)+' '+(x-2+inc)+' '+(y-H*.6)+' '+(x+inc*2)+' '+(y-H)+'C'+(x+6+inc)+' '+(y-H*.5)+' '+(x+13)+' '+(y-H*.35)+' '+(x+10)+' '+y+'Z':'')}
+if(s.a>.05)E.pon('fle','d','M150 '+(Y(150)+24)+'L250 '+(Y(250)+24)+'M238 '+(Y(238)+18)+'L250 '+(Y(250)+24)+'L240 '+(Y(240)+33));
+E.tel('Avance: '+(v<.6?'lento':v<1.3?'más rápido':v<2.3?'rápido':'muy rápido')+' (escala ilustrativa)');
+""", ley=ley(("b", "Fuego"), ("a", "Viento"), ("c", "Pendiente")))
+
+# ---------------------------------------------------------------- olas de calor en la ciudad
+ARBOL = lambda x, y: f'<path d="M{x - 2} {y}v-14h4v14z" fill="var(--n4)"/><circle cx="{x}" cy="{y - 24}" r="13" fill="var(--c)" opacity=".75"/>'
+calor = escena(
+    "Ciudad y campo vecinos durante el día y la noche de una ola de calor",
+    '<rect id="cie" width="480" height="270" fill="var(--n4)" opacity="0"/><g id="sol"><circle cx="240" cy="38" r="17" fill="var(--b)"/></g><path id="lun" d="M246 22a18 18 0 1 0 12 30a15 15 0 0 1-12-30z" fill="var(--n2)"/>'
+    '<path d="M0 220H480V270H0Z" fill="var(--n2)"/><path d="M0 220L14 210H480V220Z" fill="var(--n1)"/><path d="M232 220V270" stroke="var(--fondo)" stroke-width="2"/>'
+    + "".join(ARBOL(x, 218) for x in (30, 66, 104, 140, 178))
+    + '<g stroke="var(--b)" id="edi"><path d="M250 126h36v92h-36z" fill="var(--n3)"/><path d="M300 98h40v120h-40z" fill="var(--n3)"/><path d="M356 138h34v80h-34z" fill="var(--n3)"/><path d="M404 110h40v108h-40z" fill="var(--n3)"/></g>'
+    '<path id="pav" d="M236 219H480" stroke="var(--b)" stroke-width="6"/><g id="ver">' + ARBOL(293, 218) + ARBOL(348, 218) + ARBOL(397, 218) + ARBOL(456, 218) + "</g>"
+    + fj("r1", "M224 54L120 178", "b", "0 1", 6, 80, 3.4) + fj("r2", "M256 54L318 94", "b", "0 1 3", 4, 80, 3.4) + fj("r3", "M262 46L420 106", "b", "0 1 3", 6, 80, 3.4)
+    + fj("e1", "M66 184C60 164 72 148 64 124", "a", "1", 4, 26, 3.4) + fj("e2", "M140 184C134 164 146 148 138 124", "a", "1", 4, 26, 3.4)
+    + "".join(fj(f"n{k}", f"M{x} {y}c-7 -14 7 -26 0 -44", "b", "2", 3, 20, 3.4) for k, (x, y) in enumerate([(268, 122), (320, 94), (373, 134), (424, 106), (294, 212), (348, 212)]))
+    + fj("e3", "M293 182C288 166 299 154 293 136", "a", "3", 3, 26, 3.4) + fj("e4", "M456 182C451 166 462 154 456 136", "a", "3", 3, 26, 3.4)
+    + et(60, 256, "Campo", 60, 224, "0 1 2") + et(420, 256, "Ciudad", 420, 224, "0 1 2 3") + et(110, 90, "Agua que se evapora", 66, 128, "1") + et(150, 110, "Calor guardado", 248, 160, "2") + et(120, 96, "Sombra y vegetación", 284, 188, "3"),
+    [dict(b="Vista general", t="Una ola de calor es una sucesión de días y noches inusualmente calientes. La misma ola no se siente igual en el campo que en la ciudad.", s=dict(n=0, q=.35, v=0)),
+     dict(b="1 De día", t="Pavimentos y techos absorben el calor del sol. En el campo, las plantas dan sombra y enfrían al evaporar agua.", s=dict(n=0, q=1, v=0)),
+     dict(b="2 De noche", t="La ciudad libera despacio el calor que guardó. Si las noches tampoco refrescan, el estrés sobre el cuerpo se acumula y aumenta el riesgo.", s=dict(n=1, q=.8, v=0)),
+     dict(b="3 Más verde", t="Con árboles y sombra, las superficies de la ciudad se calientan menos.", s=dict(n=0, q=.4, v=1))],
+    """E.pon('cie','opacity',.55*s.n);E.pon('sol','opacity',1-s.n);E.pon('lun','opacity',s.n);E.pon('ver','opacity',s.v);E.pon('edi','stroke-width',(5*s.q).toFixed(2));E.pon('pav','opacity',s.q);
+E.tel(['','Ciudad: +0,6 a 3,9 °C (estudios en EE. UU.)','Ciudad: +1,1 a 2,8 °C (estudios en EE. UU.)',''][paso]);""",
+    ley=ley(("b", "Calor"), ("a", "Agua que se evapora"), ("c", "Vegetación")))

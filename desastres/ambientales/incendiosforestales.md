@@ -32,6 +32,8 @@ lang: es
 (amenaza-por-incendios-forestales)=
 ## Amenaza por incendios forestales
 
+<div class="bloque-html bloque-src-incendio-comportamiento"></div>
+
 -   Monitoreo de puntos de calor en Colombia. IDEAM. [*link*](https://puntosdecalor.ideam.gov.co/)
 -   Boletines técnicos IDEAM. Boletín de Alertas por Pronóstico de la Amenaza por Incendios de la Cobertura Vegetal (BAICV). [*Link*](https://www.ideam.gov.co/sala-de-prensa/boletines)
 -   PROTOCOLO PARA LA REALIZACIÓN DE MAPAS DE ZONIFICACIÓN DE RIESGOS A INCENDIOS DE LA COBERTURA VEGETAL. IDEAM, 2011. [*Link*](http://www.ideam.gov.co/documents/13257/14369/PROTOCOLO+INCENDIOS+4Oct.pdf) *(dirección anterior del IDEAM, sin respuesta el 30/11/2026; el protocolo principal no se encontró en el sitio nuevo).* Anexos del protocolo: [*Link*](https://ideam.gov.co/sites/default/files/prensa/publicaciones/anexos_protocolo_incendios.pdf)

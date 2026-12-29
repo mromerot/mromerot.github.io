@@ -327,8 +327,70 @@ fig("movimientos-masa-tipos", "«Deslizamiento» no es todo: seis formas en que 
 fig("erosion-balance", "La playa es un balance de arena: lo que se retiene en un lado falta en el otro", "Costa vista desde arriba", escenas.erosion,
     f'Esquema sin escala. Fuente: {enl("https://www.coastalwiki.org/wiki/Human_causes_of_coastal_erosion", "Coastal Wiki, causas humanas de la erosión costera")}. También influyen el nivel del mar y las tormentas.', escenas.CSS)
 
+# ------------------------------------------------------------------ segunda tanda (2026-12-28)
+# 21-23. Inundaciones, incendios y calor (escenas.py)
+fig("inundaciones-tipos", "No todas las inundaciones llegan igual ni dan el mismo tiempo para reaccionar", "De la montaña al mar", escenas.inundacion,
+    f'Esquema sin escala. Fuente: {enl("https://www.nssl.noaa.gov/education/svrwx101/floods/types/", "NOAA NSSL, tipos de inundación")}. La inundación urbana puede sumarse a cualquiera de las otras.', escenas.CSS)
+fig("incendio-comportamiento", "Combustible, viento y pendiente deciden qué tan rápido avanza el fuego", "El mismo incendio en cinco condiciones", escenas.incendio,
+    f'Esquema sin escala: la velocidad es ilustrativa, no una predicción. Fuente: {enl("https://www.nps.gov/articles/wildland-fire-behavior.htm", "National Park Service, comportamiento del fuego")}, que agrupa los factores en combustible, tiempo atmosférico y topografía.', escenas.CSS)
+fig("calor-ciudad", "En una ola de calor, la ciudad sigue caliente cuando se va el sol", "Campo y ciudad, de día y de noche", escenas.calor,
+    f'Esquema sin escala. Las diferencias de temperatura son de estudios en Estados Unidos, no de Colombia. Fuentes: {enl("https://www.epa.gov/heatislands/what-are-heat-islands", "EPA, islas de calor")} y {enl("https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health", "OMS, calor y salud")}.', escenas.CSS)
+
+# 24. Manejo de desastres (Ley 1523)
+c = ('<div class="mj"><div class="an"><div class="p"><span class="num">1</span><b>Preparación</b><p>Capacidades listas antes de necesitarlas: alerta, planes, entrenamiento, equipos. Incluye preparar también la recuperación.</p></div></div>'
+     '<div class="ev"><span>Desastre</span></div><div class="de"><div class="p"><span class="num">2</span><b>Respuesta</b><p>Atender la emergencia: búsqueda y rescate, salud, albergue, alimentos, evaluación de daños, servicios.</p></div>'
+     '<div class="p"><span class="num">3</span><b>Recuperación</b><p>Rehabilitar, reparar y reconstruir, sin volver a crear las condiciones de riesgo que había.</p></div></div></div><div class="vuelve">↺ lo aprendido y lo reconstruido cambian la preparación siguiente</div>')
+fig("manejo-desastres-ciclo", "El manejo de desastres empieza antes del desastre", "Tres momentos; «la efectividad de la respuesta depende de la calidad de preparación» (Ley 1523 de 2012)", c,
+    f'Síntesis del autor a partir del artículo 4 de la {enl("https://www.minambiente.gov.co/wp-content/uploads/2021/06/ley-1523-2012.pdf", "Ley 1523 de 2012")}. La flecha de retorno es una lectura del autor. Los momentos se traslapan en la práctica.',
+    ".mj{display:grid;grid-template-columns:1fr 44px 2fr;gap:8px}.an,.de{display:grid;gap:8px}.de{grid-template-columns:1fr 1fr}.mj .num{margin-bottom:6px}.ev{background:var(--b);border-radius:8px;display:grid;place-items:center}.ev span{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:700;color:#0b0b0b}"
+    ".vuelve{margin-top:8px;text-align:center;font-size:.86rem;color:var(--tenue);border:1px solid var(--linea);border-top:0;border-radius:0 0 12px 12px;padding:5px}@media(max-width:560px){.mj{grid-template-columns:1fr}.ev{min-height:32px}.ev span{writing-mode:horizontal-tb;transform:none}.de{grid-template-columns:1fr}}")
+
+# 25. Siete preguntas: a qué parte del tiempo mira cada una
+t = leer("ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas.md")
+pre = re.findall(r"^\*\*(El viajero[^*]*|Un desenlace[^*]*|La situación[^*]*|Mirar[^*]*|El epitafio[^*]*)\*\*", t, re.M)
+assert len(pre) == 7, pre
+que = ["Qué querría saber de quien ya conoce el final.", "Cuáles serían las señales del éxito.", "Qué podría salir mal, afuera y adentro.", "Qué tendría que cambiar en la organización.",
+       "Qué nos trajo hasta aquí y qué aprendimos.", "Qué hay que decidir ahora.", "Qué haría si no tuviera restricciones."]
+c = '<div class="esc">' + svg(480, 200, "Línea de tiempo: el pasado a la izquierda, el presente en el centro y dos futuros que se abren a la derecha", (
+    '<path d="M20 100H190" stroke="var(--tenue)" stroke-width="3" stroke-dasharray="6 5"/>' + fl("M190 100C270 100 320 38 440 34", "var(--a)", 4) + fl("M190 100C270 100 320 162 440 166", "var(--b)", 4)
+    + '<circle cx="190" cy="100" r="30" fill="var(--fondo)" stroke="var(--tinta)" stroke-width="2"/><path d="M236 100H462" stroke="var(--linea)" stroke-width="2"/>'
+    + m(5, 88, 100) + m(4, 190, 100) + m(6, 246, 100) + m(2, 352, 48) + m(3, 352, 152) + m(1, 446, 100) + m(7, 402, 100)
+    + '<g font-size="15" font-weight="600" text-anchor="middle"><text x="70" y="136">Pasado</text><text x="190" y="152">Presente</text><text x="400" y="22">Si sale bien</text><text x="400" y="192">Si sale mal</text></g>')) + "</div>"
+c += '<ol class="n">' + "".join(f'<li><span class="num">{k}</span><span><b>{e(p.strip(". "))}.</b> {q}</span></li>' for k, (p, q) in enumerate(zip(pre, que), 1)) + "</ol>"
+fig("siete-preguntas-tiempo", "Siete preguntas para recorrer el futuro, el pasado y el presente", "Se empieza por el final y se termina sin restricciones", c,
+    "Esquema del autor a partir de las preguntas de esta herramienta. Los números siguen el orden de la entrevista; el lugar de cada uno en la línea es una lectura del autor.")
+
+# 26. Visión: primero el destino, después la ruta
+t = leer("ciencia-tecnologia/prospectiva/futures-toolkit/vision.md")
+mi = [int(x) for x in re.findall(r"^\(Tiempo estimado para completar este ejercicio: (\d+) minutos\)", t, re.M)]
+assert len(mi) == 4, mi
+nom = ["Introducción", "Describir el éxito", "Acordar el presente y los pasos", "Presentar la visión"]
+c = '<div class="esc">' + svg(480, 190, "La visión se fija primero en el futuro; después se vuelve al presente y se trazan los pasos", (
+    '<g fill="var(--n)"><path d="M20 150h84v24h-84z"/><path d="M112 130h84v44h-84z"/><path d="M204 110h84v64h-84z"/><path d="M296 90h84v84h-84z"/></g><path d="M388 62h80v112h-80z" fill="var(--a)"/>'
+    + fl("M70 136C130 20 300 0 404 46", "var(--a)", 3) + fl("M62 144L108 124L200 104L292 84L380 66", "var(--b)", 3)
+    + '<g font-size="15" font-weight="600" text-anchor="middle"><text x="62" y="167">Hoy</text><text x="428" y="124" style="fill:#fff">Visión</text></g>' + m(2, 214, 26) + m(3, 246, 94))) + "</div>"
+c += '<div class="mt">' + "".join(f'<div style="flex:{x}"><i>{x} min</i></div>' for x in mi) + '</div><ol class="n">' + "".join(f'<li><span class="num">{k}</span><span><b>{n}.</b> {x} minutos.</span></li>' for k, (n, x) in enumerate(zip(nom, mi), 1)) + "</ol>"
+fig("vision-ruta", "Primero se acuerda el destino; después, los pasos para llegar", f"Un taller de visión en cuatro pasos: {sum(mi)} minutos en total", c,
+    "Esquema del autor a partir de los pasos de esta herramienta. La barra muestra la duración que sugiere para cada uno.",
+    ":root{--n:#d9dde1}body.oscuro{--n:#465056}.mt{display:flex;gap:2px;margin-top:12px}.mt div{background:var(--a2);border-radius:4px;padding:4px 8px;font-size:.82rem}.mt i{font-style:normal;color:var(--tinta);white-space:nowrap}")
+
+# 27. Competencias de proyectos: en qué momento pesa más cada una
+t = leer("gestion-proyectos/skills-proyectos.md")
+com = {k: v for k, v in re.findall(r"^## (.+?) \((.+?)\)$", t, re.M)}
+fas = ["Formular", "Financiar", "Ejecutar", "Rendir cuentas"]
+uso = {"Marco lógico": "1000", "Desarrollo de propuestas": "1100", "Inteligencia de alianzas públicas": "1100", "Movilización de recursos": "0100", "Gestión de relaciones": "0110",
+       "Gestión de cronogramas": "1010", "Trabajo colaborativo": "0010", "Fortalecimiento de capacidades": "0010", "Colaboración en incidencia": "0010", "Aseguramiento de calidad": "0011",
+       "Cumplimiento normativo": "0011", "Gestión basada en resultados": "1011", "Contenido estratégico": "0011", "Intercambio de conocimiento": "0011", "Reporte a donantes": "0001"}
+assert set(uso) == set(com), set(uso) ^ set(com)
+c = '<div class="car"><b></b>' + "".join(f"<b>{x}</b>" for x in fas)
+for n, q in uso.items():
+    c += f"<span>{e(n)}</span>" + "".join(f'<i class="{"on" if x == "1" else ""}" title="{fas[j]}{": pesa más" if x == "1" else ""}"></i>' for j, x in enumerate(q))
+fig("skills-proyecto-fases", "Quince competencias, cuatro momentos del proyecto", "En qué fase pesa más cada una", c + "</div>",
+    "Propuesta del autor, a partir de las definiciones de este artículo; no es una clasificación del PMI ni de otro organismo. Casi todas se usan algo en todas las fases.",
+    ".car{display:grid;grid-template-columns:minmax(140px,2fr) repeat(4,1fr);align-items:stretch;font-size:.88rem}.car>*{border-bottom:1px solid var(--linea);padding:6px 2px}.car b{font-size:.76rem;color:var(--tenue);text-align:center;align-self:end;hyphens:auto}.car>span{line-height:1.25;align-self:stretch}.car i{display:grid;place-items:center}.car i.on::after{content:'';width:15px;height:15px;border-radius:50%;background:var(--a)}@media(max-width:480px){.car{font-size:.82rem}.car b{font-size:.68rem}}")
+
 if __name__ == "__main__":
-    assert len(FIG) == 20, len(FIG)
+    assert len(FIG) == 27, len(FIG)
     for s, h in FIG.items():
         (SALIDA / f"{s}.html").write_text(h, encoding="utf-8")
     # Visor externo muy lento: como bloque se monta después de cargar la página y no frena las demás figuras.
