@@ -45,7 +45,8 @@ for ova in sorted(raiz.glob("*/_*-ova.html")):
 
 # Pódcast de artículos propios (scripts/podcast.py): <sección>/audio/<slug>.mp3 → _build/html/audio/<slug>.mp3
 (html / "audio").mkdir(exist_ok=True)
-for mp3 in sorted(raiz.glob("*/audio/*.mp3")):
+# (o <sección>/<subsección>/audio/)
+for mp3 in sorted([*raiz.glob("*/audio/*.mp3"), *raiz.glob("[!_]*/*/audio/*.mp3")]):
     shutil.copy(mp3, html / "audio" / mp3.name)
     print(f"pódcast copiado: audio/{mp3.name}")
 

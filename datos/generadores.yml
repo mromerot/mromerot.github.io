@@ -40,6 +40,10 @@
   args: ["{base}", "{tmp}/prospectiva.html"]
   salidas: {prospectiva.html: ciencia-tecnologia/prospectiva/_prospectiva-resumen-visual.html}
 
+- generador: ciencia-tecnologia/data/transferencia/resumen_visual/construir_transferencia.py
+  args: ["{base}", "{tmp}/transferencia.html"]
+  salidas: {transferencia.html: ciencia-tecnologia/tecnologia-innovacion/_transferencia-resumen-visual.html}
+
 - generador: ciencia-tecnologia/data/prospectiva/linea_tiempo/construir_linea_tiempo.py
   args: ["{tmp}/linea.html"]
   salidas: {linea.html: bloques-html/ciencia-tecnologia-prospectiva-ctei-2.html}

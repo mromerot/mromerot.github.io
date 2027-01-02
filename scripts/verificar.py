@@ -66,7 +66,7 @@ def secciones() -> list[str]:
         texto = (RAIZ / f"{sec['id']}.md").read_text(encoding="utf-8")
         if sec.get("podcast"):  # lista de audios, no tarjetas: cada <sección>/audio/<slug>.mp3 una sola vez
             listados = re.findall(r"pod-src-([a-z0-9-]+)", texto)
-            audios = [m.stem for m in RAIZ.glob("*/audio/*.mp3")]
+            audios = [m.stem for g in ("*/audio/*.mp3", "[!_]*/*/audio/*.mp3") for m in RAIZ.glob(g)]
             if sorted(listados) == sorted(audios):
                 ok(f"{sec['titulo']}: {len(listados)} pódcast, los mismos que hay en <sección>/audio/")
             else:

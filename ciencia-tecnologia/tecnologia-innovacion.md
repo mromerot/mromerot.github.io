@@ -34,6 +34,6 @@ Qué es la escala TRL, cómo la usa Minciencias, qué escalas la complementan y 
 ::::{card} Transferencia de conocimiento y tecnologías
 :link: /ciencia-tecnologia/tecnologia-innovacion/transferencia
 
-Qué es, por qué mecanismos ocurre, cómo se negocia y cómo la promueven Colombia, Estados Unidos (NSF), la Unión Europea y las Naciones Unidas.
+Revisión (KN-REV): qué entiende Minciencias por transferencia, qué sabe la investigación sobre cómo ocurre y qué mecanismo conviene según quién recibe.
 ::::
 ::::::

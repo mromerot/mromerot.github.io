@@ -1,0 +1,42 @@
+id,titulo,autores,anio,tipo,doi_url,base,nivel_ABC,incluido,motivo,seccion_donde_se_usa,verificado
+1,"Política de Actores, Documento 1602",Colciencias,2016,norma o guía,https://minciencias.gov.co/sites/default/files/ckeditor_files/politiciadeactores-snctei.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+2,Guía técnica de OTRI M601PR05G05,Minciencias,2021,norma o guía,https://minciencias.gov.co/sites/default/files/m601pr05g05_guia_tecnica_reconocimiento_oficinas_transferencia_resultados_investigacion_-_otri_v00.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+3,Guía para la transferencia de tecnología,Minciencias,2022,norma o guía,https://minciencias.gov.co/sites/default/files/271022_guia_para_la_transferencia_de_tecnologia.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+4,"Tipología de proyectos, versión 7",Minciencias,2023,norma o guía,https://minciencias.gov.co/sites/default/files/upload/noticias/documento_de_tipologias_de_proyecto_vr_07.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+5,"Tipología de proyectos, versión 8 (consulta ciudadana)",Minciencias,2025,norma o guía,https://minciencias.gov.co/sites/default/files/upload/noticias/documento_de_tipologia_de_proyectos_version_8.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+6,Ley 1286,Congreso de Colombia,2009,norma o guía,https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=34850,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+7,Ley 1838,Congreso de Colombia,2017,norma o guía,https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=69801,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+8,Decreto 1556,Presidencia,2022,norma o guía,https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=191926,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+9,Decreto 1666,Presidencia,2021,norma o guía,https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=173951,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+10,Decreto 1449,Presidencia,2022,norma o guía,https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=191410,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+11,CONPES 4069,DNP,2021,norma o guía,https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4069.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+12,CONPES 4062,DNP,2021,norma o guía,https://colaboracion.dnp.gov.co/CDT/Conpes/Econ%C3%B3micos/4062.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+13,"Ley 2294, art. 170",Congreso de Colombia,2023,norma o guía,https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=209510,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+14,Resolución 0731,Minciencias,2026,norma o guía,https://minciencias.gov.co/sites/default/files/upload/reglamentacion/resolucion_0731-2026.pdf,sitio oficial,A,si,marco regulatorio,3,"original, partes pertinentes"
+15,Tendencias de las patentes universitarias en Colombia,Guerrero Gaitán; Lamprea Bermúdez,2025,académica,https://doi.org/10.36151/rpiid.2025.2.2.02,OpenAlex o web,A,si,,3,"texto completo, partes (p. 47)"
+16,Apropiación social de conocimiento para la GRD,Ramos-García et al.,2024,académica,https://doi.org/10.55467/reder.v8i1.153,OpenAlex o web,A,si,,4,"texto completo, partes (p. 3)"
+17,Technology transfer research and evaluation (informe NIST),Bozeman,2013,académica,https://www.nist.gov/document/technology-transfer-research-and-evaluation-bozemandocx,OpenAlex o web,B,si,,5,"texto completo, partes"
+18,"Numbers, Quality, and Entry",Mowery; Ziedonis,2000,académica,https://doi.org/10.1086/ipe.1.25056145,OpenAlex o web,A,si,,4,"texto completo, partes (NBER c10780)"
+19,Academic engagement and commercialisation,Perkmann et al.,2013,académica,https://doi.org/10.1016/j.respol.2012.09.007,OpenAlex o web,A,si,,4,solo resumen
+20,Academic engagement 2011-2019,Perkmann et al.,2021,académica,https://doi.org/10.1016/j.respol.2020.104114,OpenAlex o web,A,si,,4,solo resumen
+21,Models and Methods of University Technology Transfer,Bradley; Hayter; Link,2013,académica,https://doi.org/10.1561/0300000048,OpenAlex o web,A,si,,4,solo resumen
+22,Knowledge transfer in university-industry research partnerships,De Wit-de Vries et al.,2018,académica,https://doi.org/10.1007/s10961-018-9660-x,OpenAlex o web,A,si,,3,solo resumen
+23,Absorptive capacity,Cohen; Levinthal,1990,académica,https://doi.org/10.2307/2393553,OpenAlex o web,A,si,,2,solo resumen
+24,University technology transfer from a knowledge-flow approach,Padilla Bejarano et al.,2023,académica,https://doi.org/10.3390/su15086550,OpenAlex o web,A,si,,3,solo resumen
+25,Beyond technology transfer: Innovation cooperation,Pandey; de Coninck; Sagar,2022,académica,https://doi.org/10.1002/wene.422,OpenAlex o web,A,si,,4,solo resumen
+26,The evolving state-of-the-art in technology transfer research,Bozeman; Rimes; Youtie,2015,académica,https://doi.org/10.1016/j.respol.2014.06.008,OpenAlex o web,A,si,,4,solo resumen
+27,Technology transfer and public policy,Bozeman,2000,académica,https://doi.org/10.1016/S0048-7333(99)00093-1,OpenAlex o web,A,si,,4,solo metadatos; contenido según Bozeman (2013)
+28,Normatividad universitaria y creación de spin-off,Quiñónez Mosquera et al.,2022,académica,https://doi.org/10.15446/cuad.econ.v41n87.90680,OpenAlex o web,A,si,,3,solo resumen
+29,Visión sistémica de la transferencia,Bermeo-Giraldo et al.,2022,académica,https://doi.org/10.18359/rfce.5897,OpenAlex o web,A,si,,3,solo resumen
+30,Disaster Knowledge Gaps,Albris; Lauta; Raju,2020,académica,https://doi.org/10.1007/s13753-020-00250-5,OpenAlex o web,A,si,,7,solo resumen
+31,Am I at Risk if an Earthquake Occurs?,Acevedo et al.,2025,académica,https://doi.org/10.5595/001c.150381,OpenAlex o web,A,si,,7,solo resumen
+32,The growth of patenting and licensing by U.S. universities,Mowery et al.,2001,académica,https://doi.org/10.1016/s0048-7333(99)00100-6,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo metadatos
+33,Mowery y Sampat sobre Bayh-Dole,Mowery; Sampat,2004,académica,https://doi.org/10.1007/s10961-004-4361-z,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo metadatos
+34,Battistella et al. sobre modelos de transferencia,Battistella et al.,2016,académica,https://doi.org/10.1007/s10961-015-9418-7,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo metadatos
+35,Amry et al.,Amry et al.,2021,académica,https://doi.org/10.1016/j.ijis.2021.02.001,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo resumen
+36,Baglieri et al.,Baglieri et al.,2018,académica,https://doi.org/10.1016/j.technovation.2018.05.003,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo resumen
+37,Weichselgartner y Pigeon,Weichselgartner; Pigeon,2015,académica,https://doi.org/10.1007/s13753-015-0052-7,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo resumen
+38,Spiekermann et al.,Spiekermann et al.,2015,académica,https://doi.org/10.1016/j.ijdrr.2015.05.002,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo resumen
+39,Rubiano et al.,Rubiano et al.,2015,académica,https://doi.org/10.15332/s1909-0528.2015.0001.02,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo resumen
+40,Morales-Gualdrón,Morales-Gualdrón,2020,académica,https://doi.org/10.18845/te.v14i2.5093,OpenAlex o web,A,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo resumen
+41,Lamas et al. (preprint),Lamas et al.,2026,académica,https://doi.org/10.2139/ssrn.7434604,OpenAlex o web,B,no,no aporta algo distinto a lo incluido o no se pudo leer,,solo metadatos

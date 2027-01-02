@@ -464,15 +464,16 @@ def pagina_podcast(sec: dict) -> tuple[str, int, str]:
     """
     titulos = {s["id"]: s["titulo"] for s in CONF["secciones"]}
     eps = []
-    for mp3 in sorted(RAIZ.glob("*/audio/*.mp3")):
+    # también en subsecciones: <sección>/<subsección>/audio/<slug>.mp3
+    for mp3 in sorted([*RAIZ.glob("*/audio/*.mp3"), *RAIZ.glob("[!_]*/*/audio/*.mp3")]):
         md = mp3.parent.parent / f"{mp3.stem}.md"
         if not md.exists():
             print(f"  ⚠ {mp3.relative_to(RAIZ)} no tiene artículo {md.name}: no entra en la página Podcast")
             continue
         m = re.match(r"^---\s*\n(.*?)\n---\s*\n", md.read_text(encoding="utf-8"), re.S)
         fm = (yaml.safe_load(m.group(1)) or {}) if m else {}
-        sid = md.parent.name
-        eps.append({"slug": mp3.stem, "titulo": str(fm.get("title") or md.stem), "url": f"/{sid}/{md.stem}",
+        sid = md.relative_to(RAIZ).parts[0]
+        eps.append({"slug": mp3.stem, "titulo": str(fm.get("title") or md.stem), "url": f"/{md.relative_to(RAIZ).with_suffix('').as_posix()}",
                     "seccion": titulos.get(sid, sid),
                     # un audio recién grabado aún no tiene commit
                     "fecha": fecha_git(RAIZ, mp3.relative_to(RAIZ).as_posix()) or date.today().isoformat()})
