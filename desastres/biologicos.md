@@ -1,5 +1,5 @@
 ---
-title: Riesgos biológicos
+title: Riesgo por amenazas biológicas
 lang: es
 ---
 

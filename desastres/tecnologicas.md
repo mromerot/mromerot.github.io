@@ -1,5 +1,5 @@
 ---
-title: Riesgo por amenazas tencnológicas
+title: Riesgo por amenazas tecnológicas
 lang: es
 ---
 

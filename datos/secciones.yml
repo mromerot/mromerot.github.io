@@ -22,6 +22,78 @@ secciones:
     productos: [sidro, sincelejo, leticia, teoria]
     fuentes:
       - href: grd/index.qmd
+    categorias:   # una categoría puede dividirse en familias (subtítulos de la página); `menu:<archivo>` es una página sin tarjeta
+      Gestión del riesgo y política:
+        - desastres/gestiondelriesgo.md
+        - desastres/sistemas-informacion.md
+        - desastres/politica-publica.md
+        - desastres/politica-publica/plan-nacional-desarrollo.md
+        - desastres/conocimientodelriesgo.md
+        - desastres/conocimiento-indicadores.md
+        - desastres/sat.md
+        - desastres/reduccion.md
+        - desastres/reduccion/reducciondelriesgo.md
+        - desastres/reduccion/ordenamiento-territorial.md
+        - desastres/reduccion/pmgrd.md
+        - desastres/reduccion/soluciones-basadas-naturaleza.md
+        - desastres/manejodedesastres.md
+      Amenazas:
+        Geológicas:
+          - desastres/geologicas.md
+          - desastres/geologicas/riesgosismico.md
+          - desastres/geologicas/sismicidad-colombia.ipynb
+          - desastres/geologicas/tsunami.md
+          - desastres/geologicas/volcanes.md
+          - desastres/geologicas/falladeterreno.md
+        Hidrológicas y meteorológicas:
+          - desastres/hidrol-meteorologicas.md
+          - desastres/hidrol-meteorologicas/elnino.md
+          - desastres/hidrol-meteorologicas/huracanes.md
+          - desastres/hidrol-meteorologicas/inundaciones.md
+          - desastres/hidrol-meteorologicas/inundaciones-repentinas.md
+          - desastres/hidrol-meteorologicas/olasdecalor.md
+        Ambientales:
+          - desastres/ambientales.md
+          - desastres/ambientales/erosioncostera.md
+          - desastres/ambientales/incendiosforestales.md
+        Biológicas:
+          - desastres/biologicos.md
+          - desastres/biologicos/covid.md
+        Tecnológicas:
+          - desastres/tecnologicas.md
+          - desastres/tecnologicas/amenazastecnol.md
+        Sociales:
+          - desastres/sociales.md
+          - desastres/sociales/migracion.md
+        Extraterrestres:
+          - desastres/extraterrestre.md
+          - desastres/extraterrestre/amenazasextraterrestres.md
+      Ciudades y territorios:
+        - producto:sidro
+        - producto:sincelejo
+        - producto:leticia
+        - producto:teoria
+        - menu:desastres/sidro.md
+        - menu:desastres/sincelejo.md
+        - menu:desastres/teoria.md
+        - desastres/ciudades.md
+        - desastres/amazonas.md
+      Ciencia y tecnología:
+        - desastres/cienciaytecnologia.md
+        - desastres/cienciaytecnologia/cienciaytecnologia.md
+        - desastres/cienciaytecnologia/marco-sendai.md
+        - desastres/cienciaytecnologia/hoja-de-ruta-ct.md
+        - desastres/cienciaytecnologia/estado-ciencia.md
+        - desastres/cienciaytecnologia/prioridades-enfoques-principios.md
+        - desastres/cienciaytecnologia/procesos-grd-ctei.md
+        - desastres/cienciaytecnologia/tecnologias-innovaciones.md
+        - desastres/cienciaytecnologia/innovaciones-rrd.md
+      Educación y recursos:
+        - desastres/educacion.md
+        - desastres/cursos.md
+        - desastres/plataformas-redes.md
+        - desastres/repositorios.md
+        - desastres/glosario.md
 
   - id: cambio-climatico
     titulo: Cambio climático
@@ -38,6 +110,34 @@ secciones:
     intro: Métodos y herramientas para formular, gestionar y evaluar proyectos.
     fuentes:
       - href: gestiondeproyectos/index.qmd
+    # Grupos por tema (reemplazan «Artículos del portal» y «Páginas»). Ordenan la página de la sección y, con
+    # scripts/ordenar_toc.py, el menú. Un artículo nuevo se añade aquí; si falta, construir.py avisa y lo deja en «Otras».
+    categorias:
+      Estrategia y planeación:
+        - gestion-proyectos/estrategia.md
+        - gestion-proyectos/dofa.md
+        - gestion-proyectos/swot.md
+        - gestion-proyectos/pestel.md
+        - gestion-proyectos/mapa-actores.md
+        - gestion-proyectos/conpes.md
+      Formulación y seguimiento:
+        - gestion-proyectos/gestionproyectosciencia.md
+        - gestion-proyectos/metodologias-pm.md
+        - gestion-proyectos/linea-base.md
+        - gestion-proyectos/riesgos-proyectos.md
+        - gestion-proyectos/impacto.md
+        - gestion-proyectos/sostenibilidad-proyectos.md
+      Financiación:
+        - gestion-proyectos/fundraising.md
+        - gestion-proyectos/financiacion.md
+        - gestion-proyectos/financiacion/fondo-verde-clima.md
+      Conocimiento, innovación y equipos:
+        - gestion-proyectos/gestion-del-conocimiento.md
+        - gestion-proyectos/gestion-conocimiento.md
+        - gestion-proyectos/gestiontecnologiainnovacion.md
+        - gestion-proyectos/innovacion.md
+        - gestion-proyectos/liderazgo.md
+        - gestion-proyectos/skills-proyectos.md
 
   - id: ciencia-tecnologia
     titulo: Ciencia y tecnología
@@ -47,6 +147,31 @@ secciones:
     productos: [pnd]              # todos los tableros también van aquí, además de en Tableros (decisión del autor)
     fuentes:
       - href: cyt/index.qmd
+    categorias:   # ver Gestión de proyectos; `producto:<id>` es la tarjeta de un producto (no va en el menú)
+      Política, medición y prospectiva:
+        - producto:pnd
+        - ciencia-tecnologia/modelo-medicion.md
+        - ciencia-tecnologia/prospectiva.md
+        - ciencia-tecnologia/prospectiva/prospectiva-ctei.md
+        - ciencia-tecnologia/prospectiva/futures-toolkit.md
+      Enfoques y fuentes de investigación:
+        - ciencia-tecnologia/enfoques-ciencia.md
+        - ciencia-tecnologia/enfoques-ciencia/cienciareproduc.md
+        - ciencia-tecnologia/enfoques-ciencia/transdisciplina.md
+        - ciencia-tecnologia/enfoques-ciencia/interfaz-cps.md
+        - ciencia-tecnologia/bases-datos-ia.md
+      Tecnología e innovación:
+        - ciencia-tecnologia/tecnologia-innovacion.md
+        - ciencia-tecnologia/tecnologia-innovacion/trl.md
+        - ciencia-tecnologia/tecnologia-innovacion/desarrollo-tecnologico.md
+        - ciencia-tecnologia/tecnologia-innovacion/transferencia.md
+        - ciencia-tecnologia/tecnologia-innovacion/github-innovacion-grd.ipynb
+      Escritura y publicación académica:
+        - ciencia-tecnologia/escrituraypublicacionacademica.md
+        - ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica.md
+        - ciencia-tecnologia/escrituraypublicacionacademica/parrafos.md
+        - ciencia-tecnologia/escrituraypublicacionacademica/revisiones.md
+        - ciencia-tecnologia/escrituraypublicacionacademica/typst.md
 
   - id: educacion
     titulo: Educación
@@ -281,7 +406,7 @@ iconos_tarjetas:
     - {icono: biohazard, palabras: [covid, biologic, epidemi, pandemi]}
     - {icono: orbit, palabras: [extraterrestre]}
     - {icono: footprints, palabras: [migracion]}
-    - {icono: factory, palabras: [amenazas tecnol, amenazastecnol, tencnologica]}
+    - {icono: factory, palabras: [amenazas tecnol, amenazastecnol]}
     - {icono: cloud-rain, palabras: [hidrologica, meteorologica]}
     - {icono: leaf, palabras: [amenazas ambientales]}
     - {icono: users, palabras: [amenazas sociales, mapa de actores]}

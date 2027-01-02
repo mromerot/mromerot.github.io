@@ -1,5 +1,5 @@
 ---
-title: Ciencia y tecnología
+title: Agenda internacional de ciencia y tecnología para la reducción del riesgo
 lang: es
 ---
 

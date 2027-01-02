@@ -1,5 +1,5 @@
 ---
-title: Riesgo por amenazas hidrológicas y meteorologicas
+title: Riesgo por amenazas hidrológicas y meteorológicas
 lang: es
 ---
 

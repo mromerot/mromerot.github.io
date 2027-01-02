@@ -366,7 +366,28 @@ def grupos_de_seccion(sec: dict, sidebar) -> tuple[list[tuple[str, list[dict]]],
             uni.append(c)
         if uni:
             limpios.append((nombre, uni))
+    if sec.get("categorias"):
+        limpios = por_categorias(sec, [c for _, cs in limpios for c in cs])
     return limpios, raices
+
+
+def por_categorias(sec: dict, cards: list[dict]) -> list[tuple[str, list[dict]]]:
+    """Reagrupa las tarjetas de la sección según `categorias` de datos/secciones.yml (nombre → archivos del portal)."""
+    por_url = {c["href"] if c["href"].startswith("producto:") else c["url"]: c for c in cards}
+    grupos = []
+    for nombre, archivos in sec["categorias"].items():
+        # con familias, {subtítulo: archivos}: la página pone un subtítulo antes de las tarjetas de cada una
+        familia = {a: f for f, l in archivos.items() for a in l} if isinstance(archivos, dict) else {}
+        archivos = [a for a in (familia or archivos) if not a.startswith("menu:")]   # menu: = página sin tarjeta
+        urls = [a if a.startswith("producto:") else "/" + re.sub(r"\.(md|ipynb)$", "", a) for a in archivos]
+        for u in urls:
+            if u not in por_url:
+                raise SystemExit(f"{sec['id']}: «{nombre}» lista {u}, que no tiene tarjeta o está en dos categorías")
+        grupos.append((nombre, [{**por_url.pop(u), "familia": familia.get(a)} for u, a in zip(urls, archivos)]))
+    if por_url:
+        print(f"  ⚠ {sec['id']}: sin categoría en datos/secciones.yml: {', '.join(por_url)}")
+        grupos.append(("Otras", list(por_url.values())))
+    return grupos
 
 
 # ---------------------------------------------------------------- HTML
@@ -438,7 +459,15 @@ def pagina_seccion(sec: dict, sidebar) -> tuple[str, int, str]:
         ('<div class="leyenda"><span class="leyenda-k">Filtrar por tipo</span><span class="leyenda-tags">'
          + "".join(f'<span class="tag tag-{slug_tag(t)}">{e(t)}</span>' for t in tipos) + "</span></div>") if tipos else "",
     ]
-    bloque = lambda cs: '<div class="tarjetas">' + "".join(html_tarjeta(c) for c in cs) + "</div>"
+    tarjetas = lambda cs: '<div class="tarjetas">' + "".join(html_tarjeta(c) for c in cs) + "</div>"
+
+    def bloque(cs):
+        familias = list(dict.fromkeys(c.get("familia") for c in cs))
+        if familias in ([], [None]):
+            return tarjetas(cs)
+        return "".join(f'<div class="familia"><div class="familia-titulo">{e(f)}</div>'
+                       + tarjetas([c for c in cs if c.get("familia") == f]) + "</div>" for f in familias)
+
     if len(grupos) < 2:
         for nombre, cards in grupos:
             lineas += ["", bloque(cards)]
@@ -672,7 +701,7 @@ def css() -> str:
     for s in slugs:
         f = f'html[data-filtro="{s}"]'
         reglas.append(f"{f} .tarjeta:not(:has(.tag-{s})), {f} .tarjetas:not(:has(.tag-{s})), "
-                      f"{f} .grupo:not(:has(.tag-{s})) {{ display: none !important; }}")
+                      f"{f} .familia:not(:has(.tag-{s})), {f} .grupo:not(:has(.tag-{s})) {{ display: none !important; }}")
         reglas.append(f"{f} .leyenda-tags .tag-{s} {{ outline: 2px solid var(--sc-acento); outline-offset: 1px; }}")
     # botón «English» de la barra superior (partes/traducir.md, Google Translate): ícono languages
     uri = uri_svg(RAIZ / "estilo/iconos/languages.svg")

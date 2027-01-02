@@ -17,144 +17,162 @@ project:
     - file: acerca.md
     - file: desastres.md
       children:
-        - file: desastres/amazonas.md
-        - file: desastres/ambientales.md
+        - title: Gestión del riesgo y política
           children:
-            - file: desastres/ambientales/erosioncostera.md
-            - file: desastres/ambientales/incendiosforestales.md
-        - file: desastres/biologicos.md
+            - file: desastres/gestiondelriesgo.md
+              children:
+                - file: desastres/sistemas-informacion.md
+            - file: desastres/politica-publica.md
+              children:
+                - file: desastres/politica-publica/plan-nacional-desarrollo.md
+            - file: desastres/conocimientodelriesgo.md
+            - file: desastres/conocimiento-indicadores.md
+            - file: desastres/sat.md
+            - file: desastres/reduccion.md
+              children:
+                - file: desastres/reduccion/ordenamiento-territorial.md
+                - file: desastres/reduccion/pmgrd.md
+                - file: desastres/reduccion/reducciondelriesgo.md
+                - file: desastres/reduccion/soluciones-basadas-naturaleza.md
+            - file: desastres/manejodedesastres.md
+        - title: Amenazas
           children:
-            - file: desastres/biologicos/covid.md
-        - file: desastres/extraterrestre.md
+            - file: desastres/geologicas.md
+              children:
+                - file: desastres/geologicas/falladeterreno.md
+                - file: desastres/geologicas/riesgosismico.md
+                - file: desastres/geologicas/sismicidad-colombia.ipynb
+                - file: desastres/geologicas/tsunami.md
+                - file: desastres/geologicas/volcanes.md
+            - file: desastres/hidrol-meteorologicas.md
+              children:
+                - file: desastres/hidrol-meteorologicas/elnino.md
+                - file: desastres/hidrol-meteorologicas/huracanes.md
+                - file: desastres/hidrol-meteorologicas/inundaciones.md
+                - file: desastres/hidrol-meteorologicas/inundaciones-repentinas.md
+                - file: desastres/hidrol-meteorologicas/olasdecalor.md
+            - file: desastres/ambientales.md
+              children:
+                - file: desastres/ambientales/erosioncostera.md
+                - file: desastres/ambientales/incendiosforestales.md
+            - file: desastres/biologicos.md
+              children:
+                - file: desastres/biologicos/covid.md
+            - file: desastres/tecnologicas.md
+              children:
+                - file: desastres/tecnologicas/amenazastecnol.md
+            - file: desastres/sociales.md
+              children:
+                - file: desastres/sociales/migracion.md
+            - file: desastres/extraterrestre.md
+              children:
+                - file: desastres/extraterrestre/amenazasextraterrestres.md
+        - title: Ciudades y territorios
           children:
-            - file: desastres/extraterrestre/amenazasextraterrestres.md
-        - file: desastres/geologicas.md
-          children:
-            - file: desastres/geologicas/falladeterreno.md
-            - file: desastres/geologicas/riesgosismico.md
-            - file: desastres/geologicas/sismicidad-colombia.ipynb
-            - file: desastres/geologicas/tsunami.md
-            - file: desastres/geologicas/volcanes.md
-        - file: desastres/hidrol-meteorologicas.md
-          children:
-            - file: desastres/hidrol-meteorologicas/elnino.md
-            - file: desastres/hidrol-meteorologicas/huracanes.md
-            - file: desastres/hidrol-meteorologicas/inundaciones.md
-            - file: desastres/hidrol-meteorologicas/inundaciones-repentinas.md
-            - file: desastres/hidrol-meteorologicas/olasdecalor.md
-        - file: desastres/sociales.md
-          children:
-            - file: desastres/sociales/migracion.md
-        - file: desastres/tecnologicas.md
-          children:
-            - file: desastres/tecnologicas/amenazastecnol.md
+            - file: desastres/sidro.md
+            - file: desastres/sincelejo.md
+            - file: desastres/teoria.md
+            - file: desastres/ciudades.md
+            - file: desastres/amazonas.md
         - file: desastres/cienciaytecnologia.md
           children:
-            - file: desastres/cienciaytecnologia/innovaciones-rrd.md
             - file: desastres/cienciaytecnologia/cienciaytecnologia.md
-            - file: desastres/cienciaytecnologia/estado-ciencia.md
-            - file: desastres/cienciaytecnologia/hoja-de-ruta-ct.md
             - file: desastres/cienciaytecnologia/marco-sendai.md
+            - file: desastres/cienciaytecnologia/hoja-de-ruta-ct.md
+            - file: desastres/cienciaytecnologia/estado-ciencia.md
             - file: desastres/cienciaytecnologia/prioridades-enfoques-principios.md
             - file: desastres/cienciaytecnologia/procesos-grd-ctei.md
             - file: desastres/cienciaytecnologia/tecnologias-innovaciones.md
-        - file: desastres/ciudades.md
-        - file: desastres/conocimientodelriesgo.md
-        - file: desastres/cursos.md
-        - file: desastres/plataformas-redes.md
-        - file: desastres/repositorios.md
-        - file: desastres/educacion.md
-        - file: desastres/gestiondelriesgo.md
+            - file: desastres/cienciaytecnologia/innovaciones-rrd.md
+        - title: Educación y recursos
           children:
-            - file: desastres/sistemas-informacion.md
-        - file: desastres/conocimiento-indicadores.md
-        - file: desastres/manejodedesastres.md
-        - file: desastres/politica-publica.md
-          children:
-            - file: desastres/politica-publica/plan-nacional-desarrollo.md
-        - file: desastres/reduccion.md
-          children:
-            - file: desastres/reduccion/ordenamiento-territorial.md
-            - file: desastres/reduccion/pmgrd.md
-            - file: desastres/reduccion/reducciondelriesgo.md
-            - file: desastres/reduccion/soluciones-basadas-naturaleza.md
-        - file: desastres/sidro.md
-        - file: desastres/sincelejo.md
-        - file: desastres/sat.md
-        - file: desastres/teoria.md
-        - file: desastres/glosario.md
+            - file: desastres/educacion.md
+            - file: desastres/cursos.md
+            - file: desastres/plataformas-redes.md
+            - file: desastres/repositorios.md
+            - file: desastres/glosario.md
     - file: cambio-climatico.md
       children:
         - file: cambio-climatico/estres-termico.md
         - file: cambio-climatico/gestion-cambio-climatico.md
     - file: gestion-proyectos.md
       children:
-        - file: gestion-proyectos/fundraising.md
-        - file: gestion-proyectos/gestion-del-conocimiento.md
-        - file: gestion-proyectos/skills-proyectos.md
-        - file: gestion-proyectos/conpes.md
-        - file: gestion-proyectos/dofa.md
-        - file: gestion-proyectos/estrategia.md
+        - title: Estrategia y planeación
+          children:
+            - file: gestion-proyectos/estrategia.md
+            - file: gestion-proyectos/dofa.md
+            - file: gestion-proyectos/swot.md
+            - file: gestion-proyectos/pestel.md
+            - file: gestion-proyectos/mapa-actores.md
+            - file: gestion-proyectos/conpes.md
+        - title: Formulación y seguimiento
+          children:
+            - file: gestion-proyectos/gestionproyectosciencia.md
+            - file: gestion-proyectos/metodologias-pm.md
+            - file: gestion-proyectos/linea-base.md
+            - file: gestion-proyectos/riesgos-proyectos.md
+            - file: gestion-proyectos/impacto.md
+            - file: gestion-proyectos/sostenibilidad-proyectos.md
         - file: gestion-proyectos/financiacion.md
           children:
+            - file: gestion-proyectos/fundraising.md
             - file: gestion-proyectos/financiacion/fondo-verde-clima.md
-        - file: gestion-proyectos/gestionproyectosciencia.md
-        - file: gestion-proyectos/gestiontecnologiainnovacion.md
-        - file: gestion-proyectos/gestion-conocimiento.md
-        - file: gestion-proyectos/impacto.md
-        - file: gestion-proyectos/innovacion.md
-        - file: gestion-proyectos/liderazgo.md
-        - file: gestion-proyectos/linea-base.md
-        - file: gestion-proyectos/mapa-actores.md
-        - file: gestion-proyectos/metodologias-pm.md
-        - file: gestion-proyectos/pestel.md
-        - file: gestion-proyectos/riesgos-proyectos.md
-        - file: gestion-proyectos/sostenibilidad-proyectos.md
-        - file: gestion-proyectos/swot.md
+        - title: Conocimiento, innovación y equipos
+          children:
+            - file: gestion-proyectos/gestion-del-conocimiento.md
+            - file: gestion-proyectos/gestion-conocimiento.md
+            - file: gestion-proyectos/gestiontecnologiainnovacion.md
+            - file: gestion-proyectos/innovacion.md
+            - file: gestion-proyectos/liderazgo.md
+            - file: gestion-proyectos/skills-proyectos.md
     - file: ciencia-tecnologia.md
       children:
-        - file: ciencia-tecnologia/bases-datos-ia.md
-        - file: ciencia-tecnologia/enfoques-ciencia.md
+        - title: Política, medición y prospectiva
           children:
-            - file: ciencia-tecnologia/enfoques-ciencia/cienciareproduc.md
-            - file: ciencia-tecnologia/enfoques-ciencia/transdisciplina.md
-            - file: ciencia-tecnologia/enfoques-ciencia/interfaz-cps.md
+            - file: ciencia-tecnologia/modelo-medicion.md
+            - file: ciencia-tecnologia/prospectiva.md
+              children:
+                - file: ciencia-tecnologia/prospectiva/prospectiva-ctei.md
+                - file: ciencia-tecnologia/prospectiva/futures-toolkit.md
+                  children:
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/herramientas-y-rutas.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/rutas.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/delphi.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/foda.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/escenarios.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/vision.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/backcasting.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/participacion.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/otros-escenarios.md
+                    - file: ciencia-tecnologia/prospectiva/futures-toolkit/glosario.md
+        - title: Enfoques y fuentes de investigación
+          children:
+            - file: ciencia-tecnologia/enfoques-ciencia.md
+              children:
+                - file: ciencia-tecnologia/enfoques-ciencia/cienciareproduc.md
+                - file: ciencia-tecnologia/enfoques-ciencia/transdisciplina.md
+                - file: ciencia-tecnologia/enfoques-ciencia/interfaz-cps.md
+            - file: ciencia-tecnologia/bases-datos-ia.md
         - file: ciencia-tecnologia/tecnologia-innovacion.md
           children:
-            - file: ciencia-tecnologia/tecnologia-innovacion/github-innovacion-grd.ipynb
-            - file: ciencia-tecnologia/tecnologia-innovacion/desarrollo-tecnologico.md
             - file: ciencia-tecnologia/tecnologia-innovacion/trl.md
+            - file: ciencia-tecnologia/tecnologia-innovacion/desarrollo-tecnologico.md
             - file: ciencia-tecnologia/tecnologia-innovacion/transferencia.md
+            - file: ciencia-tecnologia/tecnologia-innovacion/github-innovacion-grd.ipynb
         - file: ciencia-tecnologia/escrituraypublicacionacademica.md
           children:
             - file: ciencia-tecnologia/escrituraypublicacionacademica/escrituraypublicacionacademica.md
             - file: ciencia-tecnologia/escrituraypublicacionacademica/parrafos.md
             - file: ciencia-tecnologia/escrituraypublicacionacademica/revisiones.md
             - file: ciencia-tecnologia/escrituraypublicacionacademica/typst.md
-        - file: ciencia-tecnologia/prospectiva.md
-          children:
-            - file: ciencia-tecnologia/prospectiva/prospectiva-ctei.md
-            - file: ciencia-tecnologia/prospectiva/futures-toolkit.md
-              children:
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/herramientas-y-rutas.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/rutas.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/delphi.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/siete-preguntas.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/escaneo-horizonte.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/tres-horizontes.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/mapeo-impulsores.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/foda.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/escenarios.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/vision.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/ruedas-futuro.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/pruebas-estres.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/hojas-ruta.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/backcasting.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/participacion.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/futuros-experienciales.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/otros-escenarios.md
-                - file: ciencia-tecnologia/prospectiva/futures-toolkit/glosario.md
-        - file: ciencia-tecnologia/modelo-medicion.md
     - file: educacion.md
       children:
         - file: educacion/entrenador-socratico.md

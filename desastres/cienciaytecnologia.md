@@ -20,7 +20,7 @@ Esta sección reúne los recursos sobre el papel de la ciencia, la tecnología y
 Análisis del catálogo de 30 innovaciones (14 productos y 16 enfoques) de Izumi y colaboradores (2019): qué aporta al análisis de tecnologías emergentes y de prioridades en Colombia, cuánto aparece cada innovación en las publicaciones, patentes y repositorios del país, y una propuesta para medirlas.
 ::::
 
-::::{card} Ciencia y tecnología
+::::{card} Agenda internacional de ciencia y tecnología para la reducción del riesgo
 :link: /desastres/cienciaytecnologia/cienciaytecnologia
 
 ```{image} ../recursos-mrweb/grd/images/preventionwebscience.png
