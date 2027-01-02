@@ -119,8 +119,8 @@ project:
             - file: gestion-proyectos/financiacion/fondo-verde-clima.md
         - title: Conocimiento, innovación y equipos
           children:
-            - file: gestion-proyectos/gestion-del-conocimiento.md
             - file: gestion-proyectos/gestion-conocimiento.md
+            - file: gestion-proyectos/gestion-del-conocimiento.md
             - file: gestion-proyectos/gestiontecnologiainnovacion.md
             - file: gestion-proyectos/innovacion.md
             - file: gestion-proyectos/liderazgo.md

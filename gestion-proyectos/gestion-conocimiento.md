@@ -1,5 +1,5 @@
 ---
-title: Gestión del conocimiento
+title: 'Gestión del conocimiento: Introducción'
 lang: es
 ---
 
