@@ -14,6 +14,10 @@
   args: ["{base}", "{tmp}/dofa.html"]
   salidas: {dofa.html: gestion-proyectos/_dofa-resumen-visual.html}
 
+- generador: gestion-proyectos/data/fundraising/resumen_visual/construir_fundraising.py
+  args: ["{base}", "{tmp}/fundraising.html"]
+  salidas: {fundraising.html: gestion-proyectos/_fundraising-resumen-visual.html}
+
 - generador: ciencia-tecnologia/data/github-grd/resumen_visual/construir_github.py
   args: ["{base}", "{tmp}/github.html"]
   salidas: {github.html: ciencia-tecnologia/tecnologia-innovacion/_github-resumen-visual.html}

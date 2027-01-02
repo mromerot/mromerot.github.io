@@ -650,6 +650,7 @@ def css() -> str:
              'a[href$="/oceano/resiliencia-arrecifes-pto"]': "shell",
              'a[href$="/sector-publico/politica-publica"]': "scale",
              'a[href$="/sector-publico/contratacion-publica"]': "scroll-text",
+             'a[href$="/gestion-proyectos/fundraising"]': "hand-coins",
              'a[href$="/gestion-proyectos/gestion-del-conocimiento"]': "library"}
     for a, icono in fijos.items():
         uri = uri_svg(RAIZ / "estilo/iconos" / f"{icono}.svg")
